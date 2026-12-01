@@ -10,9 +10,13 @@ on:
       - team_competitions.csv
       - rugby_rankings.py
       - publish_wcr.py
+      - maintain_site.py
+      - '**/*.html'
+      - 'data/**'
       - .github/workflows/publish-wcr.yml
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: wcr-publish
   cancel-in-progress: false
@@ -21,16 +25,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pandas==2.2.3 numpy==1.26.4 openpyxl==3.1.5
-      - run: python publish_wcr.py
-      - run: |
+      - name: Determine whether rankings need regeneration
+        id: data
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null || ! git diff --quiet "$BEFORE" HEAD -- matches.xlsx teams_meta.csv competitions_meta.csv team_competitions.csv rugby_rankings.py publish_wcr.py; then
+            echo "rebuild=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.data.outputs.rebuild == 'true'
+        run: pip install pandas==2.2.3 numpy==1.26.4 openpyxl==3.1.5
+      - if: steps.data.outputs.rebuild == 'true'
+        run: python publish_wcr.py
+      - run: python maintain_site.py
+      - name: Commit validated website changes
+        id: commit
+        run: |
           git config user.name "WCR publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data global_rankings.csv league_team_ratings.csv clubs leagues
+          git add data global_rankings.csv league_team_ratings.csv clubs leagues sitemap.xml robots.txt
+          git add -- '*.html'
           if ! git diff --cached --quiet; then
-            git commit -m "Publish WCR rankings and results"
+            git commit -m "Publish WCR data and search metadata"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Request GitHub Pages rebuild
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/${{ github.repository }}/pages/builds
