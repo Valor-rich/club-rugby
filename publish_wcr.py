@@ -1,0 +1,74 @@
+"""Publish WCR data without running the legacy HTML generator."""
+from pathlib import Path
+import json, re, html
+import pandas as pd
+import rugby_rankings as e
+
+root = Path(__file__).resolve().parent
+m = e._clean_team_columns(e.load_matches_any(str(root)).fillna(""))
+meta = e.load_teams_meta(str(root))
+assert not meta.team_id.duplicated().any(), "Duplicate team metadata"
+assert not m.match_id.duplicated().any(), "Duplicate match IDs"
+assert m.date_utc.map(e.parse_local_date).notna().all(), "Invalid date"
+for col in ("home_score", "away_score"):
+    assert pd.to_numeric(m[col], errors="coerce").notna().all(), "Invalid score"
+names = e.compute_team_names(m, meta)
+league = e.compute_league_elos_by_season(m)
+global_table = e.build_global_table(league, str(root))
+stats = e.compute_latest_season_stats(m)
+def enrich(frame):
+    frame = e.add_team_fields(frame, names, meta).merge(stats, on="team_id", how="left")
+    frame["league_id"] = frame.pop("team_league_id")
+    return frame
+league = enrich(league).sort_values(["league_id","league_rating"], ascending=[True,False]).drop_duplicates(["league_id","team_id"])
+g = enrich(global_table).sort_values("global_rating", ascending=False).drop_duplicates("team_id").reset_index(drop=True)
+g["rank"] = g.index + 1
+for frame, col in ((league,"league_rating"),(g,"global_rating")):
+    frame["wcr_rating"] = frame[col].map(e.elo_to_wcr)
+old = {t["team_id"]:t for t in json.loads((root/"data/teams.json").read_text())}
+members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
+comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
+assert not comps.competition_id.duplicated().any()
+assert not members.duplicated(["season","team_id"]).any()
+assert set(members.competition_id) <= set(comps.competition_id)
+assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
+current = members[members.season == str(members.season.astype(int).max())]
+assert set(g.team_id) <= set(current.team_id), "Ranked team missing current membership"
+m["date_utc"] = m.date_utc.map(lambda x:e.parse_local_date(x).isoformat())
+for col in ("season","home_score","away_score"):
+    m[col] = pd.to_numeric(m[col]).astype(int)
+for col in ("is_neutral","is_grand_final"):
+    m[col] = m[col].map(e.to_bool)
+m = m.sort_values(["date_utc","match_id"],ascending=[False,True])
+teams = []
+for r in g.to_dict("records"):
+    tid = r["team_id"]
+    t = dict(old.get(tid, {}))
+    slug = t.get("slug") or e.slugify(r["team_name"])
+    fixtures = m[(m.home_team_id==tid)|(m.away_team_id==tid)].sort_values(["date_utc","match_id"])
+    recent = []
+    for f in fixtures[fixtures.season==fixtures.season.max()].to_dict("records"):
+        home = f["home_team_id"]==tid
+        a,b = (f["home_score"],f["away_score"]) if home else (f["away_score"],f["home_score"])
+        opp = f["away_team_id"] if home else f["home_team_id"]
+        recent.append(dict(date=f["date_utc"],opponent=names.get(opp,opp),score=f"{a}–{b}",result="W" if a>b else "L" if a<b else "D"))
+    t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(r["rank"]),league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"],recent_matches=recent)
+    t.setdefault("history", [])
+    teams.append(t)
+assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
+assert len(teams)>=len(old), "Unexpected reduction in ranked clubs"
+club_template=(root/"clubs/brothers.html").read_text()
+league_template=(root/"leagues/aru-gallaher-shield.html").read_text()
+for t in teams:
+    p=root/"clubs"/(t["slug"]+".html")
+    if not p.exists(): p.write_text(club_template.replace('data-slug="brothers"', 'data-slug="'+html.escape(t["slug"],quote=True)+'"'))
+for c in comps.to_dict("records"):
+    cid=c["competition_id"]
+    assert re.fullmatch(r"[a-z0-9-]+",cid)
+    p=root/"leagues"/(cid+".html")
+    if not p.exists(): p.write_text(league_template.replace("aru-gallaher-shield",cid).replace("ARU Gallaher Shield",html.escape(c["competition_name"])))
+g.to_csv(root/"global_rankings.csv",index=False)
+league.to_csv(root/"league_team_ratings.csv",index=False)
+(root/"data/teams.json").write_text(json.dumps(teams,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
+(root/"data/matches.json").write_text(m.to_json(orient="records",force_ascii=False,indent=2)+"\n")
+print(f"Published {len(teams)} clubs and {len(m)} matches")
