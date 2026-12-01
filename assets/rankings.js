@@ -4,7 +4,8 @@ const badge = t => `<span class="badge">${t.logo ? `<img src="${esc(t.logo)}" al
 const profile = t => `clubs/${encodeURIComponent(t.slug)}.html`;
 const formDots = value => `<span class="form" role="img" aria-label="Recent form: ${esc(value || 'not available')}">${[...(value || '')].map(v=>`<i class="${v}" title="${v==='W'?'Win':v==='L'?'Loss':'Draw'}"></i>`).join('')}</span>`;
 XVN.load('').then(({teams})=>{
- const $=id=>document.getElementById(id), league=$('league');
+ const $=id=>document.getElementById(id), league=$('league'), country=$('country');
+ [...new Set(teams.map(t=>t.country).filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;country.append(o)});
  [...new Set(teams.map(t=>t.league).filter(Boolean))].sort().forEach(v=>{let o=document.createElement('option');o.value=v;o.textContent=v;league.append(o)});
  function draw(){let q=$('q').value.toLowerCase(),c=$('country').value,l=league.value,s=$('sort').value;
  let a=teams.filter(t=>(!q||[t.name,t.city,t.state,t.country,t.league].join(' ').toLowerCase().includes(q))&&(!c||t.country===c)&&(!l||t.league===l));

@@ -6,6 +6,9 @@ const formDots = value => `<span class="form" role="img" aria-label="Recent form
 
 XVN.load('').then(data=>{
  const teams=data.teams;
+ for(const [id,value] of Object.entries({rankedClubCount:teams.length,competitionCount:data.competitions.length,matchCount:data.matches.length})){
+  const el=document.getElementById(id);if(el)el.textContent=value.toLocaleString('en-US');
+ }
  const ratingStat=document.getElementById('topWcrRating');
  if(ratingStat && teams.length) ratingStat.textContent=Math.max(...teams.map(t=>Number(t.wcr_rating))).toFixed(1);
  const cg=document.getElementById('homeCompetitionGrid');
