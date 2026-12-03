@@ -1321,7 +1321,7 @@
     "slug": "old-mission-beach",
     "rank": 5,
     "league": "SCRFU SoCal D1",
-    "city": "",
+    "city": "San Diego",
     "country": "USA",
     "global_rating": 1703.5159249965473,
     "league_rating": 1662.076451055608,
@@ -1331,7 +1331,7 @@
     "drawn": 1,
     "lost": 2,
     "form": "LWWLW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/ombaclogo.png",
     "recent_matches": [
       {
         "date": "2026-01-11",
@@ -1341,7 +1341,7 @@
       },
       {
         "date": "2026-01-18",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "52–29",
         "result": "W"
       },
@@ -1371,7 +1371,7 @@
       },
       {
         "date": "2026-03-01",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "59–22",
         "result": "W"
       },
@@ -3026,7 +3026,7 @@
     "recent_matches": [
       {
         "date": "2026-01-11",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "28–0",
         "result": "W"
       },
@@ -3056,7 +3056,7 @@
       },
       {
         "date": "2026-02-22",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "81–19",
         "result": "W"
       },
@@ -9622,7 +9622,7 @@
     "slug": "eagle-rock",
     "rank": 36,
     "league": "SCRFU SoCal D1",
-    "city": "",
+    "city": "Sun Valley",
     "country": "USA",
     "global_rating": 1512.7863881150543,
     "league_rating": 1510.1828513299033,
@@ -9632,7 +9632,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WWLWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/eagle_rocklogo.png",
     "recent_matches": [
       {
         "date": "2026-01-11",
@@ -9660,7 +9660,7 @@
       },
       {
         "date": "2026-02-08",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "62–35",
         "result": "W"
       },
@@ -9690,7 +9690,7 @@
       },
       {
         "date": "2026-03-22",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "36–32",
         "result": "W"
       },
@@ -14424,7 +14424,7 @@
     "slug": "santa-monica",
     "rank": 54,
     "league": "SCRFU SoCal D1",
-    "city": "",
+    "city": "Santa Monica",
     "country": "USA",
     "global_rating": 1387.0017157772202,
     "league_rating": 1410.0101828271584,
@@ -14434,7 +14434,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "LLLWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/santa_monicalogo.png",
     "recent_matches": [
       {
         "date": "2026-01-11",
@@ -14456,7 +14456,7 @@
       },
       {
         "date": "2026-02-01",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "33–57",
         "result": "L"
       },
@@ -14486,7 +14486,7 @@
       },
       {
         "date": "2026-03-15",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "28–0",
         "result": "W"
       },
@@ -15081,7 +15081,7 @@
     "slug": "old-aztecs",
     "rank": 57,
     "league": "SCRFU SoCal D1",
-    "city": "",
+    "city": "San Diego",
     "country": "USA",
     "global_rating": 1379.4892611315595,
     "league_rating": 1404.027398002307,
@@ -15091,7 +15091,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "LWLLL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/old_aztecslogo.png",
     "recent_matches": [
       {
         "date": "2026-01-11",
@@ -15107,7 +15107,7 @@
       },
       {
         "date": "2026-01-25",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "31–30",
         "result": "W"
       },
@@ -15137,7 +15137,7 @@
       },
       {
         "date": "2026-03-08",
-        "opponent": "Oceanside",
+        "opponent": "Oceanside Chiefs",
         "score": "47–39",
         "result": "W"
       },
@@ -15698,11 +15698,11 @@
   },
   {
     "team_id": "oceanside_prem",
-    "name": "Oceanside",
+    "name": "Oceanside Chiefs",
     "slug": "oceanside",
     "rank": 60,
     "league": "SCRFU SoCal D1",
-    "city": "",
+    "city": "San Diego",
     "country": "USA",
     "global_rating": 1361.1613482588577,
     "league_rating": 1389.4313752403818,
@@ -15712,7 +15712,7 @@
     "drawn": 0,
     "lost": 9,
     "form": "LLLLL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/oceanside_chiefslogo.png",
     "recent_matches": [
       {
         "date": "2026-01-11",

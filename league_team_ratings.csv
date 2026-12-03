@@ -53,12 +53,12 @@ QPR Hospital Cup,northbrisbane_prem,1494.4873310084054,Brisbane,Australia,Norths
 QPR Hospital Cup,southbrisbane_prem,1478.3242010371362,Brisbane,Australia,Souths Magpies,assets/logos/south_brisbane.png,,,Souths Rugby Club,,,,,,16,7,0,9,LWLWW,46.884642653376005
 QPR Hospital Cup,gps_prem,1353.6002671294232,Brisbane,Australia,GPS Gallopers,assets/logos/gps.png,,,GPS Rugby Union Club,,,,,,16,4,0,12,LLLLL,30.095705324294684
 QPR Hospital Cup,sunnybank_prem,1331.225610447008,Brisbane,Australia,Sunnybank Dragons,assets/logos/sunnybank.png,,,Sunnybank Rugby Club,,,,,,16,3,0,13,LWLLL,27.457296009903875
-SCRFU SoCal D1,ombac_prem,1662.076451055608,,USA,Old Mission Beach,assets/logos/,,,,,,,,,12,9,1,2,LWWLW,71.76809001041502
+SCRFU SoCal D1,ombac_prem,1662.076451055608,San Diego,USA,Old Mission Beach,assets/logos/ombaclogo.png,,,,,,,,,12,9,1,2,LWWLW,71.76809001041502
 SCRFU SoCal D1,belmont_shore_prem,1624.2717415446416,Long Beach,USA,Belmont Shore,assets/logos/belmontshorelogo.png,,,Long Beach State Rugby Field,https://www.belmontshorerfc.com/,,https://www.facebook.com/BelmontShoreRFC/,,,12,10,1,1,WWWWL,67.15856862041294
-SCRFU SoCal D1,eagle_rock_prem,1510.1828513299033,,USA,Eagle Rock,assets/logos/,,,,,,,,,11,6,0,5,WWLWW,51.46501065026622
-SCRFU SoCal D1,santa_monica_prem,1410.0101828271584,,USA,Santa Monica,assets/logos/,,,,,,,,,10,3,0,7,LLLWL,37.33146317417151
-SCRFU SoCal D1,old_aztecs_prem,1404.027398002307,,USA,Old Aztecs,assets/logos/,,,,,,,,,11,3,0,8,LWLLL,36.52932311722823
-SCRFU SoCal D1,oceanside_prem,1389.4313752403818,,USA,Oceanside,assets/logos/,,,,,,,,,10,1,0,9,LLLLL,34.604172989802905
+SCRFU SoCal D1,eagle_rock_prem,1510.1828513299033,Sun Valley,USA,Eagle Rock,assets/logos/eagle_rocklogo.png,,,,,,,,,11,6,0,5,WWLWW,51.46501065026622
+SCRFU SoCal D1,santa_monica_prem,1410.0101828271584,Santa Monica,USA,Santa Monica,assets/logos/santa_monicalogo.png,,,,,,,,,10,3,0,7,LLLWL,37.33146317417151
+SCRFU SoCal D1,old_aztecs_prem,1404.027398002307,San Diego,USA,Old Aztecs,assets/logos/old_aztecslogo.png,,,,,,,,,11,3,0,8,LWLLL,36.52932311722823
+SCRFU SoCal D1,oceanside_prem,1389.4313752403818,San Diego,USA,Oceanside Chiefs,assets/logos/oceanside_chiefslogo.png,,,,,,,,,10,1,0,9,LLLLL,34.604172989802905
 SRU Shute Shield,eastern_suburbs_prem,1750.2500765537568,Sydney,Australia,Eastern Suburbs,assets/logos/eastern_suburbs.png,,,Woollahra Oval,,,,,,21,19,0,2,LWWWW,80.85406187274289
 SRU Shute Shield,warringah_prem,1660.42918878686,Sydney,Australia,Warringah Rats,assets/logos/warringah.png,,,Pittwater Rugby Park,,,,,,21,16,0,5,LWWWL,71.57556630723994
 SRU Shute Shield,gordon_prem,1603.8362819058943,Sydney,Australia,Gordon Highlanders,assets/logos/gordon.png,,,Chatswood Oval,,,,,,20,14,0,6,WWLWL,64.5136722811286
