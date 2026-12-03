@@ -1316,10 +1316,103 @@
     ]
   },
   {
+    "team_id": "ombac_prem",
+    "name": "Old Mission Beach",
+    "slug": "old-mission-beach",
+    "rank": 5,
+    "league": "SCRFU SoCal D1",
+    "city": "",
+    "country": "USA",
+    "global_rating": 1703.5159249965473,
+    "league_rating": 1662.076451055608,
+    "wcr_rating": 76.3421790972653,
+    "played": 12,
+    "won": 9,
+    "drawn": 1,
+    "lost": 2,
+    "form": "LWWLW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-11",
+        "opponent": "Eagle Rock",
+        "score": "57–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-01-18",
+        "opponent": "Oceanside",
+        "score": "52–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-01-25",
+        "opponent": "Belmont Shore",
+        "score": "33–33",
+        "result": "D"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Old Aztecs",
+        "score": "84–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Santa Monica",
+        "score": "69–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-22",
+        "opponent": "Eagle Rock",
+        "score": "49–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Oceanside",
+        "score": "59–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Belmont Shore",
+        "score": "25–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Old Aztecs",
+        "score": "41–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Santa Monica",
+        "score": "28–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "Eagle Rock",
+        "score": "0–5",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-12",
+        "opponent": "Belmont Shore",
+        "score": "23–17",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "auckland_university_prem",
     "name": "Auckland University",
     "slug": "auckland-university",
-    "rank": 5,
+    "rank": 6,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -1566,7 +1659,7 @@
     "team_id": "ponsonby_prem",
     "name": "Ponsonby",
     "slug": "ponsonby",
-    "rank": 6,
+    "rank": 7,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -1788,99 +1881,6 @@
         "result": "L"
       }
     ]
-  },
-  {
-    "team_id": "ombac_prem",
-    "name": "Old Mission Beach",
-    "slug": "old-mission-beach",
-    "rank": 7,
-    "league": "SCRFU SoCal D1",
-    "city": "",
-    "country": "USA",
-    "global_rating": 1694.9050019159354,
-    "league_rating": 1622.6427512383195,
-    "wcr_rating": 75.43527216232944,
-    "played": 12,
-    "won": 9,
-    "drawn": 1,
-    "lost": 2,
-    "form": "LWWLW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-11",
-        "opponent": "Eagle Rock",
-        "score": "57–29",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-18",
-        "opponent": "Oceanside",
-        "score": "52–29",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-25",
-        "opponent": "Belmont Shore",
-        "score": "33–33",
-        "result": "D"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Old Aztecs",
-        "score": "84–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Santa Monica",
-        "score": "69–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-22",
-        "opponent": "Eagle Rock",
-        "score": "49–14",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Oceanside",
-        "score": "59–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Belmont Shore",
-        "score": "25–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Old Aztecs",
-        "score": "41–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Santa Monica",
-        "score": "28–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "Eagle Rock",
-        "score": "0–5",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-12",
-        "opponent": "Belmont Shore",
-        "score": "23–17",
-        "result": "W"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "taieri_prem",
@@ -3014,9 +3014,9 @@
     "league": "SCRFU SoCal D1",
     "city": "Long Beach",
     "country": "USA",
-    "global_rating": 1642.728485540897,
-    "league_rating": 1589.8110052319962,
-    "wcr_rating": 69.45782477448945,
+    "global_rating": 1656.045361720761,
+    "league_rating": 1624.2717415446416,
+    "wcr_rating": 71.05937153539324,
     "played": 12,
     "won": 10,
     "drawn": 1,
@@ -7656,97 +7656,10 @@
     ]
   },
   {
-    "team_id": "eagle_rock_prem",
-    "name": "Eagle Rock",
-    "slug": "eagle-rock",
-    "rank": 29,
-    "league": "SCRFU SoCal D1",
-    "city": "",
-    "country": "USA",
-    "global_rating": 1544.2905874337007,
-    "league_rating": 1527.8695746308924,
-    "wcr_rating": 56.33962376358725,
-    "played": 11,
-    "won": 6,
-    "drawn": 0,
-    "lost": 5,
-    "form": "WWLWW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-11",
-        "opponent": "Old Mission Beach",
-        "score": "29–57",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-18",
-        "opponent": "Old Aztecs",
-        "score": "47–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-25",
-        "opponent": "Santa Monica",
-        "score": "46–50",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Belmont Shore",
-        "score": "28–36",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Oceanside",
-        "score": "62–35",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-22",
-        "opponent": "Old Mission Beach",
-        "score": "14–49",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Old Aztecs",
-        "score": "57–25",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Santa Monica",
-        "score": "38–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Belmont Shore",
-        "score": "25–36",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Oceanside",
-        "score": "36–32",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "Old Mission Beach",
-        "score": "5–0",
-        "result": "W"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 30,
+    "rank": 29,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -8095,7 +8008,7 @@
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
-    "rank": 31,
+    "rank": 30,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -8322,7 +8235,7 @@
     "team_id": "new_brighton_prem",
     "name": "New Brighton",
     "slug": "new-brighton",
-    "rank": 32,
+    "rank": 31,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -8591,7 +8504,7 @@
     "team_id": "bonduniversity_prem",
     "name": "Bond University Bullsharks",
     "slug": "bond-university",
-    "rank": 33,
+    "rank": 32,
     "league": "QPR Hospital Cup",
     "city": "Gold Coast",
     "country": "Australia",
@@ -8910,7 +8823,7 @@
     "team_id": "eastbrisbane_prem",
     "name": "Easts Tigers",
     "slug": "easts-tigers",
-    "rank": 34,
+    "rank": 33,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -9235,7 +9148,7 @@
     "team_id": "ourfc_prem",
     "name": "Otago University",
     "slug": "otago-university",
-    "rank": 35,
+    "rank": 34,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -9454,7 +9367,7 @@
     "team_id": "queanbeyan_prem",
     "name": "Queanbeyan Whites",
     "slug": "queanbeyan-whites",
-    "rank": 36,
+    "rank": 35,
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
@@ -9702,6 +9615,93 @@
         "result": "L"
       }
     ]
+  },
+  {
+    "team_id": "eagle_rock_prem",
+    "name": "Eagle Rock",
+    "slug": "eagle-rock",
+    "rank": 36,
+    "league": "SCRFU SoCal D1",
+    "city": "",
+    "country": "USA",
+    "global_rating": 1512.7863881150543,
+    "league_rating": 1510.1828513299033,
+    "wcr_rating": 51.83927886812489,
+    "played": 11,
+    "won": 6,
+    "drawn": 0,
+    "lost": 5,
+    "form": "WWLWW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-11",
+        "opponent": "Old Mission Beach",
+        "score": "29–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-18",
+        "opponent": "Old Aztecs",
+        "score": "47–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-01-25",
+        "opponent": "Santa Monica",
+        "score": "46–50",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Belmont Shore",
+        "score": "28–36",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Oceanside",
+        "score": "62–35",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-22",
+        "opponent": "Old Mission Beach",
+        "score": "14–49",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Old Aztecs",
+        "score": "57–25",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Santa Monica",
+        "score": "38–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Belmont Shore",
+        "score": "25–36",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Oceanside",
+        "score": "36–32",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "Old Mission Beach",
+        "score": "5–0",
+        "result": "W"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "uqrfc_prem",
@@ -14152,91 +14152,10 @@
     ]
   },
   {
-    "team_id": "santa_monica_prem",
-    "name": "Santa Monica",
-    "slug": "santa-monica",
-    "rank": 53,
-    "league": "SCRFU SoCal D1",
-    "city": "",
-    "country": "USA",
-    "global_rating": 1401.1482740356996,
-    "league_rating": 1437.7981708127368,
-    "wcr_rating": 36.14592287312658,
-    "played": 10,
-    "won": 3,
-    "drawn": 0,
-    "lost": 7,
-    "form": "LLLWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-11",
-        "opponent": "Old Aztecs",
-        "score": "68–29",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-18",
-        "opponent": "Belmont Shore",
-        "score": "12–49",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-25",
-        "opponent": "Eagle Rock",
-        "score": "50–46",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Oceanside",
-        "score": "33–57",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Old Mission Beach",
-        "score": "26–69",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-22",
-        "opponent": "Old Aztecs",
-        "score": "0–28",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Belmont Shore",
-        "score": "0–28",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Eagle Rock",
-        "score": "7–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Oceanside",
-        "score": "28–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Old Mission Beach",
-        "score": "0–28",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "bombay_prem",
     "name": "Bombay",
     "slug": "bombay",
-    "rank": 54,
+    "rank": 53,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -14500,87 +14419,81 @@
     ]
   },
   {
-    "team_id": "old_aztecs_prem",
-    "name": "Old Aztecs",
-    "slug": "old-aztecs",
-    "rank": 55,
+    "team_id": "santa_monica_prem",
+    "name": "Santa Monica",
+    "slug": "santa-monica",
+    "rank": 54,
     "league": "SCRFU SoCal D1",
     "city": "",
     "country": "USA",
-    "global_rating": 1392.6860582131733,
-    "league_rating": 1432.4733745281617,
-    "wcr_rating": 35.02936459691446,
-    "played": 11,
+    "global_rating": 1387.0017157772202,
+    "league_rating": 1410.0101828271584,
+    "wcr_rating": 34.28835388966264,
+    "played": 10,
     "won": 3,
     "drawn": 0,
-    "lost": 8,
-    "form": "LWLLL",
+    "lost": 7,
+    "form": "LLLWL",
     "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-11",
-        "opponent": "Santa Monica",
-        "score": "29–68",
-        "result": "L"
+        "opponent": "Old Aztecs",
+        "score": "68–29",
+        "result": "W"
       },
       {
         "date": "2026-01-18",
-        "opponent": "Eagle Rock",
-        "score": "12–47",
+        "opponent": "Belmont Shore",
+        "score": "12–49",
         "result": "L"
       },
       {
         "date": "2026-01-25",
-        "opponent": "Oceanside",
-        "score": "31–30",
+        "opponent": "Eagle Rock",
+        "score": "50–46",
         "result": "W"
       },
       {
         "date": "2026-02-01",
-        "opponent": "Old Mission Beach",
-        "score": "0–84",
+        "opponent": "Oceanside",
+        "score": "33–57",
         "result": "L"
       },
       {
         "date": "2026-02-08",
-        "opponent": "Belmont Shore",
-        "score": "0–79",
+        "opponent": "Old Mission Beach",
+        "score": "26–69",
         "result": "L"
       },
       {
         "date": "2026-02-22",
-        "opponent": "Santa Monica",
-        "score": "28–0",
-        "result": "W"
+        "opponent": "Old Aztecs",
+        "score": "0–28",
+        "result": "L"
       },
       {
         "date": "2026-03-01",
-        "opponent": "Eagle Rock",
-        "score": "25–57",
+        "opponent": "Belmont Shore",
+        "score": "0–28",
         "result": "L"
       },
       {
         "date": "2026-03-08",
-        "opponent": "Oceanside",
-        "score": "47–39",
-        "result": "W"
+        "opponent": "Eagle Rock",
+        "score": "7–38",
+        "result": "L"
       },
       {
         "date": "2026-03-15",
-        "opponent": "Old Mission Beach",
-        "score": "17–41",
-        "result": "L"
+        "opponent": "Oceanside",
+        "score": "28–0",
+        "result": "W"
       },
       {
         "date": "2026-03-22",
-        "opponent": "Belmont Shore",
-        "score": "0–109",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "Belmont Shore",
-        "score": "0–73",
+        "opponent": "Old Mission Beach",
+        "score": "0–28",
         "result": "L"
       }
     ],
@@ -14590,7 +14503,7 @@
     "team_id": "suburbs_prem",
     "name": "Suburbs",
     "slug": "suburbs",
-    "rank": 56,
+    "rank": 55,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -14827,7 +14740,7 @@
     "team_id": "wildfires_prem",
     "name": "Hunter Wildfires",
     "slug": "hunter-wildfires",
-    "rank": 57,
+    "rank": 56,
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
@@ -15161,6 +15074,93 @@
         "result": "L"
       }
     ]
+  },
+  {
+    "team_id": "old_aztecs_prem",
+    "name": "Old Aztecs",
+    "slug": "old-aztecs",
+    "rank": 57,
+    "league": "SCRFU SoCal D1",
+    "city": "",
+    "country": "USA",
+    "global_rating": 1379.4892611315595,
+    "league_rating": 1404.027398002307,
+    "wcr_rating": 33.320703494566764,
+    "played": 11,
+    "won": 3,
+    "drawn": 0,
+    "lost": 8,
+    "form": "LWLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-11",
+        "opponent": "Santa Monica",
+        "score": "29–68",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-18",
+        "opponent": "Eagle Rock",
+        "score": "12–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-25",
+        "opponent": "Oceanside",
+        "score": "31–30",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Old Mission Beach",
+        "score": "0–84",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Belmont Shore",
+        "score": "0–79",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-22",
+        "opponent": "Santa Monica",
+        "score": "28–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Eagle Rock",
+        "score": "25–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Oceanside",
+        "score": "47–39",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Old Mission Beach",
+        "score": "17–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Belmont Shore",
+        "score": "0–109",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "Belmont Shore",
+        "score": "0–73",
+        "result": "L"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "belfast_prem",
@@ -15697,10 +15697,91 @@
     ]
   },
   {
+    "team_id": "oceanside_prem",
+    "name": "Oceanside",
+    "slug": "oceanside",
+    "rank": 60,
+    "league": "SCRFU SoCal D1",
+    "city": "",
+    "country": "USA",
+    "global_rating": 1361.1613482588577,
+    "league_rating": 1389.4313752403818,
+    "wcr_rating": 31.0192494882525,
+    "played": 10,
+    "won": 1,
+    "drawn": 0,
+    "lost": 9,
+    "form": "LLLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-11",
+        "opponent": "Belmont Shore",
+        "score": "0–28",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-18",
+        "opponent": "Old Mission Beach",
+        "score": "29–52",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-25",
+        "opponent": "Old Aztecs",
+        "score": "30–31",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Santa Monica",
+        "score": "57–33",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Eagle Rock",
+        "score": "35–62",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-22",
+        "opponent": "Belmont Shore",
+        "score": "19–81",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Old Mission Beach",
+        "score": "22–59",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Old Aztecs",
+        "score": "39–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Santa Monica",
+        "score": "0–28",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Eagle Rock",
+        "score": "32–36",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "papakura_prem",
     "name": "Papakura",
     "slug": "papakura",
-    "rank": 60,
+    "rank": 61,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -15938,87 +16019,6 @@
         "result": "W"
       }
     ]
-  },
-  {
-    "team_id": "oceanside_prem",
-    "name": "Oceanside",
-    "slug": "oceanside",
-    "rank": 61,
-    "league": "SCRFU SoCal D1",
-    "city": "",
-    "country": "USA",
-    "global_rating": 1324.2415928605938,
-    "league_rating": 1389.4051235578931,
-    "wcr_rating": 26.66381538884252,
-    "played": 10,
-    "won": 1,
-    "drawn": 0,
-    "lost": 9,
-    "form": "LLLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-11",
-        "opponent": "Belmont Shore",
-        "score": "0–28",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-18",
-        "opponent": "Old Mission Beach",
-        "score": "29–52",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-25",
-        "opponent": "Old Aztecs",
-        "score": "30–31",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Santa Monica",
-        "score": "57–33",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Eagle Rock",
-        "score": "35–62",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-22",
-        "opponent": "Belmont Shore",
-        "score": "19–81",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Old Mission Beach",
-        "score": "22–59",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Old Aztecs",
-        "score": "39–47",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Santa Monica",
-        "score": "0–28",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Eagle Rock",
-        "score": "32–36",
-        "result": "L"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "westharbour_prem",
