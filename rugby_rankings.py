@@ -150,6 +150,8 @@ def load_matches_any(base_dir):
             if df is None or df.empty: continue
             if "league_id" not in df.columns: df["league_id"] = sn
             frames.append(df)
+        if os.path.exists(csv):
+            frames.append(pd.read_csv(csv, dtype=str))
     elif os.path.exists(csv):
         frames.append(pd.read_csv(csv, dtype=str))
     elif os.path.isdir(dir_):

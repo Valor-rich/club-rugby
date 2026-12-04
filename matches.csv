@@ -1,0 +1,43 @@
+match_id,date_utc,season,league_id,level,home_team_id,home_team_name,away_team_id,away_team_name,venue_name,city,country,home_score,away_score,is_neutral,is_grand_final,forfeit
+MWRU-D1-2026-0001,24/08/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Kuntz Stadium,Indianapolis,USA,41,22,FALSE,FALSE,NONE
+MWRU-D1-2026-0002,24/08/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,chicago_griffins_prem,Chicago Griffins,Phillip Murray Field,Pittsburgh,USA,31,31,FALSE,FALSE,NONE
+MWRU-D1-2026-0003,24/08/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,chicago_lions_prem,Chicago Lions,Chicago Blaze Rugby Facility,Lemont,USA,30,26,FALSE,FALSE,NONE
+MWRU-D1-2026-0004,24/08/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,kansas_city_blues_prem,Kansas City Blues,Emerson Central Fields,St. Louis,USA,49,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0005,31/08/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,detroit_tradesmen_prem,Detroit Tradesmen,Brimelow Rugby Grounds,Cincinnati,USA,22,34,FALSE,FALSE,NONE
+MWRU-D1-2026-0006,31/08/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,indianapolis_impalas_prem,Indianapolis Impalas,Schiller Playfield,Chicago,USA,66,12,FALSE,FALSE,NONE
+MWRU-D1-2026-0007,31/08/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,metropolis_prem,Metropolis,Lions for Hope Sports Complex,Chicago,USA,120,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0008,31/08/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,chicago_blaze_prem,Chicago Blaze,Swope Soccer Village,Kansas City,USA,5,34,FALSE,FALSE,NONE
+MWRU-D1-2026-0009,07/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,chicago_griffins_prem,Chicago Griffins,Glenn W. Levey Middle School,Southfield,USA,28,21,FALSE,FALSE,NONE
+MWRU-D1-2026-0010,07/09/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,indianapolis_impalas_prem,Indianapolis Impalas,Phillip Murray Field,Pittsburgh,USA,27,35,FALSE,FALSE,NONE
+MWRU-D1-2026-0011,07/09/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,chicago_lions_prem,Chicago Lions,Swope Soccer Village,Kansas City,USA,5,71,FALSE,FALSE,NONE
+MWRU-D1-2026-0012,07/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,st_louis_bombers_prem,St. Louis Bombers,Columbia Park,Minneapolis,USA,5,50,FALSE,FALSE,NONE
+MWRU-D1-2026-0013,14/09/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,pittsburgh_forge_prem,Pittsburgh Forge,Brimelow Rugby Grounds,Cincinnati,USA,50,33,FALSE,FALSE,NONE
+MWRU-D1-2026-0014,14/09/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,detroit_tradesmen_prem,Detroit Tradesmen,Kuntz Stadium,Indianapolis,USA,6,31,FALSE,FALSE,NONE
+MWRU-D1-2026-0015,14/09/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,metropolis_prem,Metropolis,Chicago Blaze Rugby Facility,Lemont,USA,71,7,FALSE,FALSE,NONE
+MWRU-D1-2026-0016,14/09/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,st_louis_bombers_prem,St. Louis Bombers,Lions for Hope Sports Complex,Chicago,USA,6,12,FALSE,FALSE,NONE
+MWRU-D1-2026-0017,21/09/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Schiller Playfield,Chicago,USA,36,19,FALSE,FALSE,NONE
+MWRU-D1-2026-0018,21/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,pittsburgh_forge_prem,Pittsburgh Forge,Glenn W. Levey Middle School,Southfield,USA,80,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0019,21/09/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,st_louis_bombers_prem,St. Louis Bombers,Chicago Blaze Rugby Facility,Lemont,USA,0,43,FALSE,FALSE,NONE
+MWRU-D1-2026-0020,21/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,kansas_city_blues_prem,Kansas City Blues,Columbia Park,Minneapolis,USA,31,24,FALSE,FALSE,NONE
+MWRU-D1-2026-0021,28/09/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,pittsburgh_forge_prem,Pittsburgh Forge,Schiller Playfield,Chicago,USA,89,12,FALSE,FALSE,NONE
+MWRU-D1-2026-0022,28/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,indianapolis_impalas_prem,Indianapolis Impalas,Glenn W. Levey Middle School,Southfield,USA,90,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0023,28/09/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,st_louis_bombers_prem,St. Louis Bombers,Swope Soccer Village,Kansas City,USA,22,64,FALSE,FALSE,NONE
+MWRU-D1-2026-0024,28/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,chicago_lions_prem,Chicago Lions,Columbia Park,Minneapolis,USA,17,61,FALSE,FALSE,NONE
+MWRU-D1-2026-0025,05/10/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Glenn W. Levey Middle School,Southfield,USA,53,34,FALSE,FALSE,NONE
+MWRU-D1-2026-0026,05/10/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,chicago_griffins_prem,Chicago Griffins,Kuntz Stadium,Indianapolis,USA,26,62,FALSE,FALSE,NONE
+MWRU-D1-2026-0027,05/10/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,chicago_blaze_prem,Chicago Blaze,Lions for Hope Sports Complex,Chicago,USA,76,12,FALSE,FALSE,NONE
+MWRU-D1-2026-0028,05/10/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,metropolis_prem,Metropolis,Emerson Central Fields,St. Louis,USA,55,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0029,12/10/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,detroit_tradesmen_prem,Detroit Tradesmen,Schiller Playfield,Chicago,USA,36,36,FALSE,FALSE,NONE
+MWRU-D1-2026-0030,12/10/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Phillip Murray Field,Pittsburgh,USA,32,32,FALSE,FALSE,NONE
+MWRU-D1-2026-0031,12/10/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,kansas_city_blues_prem,Kansas City Blues,Lions for Hope Sports Complex,Chicago,USA,45,14,FALSE,FALSE,NONE
+MWRU-D1-2026-0032,12/10/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,chicago_blaze_prem,Chicago Blaze,Columbia Park,Minneapolis,USA,19,40,FALSE,FALSE,NONE
+MWRU-D1-2026-0033,19/10/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,chicago_griffins_prem,Chicago Griffins,Brimelow Rugby Grounds,Cincinnati,USA,43,52,FALSE,FALSE,NONE
+MWRU-D1-2026-0034,19/10/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,pittsburgh_forge_prem,Pittsburgh Forge,Kuntz Stadium,Indianapolis,USA,33,31,FALSE,FALSE,NONE
+MWRU-D1-2026-0035,19/10/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,kansas_city_blues_prem,Kansas City Blues,Chicago Blaze Rugby Facility,Lemont,USA,76,7,FALSE,FALSE,NONE
+MWRU-D1-2026-0036,26/10/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,indianapolis_impalas_prem,Indianapolis Impalas,Brimelow Rugby Grounds,Cincinnati,USA,71,26,FALSE,FALSE,NONE
+MWRU-D1-2026-0037,26/10/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,detroit_tradesmen_prem,Detroit Tradesmen,Phillip Murray Field,Pittsburgh,USA,7,50,FALSE,FALSE,NONE
+MWRU-D1-2026-0038,26/10/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,metropolis_prem,Metropolis,Swope Soccer Village,Kansas City,USA,20,27,FALSE,FALSE,NONE
+MWRU-D1-2026-0039,26/10/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,chicago_blaze_prem,Chicago Blaze,Emerson Central Fields,St. Louis,USA,38,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0040,09/11/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,chicago_griffins_prem,Chicago Griffins,Emerson Central Fields,St. Louis,USA,56,0,FALSE,FALSE,NONE
+MWRU-D1-2026-0041,09/11/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,chicago_lions_prem,Chicago Lions,Farwell Field,Detroit,USA,16,34,FALSE,FALSE,NONE
+MWRU-D1-2026-0042,09/11/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,st_louis_bombers_prem,St. Louis Bombers,Chicago Blaze Rugby Facility,Lemont,USA,28,22,TRUE,TRUE,NONE
