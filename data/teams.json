@@ -1409,10 +1409,85 @@
     "history": []
   },
   {
+    "team_id": "chicago_lions_prem",
+    "name": "Chicago Lions",
+    "slug": "chicago-lions",
+    "rank": 6,
+    "league": "MWRU Men's D1",
+    "city": "Chicago",
+    "country": "USA",
+    "global_rating": 1701.2564251386314,
+    "league_rating": 1605.216638807565,
+    "wcr_rating": 76.10646165349625,
+    "played": 9,
+    "won": 7,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WWWWW",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Chicago Blaze",
+        "score": "26–30",
+        "result": "L"
+      },
+      {
+        "date": "2025-08-31",
+        "opponent": "Metropolis",
+        "score": "120–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Kansas City Blues",
+        "score": "71–5",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "St. Louis Bombers",
+        "score": "6–12",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Metropolis",
+        "score": "61–17",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Chicago Blaze",
+        "score": "76–12",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Kansas City Blues",
+        "score": "45–14",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-09",
+        "opponent": "Detroit Tradesmen",
+        "score": "34–16",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-09",
+        "opponent": "St. Louis Bombers",
+        "score": "28–22",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "auckland_university_prem",
     "name": "Auckland University",
     "slug": "auckland-university",
-    "rank": 6,
+    "rank": 7,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -1659,7 +1734,7 @@
     "team_id": "ponsonby_prem",
     "name": "Ponsonby",
     "slug": "ponsonby",
-    "rank": 7,
+    "rank": 8,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -1886,7 +1961,7 @@
     "team_id": "taieri_prem",
     "name": "Taieri Eels",
     "slug": "taieri-eels",
-    "rank": 8,
+    "rank": 9,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -2107,7 +2182,7 @@
     "team_id": "linwood_prem",
     "name": "Linwood Bulls",
     "slug": "linwood-bulls",
-    "rank": 9,
+    "rank": 10,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -2390,7 +2465,7 @@
     "team_id": "warringah_prem",
     "name": "Warringah Rats",
     "slug": "warringah-rats",
-    "rank": 10,
+    "rank": 11,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -2764,10 +2839,85 @@
     ]
   },
   {
+    "team_id": "st_louis_bombers_prem",
+    "name": "St. Louis Bombers",
+    "slug": "st-louis-bombers",
+    "rank": 12,
+    "league": "MWRU Men's D1",
+    "city": "St. Louis",
+    "country": "USA",
+    "global_rating": 1664.533130092069,
+    "league_rating": 1586.0177403471744,
+    "wcr_rating": 72.0537396458195,
+    "played": 9,
+    "won": 8,
+    "drawn": 0,
+    "lost": 1,
+    "form": "WWWWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Kansas City Blues",
+        "score": "49–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Metropolis",
+        "score": "50–5",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Chicago Lions",
+        "score": "12–6",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Chicago Blaze",
+        "score": "43–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Kansas City Blues",
+        "score": "64–22",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Metropolis",
+        "score": "55–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Chicago Blaze",
+        "score": "38–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-09",
+        "opponent": "Chicago Griffins",
+        "score": "56–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-09",
+        "opponent": "Chicago Lions",
+        "score": "22–28",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "ardmore_marist_prem",
     "name": "Ardmore Marist",
     "slug": "ardmore-marist",
-    "rank": 11,
+    "rank": 13,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3010,7 +3160,7 @@
     "team_id": "belmont_shore_prem",
     "name": "Belmont Shore",
     "slug": "belmont-shore",
-    "rank": 12,
+    "rank": 14,
     "league": "SCRFU SoCal D1",
     "city": "Long Beach",
     "country": "USA",
@@ -3100,10 +3250,85 @@
     "history": []
   },
   {
+    "team_id": "detroit_tradesmen_prem",
+    "name": "Detroit Tradesmen",
+    "slug": "detroit-tradesmen",
+    "rank": 15,
+    "league": "MWRU Men's D1",
+    "city": "Detroit",
+    "country": "USA",
+    "global_rating": 1648.4397311957036,
+    "league_rating": 1577.6041290167607,
+    "wcr_rating": 70.15077086986682,
+    "played": 9,
+    "won": 7,
+    "drawn": 1,
+    "lost": 1,
+    "form": "WWDWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-31",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "34–22",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Chicago Griffins",
+        "score": "28–21",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Indianapolis Impalas",
+        "score": "31–6",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Pittsburgh Forge",
+        "score": "80–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Indianapolis Impalas",
+        "score": "90–0",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "53–34",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Chicago Griffins",
+        "score": "36–36",
+        "result": "D"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Pittsburgh Forge",
+        "score": "50–7",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-09",
+        "opponent": "Chicago Lions",
+        "score": "16–34",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "karaka_prem",
     "name": "Karaka",
     "slug": "karaka",
-    "rank": 13,
+    "rank": 16,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3388,7 +3613,7 @@
     "team_id": "harbourhawks_prem",
     "name": "Harbour Hawks",
     "slug": "harbour-hawks",
-    "rank": 14,
+    "rank": 17,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -3621,7 +3846,7 @@
     "team_id": "pukekohe_prem",
     "name": "Pukekohe",
     "slug": "pukekohe",
-    "rank": 15,
+    "rank": 18,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3916,7 +4141,7 @@
     "team_id": "marist_prem",
     "name": "Marist",
     "slug": "marist",
-    "rank": 16,
+    "rank": 19,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -4153,7 +4378,7 @@
     "team_id": "kaikorai_prem",
     "name": "Kaikorai Demons",
     "slug": "kaikorai-demons",
-    "rank": 17,
+    "rank": 20,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -4384,7 +4609,7 @@
     "team_id": "gordon_prem",
     "name": "Gordon Highlanders",
     "slug": "gordon",
-    "rank": 18,
+    "rank": 21,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -4739,7 +4964,7 @@
     "team_id": "westbrisbane_prem",
     "name": "Wests Bulldogs",
     "slug": "wests-bulldogs",
-    "rank": 19,
+    "rank": 22,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -5080,7 +5305,7 @@
     "team_id": "patumahoe_prem",
     "name": "Patumahoe",
     "slug": "patumahoe",
-    "rank": 20,
+    "rank": 23,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -5358,10 +5583,85 @@
     ]
   },
   {
+    "team_id": "chicago_griffins_prem",
+    "name": "Chicago Griffins",
+    "slug": "chicago-griffins",
+    "rank": 24,
+    "league": "MWRU Men's D1",
+    "city": "Chicago",
+    "country": "USA",
+    "global_rating": 1593.8957987472888,
+    "league_rating": 1549.0886208255765,
+    "wcr_rating": 63.19305059342379,
+    "played": 9,
+    "won": 5,
+    "drawn": 2,
+    "lost": 2,
+    "form": "WWDWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Pittsburgh Forge",
+        "score": "31–31",
+        "result": "D"
+      },
+      {
+        "date": "2025-08-31",
+        "opponent": "Indianapolis Impalas",
+        "score": "66–12",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Detroit Tradesmen",
+        "score": "21–28",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "36–19",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Pittsburgh Forge",
+        "score": "89–12",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Indianapolis Impalas",
+        "score": "62–26",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Detroit Tradesmen",
+        "score": "36–36",
+        "result": "D"
+      },
+      {
+        "date": "2025-10-19",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "52–43",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-09",
+        "opponent": "St. Louis Bombers",
+        "score": "0–56",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "university of canterbury_prem",
     "name": "University of Canterbury",
     "slug": "university-of-canterbury",
-    "rank": 21,
+    "rank": 25,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -5636,7 +5936,7 @@
     "team_id": "lincoln_university_prem",
     "name": "Lincoln University",
     "slug": "lincoln-university",
-    "rank": 22,
+    "rank": 26,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -5915,7 +6215,7 @@
     "team_id": "southernrfc_prem",
     "name": "Southern Magpies",
     "slug": "southern-magpies",
-    "rank": 23,
+    "rank": 27,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -6132,7 +6432,7 @@
     "team_id": "grammar_tec_prem",
     "name": "Grammar TEC",
     "slug": "grammar-tec",
-    "rank": 24,
+    "rank": 28,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -6365,7 +6665,7 @@
     "team_id": "sydney_university_prem",
     "name": "Sydney University",
     "slug": "sydney-university",
-    "rank": 25,
+    "rank": 29,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -6720,7 +7020,7 @@
     "team_id": "high school old boys_prem",
     "name": "HSOB Polar Bears",
     "slug": "hsob-polar-bears",
-    "rank": 26,
+    "rank": 30,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -6985,7 +7285,7 @@
     "team_id": "canberra_royals_prem",
     "name": "Canberra Royals",
     "slug": "canberra-royals",
-    "rank": 27,
+    "rank": 31,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -7316,7 +7616,7 @@
     "team_id": "northern_suburbs_prem",
     "name": "Northern Suburbs",
     "slug": "northern-suburbs",
-    "rank": 28,
+    "rank": 32,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -7656,10 +7956,79 @@
     ]
   },
   {
+    "team_id": "chicago_blaze_prem",
+    "name": "Chicago Blaze",
+    "slug": "chicago-blaze",
+    "rank": 33,
+    "league": "MWRU Men's D1",
+    "city": "Lemont",
+    "country": "USA",
+    "global_rating": 1545.3005249869534,
+    "league_rating": 1523.6830648863117,
+    "wcr_rating": 56.482575809720124,
+    "played": 8,
+    "won": 5,
+    "drawn": 0,
+    "lost": 3,
+    "form": "LLWWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Chicago Lions",
+        "score": "30–26",
+        "result": "W"
+      },
+      {
+        "date": "2025-08-31",
+        "opponent": "Kansas City Blues",
+        "score": "34–5",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Metropolis",
+        "score": "71–7",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "St. Louis Bombers",
+        "score": "0–43",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Chicago Lions",
+        "score": "12–76",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Metropolis",
+        "score": "40–19",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-19",
+        "opponent": "Kansas City Blues",
+        "score": "76–7",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "St. Louis Bombers",
+        "score": "0–38",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 29,
+    "rank": 34,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -8008,7 +8377,7 @@
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
-    "rank": 30,
+    "rank": 35,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -8235,7 +8604,7 @@
     "team_id": "new_brighton_prem",
     "name": "New Brighton",
     "slug": "new-brighton",
-    "rank": 31,
+    "rank": 36,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -8504,7 +8873,7 @@
     "team_id": "bonduniversity_prem",
     "name": "Bond University Bullsharks",
     "slug": "bond-university",
-    "rank": 32,
+    "rank": 37,
     "league": "QPR Hospital Cup",
     "city": "Gold Coast",
     "country": "Australia",
@@ -8823,7 +9192,7 @@
     "team_id": "eastbrisbane_prem",
     "name": "Easts Tigers",
     "slug": "easts-tigers",
-    "rank": 33,
+    "rank": 38,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -9148,7 +9517,7 @@
     "team_id": "ourfc_prem",
     "name": "Otago University",
     "slug": "otago-university",
-    "rank": 34,
+    "rank": 39,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -9367,7 +9736,7 @@
     "team_id": "queanbeyan_prem",
     "name": "Queanbeyan Whites",
     "slug": "queanbeyan-whites",
-    "rank": 35,
+    "rank": 40,
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
@@ -9620,7 +9989,7 @@
     "team_id": "eagle_rock_prem",
     "name": "Eagle Rock",
     "slug": "eagle-rock",
-    "rank": 36,
+    "rank": 41,
     "league": "SCRFU SoCal D1",
     "city": "Sun Valley",
     "country": "USA",
@@ -9707,7 +10076,7 @@
     "team_id": "uqrfc_prem",
     "name": "University of Queensland",
     "slug": "university-of-queensland",
-    "rank": 37,
+    "rank": 42,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -10014,7 +10383,7 @@
     "team_id": "northbrisbane_prem",
     "name": "Norths Eagles",
     "slug": "norths-eagles",
-    "rank": 38,
+    "rank": 43,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -10341,7 +10710,7 @@
     "team_id": "burnside_prem",
     "name": "Burnside",
     "slug": "burnside",
-    "rank": 39,
+    "rank": 44,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -10616,7 +10985,7 @@
     "team_id": "eastwood_prem",
     "name": "Eastwood",
     "slug": "eastwood",
-    "rank": 40,
+    "rank": 45,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -10969,7 +11338,7 @@
     "team_id": "dunedin_prem",
     "name": "Dunedin Sharks",
     "slug": "dunedin-sharks",
-    "rank": 41,
+    "rank": 46,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -11170,7 +11539,7 @@
     "team_id": "southbrisbane_prem",
     "name": "Souths Magpies",
     "slug": "souths-magpies",
-    "rank": 42,
+    "rank": 47,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -11477,7 +11846,7 @@
     "team_id": "manurewa_prem",
     "name": "Manurewa",
     "slug": "manurewa",
-    "rank": 43,
+    "rank": 48,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -11740,7 +12109,7 @@
     "team_id": "uni_north_prem",
     "name": "Uni-North Owls",
     "slug": "uni-north-owls",
-    "rank": 44,
+    "rank": 49,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -12041,7 +12410,7 @@
     "team_id": "gungahlin_prem",
     "name": "Gungahlin Eagles",
     "slug": "gungahlin-eagles",
-    "rank": 45,
+    "rank": 50,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -12344,7 +12713,7 @@
     "team_id": "green_island_prem",
     "name": "Green Island Grizzlies",
     "slug": "green-island-grizzlies",
-    "rank": 46,
+    "rank": 51,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -12557,7 +12926,7 @@
     "team_id": "pakuranga_united_prem",
     "name": "Pakuranga United",
     "slug": "pakuranga-united",
-    "rank": 47,
+    "rank": 52,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -12780,7 +13149,7 @@
     "team_id": "manly_prem",
     "name": "Manly",
     "slug": "manly",
-    "rank": 48,
+    "rank": 53,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -13115,7 +13484,7 @@
     "team_id": "sydenham_prem",
     "name": "Sydenham",
     "slug": "sydenham",
-    "rank": 49,
+    "rank": 54,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -13380,7 +13749,7 @@
     "team_id": "sumner_prem",
     "name": "Sumner",
     "slug": "sumner",
-    "rank": 50,
+    "rank": 55,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -13652,10 +14021,148 @@
     ]
   },
   {
+    "team_id": "indianapolis_impalas_prem",
+    "name": "Indianapolis Impalas",
+    "slug": "indianapolis-impalas",
+    "rank": 56,
+    "league": "MWRU Men's D1",
+    "city": "Indianapolis",
+    "country": "USA",
+    "global_rating": 1424.3753695249382,
+    "league_rating": 1460.463525951188,
+    "wcr_rating": 39.285421007851454,
+    "played": 8,
+    "won": 3,
+    "drawn": 0,
+    "lost": 5,
+    "form": "LLLWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "41–22",
+        "result": "W"
+      },
+      {
+        "date": "2025-08-31",
+        "opponent": "Chicago Griffins",
+        "score": "12–66",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Pittsburgh Forge",
+        "score": "35–27",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Detroit Tradesmen",
+        "score": "6–31",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Detroit Tradesmen",
+        "score": "0–90",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Chicago Griffins",
+        "score": "26–62",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-19",
+        "opponent": "Pittsburgh Forge",
+        "score": "33–31",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "26–71",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "cincinnati_wolfhounds_prem",
+    "name": "Cincinnati Wolfhounds",
+    "slug": "cincinnati-wolfhounds",
+    "rank": 57,
+    "league": "MWRU Men's D1",
+    "city": "Cincinnati",
+    "country": "USA",
+    "global_rating": 1419.2001699977866,
+    "league_rating": 1457.7579373021285,
+    "wcr_rating": 38.5771635840876,
+    "played": 8,
+    "won": 2,
+    "drawn": 1,
+    "lost": 5,
+    "form": "LLDLW",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Indianapolis Impalas",
+        "score": "22–41",
+        "result": "L"
+      },
+      {
+        "date": "2025-08-31",
+        "opponent": "Detroit Tradesmen",
+        "score": "22–34",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Pittsburgh Forge",
+        "score": "50–33",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Chicago Griffins",
+        "score": "19–36",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "Detroit Tradesmen",
+        "score": "34–53",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Pittsburgh Forge",
+        "score": "32–32",
+        "result": "D"
+      },
+      {
+        "date": "2025-10-19",
+        "opponent": "Chicago Griffins",
+        "score": "43–52",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Indianapolis Impalas",
+        "score": "71–26",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "two_blues_prem",
     "name": "Two Blues",
     "slug": "two-blues",
-    "rank": 51,
+    "rank": 58,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -13918,7 +14425,7 @@
     "team_id": "eden_prem",
     "name": "Eden",
     "slug": "eden",
-    "rank": 52,
+    "rank": 59,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -14155,7 +14662,7 @@
     "team_id": "bombay_prem",
     "name": "Bombay",
     "slug": "bombay",
-    "rank": 53,
+    "rank": 60,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -14419,10 +14926,79 @@
     ]
   },
   {
+    "team_id": "metropolis_prem",
+    "name": "Metropolis",
+    "slug": "metropolis",
+    "rank": 61,
+    "league": "MWRU Men's D1",
+    "city": "Minneapolis",
+    "country": "USA",
+    "global_rating": 1389.6056274178286,
+    "league_rating": 1442.2859428295762,
+    "wcr_rating": 34.62687579169945,
+    "played": 8,
+    "won": 2,
+    "drawn": 0,
+    "lost": 6,
+    "form": "WLLLW",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-31",
+        "opponent": "Chicago Lions",
+        "score": "0–120",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "St. Louis Bombers",
+        "score": "5–50",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Chicago Blaze",
+        "score": "7–71",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Kansas City Blues",
+        "score": "31–24",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Chicago Lions",
+        "score": "17–61",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-05",
+        "opponent": "St. Louis Bombers",
+        "score": "0–55",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Chicago Blaze",
+        "score": "19–40",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Kansas City Blues",
+        "score": "27–20",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "santa_monica_prem",
     "name": "Santa Monica",
     "slug": "santa-monica",
-    "rank": 54,
+    "rank": 62,
     "league": "SCRFU SoCal D1",
     "city": "Santa Monica",
     "country": "USA",
@@ -14503,7 +15079,7 @@
     "team_id": "suburbs_prem",
     "name": "Suburbs",
     "slug": "suburbs",
-    "rank": 55,
+    "rank": 63,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -14740,7 +15316,7 @@
     "team_id": "wildfires_prem",
     "name": "Hunter Wildfires",
     "slug": "hunter-wildfires",
-    "rank": 56,
+    "rank": 64,
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
@@ -15079,7 +15655,7 @@
     "team_id": "old_aztecs_prem",
     "name": "Old Aztecs",
     "slug": "old-aztecs",
-    "rank": 57,
+    "rank": 65,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -15166,7 +15742,7 @@
     "team_id": "belfast_prem",
     "name": "Belfast Cobras",
     "slug": "belfast",
-    "rank": 58,
+    "rank": 66,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -15435,7 +16011,7 @@
     "team_id": "christchurch_prem",
     "name": "Christchurch",
     "slug": "christchurch",
-    "rank": 59,
+    "rank": 67,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -15700,7 +16276,7 @@
     "team_id": "oceanside_prem",
     "name": "Oceanside Chiefs",
     "slug": "oceanside",
-    "rank": 60,
+    "rank": 68,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -15778,10 +16354,79 @@
     "history": []
   },
   {
+    "team_id": "pittsburgh_forge_prem",
+    "name": "Pittsburgh Forge",
+    "slug": "pittsburgh-forge",
+    "rank": 69,
+    "league": "MWRU Men's D1",
+    "city": "Pittsburgh",
+    "country": "USA",
+    "global_rating": 1344.4773820054068,
+    "league_rating": 1418.692945516287,
+    "wcr_rating": 29.002551013157632,
+    "played": 8,
+    "won": 0,
+    "drawn": 2,
+    "lost": 6,
+    "form": "LLDLL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "Chicago Griffins",
+        "score": "31–31",
+        "result": "D"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Indianapolis Impalas",
+        "score": "27–35",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-14",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "33–50",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Detroit Tradesmen",
+        "score": "0–80",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "Chicago Griffins",
+        "score": "12–89",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Cincinnati Wolfhounds",
+        "score": "32–32",
+        "result": "D"
+      },
+      {
+        "date": "2025-10-19",
+        "opponent": "Indianapolis Impalas",
+        "score": "31–33",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Detroit Tradesmen",
+        "score": "7–50",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "papakura_prem",
     "name": "Papakura",
     "slug": "papakura",
-    "rank": 61,
+    "rank": 70,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -16024,7 +16669,7 @@
     "team_id": "westharbour_prem",
     "name": "West Harbour",
     "slug": "west-harbour",
-    "rank": 62,
+    "rank": 71,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -16359,7 +17004,7 @@
     "team_id": "manukau_prem",
     "name": "Manukau",
     "slug": "manukau",
-    "rank": 63,
+    "rank": 72,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -16552,7 +17197,7 @@
     "team_id": "gps_prem",
     "name": "GPS Gallopers",
     "slug": "gps-gallopers",
-    "rank": 64,
+    "rank": 73,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -16859,7 +17504,7 @@
     "team_id": "alhambra_prem",
     "name": "Alhambra Union Broncos",
     "slug": "alhambra-union-broncos",
-    "rank": 65,
+    "rank": 74,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -17056,7 +17701,7 @@
     "team_id": "waitemata_prem",
     "name": "Waitemata",
     "slug": "waitemata",
-    "rank": 66,
+    "rank": 75,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -17293,7 +17938,7 @@
     "team_id": "weymouth_prem",
     "name": "Weymouth",
     "slug": "weymouth",
-    "rank": 67,
+    "rank": 76,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -17516,7 +18161,7 @@
     "team_id": "sunnybank_prem",
     "name": "Sunnybank Dragons",
     "slug": "sunnybank-dragons",
-    "rank": 68,
+    "rank": 77,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -17820,10 +18465,79 @@
     ]
   },
   {
+    "team_id": "kansas_city_blues_prem",
+    "name": "Kansas City Blues",
+    "slug": "kansas-city-blues",
+    "rank": 78,
+    "league": "MWRU Men's D1",
+    "city": "Kansas City",
+    "country": "USA",
+    "global_rating": 1268.9158408933936,
+    "league_rating": 1379.1894545174318,
+    "wcr_rating": 20.912176134979223,
+    "played": 8,
+    "won": 0,
+    "drawn": 0,
+    "lost": 8,
+    "form": "LLLLL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-08-24",
+        "opponent": "St. Louis Bombers",
+        "score": "0–49",
+        "result": "L"
+      },
+      {
+        "date": "2025-08-31",
+        "opponent": "Chicago Blaze",
+        "score": "5–34",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-07",
+        "opponent": "Chicago Lions",
+        "score": "5–71",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-21",
+        "opponent": "Metropolis",
+        "score": "24–31",
+        "result": "L"
+      },
+      {
+        "date": "2025-09-28",
+        "opponent": "St. Louis Bombers",
+        "score": "22–64",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-12",
+        "opponent": "Chicago Lions",
+        "score": "14–45",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-19",
+        "opponent": "Chicago Blaze",
+        "score": "7–76",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-26",
+        "opponent": "Metropolis",
+        "score": "20–27",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "western_districts_prem",
     "name": "Western Districts Lions",
     "slug": "western-districts-lions",
-    "rank": 69,
+    "rank": 79,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -18116,7 +18830,7 @@
     "team_id": "zingari_prem",
     "name": "Zingari Richmond Dragons",
     "slug": "zingari-richmond-dragons",
-    "rank": 70,
+    "rank": 80,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -18323,7 +19037,7 @@
     "team_id": "southern_districts_prem",
     "name": "Southern Districts",
     "slug": "southern-districts",
-    "rank": 71,
+    "rank": 81,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -18658,7 +19372,7 @@
     "team_id": "shirley_prem",
     "name": "Shirley",
     "slug": "shirley",
-    "rank": 72,
+    "rank": 82,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
