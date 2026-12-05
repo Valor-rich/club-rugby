@@ -135,3 +135,7 @@
 
 /* Competitions: rugby pitch and ball artwork, with a readable text overlay. */
 .competition-intro{background:#041d22 url("competition-rugby.svg") center right/cover no-repeat}.competition-intro:after{opacity:1;background:linear-gradient(90deg,#041d22 0%,#041d22e8 28%,#041d2260 65%,transparent 100%)}.competition-intro .pitch-ring{display:none}.competition-intro .pitch-ball{width:130px;height:150px;filter:drop-shadow(0 8px 18px #001b2c)}.competition-intro .pitch-caption{bottom:0;text-align:center;letter-spacing:.12em;color:#d3fff8}.competition-intro p #heroCompetitionCount{font-weight:800;color:#fff}@media(max-width:850px){.competition-intro:after{background:linear-gradient(90deg,#041d22f5,#041d22b8)}}
+
+/* Larger club crest frames on the home and global rankings tables only. */
+#homeRankingRows .teamcell .badge,#rankingRows .teamcell .badge{width:46px;height:46px;flex:none}
+#homeRankingRows .badge img,#rankingRows .badge img{object-fit:contain}
