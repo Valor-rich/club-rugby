@@ -1424,7 +1424,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/chicago_lions.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -2854,7 +2854,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/st_louis_bombers.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -3265,7 +3265,7 @@
     "drawn": 1,
     "lost": 1,
     "form": "WWDWL",
-    "logo": "",
+    "logo": "assets/logos/detroit_tradesmenlogo.png",
     "recent_matches": [
       {
         "date": "2025-08-31",
@@ -5598,7 +5598,7 @@
     "drawn": 2,
     "lost": 2,
     "form": "WWDWL",
-    "logo": "",
+    "logo": "assets/logos/chicago_griffinslogo.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -7971,7 +7971,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWWL",
-    "logo": "",
+    "logo": "assets/logos/chicago_blazelogo.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -14036,7 +14036,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/indianapolis_impalaslogo.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -14105,7 +14105,7 @@
     "drawn": 1,
     "lost": 5,
     "form": "LLDLW",
-    "logo": "",
+    "logo": "assets/logos/cincinnati_wolfhoundslogo.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -14941,7 +14941,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "WLLLW",
-    "logo": "",
+    "logo": "assets/logos/metropolislogo.png",
     "recent_matches": [
       {
         "date": "2025-08-31",
@@ -16369,7 +16369,7 @@
     "drawn": 2,
     "lost": 6,
     "form": "LLDLL",
-    "logo": "",
+    "logo": "assets/logos/pittsburgh_forgelogo.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
@@ -18480,7 +18480,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/kansas_city_blueslogo.png",
     "recent_matches": [
       {
         "date": "2025-08-24",
