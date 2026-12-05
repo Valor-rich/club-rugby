@@ -72,13 +72,13 @@ ombac_prem,Old Mission Beach,SCRFU SoCal D1,assets/logos/omaclogo.png,San Diego,
 old_aztecs_prem,Old Aztecs,SCRFU SoCal D1,assets/logos/old_aztecslogo.png,San Diego,California,USA,,,,,,,,,,,,,,,
 oceanside_prem,Oceanside Chiefs,SCRFU SoCal D1,assets/logos/oceanside_chiefslogo.png,San Diego,California,USA,,,,,,,,,,,,,,,
 santa_monica_prem,Santa Monica,SCRFU SoCal D1,assets/logos/santa_monicalogo.png,Santa Monica,California,USA,,,,,,,,,,,,,,,
-indianapolis_impalas_prem,Indianapolis Impalas,MWRU Men's D1,,Indianapolis,Indiana,USA,Kuntz Stadium,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Indiana Rugby Football Union
-cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,MWRU Men's D1,,Cincinnati,Ohio,USA,Brimelow Rugby Grounds,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Ohio Rugby Union
-pittsburgh_forge_prem,Pittsburgh Forge,MWRU Men's D1,,Pittsburgh,Pennsylvania,USA,Phillip Murray Field,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Allegheny Rugby Union
-chicago_griffins_prem,Chicago Griffins,MWRU Men's D1,,Chicago,Illinois,USA,Schiller Playfield,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Chicago Area Rugby Football Union (CARFU)
-chicago_blaze_prem,Chicago Blaze,MWRU Men's D1,,Lemont,Illinois,USA,Chicago Blaze Rugby Facility,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Chicago Area Rugby Football Union (CARFU)
-chicago_lions_prem,Chicago Lions,MWRU Men's D1,,Chicago,Illinois,USA,Lions for Hope Sports Complex,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Chicago Area Rugby Football Union (CARFU)
-st_louis_bombers_prem,St. Louis Bombers,MWRU Men's D1,,St. Louis,Missouri,USA,Emerson Central Fields,,,,,,,,,,,,,Midwest Rugby Union (MWRU),
-kansas_city_blues_prem,Kansas City Blues,MWRU Men's D1,,Kansas City,Missouri,USA,Swope Soccer Village,,,,,,,,,,,,,Midwest Rugby Union (MWRU),
-detroit_tradesmen_prem,Detroit Tradesmen,MWRU Men's D1,,Detroit,Michigan,USA,Glenn W. Levey Middle School,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Michigan Rugby Football Union
-metropolis_prem,Metropolis,MWRU Men's D1,,Minneapolis,Minnesota,USA,Columbia Park,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Minnesota Rugby Football Union (MNRFU)
+indianapolis_impalas_prem,Indianapolis Impalas,MWRU Men's D1,assets/logos/indianapolis_impalaslogo.png,Indianapolis,Indiana,USA,Kuntz Stadium,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Indiana Rugby Football Union
+cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,MWRU Men's D1,assets/logos/cincinnati_wolfhoundslogo.png,Cincinnati,Ohio,USA,Brimelow Rugby Grounds,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Ohio Rugby Union
+pittsburgh_forge_prem,Pittsburgh Forge,MWRU Men's D1,assets/logos/pittsburgh_forgelogo.png,Pittsburgh,Pennsylvania,USA,Phillip Murray Field,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Allegheny Rugby Union
+chicago_griffins_prem,Chicago Griffins,MWRU Men's D1,assets/logos/chicago_griffinslogo.png,Chicago,Illinois,USA,Schiller Playfield,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Chicago Area Rugby Football Union (CARFU)
+chicago_blaze_prem,Chicago Blaze,MWRU Men's D1,assets/logos/chicago_blazelogo.png,Lemont,Illinois,USA,Chicago Blaze Rugby Facility,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Chicago Area Rugby Football Union (CARFU)
+chicago_lions_prem,Chicago Lions,MWRU Men's D1,assets/logos/chicago_lions.png,Chicago,Illinois,USA,Lions for Hope Sports Complex,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Chicago Area Rugby Football Union (CARFU)
+st_louis_bombers_prem,St. Louis Bombers,MWRU Men's D1,assets/logos/st_louis_bombers.png,St. Louis,Missouri,USA,Emerson Central Fields,,,,,,,,,,,,,Midwest Rugby Union (MWRU),
+kansas_city_blues_prem,Kansas City Blues,MWRU Men's D1,assets/logos/kansas_city_blueslogo.png,Kansas City,Missouri,USA,Swope Soccer Village,,,,,,,,,,,,,Midwest Rugby Union (MWRU),
+detroit_tradesmen_prem,Detroit Tradesmen,MWRU Men's D1,assets/logos/detroit_tradesmenlogo.png,Detroit,Michigan,USA,Glenn W. Levey Middle School,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Michigan Rugby Football Union
+metropolis_prem,Metropolis,MWRU Men's D1,assets/logos/metropolislogo.png,Minneapolis,Minnesota,USA,Columbia Park,,,,,,,,,,,,,Midwest Rugby Union (MWRU),Minnesota Rugby Football Union (MNRFU)
