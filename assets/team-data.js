@@ -62,7 +62,7 @@
         return {date:m.date_utc, opponent:teamName(data,opponentId), score:`${own}–${opp}`, result:own===opp?'D':own>opp?'W':'L'};
       });
   }
-  function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>t.competition_id===competitionId).sort((a,b)=>Number(a.rank)-Number(b.rank));}
+  function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>t.competition_id===competitionId).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}
   function membershipsForCompetition(data,competitionId){return data.teamCompetitions.filter(m=>m.competition_id===competitionId).map(m=>({...m,team_name:data.metaById.get(key(m.team_id))?.team_name || m.team_id}));}
   window.XVN={load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating};
 })();

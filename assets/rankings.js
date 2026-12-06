@@ -3,7 +3,8 @@ const initials = s => String(s||'XV').split(/\s+/).filter(Boolean).slice(0,2).ma
 const badge = t => `<span class="badge">${t.logo ? `<img src="${esc(t.logo)}" alt="${esc(t.name)} badge" onerror="this.remove();this.parentElement.textContent='${initials(t.name)}'">` : initials(t.name)}</span>`;
 const profile = t => `clubs/${encodeURIComponent(t.slug)}.html`;
 const formDots = value => `<span class="form" role="img" aria-label="Recent form: ${esc(value || 'not available')}">${[...(value || '')].map(v=>`<i class="${v}" title="${v==='W'?'Win':v==='L'?'Loss':'Draw'}"></i>`).join('')}</span>`;
-XVN.load('').then(({teams})=>{
+XVN.load('').then(data=>{
+ const teams=data.teams.filter(t=>t.rank!=null && t.division_code==='D1');
  const $=id=>document.getElementById(id), league=$('league'), country=$('country');
  [...new Set(teams.map(t=>t.country).filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;country.append(o)});
  [...new Set(teams.map(t=>t.league).filter(Boolean))].sort().forEach(v=>{let o=document.createElement('option');o.value=v;o.textContent=v;league.append(o)});

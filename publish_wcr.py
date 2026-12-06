@@ -34,6 +34,10 @@ assert set(members.competition_id) <= set(comps.competition_id)
 assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
 current = members[members.season == str(members.season.astype(int).max())]
 assert set(g.team_id) <= set(current.team_id), "Ranked team missing current membership"
+eligible = set(current.loc[current.division.eq("D1"), "team_id"])
+ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
+ranked["rank"] = ranked.index + 1
+rank_map = dict(zip(ranked.team_id, ranked["rank"]))
 m["date_utc"] = m.date_utc.map(lambda x:e.parse_local_date(x).isoformat())
 for col in ("season","home_score","away_score"):
     m[col] = pd.to_numeric(m[col]).astype(int)
@@ -52,7 +56,7 @@ for r in g.to_dict("records"):
         a,b = (f["home_score"],f["away_score"]) if home else (f["away_score"],f["home_score"])
         opp = f["away_team_id"] if home else f["home_team_id"]
         recent.append(dict(date=f["date_utc"],opponent=names.get(opp,opp),score=f"{a}–{b}",result="W" if a>b else "L" if a<b else "D"))
-    t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(r["rank"]),league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"],recent_matches=recent)
+    t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(rank_map[tid]) if tid in rank_map else None,league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"],recent_matches=recent)
     t.setdefault("history", [])
     teams.append(t)
 assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
@@ -67,7 +71,7 @@ for c in comps.to_dict("records"):
     assert re.fullmatch(r"[a-z0-9-]+",cid)
     p=root/"leagues"/(cid+".html")
     if not p.exists(): p.write_text(league_template.replace("aru-gallaher-shield",cid).replace("ARU Gallaher Shield",html.escape(c["competition_name"])))
-g.to_csv(root/"global_rankings.csv",index=False)
+ranked.to_csv(root/"global_rankings.csv",index=False)
 league.to_csv(root/"league_team_ratings.csv",index=False)
 (root/"data/teams.json").write_text(json.dumps(teams,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
 (root/"data/matches.json").write_text(m.to_json(orient="records",force_ascii=False,indent=2)+"\n")
