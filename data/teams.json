@@ -1940,10 +1940,178 @@
     ]
   },
   {
+    "team_id": "st_bonaventure_uni",
+    "name": "St. Bonaventure",
+    "slug": "st-bonaventure",
+    "rank": 9,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "St. Bonaventure",
+    "country": "USA",
+    "global_rating": 1715.7106295072658,
+    "league_rating": 1586.2842518029063,
+    "wcr_rating": 77.58650369832485,
+    "played": 10,
+    "won": 8,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WLWWW",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Navy",
+        "score": "0–50",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Mary Washington",
+        "score": "12–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Siena",
+        "score": "13–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Marian",
+        "score": "28–23",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Belmont Abbey",
+        "score": "14–13",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Queens",
+        "score": "22–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-02",
+        "opponent": "Walsh",
+        "score": "14–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-16",
+        "opponent": "Wheeling",
+        "score": "29–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Kutztown",
+        "score": "57–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Walsh",
+        "score": "29–19",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "queens_charlotte_uni",
+    "name": "Queens",
+    "slug": "queens",
+    "rank": 10,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "Charlotte",
+    "country": "USA",
+    "global_rating": 1708.0465167280686,
+    "league_rating": 1583.2186066912275,
+    "wcr_rating": 76.80997027893567,
+    "played": 11,
+    "won": 8,
+    "drawn": 0,
+    "lost": 3,
+    "form": "WWWLW",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-22",
+        "opponent": "Rio Grande",
+        "score": "47–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-08-29",
+        "opponent": "Army",
+        "score": "7–75",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-04",
+        "opponent": "Southern Virginia",
+        "score": "45–3",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-11",
+        "opponent": "Southern Nazarene",
+        "score": "22–16",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Kutztown",
+        "score": "41–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "St. Bonaventure",
+        "score": "21–22",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-02",
+        "opponent": "Belmont Abbey",
+        "score": "26–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "St. Thomas (FL)",
+        "score": "33–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-23",
+        "opponent": "Wheeling",
+        "score": "38–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Walsh",
+        "score": "21–24",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Kutztown",
+        "score": "43–7",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "ombac_prem",
     "name": "Old Mission Beach",
     "slug": "old-mission-beach",
-    "rank": 9,
+    "rank": 11,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -2036,7 +2204,7 @@
     "team_id": "chicago_lions_prem",
     "name": "Chicago Lions",
     "slug": "chicago-lions",
-    "rank": 10,
+    "rank": 12,
     "league": "MWRU Men's D1",
     "city": "Chicago",
     "country": "USA",
@@ -2111,7 +2279,7 @@
     "team_id": "linwood_prem",
     "name": "Linwood Bulls",
     "slug": "linwood-bulls",
-    "rank": 11,
+    "rank": 13,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -2394,7 +2562,7 @@
     "team_id": "warringah_prem",
     "name": "Warringah Rats",
     "slug": "warringah-rats",
-    "rank": 12,
+    "rank": 14,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -2771,7 +2939,7 @@
     "team_id": "taieri_prem",
     "name": "Taieri Eels",
     "slug": "taieri-eels",
-    "rank": 13,
+    "rank": 15,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -2992,7 +3160,7 @@
     "team_id": "ardmore_marist_prem",
     "name": "Ardmore Marist",
     "slug": "ardmore-marist",
-    "rank": 14,
+    "rank": 16,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3235,7 +3403,7 @@
     "team_id": "st_louis_bombers_prem",
     "name": "St. Louis Bombers",
     "slug": "st-louis-bombers",
-    "rank": 15,
+    "rank": 17,
     "league": "MWRU Men's D1",
     "city": "St. Louis",
     "country": "USA",
@@ -3310,7 +3478,7 @@
     "team_id": "belmont_shore_prem",
     "name": "Belmont Shore",
     "slug": "belmont-shore",
-    "rank": 16,
+    "rank": 18,
     "league": "SCRFU SoCal D1",
     "city": "Long Beach",
     "country": "USA",
@@ -3403,7 +3571,7 @@
     "team_id": "marist_prem",
     "name": "Auckland Marist",
     "slug": "marist",
-    "rank": 17,
+    "rank": 19,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3640,7 +3808,7 @@
     "team_id": "karaka_prem",
     "name": "Karaka RFC",
     "slug": "karaka",
-    "rank": 18,
+    "rank": 20,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3925,7 +4093,7 @@
     "team_id": "detroit_tradesmen_prem",
     "name": "Detroit Tradesmen",
     "slug": "detroit-tradesmen",
-    "rank": 19,
+    "rank": 21,
     "league": "MWRU Men's D1",
     "city": "Detroit",
     "country": "USA",
@@ -4000,7 +4168,7 @@
     "team_id": "pukekohe_prem",
     "name": "Pukekohe",
     "slug": "pukekohe",
-    "rank": 20,
+    "rank": 22,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -4295,7 +4463,7 @@
     "team_id": "boise_united_prem",
     "name": "Boise United",
     "slug": "boise-united",
-    "rank": 21,
+    "rank": 23,
     "league": "PNW Rugby Premiership",
     "city": "Boise",
     "country": "USA",
@@ -4361,10 +4529,85 @@
     "history": []
   },
   {
+    "team_id": "walsh_uni",
+    "name": "Walsh",
+    "slug": "walsh",
+    "rank": 24,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "North Canton",
+    "country": "USA",
+    "global_rating": 1640.436996638371,
+    "league_rating": 1556.1747986553485,
+    "wcr_rating": 69.17727856660275,
+    "played": 9,
+    "won": 7,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WLWWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Rio Grande",
+        "score": "38–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Thomas More",
+        "score": "55–3",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-18",
+        "opponent": "Marian",
+        "score": "32–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-02",
+        "opponent": "St. Bonaventure",
+        "score": "20–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Wheeling",
+        "score": "16–13",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Kutztown",
+        "score": "26–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Belmont Abbey",
+        "score": "52–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Queens",
+        "score": "24–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "St. Bonaventure",
+        "score": "19–29",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "gordon_prem",
     "name": "Gordon Highlanders",
     "slug": "gordon",
-    "rank": 22,
+    "rank": 25,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -4719,7 +4962,7 @@
     "team_id": "harbourhawks_prem",
     "name": "Harbour Hawks",
     "slug": "harbour-hawks",
-    "rank": 23,
+    "rank": 26,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -4952,7 +5195,7 @@
     "team_id": "westbrisbane_prem",
     "name": "Wests Bulldogs",
     "slug": "wests-bulldogs",
-    "rank": 24,
+    "rank": 27,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -5293,7 +5536,7 @@
     "team_id": "university of canterbury_prem",
     "name": "University of Canterbury",
     "slug": "university-of-canterbury",
-    "rank": 25,
+    "rank": 28,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -5568,7 +5811,7 @@
     "team_id": "lincoln_university_prem",
     "name": "Lincoln University",
     "slug": "lincoln-university",
-    "rank": 26,
+    "rank": 29,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -5847,7 +6090,7 @@
     "team_id": "kaikorai_prem",
     "name": "Kaikorai Demons",
     "slug": "kaikorai-demons",
-    "rank": 27,
+    "rank": 30,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -6078,7 +6321,7 @@
     "team_id": "patumahoe_prem",
     "name": "Patumahoe",
     "slug": "patumahoe",
-    "rank": 28,
+    "rank": 31,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -6359,7 +6602,7 @@
     "team_id": "grammar_tec_prem",
     "name": "Grammar TEC",
     "slug": "grammar-tec",
-    "rank": 29,
+    "rank": 32,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -6592,7 +6835,7 @@
     "team_id": "sydney_university_prem",
     "name": "Sydney University",
     "slug": "sydney-university",
-    "rank": 30,
+    "rank": 33,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -6944,10 +7187,79 @@
     ]
   },
   {
+    "team_id": "belmont_abbey_uni",
+    "name": "Belmont Abbey",
+    "slug": "belmont-abbey",
+    "rank": 34,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "Belmont",
+    "country": "USA",
+    "global_rating": 1603.6916478653911,
+    "league_rating": 1541.4766591461564,
+    "wcr_rating": 64.494609270225,
+    "played": 8,
+    "won": 5,
+    "drawn": 0,
+    "lost": 3,
+    "form": "WLWLW",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Clemson",
+        "score": "36–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Wheeling",
+        "score": "26–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "St. Bonaventure",
+        "score": "13–14",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Wingate",
+        "score": "45–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-02",
+        "opponent": "Queens",
+        "score": "12–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Kutztown",
+        "score": "19–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Walsh",
+        "score": "17–52",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Wheeling",
+        "score": "29–23",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "high school old boys_prem",
     "name": "HSOB Polar Bears",
     "slug": "hsob-polar-bears",
-    "rank": 31,
+    "rank": 35,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -7212,7 +7524,7 @@
     "team_id": "chicago_griffins_prem",
     "name": "Chicago Griffins",
     "slug": "chicago-griffins",
-    "rank": 32,
+    "rank": 36,
     "league": "MWRU Men's D1",
     "city": "Chicago",
     "country": "USA",
@@ -7287,7 +7599,7 @@
     "team_id": "northern_suburbs_prem",
     "name": "Northern Suburbs",
     "slug": "northern-suburbs",
-    "rank": 33,
+    "rank": 37,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -7630,7 +7942,7 @@
     "team_id": "southernrfc_prem",
     "name": "Southern Magpies",
     "slug": "southern-magpies",
-    "rank": 34,
+    "rank": 38,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -7916,7 +8228,7 @@
     "team_id": "canberra_royals_prem",
     "name": "Canberra Royals",
     "slug": "canberra-royals",
-    "rank": 35,
+    "rank": 39,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -8247,7 +8559,7 @@
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 36,
+    "rank": 40,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -8596,7 +8908,7 @@
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
-    "rank": 37,
+    "rank": 41,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -8823,7 +9135,7 @@
     "team_id": "new_brighton_prem",
     "name": "New Brighton",
     "slug": "new-brighton",
-    "rank": 38,
+    "rank": 42,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -9092,7 +9404,7 @@
     "team_id": "bonduniversity_prem",
     "name": "Bond University Bullsharks",
     "slug": "bond-university",
-    "rank": 39,
+    "rank": 43,
     "league": "QPR Hospital Cup",
     "city": "Gold Coast",
     "country": "Australia",
@@ -9411,7 +9723,7 @@
     "team_id": "eastbrisbane_prem",
     "name": "Easts Tigers",
     "slug": "easts-tigers",
-    "rank": 40,
+    "rank": 44,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -9766,10 +10078,37 @@
     "history": []
   },
   {
+    "team_id": "navy_uni",
+    "name": "Navy",
+    "slug": "navy",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Annapolis",
+    "country": "USA",
+    "global_rating": 1551.4316805667545,
+    "league_rating": 1520.5726722267018,
+    "wcr_rating": 57.348018326057776,
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "form": "W",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "St. Bonaventure",
+        "score": "50–0",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "chicago_blaze_prem",
     "name": "Chicago Blaze",
     "slug": "chicago-blaze",
-    "rank": 41,
+    "rank": 45,
     "league": "MWRU Men's D1",
     "city": "Lemont",
     "country": "USA",
@@ -9835,10 +10174,37 @@
     "history": []
   },
   {
+    "team_id": "army_uni",
+    "name": "Army",
+    "slug": "army",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "West Point",
+    "country": "USA",
+    "global_rating": 1541.197648568047,
+    "league_rating": 1516.4790594272188,
+    "wcr_rating": 55.90118651574348,
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "form": "W",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Queens",
+        "score": "75–7",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "queanbeyan_prem",
     "name": "Queanbeyan Whites",
     "slug": "queanbeyan-whites",
-    "rank": 42,
+    "rank": 46,
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
@@ -10091,7 +10457,7 @@
     "team_id": "olympic_club_prem",
     "name": "Olympic Club",
     "slug": "olympic-club",
-    "rank": 43,
+    "rank": 47,
     "league": "NCRFU Men's D1/D2",
     "city": "San Francisco",
     "country": "USA",
@@ -10154,7 +10520,7 @@
     "team_id": "uqrfc_prem",
     "name": "University of Queensland",
     "slug": "university-of-queensland",
-    "rank": 44,
+    "rank": 48,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -10461,7 +10827,7 @@
     "team_id": "ourfc_prem",
     "name": "Otago University",
     "slug": "otago-university",
-    "rank": 45,
+    "rank": 49,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -10680,7 +11046,7 @@
     "team_id": "northbrisbane_prem",
     "name": "Norths Eagles",
     "slug": "norths-eagles",
-    "rank": 46,
+    "rank": 50,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -11034,7 +11400,7 @@
     "team_id": "burnside_prem",
     "name": "Burnside",
     "slug": "burnside",
-    "rank": 47,
+    "rank": 51,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -11309,7 +11675,7 @@
     "team_id": "eastwood_prem",
     "name": "Eastwood",
     "slug": "eastwood",
-    "rank": 48,
+    "rank": 52,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -11662,7 +12028,7 @@
     "team_id": "eagle_rock_prem",
     "name": "Eagle Rock",
     "slug": "eagle-rock",
-    "rank": 49,
+    "rank": 53,
     "league": "SCRFU SoCal D1",
     "city": "Sun Valley",
     "country": "USA",
@@ -11749,7 +12115,7 @@
     "team_id": "southbrisbane_prem",
     "name": "Souths Magpies",
     "slug": "souths-magpies",
-    "rank": 50,
+    "rank": 54,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -12053,10 +12419,91 @@
     ]
   },
   {
+    "team_id": "kutztown_uni",
+    "name": "Kutztown",
+    "slug": "kutztown",
+    "rank": 55,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "Kutztown",
+    "country": "USA",
+    "global_rating": 1497.6174304247884,
+    "league_rating": 1499.0469721699153,
+    "wcr_rating": 49.657126050521406,
+    "played": 10,
+    "won": 5,
+    "drawn": 1,
+    "lost": 4,
+    "form": "LWLWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Fairfield",
+        "score": "52–38",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Rio Grande",
+        "score": "73–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Thomas More",
+        "score": "0–0",
+        "result": "D"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Queens",
+        "score": "21–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Wheeling",
+        "score": "37–36",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Belmont Abbey",
+        "score": "14–19",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Walsh",
+        "score": "32–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "St. Bonaventure",
+        "score": "24–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Indiana",
+        "score": "19–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Queens",
+        "score": "7–43",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "manurewa_prem",
     "name": "Manurewa",
     "slug": "manurewa",
-    "rank": 51,
+    "rank": 56,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -12319,7 +12766,7 @@
     "team_id": "pakuranga_united_prem",
     "name": "Pakuranga United",
     "slug": "pakuranga-united",
-    "rank": 52,
+    "rank": 57,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -12539,10 +12986,37 @@
     ]
   },
   {
+    "team_id": "siena_uni",
+    "name": "Siena",
+    "slug": "siena",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Loudonville",
+    "country": "USA",
+    "global_rating": 1484.1355366940884,
+    "league_rating": 1493.6542146776353,
+    "wcr_rating": 47.718505609270444,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "St. Bonaventure",
+        "score": "12–13",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "manly_prem",
     "name": "Manly Marlins",
     "slug": "manly",
-    "rank": 53,
+    "rank": 58,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -12877,7 +13351,7 @@
     "team_id": "uni_north_prem",
     "name": "Uni-North Owls",
     "slug": "uni-north-owls",
-    "rank": 54,
+    "rank": 59,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -13178,7 +13652,7 @@
     "team_id": "gungahlin_prem",
     "name": "Gungahlin Eagles",
     "slug": "gungahlin-eagles",
-    "rank": 55,
+    "rank": 60,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -13481,7 +13955,7 @@
     "team_id": "sydenham_prem",
     "name": "Sydenham RC",
     "slug": "sydenham",
-    "rank": 56,
+    "rank": 61,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -13746,7 +14220,7 @@
     "team_id": "dunedin_prem",
     "name": "Dunedin Sharks",
     "slug": "dunedin-sharks",
-    "rank": 57,
+    "rank": 62,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -13944,10 +14418,37 @@
     ]
   },
   {
+    "team_id": "st_thomas_fl_uni",
+    "name": "St. Thomas (FL)",
+    "slug": "st-thomas-fl",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Miami Gardens",
+    "country": "USA",
+    "global_rating": 1472.4080743463821,
+    "league_rating": 1488.9632297385529,
+    "wcr_rating": 46.03752949776446,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-10-17",
+        "opponent": "Queens",
+        "score": "29–33",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "sumner_prem",
     "name": "Sumner",
     "slug": "sumner",
-    "rank": 58,
+    "rank": 63,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -14219,10 +14720,172 @@
     ]
   },
   {
+    "team_id": "wingate_uni",
+    "name": "Wingate",
+    "slug": "wingate",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Wingate",
+    "country": "USA",
+    "global_rating": 1464.8054935611121,
+    "league_rating": 1485.922197424445,
+    "wcr_rating": 44.952356662061916,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-26",
+        "opponent": "Belmont Abbey",
+        "score": "26–45",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "southern_nazarene_uni",
+    "name": "Southern Nazarene",
+    "slug": "southern-nazarene",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Bethany",
+    "country": "USA",
+    "global_rating": 1463.8602824785771,
+    "league_rating": 1485.544112991431,
+    "wcr_rating": 44.81775346777145,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-11",
+        "opponent": "Queens",
+        "score": "16–22",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "southern_virginia_uni",
+    "name": "Southern Virginia",
+    "slug": "southern-virginia",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Buena Vista",
+    "country": "USA",
+    "global_rating": 1461.950158858483,
+    "league_rating": 1484.7800635433932,
+    "wcr_rating": 44.5459751150991,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-04",
+        "opponent": "Queens",
+        "score": "3–45",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "fairfield_uni",
+    "name": "Fairfield",
+    "slug": "fairfield",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Fairfield",
+    "country": "USA",
+    "global_rating": 1461.4316805667545,
+    "league_rating": 1484.5726722267018,
+    "wcr_rating": 44.472259956105724,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Kutztown",
+        "score": "38–52",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "clemson_uni",
+    "name": "Clemson",
+    "slug": "clemson",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Clemson",
+    "country": "USA",
+    "global_rating": 1461.4316805667545,
+    "league_rating": 1484.5726722267018,
+    "wcr_rating": 44.472259956105724,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Belmont Abbey",
+        "score": "0–36",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "mary_washington_uni",
+    "name": "Mary Washington",
+    "slug": "mary-washington",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Fredericksburg",
+    "country": "USA",
+    "global_rating": 1459.801920181472,
+    "league_rating": 1483.9207680725888,
+    "wcr_rating": 44.24070701332077,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "St. Bonaventure",
+        "score": "7–12",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "green_island_prem",
     "name": "Green Island Grizzlies",
     "slug": "green-island-grizzlies",
-    "rank": 59,
+    "rank": 64,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -14432,6 +15095,39 @@
     ]
   },
   {
+    "team_id": "thomas_more_uni",
+    "name": "Thomas More",
+    "slug": "thomas-more",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Crestview Hills",
+    "country": "USA",
+    "global_rating": 1451.0624354235608,
+    "league_rating": 1480.4249741694243,
+    "wcr_rating": 43.00352666760306,
+    "played": 2,
+    "won": 0,
+    "drawn": 1,
+    "lost": 1,
+    "form": "LD",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "Walsh",
+        "score": "3–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Kutztown",
+        "score": "0–0",
+        "result": "D"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "santa_rosa_prem",
     "name": "Santa Rosa",
     "slug": "santa-rosa",
@@ -14504,7 +15200,7 @@
     "team_id": "two_blues_prem",
     "name": "Two Blues",
     "slug": "two-blues",
-    "rank": 60,
+    "rank": 65,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -14767,7 +15463,7 @@
     "team_id": "eden_prem",
     "name": "Eden Eagles",
     "slug": "eden",
-    "rank": 61,
+    "rank": 66,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -15070,6 +15766,39 @@
     "history": []
   },
   {
+    "team_id": "marian_uni",
+    "name": "Marian",
+    "slug": "marian",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Indianapolis",
+    "country": "USA",
+    "global_rating": 1429.966303764346,
+    "league_rating": 1471.9865215057384,
+    "wcr_rating": 40.055662778869895,
+    "played": 2,
+    "won": 0,
+    "drawn": 0,
+    "lost": 2,
+    "form": "LL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-12",
+        "opponent": "St. Bonaventure",
+        "score": "23–28",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-18",
+        "opponent": "Walsh",
+        "score": "20–32",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "chuckanut_bay_prem",
     "name": "Chuckanut Bay Geoducks",
     "slug": "chuckanut-bay-geoducks",
@@ -15106,7 +15835,7 @@
     "team_id": "indianapolis_impalas_prem",
     "name": "Indianapolis Impalas",
     "slug": "indianapolis-impalas",
-    "rank": 62,
+    "rank": 67,
     "league": "MWRU Men's D1",
     "city": "Indianapolis",
     "country": "USA",
@@ -15172,10 +15901,43 @@
     "history": []
   },
   {
+    "team_id": "indiana_uni",
+    "name": "Indiana",
+    "slug": "indiana",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Bloomington",
+    "country": "USA",
+    "global_rating": 1422.364335740499,
+    "league_rating": 1468.9457342961996,
+    "wcr_rating": 39.009645134419905,
+    "played": 2,
+    "won": 0,
+    "drawn": 0,
+    "lost": 2,
+    "form": "LL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-12",
+        "opponent": "Wheeling",
+        "score": "24–39",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Kutztown",
+        "score": "12–19",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "cincinnati_wolfhounds_prem",
     "name": "Cincinnati Wolfhounds",
     "slug": "cincinnati-wolfhounds",
-    "rank": 63,
+    "rank": 68,
     "league": "MWRU Men's D1",
     "city": "Cincinnati",
     "country": "USA",
@@ -15244,7 +16006,7 @@
     "team_id": "suburbs_prem",
     "name": "Suburbs",
     "slug": "suburbs",
-    "rank": 64,
+    "rank": 69,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -15481,7 +16243,7 @@
     "team_id": "bombay_prem",
     "name": "Bombay",
     "slug": "bombay",
-    "rank": 65,
+    "rank": 70,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -15748,7 +16510,7 @@
     "team_id": "wildfires_prem",
     "name": "Hunter Wildfires",
     "slug": "hunter-wildfires",
-    "rank": 66,
+    "rank": 71,
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
@@ -16087,7 +16849,7 @@
     "team_id": "belfast_prem",
     "name": "Belfast Cobras",
     "slug": "belfast",
-    "rank": 67,
+    "rank": 72,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -16356,7 +17118,7 @@
     "team_id": "christchurch_prem",
     "name": "Christchurch",
     "slug": "christchurch",
-    "rank": 68,
+    "rank": 73,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -16711,7 +17473,7 @@
     "team_id": "metropolis_prem",
     "name": "Metropolis",
     "slug": "metropolis",
-    "rank": 69,
+    "rank": 74,
     "league": "MWRU Men's D1",
     "city": "Minneapolis",
     "country": "USA",
@@ -16780,7 +17542,7 @@
     "team_id": "santa_monica_prem",
     "name": "Santa Monica",
     "slug": "santa-monica",
-    "rank": 70,
+    "rank": 75,
     "league": "SCRFU SoCal D1",
     "city": "Santa Monica",
     "country": "USA",
@@ -16861,7 +17623,7 @@
     "team_id": "old_aztecs_prem",
     "name": "Old Aztecs",
     "slug": "old-aztecs",
-    "rank": 71,
+    "rank": 76,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -16945,6 +17707,75 @@
     "history": []
   },
   {
+    "team_id": "wheeling_uni",
+    "name": "Wheeling",
+    "slug": "wheeling",
+    "rank": 77,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "Wheeling",
+    "country": "USA",
+    "global_rating": 1378.6896346289166,
+    "league_rating": 1451.4758538515666,
+    "wcr_rating": 33.21851218139089,
+    "played": 8,
+    "won": 2,
+    "drawn": 0,
+    "lost": 6,
+    "form": "LLLWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "Belmont Abbey",
+        "score": "20–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Indiana",
+        "score": "39–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Kutztown",
+        "score": "36–37",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Walsh",
+        "score": "13–16",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-16",
+        "opponent": "St. Bonaventure",
+        "score": "7–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-23",
+        "opponent": "Queens",
+        "score": "14–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Rio Grande",
+        "score": "33–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Belmont Abbey",
+        "score": "23–29",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "tacoma_nomads_prem",
     "name": "Tacoma Nomads",
     "slug": "tacoma-nomads",
@@ -16981,7 +17812,7 @@
     "team_id": "oceanside_prem",
     "name": "Oceanside Chiefs",
     "slug": "oceanside",
-    "rank": 72,
+    "rank": 78,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -17062,7 +17893,7 @@
     "team_id": "westharbour_prem",
     "name": "West Harbour",
     "slug": "west-harbour",
-    "rank": 73,
+    "rank": 79,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -17397,7 +18228,7 @@
     "team_id": "manukau_prem",
     "name": "Manukau Rovers",
     "slug": "manukau",
-    "rank": 74,
+    "rank": 80,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -17590,7 +18421,7 @@
     "team_id": "pittsburgh_forge_prem",
     "name": "Pittsburgh Forge",
     "slug": "pittsburgh-forge",
-    "rank": 75,
+    "rank": 81,
     "league": "MWRU Men's D1",
     "city": "Pittsburgh",
     "country": "USA",
@@ -17659,7 +18490,7 @@
     "team_id": "papakura_prem",
     "name": "Papakura",
     "slug": "papakura",
-    "rank": 76,
+    "rank": 82,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -17902,7 +18733,7 @@
     "team_id": "gps_prem",
     "name": "GPS Gallopers",
     "slug": "gps-gallopers",
-    "rank": 77,
+    "rank": 83,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -18296,10 +19127,55 @@
     "history": []
   },
   {
+    "team_id": "rio_grande_uni",
+    "name": "Rio Grande",
+    "slug": "rio-grande",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Rio Grande",
+    "country": "USA",
+    "global_rating": 1329.9599128903674,
+    "league_rating": 1431.983965156147,
+    "wcr_rating": 27.312411316717625,
+    "played": 4,
+    "won": 0,
+    "drawn": 0,
+    "lost": 4,
+    "form": "LLLL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-22",
+        "opponent": "Queens",
+        "score": "0–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-08-29",
+        "opponent": "Walsh",
+        "score": "7–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Kutztown",
+        "score": "7–73",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Wheeling",
+        "score": "20–33",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "waitemata_prem",
     "name": "Waitemata",
     "slug": "waitemata",
-    "rank": 78,
+    "rank": 84,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -18536,7 +19412,7 @@
     "team_id": "sunnybank_prem",
     "name": "Sunnybank Dragons",
     "slug": "sunnybank-dragons",
-    "rank": 79,
+    "rank": 85,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -18843,7 +19719,7 @@
     "team_id": "alhambra_prem",
     "name": "Alhambra Union Broncos",
     "slug": "alhambra-union-broncos",
-    "rank": 80,
+    "rank": 86,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -19040,7 +19916,7 @@
     "team_id": "weymouth_prem",
     "name": "Weymouth",
     "slug": "weymouth",
-    "rank": 81,
+    "rank": 87,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -19263,7 +20139,7 @@
     "team_id": "western_districts_prem",
     "name": "Western Districts Lions",
     "slug": "western-districts-lions",
-    "rank": 82,
+    "rank": 88,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -19556,7 +20432,7 @@
     "team_id": "kansas_city_blues_prem",
     "name": "Kansas City Blues",
     "slug": "kansas-city-blues",
-    "rank": 83,
+    "rank": 89,
     "league": "MWRU Men's D1",
     "city": "Kansas City",
     "country": "USA",
@@ -19625,7 +20501,7 @@
     "team_id": "southern_districts_prem",
     "name": "Southern Districts",
     "slug": "southern-districts",
-    "rank": 84,
+    "rank": 90,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -19960,7 +20836,7 @@
     "team_id": "zingari_prem",
     "name": "Zingari Richmond Dragons",
     "slug": "zingari-richmond-dragons",
-    "rank": 85,
+    "rank": 91,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -20167,7 +21043,7 @@
     "team_id": "shirley_prem",
     "name": "Shirley",
     "slug": "shirley",
-    "rank": 86,
+    "rank": 92,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
