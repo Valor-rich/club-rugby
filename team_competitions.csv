@@ -198,7 +198,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,thomas_more_uni,usa-collegiate-pending,,,,
 2026,southern_nazarene_uni,usa-collegiate-pending,,,,
 2026,marian_uni,usa-collegiate-pending,,,,
-2026,indiana_uni,usa-collegiate-pending,,,,
 2026,wingate_uni,usa-collegiate-pending,,,,
 2026,st_thomas_fl_uni,usa-collegiate-pending,,,,
 2026,brown_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
@@ -208,3 +207,25 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,fordham_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
 2026,american_international_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
 2026,syracuse_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2026,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,East
+2026,notre_dame_uni,ncr-big-ten-d1,D1,,NCR,East
+2026,michigan_uni,ncr-big-ten-d1,D1,,NCR,East
+2026,michigan_state_uni,ncr-big-ten-d1,D1,,NCR,East
+2026,indiana_uni,ncr-big-ten-d1,D1,,NCR,West
+2026,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,West
+2026,purdue_uni,ncr-big-ten-d1,D1,,NCR,West
+2026,illinois_uni,ncr-big-ten-d1,D1,,NCR,West
+2026,indiana_tech_uni,usa-collegiate-pending,,,,
+2026,western_michigan_uni,usa-collegiate-pending,,,,
+2026,aquinas_uni,usa-collegiate-pending,,,,
+2026,penn_state_uni,usa-collegiate-pending,,,,
+2026,grand_valley_state_dev_uni,usa-collegiate-pending,,,,
+2026,bowling_green_uni,usa-collegiate-pending,,,,
+2026,ucla_uni,usa-collegiate-pending,,,,
+2026,trine_uni,usa-collegiate-pending,,,,
+2026,kentucky_uni,usa-collegiate-pending,,,,
+2026,arkansas_state_uni,usa-collegiate-pending,,,,
+2026,iowa_uni,usa-collegiate-pending,,,,
+2026,louisville_uni,usa-collegiate-pending,,,,
+2026,mckendree_uni,usa-collegiate-pending,,,,
+2026,iowa_central_uni,usa-collegiate-pending,,,,
