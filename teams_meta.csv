@@ -104,17 +104,17 @@ queens_charlotte_uni,Queens,NCR Atlantic Rugby Conference D1,,Charlotte,North Ca
 kutztown_uni,Kutztown,NCR Atlantic Rugby Conference D1,,Kutztown,Pennsylvania,USA,,,,,,,,,,,,,,,,,University,NCR,Kutztown University
 belmont_abbey_uni,Belmont Abbey,NCR Atlantic Rugby Conference D1,,Belmont,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,Belmont Abbey College
 wheeling_uni,Wheeling,NCR Atlantic Rugby Conference D1,,Wheeling,West Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,Wheeling University
-rio_grande_uni,Rio Grande,USA Collegiate Rugby,,Rio Grande,Ohio,USA,,,,,,,,,,,,,,,,,University,,University of Rio Grande
+rio_grande_uni,Rio Grande,NCR Big Rivers Rugby Conference D1,,Rio Grande,Ohio,USA,,,,,,,,,,,,,,,,,University,NCR,University of Rio Grande
 army_uni,Army,USA Collegiate Rugby,,West Point,New York,USA,,,,,,,,,,,,,,,,,University,,United States Military Academy
 clemson_uni,Clemson,USA Collegiate Rugby,,Clemson,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Clemson University
 fairfield_uni,Fairfield,NCR Liberty Rugby Conference D1,,Fairfield,Connecticut,USA,,,,,,,,,,,,,,,,,University,NCR,Fairfield University
 navy_uni,Navy,USA Collegiate Rugby,,Annapolis,Maryland,USA,,,,,,,,,,,,,,,,,University,,United States Naval Academy
 southern_virginia_uni,Southern Virginia,USA Collegiate Rugby,,Buena Vista,Virginia,USA,,,,,,,,,,,,,,,,,University,,Southern Virginia University
 mary_washington_uni,Mary Washington,USA Collegiate Rugby,,Fredericksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,,University of Mary Washington
-thomas_more_uni,Thomas More,USA Collegiate Rugby,,Crestview Hills,Kentucky,USA,,,,,,,,,,,,,,,,,University,,Thomas More University
+thomas_more_uni,Thomas More,NCR Big Rivers Rugby Conference D1,,Crestview Hills,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,Thomas More University
 siena_uni,Siena,NCR Liberty Rugby Conference D1,,Loudonville,New York,USA,,,,,,,,,,,,,,,,,University,NCR,Siena University
 southern_nazarene_uni,Southern Nazarene,USA Collegiate Rugby,,Bethany,Oklahoma,USA,,,,,,,,,,,,,,,,,University,,Southern Nazarene University
-marian_uni,Marian,USA Collegiate Rugby,,Indianapolis,Indiana,USA,,,,,,,,,,,,,,,,,University,,Marian University
+marian_uni,Marian,NCR Big Rivers Rugby Conference D1,,Indianapolis,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Marian University
 indiana_uni,Indiana,NCR Big Ten Men's Rugby,,Bloomington,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Indiana University
 wingate_uni,Wingate,USA Collegiate Rugby,,Wingate,North Carolina,USA,,,,,,,,,,,,,,,,,University,,Wingate University
 st_thomas_fl_uni,St. Thomas (FL),USA Collegiate Rugby,,Miami Gardens,Florida,USA,,,,,,,,,,,,,,,,,University,,St. Thomas University
@@ -130,9 +130,9 @@ michigan_state_uni,Michigan State,NCR Big Ten Men's Rugby,,East Lansing,Michigan
 wisconsin_uni,Wisconsin,NCR Big Ten Men's Rugby,,Madison,Wisconsin,USA,,,,,,,,,,,,,,,,,University,NCR,University of Wisconsin–Madison
 purdue_uni,Purdue,NCR Big Ten Men's Rugby,,West Lafayette,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Purdue University
 illinois_uni,Illinois,NCR Big Ten Men's Rugby,,Urbana-Champaign,Illinois,USA,,,,,,,,,,,,,,,,,University,NCR,University of Illinois Urbana-Champaign
-indiana_tech_uni,Indiana Tech,USA Collegiate Rugby,,Fort Wayne,Indiana,USA,,,,,,,,,,,,,,,,,University,,Indiana Tech
+indiana_tech_uni,Indiana Tech,NCR Big Rivers Rugby Conference D1,,Fort Wayne,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Indiana Tech
 western_michigan_uni,Western Michigan,USA Collegiate Rugby,,Kalamazoo,Michigan,USA,,,,,,,,,,,,,,,,,University,,Western Michigan University
-aquinas_uni,Aquinas,USA Collegiate Rugby,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,,Aquinas College
+aquinas_uni,Aquinas,NCR Big Rivers Rugby Conference D1,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,NCR,Aquinas College
 penn_state_uni,Penn State,USA Collegiate Rugby,,University Park,Pennsylvania,USA,,,,,,,,,,,,,,,,,University,,Pennsylvania State University
 grand_valley_state_dev_uni,Grand Valley State (Dev),USA Collegiate Rugby,,Allendale,Michigan,USA,,,,,,,,,,,,,,,,,University,,Grand Valley State University
 bowling_green_uni,Bowling Green,USA Collegiate Rugby,,Bowling Green,Ohio,USA,,,,,,,,,,,,,,,,,University,,Bowling Green State University
@@ -143,4 +143,10 @@ arkansas_state_uni,Arkansas State,USA Collegiate Rugby,,Jonesboro,Arkansas,USA,,
 iowa_uni,Iowa,USA Collegiate Rugby,,Iowa City,Iowa,USA,,,,,,,,,,,,,,,,,University,,University of Iowa
 louisville_uni,Louisville,USA Collegiate Rugby,,Louisville,Kentucky,USA,,,,,,,,,,,,,,,,,University,,University of Louisville
 mckendree_uni,McKendree,USA Collegiate Rugby,,Lebanon,Illinois,USA,,,,,,,,,,,,,,,,,University,,McKendree University
-iowa_central_uni,Iowa Central,USA Collegiate Rugby,,Fort Dodge,Iowa,USA,,,,,,,,,,,,,,,,,University,,Iowa Central Community College
+iowa_central_uni,Iowa Central,NCR Big Rivers Rugby Conference D1,,Fort Dodge,Iowa,USA,,,,,,,,,,,,,,,,,University,NCR,Iowa Central Community College
+drury_uni,Drury,NCR Big Rivers Rugby Conference D1,,Springfield,Missouri,USA,,,,,,,,,,,,,,,,,University,NCR,Drury University
+adrian_uni,Adrian,NCR Big Rivers Rugby Conference D1,,Adrian,Michigan,USA,,,,,,,,,,,,,,,,,University,NCR,Adrian College
+iowa_state_uni,Iowa State,USA Collegiate Rugby,,Ames,Iowa,USA,,,,,,,,,,,,,,,,,University,,Iowa State University
+arkansas_uni,Arkansas,USA Collegiate Rugby,,Fayetteville,Arkansas,USA,,,,,,,,,,,,,,,,,University,,University of Arkansas
+lindenwood_uni,Lindenwood,USA Collegiate Rugby,,St. Charles,Missouri,USA,,,,,,,,,,,,,,,,,University,,Lindenwood University
+davenport_uni,Davenport,USA Collegiate Rugby,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,,Davenport University

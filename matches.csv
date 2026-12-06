@@ -239,3 +239,25 @@ B10-2026-0037,24/10/2026,2026,NCR Big Ten Men's Rugby,D1,purdue_uni,Purdue,illin
 B10-2026-0038,30/10/2026,2026,NCR Big Ten Men's Rugby,D1,michigan_uni,Michigan,michigan_state_uni,Michigan State,University of Michigan,Ann Arbor,USA,55,22,FALSE,FALSE,NONE,CONFERENCE
 B10-2026-0039,30/10/2026,2026,NCR Big Ten Men's Rugby,D1,wisconsin_uni,Wisconsin,illinois_uni,Illinois,University of Wisconsin–Madison,Madison,USA,31,22,FALSE,FALSE,NONE,CONFERENCE
 B10-2026-0040,31/10/2026,2026,NCR Big Ten Men's Rugby,D1,purdue_uni,Purdue,trine_uni,Trine,Purdue University,West Lafayette,USA,79,0,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0001,29/08/2026,2026,NCR Big Rivers Rugby Conference D1,D1,iowa_central_uni,Iowa Central,iowa_state_uni,Iowa State,Iowa Central Community College,Fort Dodge,USA,22,26,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0002,05/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,iowa_central_uni,Iowa Central,Indiana Tech,Fort Wayne,USA,27,21,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0003,05/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,drury_uni,Drury,arkansas_uni,Arkansas,Drury University,Springfield,USA,24,8,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0004,05/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,kentucky_uni,Kentucky,Marian University,Indianapolis,USA,27,20,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0005,12/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,michigan_uni,Michigan,aquinas_uni,Aquinas,University of Michigan,Ann Arbor,USA,7,40,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0006,12/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,trine_uni,Trine,Indiana Tech,Fort Wayne,USA,32,15,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0007,12/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,iowa_central_uni,Iowa Central,arkansas_uni,Arkansas,Iowa Central Community College,Fort Dodge,USA,33,14,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0008,17/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,iowa_central_uni,Iowa Central,lindenwood_uni,Lindenwood,Iowa Central Community College,Fort Dodge,USA,14,62,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0009,19/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,thomas_more_uni,Thomas More,Indiana Tech,Fort Wayne,USA,22,7,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0010,19/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,aquinas_uni,Aquinas,davenport_uni,Davenport,Aquinas College,Grand Rapids,USA,7,18,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0011,26/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,aquinas_uni,Aquinas,Indiana Tech,Fort Wayne,USA,29,32,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0012,26/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,thomas_more_uni,Thomas More,marian_uni,Marian,Thomas More University,Crestview Hills,USA,0,20,FALSE,FALSE,HOME,CONFERENCE
+BR-2026-0013,26/09/2026,2026,NCR Big Rivers Rugby Conference D1,D1,iowa_central_uni,Iowa Central,southern_nazarene_uni,Southern Nazarene,Iowa Central Community College,Fort Dodge,USA,7,54,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0014,03/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,iowa_central_uni,Iowa Central,drury_uni,Drury,Iowa Central Community College,Fort Dodge,USA,28,0,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0015,03/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,rio_grande_uni,Rio Grande,thomas_more_uni,Thomas More,University of Rio Grande,Rio Grande,USA,38,29,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0016,10/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,drury_uni,Drury,aquinas_uni,Aquinas,Drury University,Springfield,USA,7,123,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0017,10/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,indiana_tech_uni,Indiana Tech,Marian University,Indianapolis,USA,61,0,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0018,17/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,aquinas_uni,Aquinas,iowa_central_uni,Iowa Central,Aquinas College,Grand Rapids,USA,72,17,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0019,17/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,rio_grande_uni,Rio Grande,Indiana Tech,Fort Wayne,USA,34,17,FALSE,FALSE,NONE,CONFERENCE
+BR-2026-0020,17/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,lindenwood_uni,Lindenwood,Marian University,Indianapolis,USA,3,29,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0021,23/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,thomas_more_uni,Thomas More,kentucky_uni,Kentucky,Thomas More University,Crestview Hills,USA,37,28,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0022,24/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,rio_grande_uni,Rio Grande,Marian University,Indianapolis,USA,33,12,FALSE,FALSE,NONE,CONFERENCE
