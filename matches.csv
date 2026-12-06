@@ -178,3 +178,24 @@ ARC-2026-0035,31/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,wheeling_uni,W
 ARC-2026-0036,07/11/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,walsh_uni,Walsh,VMI Drill Field 3,Lexington,USA,29,19,TRUE,TRUE,NONE,CONFERENCE_PLAYOFF
 ARC-2026-0037,07/11/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,kutztown_uni,Kutztown,VMI Drill Field 3,Lexington,USA,43,7,TRUE,FALSE,NONE,CONFERENCE_PLAYOFF
 ARC-2026-0038,07/11/2026,2026,NCR Atlantic Rugby Conference D1,D1,belmont_abbey_uni,Belmont Abbey,wheeling_uni,Wheeling,VMI Drill Field 3,Lexington,USA,29,23,TRUE,FALSE,NONE,CONFERENCE_PLAYOFF
+LIB-2026-0001,05/09/2026,2026,NCR Liberty Rugby Conference D1,D1,fordham_uni,Fordham,american_international_uni,American International,Fordham University,Bronx,USA,39,24,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0002,12/09/2026,2026,NCR Liberty Rugby Conference D1,D1,dartmouth_uni,Dartmouth,american_international_uni,American International,Dartmouth College,Hanover,USA,59,7,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0003,12/09/2026,2026,NCR Liberty Rugby Conference D1,D1,fordham_uni,Fordham,fairfield_uni,Fairfield,Fordham University,Bronx,USA,20,31,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0004,12/09/2026,2026,NCR Liberty Rugby Conference D1,D1,syracuse_uni,Syracuse,siena_uni,Siena,Syracuse University,Syracuse,USA,0,52,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0005,19/09/2026,2026,NCR Liberty Rugby Conference D1,D1,brown_uni,Brown,fordham_uni,Fordham,Brown University,Providence,USA,85,5,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0006,19/09/2026,2026,NCR Liberty Rugby Conference D1,D1,american_international_uni,American International,siena_uni,Siena,American International College,Springfield,USA,25,61,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0007,19/09/2026,2026,NCR Liberty Rugby Conference D1,D1,dartmouth_uni,Dartmouth,fairfield_uni,Fairfield,Dartmouth College,Hanover,USA,50,33,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0008,26/09/2026,2026,NCR Liberty Rugby Conference D1,D1,brown_uni,Brown,siena_uni,Siena,Brown University,Providence,USA,21,8,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0009,26/09/2026,2026,NCR Liberty Rugby Conference D1,D1,syracuse_uni,Syracuse,fairfield_uni,Fairfield,Syracuse University,Syracuse,USA,28,55,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0010,03/10/2026,2026,NCR Liberty Rugby Conference D1,D1,fairfield_uni,Fairfield,brown_uni,Brown,Fairfield University,Fairfield,USA,16,27,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0011,03/10/2026,2026,NCR Liberty Rugby Conference D1,D1,american_international_uni,American International,syracuse_uni,Syracuse,American International College,Springfield,USA,60,0,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0012,03/10/2026,2026,NCR Liberty Rugby Conference D1,D1,dartmouth_uni,Dartmouth,fordham_uni,Fordham,Dartmouth College,Hanover,USA,62,22,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0013,10/10/2026,2026,NCR Liberty Rugby Conference D1,D1,siena_uni,Siena,fordham_uni,Fordham,Siena University,Loudonville,USA,41,23,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0014,17/10/2026,2026,NCR Liberty Rugby Conference D1,D1,brown_uni,Brown,syracuse_uni,Syracuse,Brown University,Providence,USA,134,0,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0015,17/10/2026,2026,NCR Liberty Rugby Conference D1,D1,dartmouth_uni,Dartmouth,siena_uni,Siena,Dartmouth College,Hanover,USA,31,17,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0016,17/10/2026,2026,NCR Liberty Rugby Conference D1,D1,fairfield_uni,Fairfield,american_international_uni,American International,Fairfield University,Fairfield,USA,22,16,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0017,24/10/2026,2026,NCR Liberty Rugby Conference D1,D1,fordham_uni,Fordham,syracuse_uni,Syracuse,Fordham University,Bronx,USA,81,5,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0018,24/10/2026,2026,NCR Liberty Rugby Conference D1,D1,fairfield_uni,Fairfield,siena_uni,Siena,Fairfield University,Fairfield,USA,33,28,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0019,31/10/2026,2026,NCR Liberty Rugby Conference D1,D1,brown_uni,Brown,american_international_uni,American International,Brown University,Providence,USA,57,3,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0020,31/10/2026,2026,NCR Liberty Rugby Conference D1,D1,dartmouth_uni,Dartmouth,syracuse_uni,Syracuse,Dartmouth College,Hanover,USA,28,0,FALSE,FALSE,NONE,CONFERENCE
+LIB-2026-0021,07/11/2026,2026,NCR Liberty Rugby Conference D1,D1,brown_uni,Brown,dartmouth_uni,Dartmouth,Brown University,Providence,USA,52,7,FALSE,FALSE,NONE,CONFERENCE
