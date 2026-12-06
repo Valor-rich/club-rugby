@@ -32,7 +32,7 @@
     const competitionsById=new Map(competitions.map(c=>[c.competition_id,c]));
     const currentSeason=Math.max(0,...teamCompetitions.map(m=>Number(m.season)||0));
     const currentMembershipByTeam=new Map();
-    for(const membership of teamCompetitions.filter(m=>Number(m.season)===currentSeason)) currentMembershipByTeam.set(key(membership.team_id),membership);
+    for(const membership of [...teamCompetitions].sort((a,b)=>Number(a.season)-Number(b.season))) currentMembershipByTeam.set(key(membership.team_id),membership);
     const teams=baseTeams.map(base=>{
       const m=meta.get(key(base.team_id));
       if(!m) throw new Error(`No teams_meta.csv row for team_id ${base.team_id}`);
@@ -41,8 +41,8 @@
       return {...base, wcr_rating:wcrRating(base.global_rating),
         name:m.team_name || base.name, league:competition?.competition_name || m.league_id,
         competition_name:competition?.competition_name || '',
-        competition_id:membership?.competition_id || '', division:membership?.division ? `Division ${String(membership.division).replace(/^D/i,'')}` : '', division_code:membership?.division || '',
-        geographic_union:m.geographic_union || competition?.union || '', local_area_union:m.local_area_union || '', regional_pro_team:m.regional_pro_team || '',
+        competition_id:membership?.competition_id || '', division:membership?.division ? (/^D1A|^D1-AA/i.test(membership.division) ? membership.division : `Division ${String(membership.division).replace(/^D/i,'')}`) : '', division_code:membership?.division || '',
+        club_type:m.club_type || competition?.club_type || "Traditional", governing_body:membership?.governing_body || competition?.governing_body || m.governing_body || "", institution:m.institution || "", conference:membership?.conference || competition?.conference || "", geographic_union:m.geographic_union || competition?.union || '', local_area_union:m.local_area_union || '', regional_pro_team:m.regional_pro_team || '',
         logo:m.logo, city:m.city, state:m.state, country:m.country, stadium:m.stadium,
         street_address:m.street_address, suburb:m.suburb, postcode:m.postcode, latitude:m.latitude, longitude:m.longitude, location_source:m.location_source, location_verified:m.location_verified,
         website:m.website, instagram:m.instagram, facebook:m.facebook, x:m.x, youtube:m.youtube,

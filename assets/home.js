@@ -5,7 +5,7 @@ const profile = t => `clubs/${encodeURIComponent(t.slug)}.html`;
 const formDots = value => `<span class="form" role="img" aria-label="Recent form: ${esc(value || 'not available')}">${[...(value || '')].map(v=>`<i class="${v}" title="${v==='W'?'Win':v==='L'?'Loss':v==='D'?'Draw':'Draw'}"></i>`).join('')}</span>`;
 
 XVN.load('').then(data=>{
- const teams=data.teams.filter(t=>t.rank!=null && t.division_code==='D1');
+ const teams=data.teams.filter(t=>t.rank!=null);
  for(const [id,value] of Object.entries({rankedClubCount:teams.length,competitionCount:data.competitions.length,matchCount:data.matches.length})){
   const el=document.getElementById(id);if(el)el.textContent=value.toLocaleString('en-US');
  }

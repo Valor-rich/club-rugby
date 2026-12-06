@@ -19,6 +19,8 @@ stats = e.compute_latest_season_stats(m)
 def enrich(frame):
     frame = e.add_team_fields(frame, names, meta).merge(stats, on="team_id", how="left")
     frame["league_id"] = frame.pop("team_league_id")
+    for col in ("club_type", "governing_body", "institution"):
+        frame[col] = frame.team_id.map(meta.set_index("team_id")[col]).fillna("")
     return frame
 league = enrich(league).sort_values(["league_id","league_rating"], ascending=[True,False]).drop_duplicates(["league_id","team_id"])
 g = enrich(global_table).sort_values("global_rating", ascending=False).drop_duplicates("team_id").reset_index(drop=True)
@@ -32,9 +34,9 @@ assert not comps.competition_id.duplicated().any()
 assert not members.duplicated(["season","team_id"]).any()
 assert set(members.competition_id) <= set(comps.competition_id)
 assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
-current = members[members.season == str(members.season.astype(int).max())]
+current = members.assign(_year=members.season.astype(int)).sort_values("_year").drop_duplicates("team_id", keep="last")
 assert set(g.team_id) <= set(current.team_id), "Ranked team missing current membership"
-eligible = set(current.loc[current.division.eq("D1"), "team_id"])
+eligible = set(current.loc[current.division.str.upper().isin(["D1", "D1A", "D1AA", "D1-AA"]), "team_id"])
 ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
 ranked["rank"] = ranked.index + 1
 rank_map = dict(zip(ranked.team_id, ranked["rank"]))
