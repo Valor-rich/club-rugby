@@ -45,6 +45,13 @@ MWRU Men's D1,cincinnati_wolfhounds_prem,1457.7579373021285,Cincinnati,USA,Cinci
 MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,8,2,0,6,WLLLW,41.76984161323216
 MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,38.50800104451939
 MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,33.28237012691446
+NCRFU Men's D1/D2,life_west_prem,1664.1074844331831,Hayward,USA,Life West Gladiators,,,,,,,,,,8,8,0,0,WWWWW,72.0043747010458
+NCRFU Men's D1/D2,silicon_valley_prem,1546.0231776547312,San Jose,USA,Silicon Valley,,,,,,,,,,8,6,0,2,WWLWL,56.584798017459356
+NCRFU Men's D1/D2,olympic_club_prem,1519.3350370719752,San Francisco,USA,Olympic Club,,,,,,,,,,7,4,0,3,LWWWL,52.77966655682075
+NCRFU Men's D1/D2,santa_rosa_prem,1464.5580238598934,Santa Rosa,USA,Santa Rosa,,,,For Pete's Sake Field,,,,,,8,3,0,5,LLLWL,44.917108406675155
+NCRFU Men's D1/D2,east_palo_alto_prem,1460.9043633131562,East Palo Alto,USA,East Palo Alto,,,,,,,,,,8,3,0,5,LLWWL,44.39731305548131
+NCRFU Men's D1/D2,san_jose_prem,1439.4048116572278,San Jose,USA,San Jose,,,,,,,,,,7,2,0,5,LLLWL,41.36700662202488
+NCRFU Men's D1/D2,sacramento_prem,1405.667102009833,Sacramento,USA,Sacramento,,,,,,,,,,6,0,0,6,LLLLL,36.74844473779614
 ORFU Speight's Championship Shield,taieri_prem,1636.8211665084539,Dunedin,New Zealand,Taieri Eels,assets/logos/taieri.png,,,Peter Johnstone Park,,,,,,13,11,0,2,WWWWL,68.731704975454
 ORFU Speight's Championship Shield,harbourhawks_prem,1606.6094947108638,Dunedin,New Zealand,Harbour Hawks,assets/logos/harbourhawks.png,,,Watson Park,https://harbourrugbyclub.co.nz/,,,,,15,9,0,6,LWWWW,64.87828972449272
 ORFU Speight's Championship Shield,kaikorai_prem,1586.3545692751936,Dunedin,New Zealand,Kaikorai Demons,assets/logos/Kaikourai Demons logo.png,,,Bishopscourt,https://xplorer.rugby/kaikorai-rugby-football-club,,,,,14,9,0,5,WWLWL,62.17768403232482
@@ -54,6 +61,14 @@ ORFU Speight's Championship Shield,dunedin_prem,1480.751988940204,Dunedin,New Ze
 ORFU Speight's Championship Shield,green_island_prem,1467.5767127457896,Dunedin,New Zealand,Green Island Grizzlies,assets/logos/greenisland.png,,,Miller Park,https://girugby.co.nz/,,,,,13,6,0,7,LWLLL,45.34741242084665
 ORFU Speight's Championship Shield,alhambra_prem,1343.9485386741424,Dunedin,New Zealand,Alhambra Union Broncos,assets/logos/alhambra.png,,,North Ground,https://www.sporty.co.nz/alhambraunion,https://www.instagram.com/alhambra_union,https://www.facebook.com/aubroncos/,,,11,2,0,9,LLWWL,28.9399063875854
 ORFU Speight's Championship Shield,zingari_prem,1294.2029520014423,Dunedin,New Zealand,Zingari Richmond Dragons,assets/logos/zingari.png,,,Montecillo Park,,,,,,12,1,0,11,LLLLL,23.421480580835226
+PNW Rugby Premiership,seattle_orcas_prem,1665.9539109107316,Seattle,USA,Seattle Orcas,,,,Magnuson Park Field 5,,,,,,10,8,1,1,WWDWW,72.21813061662515
+PNW Rugby Premiership,boise_united_prem,1593.2917204939765,Boise,USA,Boise United,,,,Willow Lane Athletic Complex,,,,,,8,4,0,4,LWWLL,63.11213226682213
+PNW Rugby Premiership,tsunami_prem,1544.9865368699202,Portland,USA,Eastside Tsunami,,,,Lents Park,,,,,,2,1,0,1,LW,56.43814365690123
+PNW Rugby Premiership,valley_kangaroos_prem,1522.9066076733689,Kent,USA,Valley Kangaroos,,,,Pat Ryan Field,,,,,,1,0,0,1,L,53.29175764296362
+PNW Rugby Premiership,chuckanut_bay_prem,1469.350852972023,Ferndale,USA,Chuckanut Bay Geoducks,,,,Chuckanut Bay Rugby Field,,,,,,2,0,0,2,LL,45.60063912999378
+PNW Rugby Premiership,orsu_jesters_prem,1447.2354702085918,West Linn,USA,ORSU Jesters,,,,Oregon Rugby Center,,,,,,1,0,1,0,D,42.464418555370514
+PNW Rugby Premiership,tacoma_nomads_prem,1431.6761361004862,Tacoma,USA,Tacoma Nomads,,,,Portland Avenue Park,,,,,,2,0,0,2,LL,40.29222374534321
+PNW Rugby Premiership,bend_roughriders_prem,1413.7590296789388,Bend,USA,Bend Roughriders,,,,High Desert Middle School,,,,,,2,0,0,2,LL,37.837695646302194
 QPR Hospital Cup,brothersbrisbane_prem,1716.4800711223163,Brisbane,Australia,Brothers,assets/logos/brothers.png,,,Brothers Rugby Club Crosby Park,https://brothersrugby.com/,,,,,18,16,1,1,WWLWW,77.66343376658041
 QPR Hospital Cup,westbrisbane_prem,1580.8328572153641,Brisbane,Australia,Wests Bulldogs,assets/logos/west_brisbane.png,,,Sci-Fleet Stadium,,,,,,19,10,2,7,LWWWL,61.42734124536894
 QPR Hospital Cup,bonduniversity_prem,1522.3487375193313,Gold Coast,Australia,Bond University Bullsharks,assets/logos/bond_university.png,,,Bond University,https://bond.edu.au/rugby,https://www.instagram.com/bonduniversityrugby,https://www.facebook.com/bonduniversityrugby/,,,16,7,0,9,LLWWL,53.21181326413863
