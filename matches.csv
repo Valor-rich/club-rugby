@@ -1,142 +1,180 @@
-match_id,date_utc,season,league_id,level,home_team_id,home_team_name,away_team_id,away_team_name,venue_name,city,country,home_score,away_score,is_neutral,is_grand_final,forfeit
-MWRU-D1-2026-0001,24/08/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Kuntz Stadium,Indianapolis,USA,41,22,FALSE,FALSE,NONE
-MWRU-D1-2026-0002,24/08/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,chicago_griffins_prem,Chicago Griffins,Phillip Murray Field,Pittsburgh,USA,31,31,FALSE,FALSE,NONE
-MWRU-D1-2026-0003,24/08/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,chicago_lions_prem,Chicago Lions,Chicago Blaze Rugby Facility,Lemont,USA,30,26,FALSE,FALSE,NONE
-MWRU-D1-2026-0004,24/08/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,kansas_city_blues_prem,Kansas City Blues,Emerson Central Fields,St. Louis,USA,49,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0005,31/08/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,detroit_tradesmen_prem,Detroit Tradesmen,Brimelow Rugby Grounds,Cincinnati,USA,22,34,FALSE,FALSE,NONE
-MWRU-D1-2026-0006,31/08/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,indianapolis_impalas_prem,Indianapolis Impalas,Schiller Playfield,Chicago,USA,66,12,FALSE,FALSE,NONE
-MWRU-D1-2026-0007,31/08/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,metropolis_prem,Metropolis,Lions for Hope Sports Complex,Chicago,USA,120,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0008,31/08/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,chicago_blaze_prem,Chicago Blaze,Swope Soccer Village,Kansas City,USA,5,34,FALSE,FALSE,NONE
-MWRU-D1-2026-0009,07/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,chicago_griffins_prem,Chicago Griffins,Glenn W. Levey Middle School,Southfield,USA,28,21,FALSE,FALSE,NONE
-MWRU-D1-2026-0010,07/09/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,indianapolis_impalas_prem,Indianapolis Impalas,Phillip Murray Field,Pittsburgh,USA,27,35,FALSE,FALSE,NONE
-MWRU-D1-2026-0011,07/09/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,chicago_lions_prem,Chicago Lions,Swope Soccer Village,Kansas City,USA,5,71,FALSE,FALSE,NONE
-MWRU-D1-2026-0012,07/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,st_louis_bombers_prem,St. Louis Bombers,Columbia Park,Minneapolis,USA,5,50,FALSE,FALSE,NONE
-MWRU-D1-2026-0013,14/09/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,pittsburgh_forge_prem,Pittsburgh Forge,Brimelow Rugby Grounds,Cincinnati,USA,50,33,FALSE,FALSE,NONE
-MWRU-D1-2026-0014,14/09/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,detroit_tradesmen_prem,Detroit Tradesmen,Kuntz Stadium,Indianapolis,USA,6,31,FALSE,FALSE,NONE
-MWRU-D1-2026-0015,14/09/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,metropolis_prem,Metropolis,Chicago Blaze Rugby Facility,Lemont,USA,71,7,FALSE,FALSE,NONE
-MWRU-D1-2026-0016,14/09/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,st_louis_bombers_prem,St. Louis Bombers,Lions for Hope Sports Complex,Chicago,USA,6,12,FALSE,FALSE,NONE
-MWRU-D1-2026-0017,21/09/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Schiller Playfield,Chicago,USA,36,19,FALSE,FALSE,NONE
-MWRU-D1-2026-0018,21/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,pittsburgh_forge_prem,Pittsburgh Forge,Glenn W. Levey Middle School,Southfield,USA,80,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0019,21/09/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,st_louis_bombers_prem,St. Louis Bombers,Chicago Blaze Rugby Facility,Lemont,USA,0,43,FALSE,FALSE,NONE
-MWRU-D1-2026-0020,21/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,kansas_city_blues_prem,Kansas City Blues,Columbia Park,Minneapolis,USA,31,24,FALSE,FALSE,NONE
-MWRU-D1-2026-0021,28/09/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,pittsburgh_forge_prem,Pittsburgh Forge,Schiller Playfield,Chicago,USA,89,12,FALSE,FALSE,NONE
-MWRU-D1-2026-0022,28/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,indianapolis_impalas_prem,Indianapolis Impalas,Glenn W. Levey Middle School,Southfield,USA,90,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0023,28/09/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,st_louis_bombers_prem,St. Louis Bombers,Swope Soccer Village,Kansas City,USA,22,64,FALSE,FALSE,NONE
-MWRU-D1-2026-0024,28/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,chicago_lions_prem,Chicago Lions,Columbia Park,Minneapolis,USA,17,61,FALSE,FALSE,NONE
-MWRU-D1-2026-0025,05/10/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Glenn W. Levey Middle School,Southfield,USA,53,34,FALSE,FALSE,NONE
-MWRU-D1-2026-0026,05/10/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,chicago_griffins_prem,Chicago Griffins,Kuntz Stadium,Indianapolis,USA,26,62,FALSE,FALSE,NONE
-MWRU-D1-2026-0027,05/10/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,chicago_blaze_prem,Chicago Blaze,Lions for Hope Sports Complex,Chicago,USA,76,12,FALSE,FALSE,NONE
-MWRU-D1-2026-0028,05/10/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,metropolis_prem,Metropolis,Emerson Central Fields,St. Louis,USA,55,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0029,12/10/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,detroit_tradesmen_prem,Detroit Tradesmen,Schiller Playfield,Chicago,USA,36,36,FALSE,FALSE,NONE
-MWRU-D1-2026-0030,12/10/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Phillip Murray Field,Pittsburgh,USA,32,32,FALSE,FALSE,NONE
-MWRU-D1-2026-0031,12/10/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,kansas_city_blues_prem,Kansas City Blues,Lions for Hope Sports Complex,Chicago,USA,45,14,FALSE,FALSE,NONE
-MWRU-D1-2026-0032,12/10/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,chicago_blaze_prem,Chicago Blaze,Columbia Park,Minneapolis,USA,19,40,FALSE,FALSE,NONE
-MWRU-D1-2026-0033,19/10/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,chicago_griffins_prem,Chicago Griffins,Brimelow Rugby Grounds,Cincinnati,USA,43,52,FALSE,FALSE,NONE
-MWRU-D1-2026-0034,19/10/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,pittsburgh_forge_prem,Pittsburgh Forge,Kuntz Stadium,Indianapolis,USA,33,31,FALSE,FALSE,NONE
-MWRU-D1-2026-0035,19/10/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,kansas_city_blues_prem,Kansas City Blues,Chicago Blaze Rugby Facility,Lemont,USA,76,7,FALSE,FALSE,NONE
-MWRU-D1-2026-0036,26/10/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,indianapolis_impalas_prem,Indianapolis Impalas,Brimelow Rugby Grounds,Cincinnati,USA,71,26,FALSE,FALSE,NONE
-MWRU-D1-2026-0037,26/10/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,detroit_tradesmen_prem,Detroit Tradesmen,Phillip Murray Field,Pittsburgh,USA,7,50,FALSE,FALSE,NONE
-MWRU-D1-2026-0038,26/10/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,metropolis_prem,Metropolis,Swope Soccer Village,Kansas City,USA,20,27,FALSE,FALSE,NONE
-MWRU-D1-2026-0039,26/10/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,chicago_blaze_prem,Chicago Blaze,Emerson Central Fields,St. Louis,USA,38,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0040,09/11/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,chicago_griffins_prem,Chicago Griffins,Emerson Central Fields,St. Louis,USA,56,0,FALSE,FALSE,NONE
-MWRU-D1-2026-0041,09/11/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,chicago_lions_prem,Chicago Lions,Farwell Field,Detroit,USA,16,34,FALSE,FALSE,NONE
-MWRU-D1-2026-0042,09/11/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,st_louis_bombers_prem,St. Louis Bombers,Chicago Blaze Rugby Facility,Lemont,USA,28,22,TRUE,TRUE,NONE
-PNW-2025-0001,22/09/2024,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,boise_united_prem,Boise United,High Desert Middle School,Bend,USA,18,61,FALSE,FALSE,NONE
-PNW-2025-0002,22/09/2024,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,valley_kangaroos_prem,Valley Kangaroos,Chuckanut Bay Rugby Field,Ferndale,USA,17,49,FALSE,FALSE,NONE
-PNW-2025-0003,22/09/2024,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,clark_county_chiefs_prem,Clark County Chiefs,Portland Avenue Park,Tacoma,USA,27,11,FALSE,FALSE,NONE
-PNW-2025-0004,22/09/2024,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,tsunami_prem,Eastside Tsunami,Oregon Rugby Center,West Linn,USA,22,37,FALSE,FALSE,NONE
-PNW-2025-0005,29/09/2024,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,bend_roughriders_prem,Bend Roughriders,Lents Park,Portland,USA,87,13,FALSE,FALSE,NONE
-PNW-2025-0006,29/09/2024,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,clark_county_chiefs_prem,Clark County Chiefs,Pat Ryan Field,Kent,USA,52,3,FALSE,FALSE,NONE
-PNW-2025-0007,29/09/2024,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,orsu_jesters_prem,ORSU Jesters,Portland Avenue Park,Tacoma,USA,47,14,FALSE,FALSE,NONE
-PNW-2025-0008,29/09/2024,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,chuckanut_bay_prem,Chuckanut Bay Geoducks,Magnuson Park Field 5,Seattle,USA,84,5,FALSE,FALSE,NONE
-PNW-2025-0009,06/10/2024,2025,PNW Rugby Premiership,D1/D2,bend_roughriders_prem,Bend Roughriders,seattle_orcas_prem,Seattle Orcas,High Desert Middle School,Bend,USA,14,48,FALSE,FALSE,NONE
-PNW-2025-0010,06/10/2024,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,tsunami_prem,Eastside Tsunami,Pleasant Valley Middle School,Vancouver,USA,7,48,FALSE,FALSE,NONE
-PNW-2025-0011,06/10/2024,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,tacoma_nomads_prem,Tacoma Nomads,Chuckanut Bay Rugby Field,Ferndale,USA,41,31,FALSE,FALSE,NONE
-PNW-2025-0012,13/10/2024,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,chuckanut_bay_prem,Chuckanut Bay Geoducks,Laurin Middle School,Vancouver,USA,37,5,FALSE,FALSE,NONE
-PNW-2025-0013,13/10/2024,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,valley_kangaroos_prem,Valley Kangaroos,Portland Avenue Park,Tacoma,USA,22,28,FALSE,FALSE,NONE
-PNW-2025-0014,13/10/2024,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,bend_roughriders_prem,Bend Roughriders,Oregon Rugby Center,West Linn,USA,39,22,FALSE,FALSE,NONE
-PNW-2025-0015,13/10/2024,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,boise_united_prem,Boise United,Lents Park,Portland,USA,27,32,FALSE,FALSE,NONE
-PNW-2025-0016,20/10/2024,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,clark_county_chiefs_prem,Clark County Chiefs,Portland Avenue Park,Tacoma,USA,47,7,FALSE,FALSE,NONE
-PNW-2025-0017,20/10/2024,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,tacoma_nomads_prem,Tacoma Nomads,High Desert Middle School,Bend,USA,41,32,FALSE,FALSE,NONE
-PNW-2025-0018,20/10/2024,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,boise_united_prem,Boise United,Pat Ryan Field,Kent,USA,26,36,FALSE,FALSE,NONE
-PNW-2025-0019,27/10/2024,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,chuckanut_bay_prem,Chuckanut Bay Geoducks,Willow Lane Athletic Complex,Boise,USA,89,7,FALSE,FALSE,NONE
-PNW-2025-0020,27/10/2024,2025,PNW Rugby Premiership,D1/D2,orsu_jesters_prem,ORSU Jesters,seattle_orcas_prem,Seattle Orcas,Oregon Rugby Center,West Linn,USA,12,24,FALSE,FALSE,NONE
-PNW-2025-0021,27/10/2024,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,valley_kangaroos_prem,Valley Kangaroos,Laurin Middle School,Vancouver,USA,5,29,FALSE,FALSE,NONE
-PNW-2025-0022,27/10/2024,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,tsunami_prem,Eastside Tsunami,High Desert Middle School,Bend,USA,34,46,FALSE,FALSE,NONE
-PNW-2025-0023,03/11/2024,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,tacoma_nomads_prem,Tacoma Nomads,Lents Park,Portland,USA,47,36,FALSE,FALSE,NONE
-PNW-2025-0024,03/11/2024,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,bend_roughriders_prem,Bend Roughriders,Willow Lane Athletic Complex,Boise,USA,85,0,FALSE,FALSE,NONE
-PNW-2025-0025,03/11/2024,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,clark_county_chiefs_prem,Clark County Chiefs,Oregon Rugby Center,West Linn,USA,31,30,FALSE,FALSE,NONE
-PNW-2025-0026,03/11/2024,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,chuckanut_bay_prem,Chuckanut Bay Geoducks,Pat Ryan Field,Kent,USA,33,7,FALSE,FALSE,NONE
-PNW-2025-0027,02/03/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,orsu_jesters_prem,ORSU Jesters,Willow Lane Athletic Complex,Boise,USA,94,3,FALSE,FALSE,NONE
-PNW-2025-0028,09/03/2025,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,clark_county_chiefs_prem,Clark County Chiefs,Chuckanut Bay Rugby Field,Ferndale,USA,28,0,FALSE,FALSE,NONE
-PNW-2025-0029,09/03/2025,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,valley_kangaroos_prem,Valley Kangaroos,High Desert Middle School,Bend,USA,36,45,FALSE,FALSE,NONE
-PNW-2025-0030,09/03/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,tsunami_prem,Eastside Tsunami,Willow Lane Athletic Complex,Boise,USA,47,19,FALSE,FALSE,NONE
-PNW-2025-0031,09/03/2025,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,tacoma_nomads_prem,Tacoma Nomads,Portland Avenue Park,Tacoma,USA,39,20,FALSE,FALSE,NONE
-PNW-2025-0032,16/03/2025,2025,PNW Rugby Premiership,D1/D2,tsunami_prem,Eastside Tsunami,seattle_orcas_prem,Seattle Orcas,Lents Park,Portland,USA,8,48,FALSE,FALSE,NONE
-PNW-2025-0033,16/03/2025,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,tacoma_nomads_prem,Tacoma Nomads,Pat Ryan Field,Kent,USA,30,19,FALSE,FALSE,NONE
-PNW-2025-0034,16/03/2025,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,bend_roughriders_prem,Bend Roughriders,Chuckanut Bay Rugby Field,Ferndale,USA,41,7,FALSE,FALSE,NONE
-PNW-2025-0035,16/03/2025,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,boise_united_prem,Boise United,Oregon Rugby Center,West Linn,USA,0,64,FALSE,FALSE,NONE
-PNW-2025-0036,23/03/2025,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,chuckanut_bay_prem,Chuckanut Bay Geoducks,Portland Avenue Park,Tacoma,USA,36,43,FALSE,FALSE,NONE
-PNW-2025-0037,23/03/2025,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,tsunami_prem,Eastside Tsunami,Pat Ryan Field,Kent,USA,27,49,FALSE,FALSE,NONE
-PNW-2025-0038,23/03/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,clark_county_chiefs_prem,Clark County Chiefs,Willow Lane Athletic Complex,Boise,USA,28,0,FALSE,FALSE,NONE
-PNW-2025-0039,23/03/2025,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,orsu_jesters_prem,ORSU Jesters,High Desert Middle School,Bend,USA,35,48,FALSE,FALSE,NONE
-PNW-2025-0040,30/03/2025,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,valley_kangaroos_prem,Valley Kangaroos,Oregon Rugby Center,West Linn,USA,15,44,FALSE,FALSE,NONE
-PNW-2025-0041,30/03/2025,2025,PNW Rugby Premiership,D1/D2,boise_united_prem,Boise United,seattle_orcas_prem,Seattle Orcas,Willow Lane Athletic Complex,Boise,USA,40,31,FALSE,FALSE,NONE
-PNW-2025-0042,30/03/2025,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,chuckanut_bay_prem,Chuckanut Bay Geoducks,Lents Park,Portland,USA,38,31,FALSE,FALSE,NONE
-PNW-2025-0043,30/03/2025,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,tacoma_nomads_prem,Tacoma Nomads,Laurin Middle School,Vancouver,USA,0,28,FALSE,FALSE,NONE
-PNW-2025-0044,06/04/2025,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,valley_kangaroos_prem,Valley Kangaroos,Pat Ryan Field,Kent,USA,43,36,FALSE,FALSE,NONE
-PNW-2025-0045,06/04/2025,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,orsu_jesters_prem,ORSU Jesters,Lents Park,Portland,USA,68,27,FALSE,FALSE,NONE
-PNW-2025-0046,06/04/2025,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,boise_united_prem,Boise United,Portland Avenue Park,Tacoma,USA,10,62,FALSE,FALSE,NONE
-PNW-2025-0047,06/04/2025,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,bend_roughriders_prem,Bend Roughriders,Laurin Middle School,Vancouver,USA,0,28,FALSE,FALSE,NONE
-PNW-2025-0048,13/04/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,tsunami_prem,Eastside Tsunami,Ann Morrison Park,Boise,USA,28,7,FALSE,TRUE,NONE
-PNW-2025-0049,13/04/2025,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,orsu_jesters_prem,ORSU Jesters,Chuckanut Bay Rugby Field,Ferndale,USA,60,19,FALSE,FALSE,NONE
-PNW-2026-0001,14/09/2025,2026,PNW Rugby Premiership,D1/D2,valley_kangaroos_prem,Valley Kangaroos,seattle_orcas_prem,Seattle Orcas,Pat Ryan Field,Kent,USA,5,45,FALSE,FALSE,NONE
-PNW-2026-0002,14/09/2025,2026,PNW Rugby Premiership,D1/D2,bend_roughriders_prem,Bend Roughriders,boise_united_prem,Boise United,High Desert Middle School,Bend,USA,30,71,FALSE,FALSE,NONE
-PNW-2026-0003,21/09/2025,2026,PNW Rugby Premiership,D1/D2,boise_united_prem,Boise United,tsunami_prem,Eastside Tsunami,Willow Lane Athletic Complex,Boise,USA,64,7,FALSE,FALSE,NONE
-PNW-2026-0004,21/09/2025,2026,PNW Rugby Premiership,D1/D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,seattle_orcas_prem,Seattle Orcas,deWilde Rugby & Polo Fields,Ferndale,USA,12,47,FALSE,FALSE,NONE
-PNW-2026-0005,28/09/2025,2026,PNW Rugby Premiership,D1,seattle_orcas_prem,Seattle Orcas,boise_united_prem,Boise United,Magnuson Athletic Club,Seattle,USA,51,17,FALSE,FALSE,NONE
-PNW-2026-0006,05/10/2025,2026,PNW Rugby Premiership,D1/D2,tsunami_prem,Eastside Tsunami,seattle_orcas_prem,Seattle Orcas,Lents Park,Portland,USA,43,38,FALSE,FALSE,NONE
-PNW-2026-0007,19/10/2025,2026,PNW Rugby Premiership,D1,boise_united_prem,Boise United,seattle_orcas_prem,Seattle Orcas,Willow Lane Athletic Complex,Boise,USA,24,28,FALSE,FALSE,NONE
-PNW-2026-0008,26/10/2025,2026,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,tacoma_nomads_prem,Tacoma Nomads,Magnuson Park Field 5,Seattle,USA,29,21,FALSE,FALSE,NONE
-PNW-2026-0009,01/03/2026,2026,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,bend_roughriders_prem,Bend Roughriders,Magnuson Park Field 5,Seattle,USA,52,7,FALSE,FALSE,NONE
-PNW-2026-0010,01/03/2026,2026,PNW Rugby Premiership,D1/D2,boise_united_prem,Boise United,chuckanut_bay_prem,Chuckanut Bay Geoducks,Willow Lane Athletic Complex,Boise,USA,28,0,FALSE,FALSE,AWAY
-PNW-2026-0011,08/03/2026,2026,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,orsu_jesters_prem,ORSU Jesters,Magnuson Park Field 5,Seattle,USA,0,0,FALSE,FALSE,NONE
-PNW-2026-0012,08/03/2026,2026,PNW Rugby Premiership,D1/D2,tacoma_nomads_prem,Tacoma Nomads,boise_united_prem,Boise United,Portland Avenue Park,Tacoma,USA,0,74,FALSE,FALSE,NONE
-PNW-2026-0013,15/03/2026,2026,PNW Rugby Premiership,D1,boise_united_prem,Boise United,seattle_orcas_prem,Seattle Orcas,Willow Lane Athletic Complex,Boise,USA,5,14,FALSE,FALSE,NONE
-PNW-2026-0014,22/03/2026,2026,PNW Rugby Premiership,D1,seattle_orcas_prem,Seattle Orcas,boise_united_prem,Boise United,Magnuson Park Field 5,Seattle,USA,24,13,FALSE,FALSE,NONE
-NCRFU-2025-0001,23/02/2025,2025,NCRFU Men's D1/D2,D1,santa_rosa_prem,Santa Rosa,life_west_prem,Life West Gladiators,For Pete's Sake Field,Santa Rosa,USA,14,43,FALSE,FALSE,NONE
-NCRFU-2025-0002,23/02/2025,2025,NCRFU Men's D1/D2,D1,east_palo_alto_prem,East Palo Alto,olympic_club_prem,Olympic Club,,East Palo Alto,USA,5,49,FALSE,FALSE,NONE
-NCRFU-2025-0003,02/03/2025,2025,NCRFU Men's D1/D2,D1,san_jose_prem,San Jose,life_west_prem,Life West Gladiators,,San Jose,USA,3,85,FALSE,FALSE,NONE
-NCRFU-2025-0004,02/03/2025,2025,NCRFU Men's D1/D2,D1,silicon_valley_prem,Silicon Valley,olympic_club_prem,Olympic Club,,San Jose,USA,38,41,FALSE,FALSE,NONE
-NCRFU-2025-0005,09/03/2025,2025,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,olympic_club_prem,Olympic Club,,Hayward,USA,42,26,FALSE,FALSE,NONE
-NCRFU-2025-0006,30/03/2025,2025,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,silicon_valley_prem,Silicon Valley,,Hayward,USA,78,5,FALSE,FALSE,NONE
-NCRFU-2025-0007,30/03/2025,2025,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,san_jose_prem,San Jose,,San Francisco,USA,79,7,FALSE,FALSE,NONE
-NCRFU-2025-0008,06/04/2025,2025,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,east_palo_alto_prem,East Palo Alto,,Hayward,USA,20,0,FALSE,FALSE,AWAY
-NCRFU-2025-0009,06/04/2025,2025,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,santa_rosa_prem,Santa Rosa,,San Francisco,USA,25,24,FALSE,FALSE,NONE
-NCRFU-2025-0010,13/04/2025,2025,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,life_west_prem,Life West Gladiators,,San Francisco,USA,39,52,FALSE,FALSE,NONE
-NCRFU-2026-0001,25/01/2026,2026,NCRFU Men's D1/D2,D1/D2,east_palo_alto_prem,East Palo Alto,life_west_prem,Life West Gladiators,,East Palo Alto,USA,29,42,FALSE,FALSE,NONE
-NCRFU-2026-0002,25/01/2026,2026,NCRFU Men's D1/D2,D2,san_jose_prem,San Jose,sacramento_prem,Sacramento,,San Jose,USA,22,17,FALSE,FALSE,NONE
-NCRFU-2026-0003,25/01/2026,2026,NCRFU Men's D1/D2,D2,santa_rosa_prem,Santa Rosa,silicon_valley_prem,Silicon Valley,For Pete's Sake Field,Santa Rosa,USA,15,71,FALSE,FALSE,NONE
-NCRFU-2026-0004,01/02/2026,2026,NCRFU Men's D1/D2,D2,sacramento_prem,Sacramento,santa_rosa_prem,Santa Rosa,,Sacramento,USA,12,19,FALSE,FALSE,NONE
-NCRFU-2026-0005,01/02/2026,2026,NCRFU Men's D1/D2,D1/D2,olympic_club_prem,Olympic Club,silicon_valley_prem,Silicon Valley,,San Francisco,USA,33,38,FALSE,FALSE,NONE
-NCRFU-2026-0006,01/02/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,san_jose_prem,San Jose,,Hayward,USA,118,0,FALSE,FALSE,NONE
-NCRFU-2026-0007,08/02/2026,2026,NCRFU Men's D1/D2,D2,santa_rosa_prem,Santa Rosa,east_palo_alto_prem,East Palo Alto,,Santa Rosa,USA,52,17,FALSE,FALSE,NONE
-NCRFU-2026-0008,08/02/2026,2026,NCRFU Men's D1/D2,D1/D2,san_jose_prem,San Jose,olympic_club_prem,Olympic Club,,San Jose,USA,0,143,FALSE,FALSE,NONE
-NCRFU-2026-0009,08/02/2026,2026,NCRFU Men's D1/D2,D1/D2,sacramento_prem,Sacramento,life_west_prem,Life West Gladiators,,Sacramento,USA,35,42,FALSE,FALSE,NONE
-NCRFU-2026-0010,15/02/2026,2026,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,life_west_prem,Life West Gladiators,,San Francisco,USA,11,82,FALSE,FALSE,NONE
-NCRFU-2026-0011,15/02/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,sacramento_prem,Sacramento,,San Jose,USA,105,5,FALSE,FALSE,NONE
-NCRFU-2026-0012,15/02/2026,2026,NCRFU Men's D1/D2,D2,east_palo_alto_prem,East Palo Alto,san_jose_prem,San Jose,,East Palo Alto,USA,90,5,FALSE,FALSE,NONE
-NCRFU-2026-0013,01/03/2026,2026,NCRFU Men's D1/D2,D1/D2,east_palo_alto_prem,East Palo Alto,olympic_club_prem,Olympic Club,,East Palo Alto,USA,0,20,FALSE,FALSE,HOME
-NCRFU-2026-0014,01/03/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,san_jose_prem,San Jose,,San Jose,USA,67,17,FALSE,FALSE,NONE
-NCRFU-2026-0015,01/03/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,santa_rosa_prem,Santa Rosa,,Hayward,USA,73,41,FALSE,FALSE,NONE
-NCRFU-2026-0016,08/03/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,east_palo_alto_prem,East Palo Alto,,San Jose,USA,65,12,FALSE,FALSE,NONE
-NCRFU-2026-0017,08/03/2026,2026,NCRFU Men's D1/D2,D2,san_jose_prem,San Jose,santa_rosa_prem,Santa Rosa,,San Jose,USA,20,0,FALSE,FALSE,AWAY
-NCRFU-2026-0018,15/03/2026,2026,NCRFU Men's D1/D2,D1/D2,santa_rosa_prem,Santa Rosa,olympic_club_prem,Olympic Club,,Santa Rosa,USA,14,26,FALSE,FALSE,NONE
-NCRFU-2026-0019,15/03/2026,2026,NCRFU Men's D1/D2,D2,sacramento_prem,Sacramento,east_palo_alto_prem,East Palo Alto,,Sacramento,USA,0,20,FALSE,FALSE,HOME
-NCRFU-2026-0020,22/03/2026,2026,NCRFU Men's D1/D2,D1/D2,olympic_club_prem,Olympic Club,sacramento_prem,Sacramento,,San Francisco,USA,20,0,FALSE,FALSE,AWAY
-NCRFU-2026-0021,23/03/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,silicon_valley_prem,Silicon Valley,,Hayward,USA,43,14,FALSE,FALSE,NONE
-NCRFU-2026-0022,29/03/2026,2026,NCRFU Men's D1/D2,D2,east_palo_alto_prem,East Palo Alto,san_jose_prem,San Jose,,East Palo Alto,USA,21,17,FALSE,FALSE,NONE
-NCRFU-2026-0023,29/03/2026,2026,NCRFU Men's D1/D2,D1/D2,olympic_club_prem,Olympic Club,santa_rosa_prem,Santa Rosa,,San Francisco,USA,22,31,FALSE,FALSE,NONE
-NCRFU-2026-0024,05/04/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,santa_rosa_prem,Santa Rosa,,San Jose,USA,36,17,FALSE,FALSE,NONE
-NCRFU-2026-0025,05/04/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,east_palo_alto_prem,East Palo Alto,,Hayward,USA,101,15,FALSE,FALSE,NONE
-NCRFU-2026-0026,12/04/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,silicon_valley_prem,Silicon Valley,,Hayward,USA,69,0,FALSE,FALSE,NONE
+match_id,date_utc,season,league_id,level,home_team_id,home_team_name,away_team_id,away_team_name,venue_name,city,country,home_score,away_score,is_neutral,is_grand_final,forfeit,match_type
+MWRU-D1-2026-0001,24/08/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Kuntz Stadium,Indianapolis,USA,41,22,FALSE,FALSE,NONE,
+MWRU-D1-2026-0002,24/08/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,chicago_griffins_prem,Chicago Griffins,Phillip Murray Field,Pittsburgh,USA,31,31,FALSE,FALSE,NONE,
+MWRU-D1-2026-0003,24/08/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,chicago_lions_prem,Chicago Lions,Chicago Blaze Rugby Facility,Lemont,USA,30,26,FALSE,FALSE,NONE,
+MWRU-D1-2026-0004,24/08/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,kansas_city_blues_prem,Kansas City Blues,Emerson Central Fields,St. Louis,USA,49,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0005,31/08/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,detroit_tradesmen_prem,Detroit Tradesmen,Brimelow Rugby Grounds,Cincinnati,USA,22,34,FALSE,FALSE,NONE,
+MWRU-D1-2026-0006,31/08/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,indianapolis_impalas_prem,Indianapolis Impalas,Schiller Playfield,Chicago,USA,66,12,FALSE,FALSE,NONE,
+MWRU-D1-2026-0007,31/08/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,metropolis_prem,Metropolis,Lions for Hope Sports Complex,Chicago,USA,120,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0008,31/08/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,chicago_blaze_prem,Chicago Blaze,Swope Soccer Village,Kansas City,USA,5,34,FALSE,FALSE,NONE,
+MWRU-D1-2026-0009,07/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,chicago_griffins_prem,Chicago Griffins,Glenn W. Levey Middle School,Southfield,USA,28,21,FALSE,FALSE,NONE,
+MWRU-D1-2026-0010,07/09/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,indianapolis_impalas_prem,Indianapolis Impalas,Phillip Murray Field,Pittsburgh,USA,27,35,FALSE,FALSE,NONE,
+MWRU-D1-2026-0011,07/09/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,chicago_lions_prem,Chicago Lions,Swope Soccer Village,Kansas City,USA,5,71,FALSE,FALSE,NONE,
+MWRU-D1-2026-0012,07/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,st_louis_bombers_prem,St. Louis Bombers,Columbia Park,Minneapolis,USA,5,50,FALSE,FALSE,NONE,
+MWRU-D1-2026-0013,14/09/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,pittsburgh_forge_prem,Pittsburgh Forge,Brimelow Rugby Grounds,Cincinnati,USA,50,33,FALSE,FALSE,NONE,
+MWRU-D1-2026-0014,14/09/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,detroit_tradesmen_prem,Detroit Tradesmen,Kuntz Stadium,Indianapolis,USA,6,31,FALSE,FALSE,NONE,
+MWRU-D1-2026-0015,14/09/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,metropolis_prem,Metropolis,Chicago Blaze Rugby Facility,Lemont,USA,71,7,FALSE,FALSE,NONE,
+MWRU-D1-2026-0016,14/09/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,st_louis_bombers_prem,St. Louis Bombers,Lions for Hope Sports Complex,Chicago,USA,6,12,FALSE,FALSE,NONE,
+MWRU-D1-2026-0017,21/09/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Schiller Playfield,Chicago,USA,36,19,FALSE,FALSE,NONE,
+MWRU-D1-2026-0018,21/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,pittsburgh_forge_prem,Pittsburgh Forge,Glenn W. Levey Middle School,Southfield,USA,80,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0019,21/09/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,st_louis_bombers_prem,St. Louis Bombers,Chicago Blaze Rugby Facility,Lemont,USA,0,43,FALSE,FALSE,NONE,
+MWRU-D1-2026-0020,21/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,kansas_city_blues_prem,Kansas City Blues,Columbia Park,Minneapolis,USA,31,24,FALSE,FALSE,NONE,
+MWRU-D1-2026-0021,28/09/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,pittsburgh_forge_prem,Pittsburgh Forge,Schiller Playfield,Chicago,USA,89,12,FALSE,FALSE,NONE,
+MWRU-D1-2026-0022,28/09/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,indianapolis_impalas_prem,Indianapolis Impalas,Glenn W. Levey Middle School,Southfield,USA,90,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0023,28/09/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,st_louis_bombers_prem,St. Louis Bombers,Swope Soccer Village,Kansas City,USA,22,64,FALSE,FALSE,NONE,
+MWRU-D1-2026-0024,28/09/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,chicago_lions_prem,Chicago Lions,Columbia Park,Minneapolis,USA,17,61,FALSE,FALSE,NONE,
+MWRU-D1-2026-0025,05/10/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Glenn W. Levey Middle School,Southfield,USA,53,34,FALSE,FALSE,NONE,
+MWRU-D1-2026-0026,05/10/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,chicago_griffins_prem,Chicago Griffins,Kuntz Stadium,Indianapolis,USA,26,62,FALSE,FALSE,NONE,
+MWRU-D1-2026-0027,05/10/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,chicago_blaze_prem,Chicago Blaze,Lions for Hope Sports Complex,Chicago,USA,76,12,FALSE,FALSE,NONE,
+MWRU-D1-2026-0028,05/10/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,metropolis_prem,Metropolis,Emerson Central Fields,St. Louis,USA,55,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0029,12/10/2025,2026,MWRU Men's D1,D1,chicago_griffins_prem,Chicago Griffins,detroit_tradesmen_prem,Detroit Tradesmen,Schiller Playfield,Chicago,USA,36,36,FALSE,FALSE,NONE,
+MWRU-D1-2026-0030,12/10/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,Phillip Murray Field,Pittsburgh,USA,32,32,FALSE,FALSE,NONE,
+MWRU-D1-2026-0031,12/10/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,kansas_city_blues_prem,Kansas City Blues,Lions for Hope Sports Complex,Chicago,USA,45,14,FALSE,FALSE,NONE,
+MWRU-D1-2026-0032,12/10/2025,2026,MWRU Men's D1,D1,metropolis_prem,Metropolis,chicago_blaze_prem,Chicago Blaze,Columbia Park,Minneapolis,USA,19,40,FALSE,FALSE,NONE,
+MWRU-D1-2026-0033,19/10/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,chicago_griffins_prem,Chicago Griffins,Brimelow Rugby Grounds,Cincinnati,USA,43,52,FALSE,FALSE,NONE,
+MWRU-D1-2026-0034,19/10/2025,2026,MWRU Men's D1,D1,indianapolis_impalas_prem,Indianapolis Impalas,pittsburgh_forge_prem,Pittsburgh Forge,Kuntz Stadium,Indianapolis,USA,33,31,FALSE,FALSE,NONE,
+MWRU-D1-2026-0035,19/10/2025,2026,MWRU Men's D1,D1,chicago_blaze_prem,Chicago Blaze,kansas_city_blues_prem,Kansas City Blues,Chicago Blaze Rugby Facility,Lemont,USA,76,7,FALSE,FALSE,NONE,
+MWRU-D1-2026-0036,26/10/2025,2026,MWRU Men's D1,D1,cincinnati_wolfhounds_prem,Cincinnati Wolfhounds,indianapolis_impalas_prem,Indianapolis Impalas,Brimelow Rugby Grounds,Cincinnati,USA,71,26,FALSE,FALSE,NONE,
+MWRU-D1-2026-0037,26/10/2025,2026,MWRU Men's D1,D1,pittsburgh_forge_prem,Pittsburgh Forge,detroit_tradesmen_prem,Detroit Tradesmen,Phillip Murray Field,Pittsburgh,USA,7,50,FALSE,FALSE,NONE,
+MWRU-D1-2026-0038,26/10/2025,2026,MWRU Men's D1,D1,kansas_city_blues_prem,Kansas City Blues,metropolis_prem,Metropolis,Swope Soccer Village,Kansas City,USA,20,27,FALSE,FALSE,NONE,
+MWRU-D1-2026-0039,26/10/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,chicago_blaze_prem,Chicago Blaze,Emerson Central Fields,St. Louis,USA,38,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0040,09/11/2025,2026,MWRU Men's D1,D1,st_louis_bombers_prem,St. Louis Bombers,chicago_griffins_prem,Chicago Griffins,Emerson Central Fields,St. Louis,USA,56,0,FALSE,FALSE,NONE,
+MWRU-D1-2026-0041,09/11/2025,2026,MWRU Men's D1,D1,detroit_tradesmen_prem,Detroit Tradesmen,chicago_lions_prem,Chicago Lions,Farwell Field,Detroit,USA,16,34,FALSE,FALSE,NONE,
+MWRU-D1-2026-0042,09/11/2025,2026,MWRU Men's D1,D1,chicago_lions_prem,Chicago Lions,st_louis_bombers_prem,St. Louis Bombers,Chicago Blaze Rugby Facility,Lemont,USA,28,22,TRUE,TRUE,NONE,
+PNW-2025-0001,22/09/2024,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,boise_united_prem,Boise United,High Desert Middle School,Bend,USA,18,61,FALSE,FALSE,NONE,
+PNW-2025-0002,22/09/2024,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,valley_kangaroos_prem,Valley Kangaroos,Chuckanut Bay Rugby Field,Ferndale,USA,17,49,FALSE,FALSE,NONE,
+PNW-2025-0003,22/09/2024,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,clark_county_chiefs_prem,Clark County Chiefs,Portland Avenue Park,Tacoma,USA,27,11,FALSE,FALSE,NONE,
+PNW-2025-0004,22/09/2024,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,tsunami_prem,Eastside Tsunami,Oregon Rugby Center,West Linn,USA,22,37,FALSE,FALSE,NONE,
+PNW-2025-0005,29/09/2024,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,bend_roughriders_prem,Bend Roughriders,Lents Park,Portland,USA,87,13,FALSE,FALSE,NONE,
+PNW-2025-0006,29/09/2024,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,clark_county_chiefs_prem,Clark County Chiefs,Pat Ryan Field,Kent,USA,52,3,FALSE,FALSE,NONE,
+PNW-2025-0007,29/09/2024,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,orsu_jesters_prem,ORSU Jesters,Portland Avenue Park,Tacoma,USA,47,14,FALSE,FALSE,NONE,
+PNW-2025-0008,29/09/2024,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,chuckanut_bay_prem,Chuckanut Bay Geoducks,Magnuson Park Field 5,Seattle,USA,84,5,FALSE,FALSE,NONE,
+PNW-2025-0009,06/10/2024,2025,PNW Rugby Premiership,D1/D2,bend_roughriders_prem,Bend Roughriders,seattle_orcas_prem,Seattle Orcas,High Desert Middle School,Bend,USA,14,48,FALSE,FALSE,NONE,
+PNW-2025-0010,06/10/2024,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,tsunami_prem,Eastside Tsunami,Pleasant Valley Middle School,Vancouver,USA,7,48,FALSE,FALSE,NONE,
+PNW-2025-0011,06/10/2024,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,tacoma_nomads_prem,Tacoma Nomads,Chuckanut Bay Rugby Field,Ferndale,USA,41,31,FALSE,FALSE,NONE,
+PNW-2025-0012,13/10/2024,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,chuckanut_bay_prem,Chuckanut Bay Geoducks,Laurin Middle School,Vancouver,USA,37,5,FALSE,FALSE,NONE,
+PNW-2025-0013,13/10/2024,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,valley_kangaroos_prem,Valley Kangaroos,Portland Avenue Park,Tacoma,USA,22,28,FALSE,FALSE,NONE,
+PNW-2025-0014,13/10/2024,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,bend_roughriders_prem,Bend Roughriders,Oregon Rugby Center,West Linn,USA,39,22,FALSE,FALSE,NONE,
+PNW-2025-0015,13/10/2024,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,boise_united_prem,Boise United,Lents Park,Portland,USA,27,32,FALSE,FALSE,NONE,
+PNW-2025-0016,20/10/2024,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,clark_county_chiefs_prem,Clark County Chiefs,Portland Avenue Park,Tacoma,USA,47,7,FALSE,FALSE,NONE,
+PNW-2025-0017,20/10/2024,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,tacoma_nomads_prem,Tacoma Nomads,High Desert Middle School,Bend,USA,41,32,FALSE,FALSE,NONE,
+PNW-2025-0018,20/10/2024,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,boise_united_prem,Boise United,Pat Ryan Field,Kent,USA,26,36,FALSE,FALSE,NONE,
+PNW-2025-0019,27/10/2024,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,chuckanut_bay_prem,Chuckanut Bay Geoducks,Willow Lane Athletic Complex,Boise,USA,89,7,FALSE,FALSE,NONE,
+PNW-2025-0020,27/10/2024,2025,PNW Rugby Premiership,D1/D2,orsu_jesters_prem,ORSU Jesters,seattle_orcas_prem,Seattle Orcas,Oregon Rugby Center,West Linn,USA,12,24,FALSE,FALSE,NONE,
+PNW-2025-0021,27/10/2024,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,valley_kangaroos_prem,Valley Kangaroos,Laurin Middle School,Vancouver,USA,5,29,FALSE,FALSE,NONE,
+PNW-2025-0022,27/10/2024,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,tsunami_prem,Eastside Tsunami,High Desert Middle School,Bend,USA,34,46,FALSE,FALSE,NONE,
+PNW-2025-0023,03/11/2024,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,tacoma_nomads_prem,Tacoma Nomads,Lents Park,Portland,USA,47,36,FALSE,FALSE,NONE,
+PNW-2025-0024,03/11/2024,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,bend_roughriders_prem,Bend Roughriders,Willow Lane Athletic Complex,Boise,USA,85,0,FALSE,FALSE,NONE,
+PNW-2025-0025,03/11/2024,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,clark_county_chiefs_prem,Clark County Chiefs,Oregon Rugby Center,West Linn,USA,31,30,FALSE,FALSE,NONE,
+PNW-2025-0026,03/11/2024,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,chuckanut_bay_prem,Chuckanut Bay Geoducks,Pat Ryan Field,Kent,USA,33,7,FALSE,FALSE,NONE,
+PNW-2025-0027,02/03/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,orsu_jesters_prem,ORSU Jesters,Willow Lane Athletic Complex,Boise,USA,94,3,FALSE,FALSE,NONE,
+PNW-2025-0028,09/03/2025,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,clark_county_chiefs_prem,Clark County Chiefs,Chuckanut Bay Rugby Field,Ferndale,USA,28,0,FALSE,FALSE,NONE,
+PNW-2025-0029,09/03/2025,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,valley_kangaroos_prem,Valley Kangaroos,High Desert Middle School,Bend,USA,36,45,FALSE,FALSE,NONE,
+PNW-2025-0030,09/03/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,tsunami_prem,Eastside Tsunami,Willow Lane Athletic Complex,Boise,USA,47,19,FALSE,FALSE,NONE,
+PNW-2025-0031,09/03/2025,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,tacoma_nomads_prem,Tacoma Nomads,Portland Avenue Park,Tacoma,USA,39,20,FALSE,FALSE,NONE,
+PNW-2025-0032,16/03/2025,2025,PNW Rugby Premiership,D1/D2,tsunami_prem,Eastside Tsunami,seattle_orcas_prem,Seattle Orcas,Lents Park,Portland,USA,8,48,FALSE,FALSE,NONE,
+PNW-2025-0033,16/03/2025,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,tacoma_nomads_prem,Tacoma Nomads,Pat Ryan Field,Kent,USA,30,19,FALSE,FALSE,NONE,
+PNW-2025-0034,16/03/2025,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,bend_roughriders_prem,Bend Roughriders,Chuckanut Bay Rugby Field,Ferndale,USA,41,7,FALSE,FALSE,NONE,
+PNW-2025-0035,16/03/2025,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,boise_united_prem,Boise United,Oregon Rugby Center,West Linn,USA,0,64,FALSE,FALSE,NONE,
+PNW-2025-0036,23/03/2025,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,chuckanut_bay_prem,Chuckanut Bay Geoducks,Portland Avenue Park,Tacoma,USA,36,43,FALSE,FALSE,NONE,
+PNW-2025-0037,23/03/2025,2025,PNW Rugby Premiership,D2,valley_kangaroos_prem,Valley Kangaroos,tsunami_prem,Eastside Tsunami,Pat Ryan Field,Kent,USA,27,49,FALSE,FALSE,NONE,
+PNW-2025-0038,23/03/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,clark_county_chiefs_prem,Clark County Chiefs,Willow Lane Athletic Complex,Boise,USA,28,0,FALSE,FALSE,NONE,
+PNW-2025-0039,23/03/2025,2025,PNW Rugby Premiership,D2,bend_roughriders_prem,Bend Roughriders,orsu_jesters_prem,ORSU Jesters,High Desert Middle School,Bend,USA,35,48,FALSE,FALSE,NONE,
+PNW-2025-0040,30/03/2025,2025,PNW Rugby Premiership,D2,orsu_jesters_prem,ORSU Jesters,valley_kangaroos_prem,Valley Kangaroos,Oregon Rugby Center,West Linn,USA,15,44,FALSE,FALSE,NONE,
+PNW-2025-0041,30/03/2025,2025,PNW Rugby Premiership,D1/D2,boise_united_prem,Boise United,seattle_orcas_prem,Seattle Orcas,Willow Lane Athletic Complex,Boise,USA,40,31,FALSE,FALSE,NONE,
+PNW-2025-0042,30/03/2025,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,chuckanut_bay_prem,Chuckanut Bay Geoducks,Lents Park,Portland,USA,38,31,FALSE,FALSE,NONE,
+PNW-2025-0043,30/03/2025,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,tacoma_nomads_prem,Tacoma Nomads,Laurin Middle School,Vancouver,USA,0,28,FALSE,FALSE,NONE,
+PNW-2025-0044,06/04/2025,2025,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,valley_kangaroos_prem,Valley Kangaroos,Pat Ryan Field,Kent,USA,43,36,FALSE,FALSE,NONE,
+PNW-2025-0045,06/04/2025,2025,PNW Rugby Premiership,D2,tsunami_prem,Eastside Tsunami,orsu_jesters_prem,ORSU Jesters,Lents Park,Portland,USA,68,27,FALSE,FALSE,NONE,
+PNW-2025-0046,06/04/2025,2025,PNW Rugby Premiership,D2,tacoma_nomads_prem,Tacoma Nomads,boise_united_prem,Boise United,Portland Avenue Park,Tacoma,USA,10,62,FALSE,FALSE,NONE,
+PNW-2025-0047,06/04/2025,2025,PNW Rugby Premiership,D2,clark_county_chiefs_prem,Clark County Chiefs,bend_roughriders_prem,Bend Roughriders,Laurin Middle School,Vancouver,USA,0,28,FALSE,FALSE,NONE,
+PNW-2025-0048,13/04/2025,2025,PNW Rugby Premiership,D2,boise_united_prem,Boise United,tsunami_prem,Eastside Tsunami,Ann Morrison Park,Boise,USA,28,7,FALSE,TRUE,NONE,
+PNW-2025-0049,13/04/2025,2025,PNW Rugby Premiership,D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,orsu_jesters_prem,ORSU Jesters,Chuckanut Bay Rugby Field,Ferndale,USA,60,19,FALSE,FALSE,NONE,
+PNW-2026-0001,14/09/2025,2026,PNW Rugby Premiership,D1/D2,valley_kangaroos_prem,Valley Kangaroos,seattle_orcas_prem,Seattle Orcas,Pat Ryan Field,Kent,USA,5,45,FALSE,FALSE,NONE,
+PNW-2026-0002,14/09/2025,2026,PNW Rugby Premiership,D1/D2,bend_roughriders_prem,Bend Roughriders,boise_united_prem,Boise United,High Desert Middle School,Bend,USA,30,71,FALSE,FALSE,NONE,
+PNW-2026-0003,21/09/2025,2026,PNW Rugby Premiership,D1/D2,boise_united_prem,Boise United,tsunami_prem,Eastside Tsunami,Willow Lane Athletic Complex,Boise,USA,64,7,FALSE,FALSE,NONE,
+PNW-2026-0004,21/09/2025,2026,PNW Rugby Premiership,D1/D2,chuckanut_bay_prem,Chuckanut Bay Geoducks,seattle_orcas_prem,Seattle Orcas,deWilde Rugby & Polo Fields,Ferndale,USA,12,47,FALSE,FALSE,NONE,
+PNW-2026-0005,28/09/2025,2026,PNW Rugby Premiership,D1,seattle_orcas_prem,Seattle Orcas,boise_united_prem,Boise United,Magnuson Athletic Club,Seattle,USA,51,17,FALSE,FALSE,NONE,
+PNW-2026-0006,05/10/2025,2026,PNW Rugby Premiership,D1/D2,tsunami_prem,Eastside Tsunami,seattle_orcas_prem,Seattle Orcas,Lents Park,Portland,USA,43,38,FALSE,FALSE,NONE,
+PNW-2026-0007,19/10/2025,2026,PNW Rugby Premiership,D1,boise_united_prem,Boise United,seattle_orcas_prem,Seattle Orcas,Willow Lane Athletic Complex,Boise,USA,24,28,FALSE,FALSE,NONE,
+PNW-2026-0008,26/10/2025,2026,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,tacoma_nomads_prem,Tacoma Nomads,Magnuson Park Field 5,Seattle,USA,29,21,FALSE,FALSE,NONE,
+PNW-2026-0009,01/03/2026,2026,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,bend_roughriders_prem,Bend Roughriders,Magnuson Park Field 5,Seattle,USA,52,7,FALSE,FALSE,NONE,
+PNW-2026-0010,01/03/2026,2026,PNW Rugby Premiership,D1/D2,boise_united_prem,Boise United,chuckanut_bay_prem,Chuckanut Bay Geoducks,Willow Lane Athletic Complex,Boise,USA,28,0,FALSE,FALSE,AWAY,
+PNW-2026-0011,08/03/2026,2026,PNW Rugby Premiership,D1/D2,seattle_orcas_prem,Seattle Orcas,orsu_jesters_prem,ORSU Jesters,Magnuson Park Field 5,Seattle,USA,0,0,FALSE,FALSE,NONE,
+PNW-2026-0012,08/03/2026,2026,PNW Rugby Premiership,D1/D2,tacoma_nomads_prem,Tacoma Nomads,boise_united_prem,Boise United,Portland Avenue Park,Tacoma,USA,0,74,FALSE,FALSE,NONE,
+PNW-2026-0013,15/03/2026,2026,PNW Rugby Premiership,D1,boise_united_prem,Boise United,seattle_orcas_prem,Seattle Orcas,Willow Lane Athletic Complex,Boise,USA,5,14,FALSE,FALSE,NONE,
+PNW-2026-0014,22/03/2026,2026,PNW Rugby Premiership,D1,seattle_orcas_prem,Seattle Orcas,boise_united_prem,Boise United,Magnuson Park Field 5,Seattle,USA,24,13,FALSE,FALSE,NONE,
+NCRFU-2025-0001,23/02/2025,2025,NCRFU Men's D1/D2,D1,santa_rosa_prem,Santa Rosa,life_west_prem,Life West Gladiators,For Pete's Sake Field,Santa Rosa,USA,14,43,FALSE,FALSE,NONE,
+NCRFU-2025-0002,23/02/2025,2025,NCRFU Men's D1/D2,D1,east_palo_alto_prem,East Palo Alto,olympic_club_prem,Olympic Club,,East Palo Alto,USA,5,49,FALSE,FALSE,NONE,
+NCRFU-2025-0003,02/03/2025,2025,NCRFU Men's D1/D2,D1,san_jose_prem,San Jose,life_west_prem,Life West Gladiators,,San Jose,USA,3,85,FALSE,FALSE,NONE,
+NCRFU-2025-0004,02/03/2025,2025,NCRFU Men's D1/D2,D1,silicon_valley_prem,Silicon Valley,olympic_club_prem,Olympic Club,,San Jose,USA,38,41,FALSE,FALSE,NONE,
+NCRFU-2025-0005,09/03/2025,2025,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,olympic_club_prem,Olympic Club,,Hayward,USA,42,26,FALSE,FALSE,NONE,
+NCRFU-2025-0006,30/03/2025,2025,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,silicon_valley_prem,Silicon Valley,,Hayward,USA,78,5,FALSE,FALSE,NONE,
+NCRFU-2025-0007,30/03/2025,2025,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,san_jose_prem,San Jose,,San Francisco,USA,79,7,FALSE,FALSE,NONE,
+NCRFU-2025-0008,06/04/2025,2025,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,east_palo_alto_prem,East Palo Alto,,Hayward,USA,20,0,FALSE,FALSE,AWAY,
+NCRFU-2025-0009,06/04/2025,2025,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,santa_rosa_prem,Santa Rosa,,San Francisco,USA,25,24,FALSE,FALSE,NONE,
+NCRFU-2025-0010,13/04/2025,2025,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,life_west_prem,Life West Gladiators,,San Francisco,USA,39,52,FALSE,FALSE,NONE,
+NCRFU-2026-0001,25/01/2026,2026,NCRFU Men's D1/D2,D1/D2,east_palo_alto_prem,East Palo Alto,life_west_prem,Life West Gladiators,,East Palo Alto,USA,29,42,FALSE,FALSE,NONE,
+NCRFU-2026-0002,25/01/2026,2026,NCRFU Men's D1/D2,D2,san_jose_prem,San Jose,sacramento_prem,Sacramento,,San Jose,USA,22,17,FALSE,FALSE,NONE,
+NCRFU-2026-0003,25/01/2026,2026,NCRFU Men's D1/D2,D2,santa_rosa_prem,Santa Rosa,silicon_valley_prem,Silicon Valley,For Pete's Sake Field,Santa Rosa,USA,15,71,FALSE,FALSE,NONE,
+NCRFU-2026-0004,01/02/2026,2026,NCRFU Men's D1/D2,D2,sacramento_prem,Sacramento,santa_rosa_prem,Santa Rosa,,Sacramento,USA,12,19,FALSE,FALSE,NONE,
+NCRFU-2026-0005,01/02/2026,2026,NCRFU Men's D1/D2,D1/D2,olympic_club_prem,Olympic Club,silicon_valley_prem,Silicon Valley,,San Francisco,USA,33,38,FALSE,FALSE,NONE,
+NCRFU-2026-0006,01/02/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,san_jose_prem,San Jose,,Hayward,USA,118,0,FALSE,FALSE,NONE,
+NCRFU-2026-0007,08/02/2026,2026,NCRFU Men's D1/D2,D2,santa_rosa_prem,Santa Rosa,east_palo_alto_prem,East Palo Alto,,Santa Rosa,USA,52,17,FALSE,FALSE,NONE,
+NCRFU-2026-0008,08/02/2026,2026,NCRFU Men's D1/D2,D1/D2,san_jose_prem,San Jose,olympic_club_prem,Olympic Club,,San Jose,USA,0,143,FALSE,FALSE,NONE,
+NCRFU-2026-0009,08/02/2026,2026,NCRFU Men's D1/D2,D1/D2,sacramento_prem,Sacramento,life_west_prem,Life West Gladiators,,Sacramento,USA,35,42,FALSE,FALSE,NONE,
+NCRFU-2026-0010,15/02/2026,2026,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,life_west_prem,Life West Gladiators,,San Francisco,USA,11,82,FALSE,FALSE,NONE,
+NCRFU-2026-0011,15/02/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,sacramento_prem,Sacramento,,San Jose,USA,105,5,FALSE,FALSE,NONE,
+NCRFU-2026-0012,15/02/2026,2026,NCRFU Men's D1/D2,D2,east_palo_alto_prem,East Palo Alto,san_jose_prem,San Jose,,East Palo Alto,USA,90,5,FALSE,FALSE,NONE,
+NCRFU-2026-0013,01/03/2026,2026,NCRFU Men's D1/D2,D1/D2,east_palo_alto_prem,East Palo Alto,olympic_club_prem,Olympic Club,,East Palo Alto,USA,0,20,FALSE,FALSE,HOME,
+NCRFU-2026-0014,01/03/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,san_jose_prem,San Jose,,San Jose,USA,67,17,FALSE,FALSE,NONE,
+NCRFU-2026-0015,01/03/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,santa_rosa_prem,Santa Rosa,,Hayward,USA,73,41,FALSE,FALSE,NONE,
+NCRFU-2026-0016,08/03/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,east_palo_alto_prem,East Palo Alto,,San Jose,USA,65,12,FALSE,FALSE,NONE,
+NCRFU-2026-0017,08/03/2026,2026,NCRFU Men's D1/D2,D2,san_jose_prem,San Jose,santa_rosa_prem,Santa Rosa,,San Jose,USA,20,0,FALSE,FALSE,AWAY,
+NCRFU-2026-0018,15/03/2026,2026,NCRFU Men's D1/D2,D1/D2,santa_rosa_prem,Santa Rosa,olympic_club_prem,Olympic Club,,Santa Rosa,USA,14,26,FALSE,FALSE,NONE,
+NCRFU-2026-0019,15/03/2026,2026,NCRFU Men's D1/D2,D2,sacramento_prem,Sacramento,east_palo_alto_prem,East Palo Alto,,Sacramento,USA,0,20,FALSE,FALSE,HOME,
+NCRFU-2026-0020,22/03/2026,2026,NCRFU Men's D1/D2,D1/D2,olympic_club_prem,Olympic Club,sacramento_prem,Sacramento,,San Francisco,USA,20,0,FALSE,FALSE,AWAY,
+NCRFU-2026-0021,23/03/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,silicon_valley_prem,Silicon Valley,,Hayward,USA,43,14,FALSE,FALSE,NONE,
+NCRFU-2026-0022,29/03/2026,2026,NCRFU Men's D1/D2,D2,east_palo_alto_prem,East Palo Alto,san_jose_prem,San Jose,,East Palo Alto,USA,21,17,FALSE,FALSE,NONE,
+NCRFU-2026-0023,29/03/2026,2026,NCRFU Men's D1/D2,D1/D2,olympic_club_prem,Olympic Club,santa_rosa_prem,Santa Rosa,,San Francisco,USA,22,31,FALSE,FALSE,NONE,
+NCRFU-2026-0024,05/04/2026,2026,NCRFU Men's D1/D2,D2,silicon_valley_prem,Silicon Valley,santa_rosa_prem,Santa Rosa,,San Jose,USA,36,17,FALSE,FALSE,NONE,
+NCRFU-2026-0025,05/04/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,east_palo_alto_prem,East Palo Alto,,Hayward,USA,101,15,FALSE,FALSE,NONE,
+NCRFU-2026-0026,12/04/2026,2026,NCRFU Men's D1/D2,D1/D2,life_west_prem,Life West Gladiators,silicon_valley_prem,Silicon Valley,,Hayward,USA,69,0,FALSE,FALSE,NONE,
+ARC-2026-0001,22/08/2026,2026,NCR Atlantic Rugby Conference D1,D1,rio_grande_uni,Rio Grande,queens_charlotte_uni,Queens,,Rio Grande,USA,0,47,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0002,29/08/2026,2026,NCR Atlantic Rugby Conference D1,D1,army_uni,Army,queens_charlotte_uni,Queens,,West Point,USA,75,7,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0003,29/08/2026,2026,NCR Atlantic Rugby Conference D1,D1,belmont_abbey_uni,Belmont Abbey,clemson_uni,Clemson,,Belmont,USA,36,0,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0004,29/08/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,fairfield_uni,Fairfield,,Kutztown,USA,52,38,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0005,29/08/2026,2026,NCR Atlantic Rugby Conference D1,D1,rio_grande_uni,Rio Grande,walsh_uni,Walsh,,Rio Grande,USA,7,38,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0006,29/08/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,navy_uni,Navy,,St. Bonaventure,USA,0,50,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0007,04/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,southern_virginia_uni,Southern Virginia,,Charlotte,USA,45,3,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0008,05/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,rio_grande_uni,Rio Grande,,Kutztown,USA,73,7,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0009,05/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,mary_washington_uni,Mary Washington,,St. Bonaventure,USA,12,7,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0010,05/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,thomas_more_uni,Thomas More,walsh_uni,Walsh,,Crestview Hills,USA,3,55,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0011,05/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,wheeling_uni,Wheeling,belmont_abbey_uni,Belmont Abbey,,Wheeling,USA,20,26,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0012,05/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,siena_uni,Siena,,St. Bonaventure,USA,13,12,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0013,11/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,southern_nazarene_uni,Southern Nazarene,,Charlotte,USA,22,16,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0014,12/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,thomas_more_uni,Thomas More,,Kutztown,USA,0,0,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0015,12/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,marian_uni,Marian,,St. Bonaventure,USA,28,23,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0016,12/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,wheeling_uni,Wheeling,indiana_uni,Indiana,,Wheeling,USA,39,24,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0017,18/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,walsh_uni,Walsh,marian_uni,Marian,,North Canton,USA,32,20,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0018,19/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,belmont_abbey_uni,Belmont Abbey,st_bonaventure_uni,St. Bonaventure,,Belmont,USA,13,14,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0019,19/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,kutztown_uni,Kutztown,,Charlotte,USA,41,21,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0020,26/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,belmont_abbey_uni,Belmont Abbey,wingate_uni,Wingate,,Belmont,USA,45,26,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0021,26/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,queens_charlotte_uni,Queens,,St. Bonaventure,USA,22,21,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0022,26/09/2026,2026,NCR Atlantic Rugby Conference D1,D1,wheeling_uni,Wheeling,kutztown_uni,Kutztown,,Wheeling,USA,36,37,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0023,02/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,belmont_abbey_uni,Belmont Abbey,queens_charlotte_uni,Queens,,Belmont,USA,12,26,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0024,02/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,walsh_uni,Walsh,,St. Bonaventure,USA,14,20,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0025,10/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,belmont_abbey_uni,Belmont Abbey,,Kutztown,USA,14,19,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0026,10/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,walsh_uni,Walsh,wheeling_uni,Wheeling,,North Canton,USA,16,13,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0027,16/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,wheeling_uni,Wheeling,st_bonaventure_uni,St. Bonaventure,,Wheeling,USA,7,29,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0028,17/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,walsh_uni,Walsh,,Kutztown,USA,32,26,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0029,17/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,st_thomas_fl_uni,St. Thomas (FL),,Charlotte,USA,33,29,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0030,23/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,wheeling_uni,Wheeling,,Charlotte,USA,38,14,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0031,24/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,st_bonaventure_uni,St. Bonaventure,,Kutztown,USA,24,57,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0032,24/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,walsh_uni,Walsh,belmont_abbey_uni,Belmont Abbey,,North Canton,USA,52,17,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0033,31/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,kutztown_uni,Kutztown,indiana_uni,Indiana,,Kutztown,USA,19,12,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0034,31/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,walsh_uni,Walsh,,Charlotte,USA,21,24,FALSE,FALSE,NONE,CONFERENCE
+ARC-2026-0035,31/10/2026,2026,NCR Atlantic Rugby Conference D1,D1,wheeling_uni,Wheeling,rio_grande_uni,Rio Grande,,Wheeling,USA,33,20,FALSE,FALSE,NONE,NON_CONFERENCE
+ARC-2026-0036,07/11/2026,2026,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure,walsh_uni,Walsh,VMI Drill Field 3,Lexington,USA,29,19,TRUE,TRUE,NONE,CONFERENCE_PLAYOFF
+ARC-2026-0037,07/11/2026,2026,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens,kutztown_uni,Kutztown,VMI Drill Field 3,Lexington,USA,43,7,TRUE,FALSE,NONE,CONFERENCE_PLAYOFF
+ARC-2026-0038,07/11/2026,2026,NCR Atlantic Rugby Conference D1,D1,belmont_abbey_uni,Belmont Abbey,wheeling_uni,Wheeling,VMI Drill Field 3,Lexington,USA,29,23,TRUE,FALSE,NONE,CONFERENCE_PLAYOFF

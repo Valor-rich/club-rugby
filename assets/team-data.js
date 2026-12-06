@@ -59,7 +59,7 @@
       .slice().sort((a,b)=>String(b.date_utc||'').localeCompare(String(a.date_utc||''))).map(m=>{
         const isHome=key(m.home_team_id)===key(teamId), opponentId=isHome?m.away_team_id:m.home_team_id;
         const own=Number(isHome?m.home_score:m.away_score), opp=Number(isHome?m.away_score:m.home_score);
-        return {date:m.date_utc, opponent:teamName(data,opponentId), score:`${own}–${opp}`, result:own===opp?'D':own>opp?'W':'L'};
+        return {match_type:m.match_type || "", date:m.date_utc, opponent:teamName(data,opponentId), score:`${own}–${opp}`, result:own===opp?'D':own>opp?'W':'L'};
       });
   }
   function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>t.competition_id===competitionId).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}

@@ -13,7 +13,12 @@ assert m.date_utc.map(e.parse_local_date).notna().all(), "Invalid date"
 for col in ("home_score", "away_score"):
     assert pd.to_numeric(m[col], errors="coerce").notna().all(), "Invalid score"
 names = e.compute_team_names(m, meta)
-league = e.compute_league_elos_by_season(m)
+# One shared collegiate rating pool; match league remains the source conference.
+rating_matches = m.copy()
+university_ids = set(meta.loc[meta.club_type.eq("University"), "team_id"])
+college = rating_matches.home_team_id.isin(university_ids) & rating_matches.away_team_id.isin(university_ids)
+rating_matches.loc[college, "league_id"] = "USA Collegiate Rugby"
+league = e.compute_league_elos_by_season(rating_matches)
 global_table = e.build_global_table(league, str(root))
 stats = e.compute_latest_season_stats(m)
 def enrich(frame):
