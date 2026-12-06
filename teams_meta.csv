@@ -105,19 +105,19 @@ kutztown_uni,Kutztown,NCR Atlantic Rugby Conference D1,,Kutztown,Pennsylvania,US
 belmont_abbey_uni,Belmont Abbey,NCR Atlantic Rugby Conference D1,,Belmont,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,Belmont Abbey College
 wheeling_uni,Wheeling,NCR Atlantic Rugby Conference D1,,Wheeling,West Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,Wheeling University
 rio_grande_uni,Rio Grande,NCR Big Rivers Rugby Conference D1,,Rio Grande,Ohio,USA,,,,,,,,,,,,,,,,,University,NCR,University of Rio Grande
-army_uni,Army,USA Collegiate Rugby,,West Point,New York,USA,,,,,,,,,,,,,,,,,University,,United States Military Academy
+army_uni,Army,CRAA D1A Rugby East,,West Point,New York,USA,,,,,,,,,,,,,,,,,University,CRAA,United States Military Academy
 clemson_uni,Clemson,USA Collegiate Rugby,,Clemson,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Clemson University
 fairfield_uni,Fairfield,NCR Liberty Rugby Conference D1,,Fairfield,Connecticut,USA,,,,,,,,,,,,,,,,,University,NCR,Fairfield University
-navy_uni,Navy,USA Collegiate Rugby,,Annapolis,Maryland,USA,,,,,,,,,,,,,,,,,University,,United States Naval Academy
-southern_virginia_uni,Southern Virginia,USA Collegiate Rugby,,Buena Vista,Virginia,USA,,,,,,,,,,,,,,,,,University,,Southern Virginia University
-mary_washington_uni,Mary Washington,USA Collegiate Rugby,,Fredericksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,,University of Mary Washington
+navy_uni,Navy,CRAA D1A Rugby East,,Annapolis,Maryland,USA,,,,,,,,,,,,,,,,,University,CRAA,United States Naval Academy
+southern_virginia_uni,Southern Virginia,CRAA D1A Rugby East,,Buena Vista,Virginia,USA,,,,,,,,,,,,,,,,,University,CRAA,Southern Virginia University
+mary_washington_uni,Mary Washington,CRAA D1A Rugby East,,Fredericksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Mary Washington
 thomas_more_uni,Thomas More,NCR Big Rivers Rugby Conference D1,,Crestview Hills,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,Thomas More University
 siena_uni,Siena,NCR Liberty Rugby Conference D1,,Loudonville,New York,USA,,,,,,,,,,,,,,,,,University,NCR,Siena University
 southern_nazarene_uni,Southern Nazarene,NCR D1 Independents,,Bethany,Oklahoma,USA,SNU Rugby Pitch,,,,,,,,,,,,,,,,University,NCR,Southern Nazarene University
 marian_uni,Marian,NCR Big Rivers Rugby Conference D1,,Indianapolis,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Marian University
 indiana_uni,Indiana,NCR Big Ten Men's Rugby,,Bloomington,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Indiana University
 wingate_uni,Wingate,USA Collegiate Rugby,,Wingate,North Carolina,USA,,,,,,,,,,,,,,,,,University,,Wingate University
-st_thomas_fl_uni,St. Thomas (FL),USA Collegiate Rugby,,Miami Gardens,Florida,USA,,,,,,,,,,,,,,,,,University,,St. Thomas University
+st_thomas_fl_uni,St. Thomas (FL),CRAA D1A Independent,,Miami Gardens,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,St. Thomas University
 brown_uni,Brown,NCR Liberty Rugby Conference D1,,Providence,Rhode Island,USA,,,,,,,,,,,,,,,,,University,NCR,Brown University
 dartmouth_uni,Dartmouth,NCR Liberty Rugby Conference D1,,Hanover,New Hampshire,USA,,,,,,,,,,,,,,,,,University,NCR,Dartmouth College
 fordham_uni,Fordham,NCR Liberty Rugby Conference D1,,Bronx,New York,USA,,,,,,,,,,,,,,,,,University,NCR,Fordham University
@@ -133,23 +133,46 @@ illinois_uni,Illinois,NCR Big Ten Men's Rugby,,Urbana-Champaign,Illinois,USA,,,,
 indiana_tech_uni,Indiana Tech,NCR Big Rivers Rugby Conference D1,,Fort Wayne,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Indiana Tech
 western_michigan_uni,Western Michigan,USA Collegiate Rugby,,Kalamazoo,Michigan,USA,,,,,,,,,,,,,,,,,University,,Western Michigan University
 aquinas_uni,Aquinas,NCR Big Rivers Rugby Conference D1,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,NCR,Aquinas College
-penn_state_uni,Penn State,USA Collegiate Rugby,,University Park,Pennsylvania,USA,,,,,,,,,,,,,,,,,University,,Pennsylvania State University
+penn_state_uni,Penn State,CRAA D1A Rugby East,,University Park,Pennsylvania,USA,,,,,,,,,,,,,,,,,University,CRAA,Pennsylvania State University
 grand_valley_state_dev_uni,Grand Valley State (Dev),USA Collegiate Rugby,,Allendale,Michigan,USA,,,,,,,,,,,,,,,,,University,,Grand Valley State University
 bowling_green_uni,Bowling Green,USA Collegiate Rugby,,Bowling Green,Ohio,USA,,,,,,,,,,,,,,,,,University,,Bowling Green State University
 ucla_uni,UCLA,USA Collegiate Rugby,,Los Angeles,California,USA,,,,,,,,,,,,,,,,,University,,"University of California, Los Angeles"
 trine_uni,Trine,USA Collegiate Rugby,,Angola,Indiana,USA,,,,,,,,,,,,,,,,,University,,Trine University
 kentucky_uni,Kentucky,USA Collegiate Rugby,,Lexington,Kentucky,USA,,,,,,,,,,,,,,,,,University,,University of Kentucky
-arkansas_state_uni,Arkansas State,USA Collegiate Rugby,,Jonesboro,Arkansas,USA,,,,,,,,,,,,,,,,,University,,Arkansas State University
+arkansas_state_uni,Arkansas State,CRAA D1A Midwest,,Jonesboro,Arkansas,USA,,,,,,,,,,,,,,,,,University,CRAA,Arkansas State University
 iowa_uni,Iowa,USA Collegiate Rugby,,Iowa City,Iowa,USA,,,,,,,,,,,,,,,,,University,,University of Iowa
 louisville_uni,Louisville,USA Collegiate Rugby,,Louisville,Kentucky,USA,,,,,,,,,,,,,,,,,University,,University of Louisville
-mckendree_uni,McKendree,USA Collegiate Rugby,,Lebanon,Illinois,USA,,,,,,,,,,,,,,,,,University,,McKendree University
+mckendree_uni,McKendree,CRAA D1A Midwest,,Lebanon,Illinois,USA,,,,,,,,,,,,,,,,,University,CRAA,McKendree University
 iowa_central_uni,Iowa Central,NCR Big Rivers Rugby Conference D1,,Fort Dodge,Iowa,USA,,,,,,,,,,,,,,,,,University,NCR,Iowa Central Community College
 drury_uni,Drury,NCR Big Rivers Rugby Conference D1,,Springfield,Missouri,USA,,,,,,,,,,,,,,,,,University,NCR,Drury University
 adrian_uni,Adrian,NCR Big Rivers Rugby Conference D1,,Adrian,Michigan,USA,,,,,,,,,,,,,,,,,University,NCR,Adrian College
 iowa_state_uni,Iowa State,USA Collegiate Rugby,,Ames,Iowa,USA,,,,,,,,,,,,,,,,,University,,Iowa State University
 arkansas_uni,Arkansas,USA Collegiate Rugby,,Fayetteville,Arkansas,USA,,,,,,,,,,,,,,,,,University,,University of Arkansas
-lindenwood_uni,Lindenwood,USA Collegiate Rugby,,St. Charles,Missouri,USA,,,,,,,,,,,,,,,,,University,,Lindenwood University
-davenport_uni,Davenport,USA Collegiate Rugby,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,,Davenport University
+lindenwood_uni,Lindenwood,CRAA D1A Midwest,,St. Charles,Missouri,USA,,,,,,,,,,,,,,,,,University,CRAA,Lindenwood University
+davenport_uni,Davenport,CRAA D1A Midwest,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,CRAA,Davenport University
 texas_am_uni,Texas A&M,USA Collegiate Rugby,,College Station,Texas,USA,,,,,,,,,,,,,,,,,University,,Texas A&M University
 oklahoma_uni,Oklahoma,USA Collegiate Rugby,,Norman,Oklahoma,USA,,,,,,,,,,,,,,,,,University,,University of Oklahoma
-air_force_uni,Air Force,USA Collegiate Rugby,,Colorado Springs,Colorado,USA,,,,,,,,,,,,,,,,,University,,United States Air Force Academy
+air_force_uni,Air Force,CRAA D1A Rocky Mountain,,Colorado Springs,Colorado,USA,,,,,,,,,,,,,,,,,University,CRAA,United States Air Force Academy
+byu_uni,BYU,CRAA D1A Rocky Mountain,,Provo,Utah,USA,,,,,,,,,,,,,,,,,University,CRAA,
+colorado_state_uni,Colorado State,CRAA D1A Rocky Mountain,,Fort Collins,Colorado,USA,,,,,,,,,,,,,,,,,University,CRAA,
+colorado_uni,Colorado,CRAA D1A Rocky Mountain,,Boulder,Colorado,USA,,,,,,,,,,,,,,,,,University,CRAA,
+utah_uni,Utah,CRAA D1A Rocky Mountain,,Salt Lake City,Utah,USA,,,,,,,,,,,,,,,,,University,CRAA,
+wyoming_uni,Wyoming,CRAA D1A Rocky Mountain,,Laramie,Wyoming,USA,,,,,,,,,,,,,,,,,University,CRAA,
+utah_state_uni,Utah State,CRAA D1A Rocky Mountain,,Logan,Utah,USA,,,,,,,,,,,,,,,,,University,CRAA,
+utah_valley_uni,Utah Valley,CRAA D1A Rocky Mountain,,Orem,Utah,USA,,,,,,,,,,,,,,,,,University,CRAA,
+life_uni,Life,CRAA D1A Rugby East,,Marietta,Georgia,USA,,,,,,,,,,,,,,,,,University,CRAA,
+mount_st_marys_uni,Mount St. Mary's,CRAA D1A Rugby East,,Emmitsburg,Maryland,USA,,,,,,,,,,,,,,,,,University,CRAA,
+cal_poly_uni,Cal Poly,CRAA D1A California,,San Luis Obispo,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+cal_state_long_beach_uni,Cal State Long Beach,CRAA D1A California,,Long Beach,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+sacramento_state_uni,Sacramento State,CRAA D1A California,,Sacramento,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+saint_marys_uni,Saint Mary's,CRAA D1A California,,Moraga,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+san_diego_state_uni,San Diego State,CRAA D1A California,,San Diego,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+santa_clara_uni,Santa Clara,CRAA D1A California,,Santa Clara,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+uc_davis_uni,UC Davis,CRAA D1A California,,Davis,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+uc_santa_barbara_uni,UC Santa Barbara,CRAA D1A California,,Santa Barbara,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+uc_santa_cruz_uni,UC Santa Cruz,CRAA D1A California,,Santa Cruz,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+san_diego_uni,San Diego,CRAA D1A California,,San Diego,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+grand_canyon_uni,Grand Canyon,CRAA D1A Independent,,Phoenix,Arizona,USA,,,,,,,,,,,,,,,,,University,CRAA,
+arizona_uni,Arizona,CRAA D1A Independent,,Tucson,Arizona,USA,,,,,,,,,,,,,,,,,University,CRAA,
+california_uni,California,CRAA D1A Independent,,Berkeley,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
+western_washington_uni,Western Washington,CRAA D1A Independent,,Bellingham,Washington,USA,,,,,,,,,,,,,,,,,University,CRAA,
