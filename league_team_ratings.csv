@@ -51,6 +51,13 @@ NCR Atlantic Rugby Conference D1,walsh_uni,1556.1747986553485,North Canton,USA,W
 NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1541.4766591461564,Belmont,USA,Belmont Abbey,,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,55.940776291619635
 NCR Atlantic Rugby Conference D1,kutztown_uni,1499.0469721699153,Kutztown,USA,Kutztown,,,,,,,,,,10,5,1,4,LWLWL,University,NCR,Kutztown University,49.86284861431382
 NCR Atlantic Rugby Conference D1,wheeling_uni,1451.4758538515666,Wheeling,USA,Wheeling,,,,,,,,,,8,2,0,6,LLLWL,University,NCR,Wheeling University,43.06186710742485
+NCR Liberty Rugby Conference D1,brown_uni,1586.8267459351216,Providence,USA,Brown,,,,,,,,,,6,6,0,0,WWWWW,University,NCR,Brown University,62.241583741145526
+NCR Liberty Rugby Conference D1,dartmouth_uni,1551.2460902913574,Hanover,USA,Dartmouth,,,,,,,,,,6,5,0,1,WWWWL,University,NCR,Dartmouth College,57.32188452408622
+NCR Liberty Rugby Conference D1,fairfield_uni,1522.0129568594652,Fairfield,USA,Fairfield,,,,,,,,,,7,4,0,3,LWLWW,University,NCR,Fairfield University,53.16368696394089
+NCR Liberty Rugby Conference D1,siena_uni,1498.8500348940408,Loudonville,USA,Siena,,,,,,,,,,7,3,0,4,WLWLL,University,NCR,Siena University,49.83450732243247
+NCR Liberty Rugby Conference D1,fordham_uni,1466.883148820102,Bronx,USA,Fordham,,,,,,,,,,6,2,0,4,LLLLW,University,NCR,Fordham University,45.248483290326476
+NCR Liberty Rugby Conference D1,american_international_uni,1442.9281599060355,Springfield,USA,American International,,,,,,,,,,6,1,0,5,LLWLL,University,NCR,American International College,41.85978723131251
+NCR Liberty Rugby Conference D1,syracuse_uni,1409.4797501982146,Syracuse,USA,Syracuse,,,,,,,,,,6,0,0,6,LLLLL,University,NCR,Syracuse University,37.260055942629506
 NCRFU Men's D1/D2,life_west_prem,1664.1074844331831,Hayward,USA,Life West Gladiators,,,,,,,,,,8,8,0,0,WWWWW,Traditional,,,72.0043747010458
 NCRFU Men's D1/D2,silicon_valley_prem,1546.0231776547312,San Jose,USA,Silicon Valley,,,,,,,,,,8,6,0,2,WWLWL,Traditional,,,56.584798017459356
 NCRFU Men's D1/D2,olympic_club_prem,1519.3350370719752,San Francisco,USA,Olympic Club,,,,,,,,,,7,4,0,3,LWWWL,Traditional,,,52.77966655682075
@@ -104,13 +111,11 @@ SRU Shute Shield,westharbour_prem,1332.3851461350891,Sydney,Australia,West Harbo
 SRU Shute Shield,southern_districts_prem,1246.956074276616,Sydney,Australia,Southern Districts,assets/logos/southern_districts.png,,,Forshaw Rugby Park,,,,,,18,0,0,18,LLLLL,Traditional,,,18.898208401421446
 USA Collegiate Rugby,navy_uni,1520.5726722267018,Annapolis,USA,Navy,,,,,,,,,,1,1,0,0,W,University,,United States Naval Academy,52.95719019612979
 USA Collegiate Rugby,army_uni,1516.4790594272188,West Point,USA,Army,,,,,,,,,,1,1,0,0,W,University,,United States Military Academy,52.36975051125842
-USA Collegiate Rugby,siena_uni,1493.6542146776353,Loudonville,USA,Siena,,,,,,,,,,1,0,0,1,L,University,,Siena University,49.08686961901788
 USA Collegiate Rugby,st_thomas_fl_uni,1488.9632297385529,Miami Gardens,USA,St. Thomas (FL),,,,,,,,,,1,0,0,1,L,University,,St. Thomas University,48.41221512603241
 USA Collegiate Rugby,wingate_uni,1485.922197424445,Wingate,USA,Wingate,,,,,,,,,,1,0,0,1,L,University,,Wingate University,47.97514936722772
 USA Collegiate Rugby,southern_nazarene_uni,1485.544112991431,Bethany,USA,Southern Nazarene,,,,,,,,,,1,0,0,1,L,University,,Southern Nazarene University,47.92083029279499
 USA Collegiate Rugby,southern_virginia_uni,1484.7800635433932,Buena Vista,USA,Southern Virginia,,,,,,,,,,1,0,0,1,L,University,,Southern Virginia University,47.81107508491748
 USA Collegiate Rugby,clemson_uni,1484.5726722267018,Clemson,USA,Clemson,,,,,,,,,,1,0,0,1,L,University,,Clemson University,47.781287058820915
-USA Collegiate Rugby,fairfield_uni,1484.5726722267018,Fairfield,USA,Fairfield,,,,,,,,,,1,0,0,1,L,University,,Fairfield University,47.781287058820915
 USA Collegiate Rugby,mary_washington_uni,1483.9207680725888,Fredericksburg,USA,Mary Washington,,,,,,,,,,1,0,0,1,L,University,,University of Mary Washington,47.687663146493364
 USA Collegiate Rugby,thomas_more_uni,1480.4249741694243,Crestview Hills,USA,Thomas More,,,,,,,,,,2,0,1,1,LD,University,,Thomas More University,47.18590435330933
 USA Collegiate Rugby,marian_uni,1471.9865215057384,Indianapolis,USA,Marian,,,,,,,,,,2,0,0,2,LL,University,,Marian University,45.97725000612819
