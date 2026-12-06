@@ -23,6 +23,17 @@ CMRFU McNamara Cup,manurewa_prem,1474.9810080378545,Auckland,New Zealand,Manurew
 CMRFU McNamara Cup,bombay_prem,1409.6365437736983,Auckland,New Zealand,Bombay,assets/logos/bombay.png,,,Bombay Hills,https://www.sporty.co.nz/bombayrugby/,https://www.instagram.com/bombayrugbyclub,https://www.facebook.com/bombayrugby/,,,14,4,0,10,WLWLL,Traditional,,,37.28115783981996
 CMRFU McNamara Cup,papakura_prem,1348.6018227537454,Auckland,New Zealand,Papakura,assets/logos/papakura.png,,,Massey Park,,,,,,14,2,0,12,LLLLW,Traditional,,,29.493854324029126
 CMRFU McNamara Cup,weymouth_prem,1310.346598805561,Auckland,New Zealand,Weymouth,assets/logos/weymouth.png,,,Laurie Gibbons,,,,,,14,0,0,14,LLLLL,Traditional,,,25.129213334174132
+CRAA D1A Independent,st_thomas_fl_uni,1489.0198175684059,Miami Gardens,USA,St. Thomas (FL),,,,,,,,,,1,0,0,1,L,University,CRAA,St. Thomas University,48.420350599131794
+CRAA D1A Midwest,lindenwood_uni,1560.5690306256304,St. Charles,USA,Lindenwood,,,,,,,,,,3,3,0,0,WWW,University,CRAA,Lindenwood University,58.629341154498526
+CRAA D1A Midwest,davenport_uni,1522.5866549972263,Grand Rapids,USA,Davenport,,,,,,,,,,1,1,0,0,W,University,CRAA,Davenport University,53.2459095557318
+CRAA D1A Midwest,arkansas_state_uni,1521.3501613390572,Jonesboro,USA,Arkansas State,,,,,,,,,,1,1,0,0,W,University,CRAA,Arkansas State University,53.06867354361827
+CRAA D1A Midwest,mckendree_uni,1484.5726722267018,Lebanon,USA,McKendree,,,,,,,,,,1,0,0,1,L,University,CRAA,McKendree University,47.781287058820915
+CRAA D1A Rocky Mountain,air_force_uni,1482.6696623166165,Colorado Springs,USA,Air Force,,,,,,,,,,1,0,0,1,L,University,CRAA,United States Air Force Academy,47.508030327136616
+CRAA D1A Rugby East,navy_uni,1520.5726722267018,Annapolis,USA,Navy,,,,,,,,,,1,1,0,0,W,University,CRAA,United States Naval Academy,52.95719019612979
+CRAA D1A Rugby East,penn_state_uni,1520.5726722267018,University Park,USA,Penn State,,,,,,,,,,1,1,0,0,W,University,CRAA,Pennsylvania State University,52.95719019612979
+CRAA D1A Rugby East,army_uni,1516.4790594272188,West Point,USA,Army,,,,,,,,,,1,1,0,0,W,University,CRAA,United States Military Academy,52.36975051125842
+CRAA D1A Rugby East,southern_virginia_uni,1484.7800635433932,Buena Vista,USA,Southern Virginia,,,,,,,,,,1,0,0,1,L,University,CRAA,Southern Virginia University,47.81107508491748
+CRAA D1A Rugby East,mary_washington_uni,1483.9207680725888,Fredericksburg,USA,Mary Washington,,,,,,,,,,1,0,0,1,L,University,CRAA,University of Mary Washington,47.687663146493364
 CRFU Bascik Transport Cup,marist_albion_prem,1695.847318337271,Christchurch,New Zealand,Marist Albion,assets/logos/marist_albion.png,,,Edgar MacIntosh Park,http://maristalbion.co.nz/,,,,,14,10,2,2,WWWWW,Traditional,,,75.53565027433382
 CRFU Bascik Transport Cup,linwood_prem,1636.1815000960207,Christchurch,New Zealand,Linwood Bulls,assets/logos/Linwood Bulls logo.png,,,Tane Norton Park,https://www.linwoodrugby.co.nz/,,https://www.facebook.com/linwoodrugby/,,,14,11,1,2,WWWWL,Traditional,,,68.65251508788046
 CRFU Bascik Transport Cup,university of canterbury_prem,1572.6322417374902,Christchurch,New Zealand,University of Canterbury,assets/logos/uoc.png,,,Ilam Fields,,,,,,14,9,0,5,WWLWL,Traditional,,,60.302965458837285
@@ -125,28 +136,17 @@ SRU Shute Shield,two_blues_prem,1410.0483518956082,Sydney,Australia,Two Blues,as
 SRU Shute Shield,wildfires_prem,1387.1346875799948,Newcastle,Australia,Hunter Wildfires,assets/logos/wildfires.png,,,Newcastle No. 2 Sportsground,https://hunterwildfires.com/,,,,,18,5,0,13,LLLLL,Traditional,,,34.30560259284728
 SRU Shute Shield,westharbour_prem,1332.3851461350891,Sydney,Australia,West Harbour,assets/logos/west_harbour.png,,,Concord Oval,,,,,,18,4,0,14,WLLWL,Traditional,,,27.590446778175654
 SRU Shute Shield,southern_districts_prem,1246.956074276616,Sydney,Australia,Southern Districts,assets/logos/southern_districts.png,,,Forshaw Rugby Park,,,,,,18,0,0,18,LLLLL,Traditional,,,18.898208401421446
-USA Collegiate Rugby,lindenwood_uni,1560.5690306256304,St. Charles,USA,Lindenwood,,,,,,,,,,3,3,0,0,WWW,University,,Lindenwood University,58.629341154498526
 USA Collegiate Rugby,ucla_uni,1522.6365638368663,Los Angeles,USA,UCLA,,,,,,,,,,3,2,0,1,WWL,University,,"University of California, Los Angeles",53.2530616788187
-USA Collegiate Rugby,davenport_uni,1522.5866549972263,Grand Rapids,USA,Davenport,,,,,,,,,,1,1,0,0,W,University,,Davenport University,53.2459095557318
-USA Collegiate Rugby,arkansas_state_uni,1521.3501613390572,Jonesboro,USA,Arkansas State,,,,,,,,,,1,1,0,0,W,University,,Arkansas State University,53.06867354361827
-USA Collegiate Rugby,navy_uni,1520.5726722267018,Annapolis,USA,Navy,,,,,,,,,,1,1,0,0,W,University,,United States Naval Academy,52.95719019612979
-USA Collegiate Rugby,penn_state_uni,1520.5726722267018,University Park,USA,Penn State,,,,,,,,,,1,1,0,0,W,University,,Pennsylvania State University,52.95719019612979
 USA Collegiate Rugby,louisville_uni,1518.5130927007494,Louisville,USA,Louisville,,,,,,,,,,1,1,0,0,W,University,,University of Louisville,52.66172954319721
 USA Collegiate Rugby,iowa_state_uni,1518.3946881342965,Ames,USA,Iowa State,,,,,,,,,,1,1,0,0,W,University,,Iowa State University,52.64473773815521
-USA Collegiate Rugby,army_uni,1516.4790594272188,West Point,USA,Army,,,,,,,,,,1,1,0,0,W,University,,United States Military Academy,52.36975051125842
 USA Collegiate Rugby,grand_valley_state_dev_uni,1502.9040188000583,Allendale,USA,Grand Valley State (Dev),,,,,,,,,,2,1,0,1,WL,University,,Grand Valley State University,50.417912167702696
 USA Collegiate Rugby,iowa_uni,1501.4275506529405,Iowa City,USA,Iowa,,,,,,,,,,2,1,0,1,WL,University,,University of Iowa,50.205439897204066
-USA Collegiate Rugby,st_thomas_fl_uni,1489.0198175684059,Miami Gardens,USA,St. Thomas (FL),,,,,,,,,,1,0,0,1,L,University,,St. Thomas University,48.420350599131794
 USA Collegiate Rugby,wingate_uni,1485.9229019289846,Wingate,USA,Wingate,,,,,,,,,,1,0,0,1,L,University,,Wingate University,47.975250587314804
 USA Collegiate Rugby,oklahoma_uni,1485.3501613390572,Norman,USA,Oklahoma,,,,,,,,,,1,0,0,1,L,University,,University of Oklahoma,47.892967320653014
-USA Collegiate Rugby,southern_virginia_uni,1484.7800635433932,Buena Vista,USA,Southern Virginia,,,,,,,,,,1,0,0,1,L,University,,Southern Virginia University,47.81107508491748
 USA Collegiate Rugby,clemson_uni,1484.5726722267018,Clemson,USA,Clemson,,,,,,,,,,1,0,0,1,L,University,,Clemson University,47.781287058820915
 USA Collegiate Rugby,texas_am_uni,1484.5726722267018,College Station,USA,Texas A&M,,,,,,,,,,1,0,0,1,L,University,,Texas A&M University,47.781287058820915
 USA Collegiate Rugby,western_michigan_uni,1484.5726722267018,Kalamazoo,USA,Western Michigan,,,,,,,,,,2,0,1,1,LD,University,,Western Michigan University,47.781287058820915
-USA Collegiate Rugby,mckendree_uni,1484.5726722267018,Lebanon,USA,McKendree,,,,,,,,,,1,0,0,1,L,University,,McKendree University,47.781287058820915
-USA Collegiate Rugby,mary_washington_uni,1483.9207680725888,Fredericksburg,USA,Mary Washington,,,,,,,,,,1,0,0,1,L,University,,University of Mary Washington,47.687663146493364
 USA Collegiate Rugby,bowling_green_uni,1483.287891264465,Bowling Green,USA,Bowling Green,,,,,,,,,,1,0,0,1,L,University,,Bowling Green State University,47.596787403181416
-USA Collegiate Rugby,air_force_uni,1482.6696623166165,Colorado Springs,USA,Air Force,,,,,,,,,,1,0,0,1,L,University,,United States Air Force Academy,47.508030327136616
 USA Collegiate Rugby,arkansas_uni,1468.2531341309746,Fayetteville,USA,Arkansas,,,,,,,,,,2,0,0,2,LL,University,,University of Arkansas,45.44393177394042
 USA Collegiate Rugby,trine_uni,1454.477778499532,Angola,USA,Trine,,,,,,,,,,3,0,0,3,LLL,University,,Trine University,43.486058398909925
 USA Collegiate Rugby,kentucky_uni,1452.619165579018,Lexington,USA,Kentucky,,,,,,,,,,3,0,0,3,LLL,University,,University of Kentucky,43.22330787801288
