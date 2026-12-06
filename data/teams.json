@@ -1670,7 +1670,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "64–14",
         "result": "W"
       },
@@ -1921,7 +1921,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "24–18",
         "result": "W"
       },
@@ -4356,7 +4356,7 @@
       },
       {
         "date": "2026-06-20",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "34–21",
         "result": "W"
       },
@@ -6595,7 +6595,7 @@
     "recent_matches": [
       {
         "date": "2026-04-18",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "51–36",
         "result": "W"
       },
@@ -8576,7 +8576,7 @@
       },
       {
         "date": "2026-06-06",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "24–8",
         "result": "W"
       },
@@ -13127,7 +13127,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "38–19",
         "result": "W"
       },
@@ -14423,7 +14423,7 @@
   },
   {
     "team_id": "eden_prem",
-    "name": "Eden",
+    "name": "Eden Eagles",
     "slug": "eden",
     "rank": 59,
     "league": "ARU Gallaher Shield",
@@ -15252,7 +15252,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "24–39",
         "result": "L"
       },
@@ -15300,7 +15300,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "18–15",
         "result": "W"
       },
@@ -17145,7 +17145,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "26–12",
         "result": "W"
       },
@@ -17187,7 +17187,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "24–39",
         "result": "L"
       }
@@ -17898,7 +17898,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Eden",
+        "opponent": "Eden Eagles",
         "score": "34–36",
         "result": "L"
       },
