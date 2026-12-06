@@ -113,7 +113,7 @@ southern_virginia_uni,Southern Virginia,USA Collegiate Rugby,,Buena Vista,Virgin
 mary_washington_uni,Mary Washington,USA Collegiate Rugby,,Fredericksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,,University of Mary Washington
 thomas_more_uni,Thomas More,NCR Big Rivers Rugby Conference D1,,Crestview Hills,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,Thomas More University
 siena_uni,Siena,NCR Liberty Rugby Conference D1,,Loudonville,New York,USA,,,,,,,,,,,,,,,,,University,NCR,Siena University
-southern_nazarene_uni,Southern Nazarene,USA Collegiate Rugby,,Bethany,Oklahoma,USA,,,,,,,,,,,,,,,,,University,,Southern Nazarene University
+southern_nazarene_uni,Southern Nazarene,NCR D1 Independents,,Bethany,Oklahoma,USA,SNU Rugby Pitch,,,,,,,,,,,,,,,,University,NCR,Southern Nazarene University
 marian_uni,Marian,NCR Big Rivers Rugby Conference D1,,Indianapolis,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Marian University
 indiana_uni,Indiana,NCR Big Ten Men's Rugby,,Bloomington,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Indiana University
 wingate_uni,Wingate,USA Collegiate Rugby,,Wingate,North Carolina,USA,,,,,,,,,,,,,,,,,University,,Wingate University
@@ -150,3 +150,6 @@ iowa_state_uni,Iowa State,USA Collegiate Rugby,,Ames,Iowa,USA,,,,,,,,,,,,,,,,,Un
 arkansas_uni,Arkansas,USA Collegiate Rugby,,Fayetteville,Arkansas,USA,,,,,,,,,,,,,,,,,University,,University of Arkansas
 lindenwood_uni,Lindenwood,USA Collegiate Rugby,,St. Charles,Missouri,USA,,,,,,,,,,,,,,,,,University,,Lindenwood University
 davenport_uni,Davenport,USA Collegiate Rugby,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,,Davenport University
+texas_am_uni,Texas A&M,USA Collegiate Rugby,,College Station,Texas,USA,,,,,,,,,,,,,,,,,University,,Texas A&M University
+oklahoma_uni,Oklahoma,USA Collegiate Rugby,,Norman,Oklahoma,USA,,,,,,,,,,,,,,,,,University,,University of Oklahoma
+air_force_uni,Air Force,USA Collegiate Rugby,,Colorado Springs,Colorado,USA,,,,,,,,,,,,,,,,,University,,United States Air Force Academy

@@ -194,7 +194,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,navy_uni,usa-collegiate-pending,,,,
 2026,southern_virginia_uni,usa-collegiate-pending,,,,
 2026,mary_washington_uni,usa-collegiate-pending,,,,
-2026,southern_nazarene_uni,usa-collegiate-pending,,,,
 2026,wingate_uni,usa-collegiate-pending,,,,
 2026,st_thomas_fl_uni,usa-collegiate-pending,,,,
 2026,brown_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
@@ -235,3 +234,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,arkansas_uni,usa-collegiate-pending,,,,
 2026,lindenwood_uni,usa-collegiate-pending,,,,
 2026,davenport_uni,usa-collegiate-pending,,,,
+2026,texas_am_uni,usa-collegiate-pending,,,,
+2026,oklahoma_uni,usa-collegiate-pending,,,,
+2026,air_force_uni,usa-collegiate-pending,,,,
+2026,southern_nazarene_uni,ncr-d1-independents,D1,,NCR,Independent
