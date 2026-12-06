@@ -609,7 +609,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "19–15",
         "result": "W"
       },
@@ -663,7 +663,7 @@
       },
       {
         "date": "2026-07-18",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "50–24",
         "result": "W"
       },
@@ -930,7 +930,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "33–7",
         "result": "W"
       },
@@ -1682,7 +1682,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "29–19",
         "result": "W"
       },
@@ -1700,7 +1700,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "78–0",
         "result": "W"
       },
@@ -1909,7 +1909,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "65–12",
         "result": "W"
       },
@@ -1927,7 +1927,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "41–26",
         "result": "W"
       },
@@ -2413,7 +2413,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "29–26",
         "result": "W"
       },
@@ -2724,7 +2724,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "42–31",
         "result": "W"
       },
@@ -2766,7 +2766,7 @@
       },
       {
         "date": "2026-06-20",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "39–25",
         "result": "W"
       },
@@ -3072,7 +3072,7 @@
       },
       {
         "date": "2026-04-11",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "27–21",
         "result": "W"
       },
@@ -3114,7 +3114,7 @@
       },
       {
         "date": "2026-05-30",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "27–18",
         "result": "W"
       },
@@ -3326,7 +3326,7 @@
   },
   {
     "team_id": "karaka_prem",
-    "name": "Karaka",
+    "name": "Karaka RFC",
     "slug": "karaka",
     "rank": 16,
     "league": "CMRFU McNamara Cup",
@@ -4065,7 +4065,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "31–14",
         "result": "W"
       },
@@ -4107,7 +4107,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "7–27",
         "result": "L"
       },
@@ -4125,7 +4125,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "18–3",
         "result": "W"
       },
@@ -4139,7 +4139,7 @@
   },
   {
     "team_id": "marist_prem",
-    "name": "Marist",
+    "name": "Auckland Marist",
     "slug": "marist",
     "rank": 19,
     "league": "ARU Gallaher Shield",
@@ -4344,7 +4344,7 @@
       },
       {
         "date": "2026-06-06",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "31–22",
         "result": "W"
       },
@@ -4870,7 +4870,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "47–33",
         "result": "W"
       },
@@ -4942,7 +4942,7 @@
       },
       {
         "date": "2026-08-15",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "26–29",
         "result": "L"
       },
@@ -5498,7 +5498,7 @@
       },
       {
         "date": "2026-04-02",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "19–21",
         "result": "L"
       },
@@ -5540,7 +5540,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "26–48",
         "result": "L"
       },
@@ -5896,7 +5896,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "17–29",
         "result": "L"
       },
@@ -6127,7 +6127,7 @@
     "recent_matches": [
       {
         "date": "2026-04-11",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "27–22",
         "result": "W"
       },
@@ -6619,7 +6619,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "41–24",
         "result": "W"
       },
@@ -6637,7 +6637,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "26–31",
         "result": "L"
       },
@@ -6649,7 +6649,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "27–21",
         "result": "W"
       },
@@ -6914,7 +6914,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "15–21",
         "result": "L"
       },
@@ -6962,7 +6962,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "48–40",
         "result": "W"
       },
@@ -7233,7 +7233,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "29–21",
         "result": "W"
       },
@@ -7853,7 +7853,7 @@
       },
       {
         "date": "2026-04-18",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "24–24",
         "result": "D"
       },
@@ -7943,7 +7943,7 @@
       },
       {
         "date": "2026-08-08",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "33–26",
         "result": "W"
       },
@@ -8307,7 +8307,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "31–21",
         "result": "W"
       },
@@ -8349,7 +8349,7 @@
       },
       {
         "date": "2026-08-01",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "60–35",
         "result": "W"
       },
@@ -8540,13 +8540,13 @@
     "recent_matches": [
       {
         "date": "2026-04-18",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "27–25",
         "result": "W"
       },
       {
         "date": "2026-04-25",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "18–40",
         "result": "L"
       },
@@ -8833,7 +8833,7 @@
       },
       {
         "date": "2026-06-06",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "47–38",
         "result": "W"
       },
@@ -8857,7 +8857,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "37–36",
         "result": "W"
       },
@@ -10957,7 +10957,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "33–29",
         "result": "W"
       },
@@ -11256,7 +11256,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "17–21",
         "result": "L"
       },
@@ -12057,7 +12057,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "15–26",
         "result": "L"
       },
@@ -12099,7 +12099,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "17–32",
         "result": "L"
       }
@@ -13103,7 +13103,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "22–27",
         "result": "L"
       },
@@ -13115,7 +13115,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "50–33",
         "result": "W"
       },
@@ -13139,7 +13139,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "24–36",
         "result": "L"
       }
@@ -13147,7 +13147,7 @@
   },
   {
     "team_id": "manly_prem",
-    "name": "Manly",
+    "name": "Manly Marlins",
     "slug": "manly",
     "rank": 53,
     "league": "SRU Shute Shield",
@@ -13482,7 +13482,7 @@
   },
   {
     "team_id": "sydenham_prem",
-    "name": "Sydenham",
+    "name": "Sydenham RC",
     "slug": "sydenham",
     "rank": 54,
     "league": "CRFU Bascik Transport Cup",
@@ -13990,7 +13990,7 @@
       },
       {
         "date": "2026-06-20",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "19–28",
         "result": "L"
       },
@@ -14008,7 +14008,7 @@
       },
       {
         "date": "2026-07-11",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "34–26",
         "result": "W"
       },
@@ -14385,7 +14385,7 @@
       },
       {
         "date": "2026-07-11",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "32–34",
         "result": "L"
       },
@@ -14610,7 +14610,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "12–26",
         "result": "L"
       },
@@ -14640,7 +14640,7 @@
       },
       {
         "date": "2026-06-20",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "21–34",
         "result": "L"
       },
@@ -14652,7 +14652,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "39–24",
         "result": "W"
       }
@@ -14859,7 +14859,7 @@
       },
       {
         "date": "2026-04-18",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "20–54",
         "result": "L"
       },
@@ -14901,7 +14901,7 @@
       },
       {
         "date": "2026-06-06",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "18–22",
         "result": "L"
       },
@@ -15246,7 +15246,7 @@
     "recent_matches": [
       {
         "date": "2026-04-18",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "5–85",
         "result": "L"
       },
@@ -15294,7 +15294,7 @@
       },
       {
         "date": "2026-06-20",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "46–29",
         "result": "W"
       },
@@ -15543,7 +15543,7 @@
     "recent_matches": [
       {
         "date": "2026-04-11",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "35–34",
         "result": "W"
       },
@@ -15627,7 +15627,7 @@
       },
       {
         "date": "2026-07-25",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "28–42",
         "result": "L"
       },
@@ -15941,7 +15941,7 @@
       },
       {
         "date": "2026-04-27",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "46–45",
         "result": "W"
       },
@@ -16200,7 +16200,7 @@
       },
       {
         "date": "2026-04-18",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "50–54",
         "result": "L"
       },
@@ -16611,7 +16611,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "10–113",
         "result": "L"
       },
@@ -16653,7 +16653,7 @@
       },
       {
         "date": "2026-06-20",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "0–102",
         "result": "L"
       },
@@ -16952,7 +16952,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "31–35",
         "result": "L"
       },
@@ -17002,7 +17002,7 @@
   },
   {
     "team_id": "manukau_prem",
-    "name": "Manukau",
+    "name": "Manukau Rovers",
     "slug": "manukau",
     "rank": 72,
     "league": "ARU Gallaher Shield",
@@ -17163,7 +17163,7 @@
       },
       {
         "date": "2026-06-06",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "22–31",
         "result": "L"
       },
@@ -17874,13 +17874,13 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "48–61",
         "result": "L"
       },
       {
         "date": "2026-05-02",
-        "opponent": "Marist",
+        "opponent": "Auckland Marist",
         "score": "19–47",
         "result": "L"
       },
@@ -17922,7 +17922,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Manukau",
+        "opponent": "Manukau Rovers",
         "score": "33–27",
         "result": "W"
       },
@@ -18073,7 +18073,7 @@
     "recent_matches": [
       {
         "date": "2026-03-28",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "10–118",
         "result": "L"
       },
@@ -18115,7 +18115,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Karaka",
+        "opponent": "Karaka RFC",
         "score": "3–113",
         "result": "L"
       },
@@ -19302,7 +19302,7 @@
       },
       {
         "date": "2026-05-30",
-        "opponent": "Manly",
+        "opponent": "Manly Marlins",
         "score": "23–36",
         "result": "L"
       },
@@ -19573,7 +19573,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "Sydenham",
+        "opponent": "Sydenham RC",
         "score": "12–73",
         "result": "L"
       },
