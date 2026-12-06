@@ -36,12 +36,13 @@ old = {t["team_id"]:t for t in json.loads((root/"data/teams.json").read_text())}
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
 assert not comps.competition_id.duplicated().any()
-assert not members.duplicated(["season","team_id"]).any()
+assert not members.duplicated(["season","team_id","competition_id"]).any()
 assert set(members.competition_id) <= set(comps.competition_id)
 assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
 current = members.assign(_year=members.season.astype(int)).sort_values("_year").drop_duplicates("team_id", keep="last")
 assert set(g.team_id) <= set(current.team_id), "Ranked team missing current membership"
-eligible = set(current.loc[current.division.str.upper().isin(["D1", "D1A", "D1AA", "D1-AA"]), "team_id"])
+latest_members = members[members.season.eq(members.groupby("team_id").season.transform("max"))]
+eligible = set(latest_members.loc[latest_members.division.str.upper().isin(["D1", "D1A", "D1AA", "D1-AA"]), "team_id"])
 ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
 ranked["rank"] = ranked.index + 1
 rank_map = dict(zip(ranked.team_id, ranked["rank"]))
