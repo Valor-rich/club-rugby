@@ -349,7 +349,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWWWW",
-    "logo": "assets/logos/eastern_suburbs.png",
+    "logo": "assets/logos/Eastern Suburbs RUFC Crest Logo.png",
     "stadium": "Woollahra Oval",
     "website": "",
     "instagram": "",
@@ -1331,7 +1331,7 @@
     "drawn": 1,
     "lost": 2,
     "form": "LWWLW",
-    "logo": "assets/logos/omaclogo.png",
+    "logo": "assets/logos/OMAC rugby logo.png",
     "recent_matches": [
       {
         "date": "2026-01-11",
@@ -2193,7 +2193,7 @@
     "drawn": 1,
     "lost": 2,
     "form": "WWWWL",
-    "logo": "assets/logos/linwood_bullslogo.png",
+    "logo": "assets/logos/Linwood Bulls logo.png",
     "stadium": "Tane Norton Park",
     "website": "",
     "instagram": "",
