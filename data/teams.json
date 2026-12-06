@@ -10714,33 +10714,6 @@
     "history": []
   },
   {
-    "team_id": "penn_state_uni",
-    "name": "Penn State",
-    "slug": "penn-state",
-    "rank": null,
-    "league": "USA Collegiate Rugby",
-    "city": "University Park",
-    "country": "USA",
-    "global_rating": 1551.4316805667545,
-    "league_rating": 1520.5726722267018,
-    "wcr_rating": 57.348018326057776,
-    "played": 1,
-    "won": 1,
-    "drawn": 0,
-    "lost": 0,
-    "form": "W",
-    "logo": "",
-    "recent_matches": [
-      {
-        "date": "2026-09-12",
-        "opponent": "Ohio State",
-        "score": "14–7",
-        "result": "W"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "navy_uni",
     "name": "Navy",
     "slug": "navy",
@@ -10762,6 +10735,33 @@
         "date": "2026-08-29",
         "opponent": "St. Bonaventure",
         "score": "50–0",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "penn_state_uni",
+    "name": "Penn State",
+    "slug": "penn-state",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "University Park",
+    "country": "USA",
+    "global_rating": 1551.4316805667545,
+    "league_rating": 1520.5726722267018,
+    "wcr_rating": 57.348018326057776,
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "form": "W",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-12",
+        "opponent": "Ohio State",
+        "score": "14–7",
         "result": "W"
       }
     ],
@@ -15683,33 +15683,6 @@
     "history": []
   },
   {
-    "team_id": "clemson_uni",
-    "name": "Clemson",
-    "slug": "clemson",
-    "rank": null,
-    "league": "USA Collegiate Rugby",
-    "city": "Clemson",
-    "country": "USA",
-    "global_rating": 1461.4316805667545,
-    "league_rating": 1484.5726722267018,
-    "wcr_rating": 44.472259956105724,
-    "played": 1,
-    "won": 0,
-    "drawn": 0,
-    "lost": 1,
-    "form": "L",
-    "logo": "",
-    "recent_matches": [
-      {
-        "date": "2026-08-29",
-        "opponent": "Belmont Abbey",
-        "score": "0–36",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "texas_am_uni",
     "name": "Texas A&M",
     "slug": "texas-a-m",
@@ -15731,6 +15704,33 @@
         "date": "2026-08-29",
         "opponent": "Southern Nazarene",
         "score": "15–32",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "clemson_uni",
+    "name": "Clemson",
+    "slug": "clemson",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Clemson",
+    "country": "USA",
+    "global_rating": 1461.4316805667545,
+    "league_rating": 1484.5726722267018,
+    "wcr_rating": 44.472259956105724,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Belmont Abbey",
+        "score": "0–36",
         "result": "L"
       }
     ],
