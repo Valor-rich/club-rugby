@@ -1485,7 +1485,7 @@
   },
   {
     "team_id": "auckland_university_prem",
-    "name": "Auckland University",
+    "name": "Auckland University Vipers",
     "slug": "auckland-university",
     "rank": 7,
     "league": "ARU Gallaher Shield",
@@ -1915,7 +1915,7 @@
       },
       {
         "date": "2026-05-09",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "29–19",
         "result": "W"
       },
@@ -1951,7 +1951,7 @@
       },
       {
         "date": "2026-07-04",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "21–27",
         "result": "L"
       }
@@ -4332,7 +4332,7 @@
       },
       {
         "date": "2026-05-16",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "19–29",
         "result": "L"
       },
@@ -6601,7 +6601,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "28–35",
         "result": "L"
       },
@@ -6655,7 +6655,7 @@
       },
       {
         "date": "2026-07-11",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "25–31",
         "result": "L"
       }
@@ -8570,7 +8570,7 @@
       },
       {
         "date": "2026-05-23",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "29–19",
         "result": "W"
       },
@@ -8594,7 +8594,7 @@
       },
       {
         "date": "2026-06-27",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "14–29",
         "result": "L"
       }
@@ -13085,7 +13085,7 @@
     "recent_matches": [
       {
         "date": "2026-04-18",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "31–45",
         "result": "L"
       },
@@ -14604,7 +14604,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "14–64",
         "result": "L"
       },
@@ -15282,7 +15282,7 @@
       },
       {
         "date": "2026-06-06",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "5–75",
         "result": "L"
       },
@@ -17169,7 +17169,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "0–78",
         "result": "L"
       },
@@ -17916,7 +17916,7 @@
       },
       {
         "date": "2026-06-13",
-        "opponent": "Auckland University",
+        "opponent": "Auckland University Vipers",
         "score": "0–52",
         "result": "L"
       },
