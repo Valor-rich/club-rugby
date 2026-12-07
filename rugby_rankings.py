@@ -28,6 +28,10 @@ K_REGULAR = 20.0
 K_PLAYOFF = 30.0
 K_FINAL = 35.0
 CHAMPIONSHIP_WIN_BONUS = 20.0
+CHAMPIONSHIP_BONUS_BY_DIVISION = {"D1": 20.0, "D1A": 20.0, "D1AA": 15.0, "D1-AA": 15.0, "D2": 10.0, "D2/D3": 5.0, "D3": 5.0, "DEVELOPMENTAL": 0.0}
+
+def championship_bonus(division):
+    return CHAMPIONSHIP_BONUS_BY_DIVISION.get(str(division).strip().upper(), 0.0)
 MARGIN_CAP = 1.8
 SD_FLOOR = 60.0
 SIGMA_GLOBAL = 150.0
@@ -172,15 +176,15 @@ def load_league_strengths(leagues, base_dir):
     return lsis
 
 # ----------------------- ELO -----------------------
-def update_match(rh, ra, hs, as_, stage, neutral):
+def update_match(rh, ra, hs, as_, stage, neutral, division="D1"):
     H = 0 if neutral else HGA
     eh = expected_score(rh+H, ra)
     ea = 1-eh
     sh, sa = (1,0) if hs>as_ else ((0,1) if hs<as_ else (0.5,0.5))
     M = margin_multiplier(hs-as_)
     K = k_by_stage(stage)
-    bonus_h = CHAMPIONSHIP_WIN_BONUS if stage == "final" and hs > as_ else 0.0
-    bonus_a = CHAMPIONSHIP_WIN_BONUS if stage == "final" and as_ > hs else 0.0
+    bonus_h = championship_bonus(division) if stage == "final" and hs > as_ else 0.0
+    bonus_a = championship_bonus(division) if stage == "final" and as_ > hs else 0.0
     return rh + K*M*(sh-eh) + bonus_h, ra + K*M*(sa-ea) + bonus_a
 
 def stage_from_row(row):
@@ -235,7 +239,7 @@ def compute_league_elos_by_season(matches):
                 h,a = r["home_team_id"], r["away_team_id"]
                 hs,as_ = int(r["home_score"]), int(r["away_score"])
                 stage = stage_from_row(r); neutral = bool(r["is_neutral"])
-                newH, newA = update_match(ratings.get(h,ELO_CENTER), ratings.get(a,ELO_CENTER), hs, as_, stage, neutral)
+                newH, newA = update_match(ratings.get(h,ELO_CENTER), ratings.get(a,ELO_CENTER), hs, as_, stage, neutral, r.get("level", "D1"))
                 ratings[h], ratings[a] = newH, newA
 
             last_ratings = ratings.copy()

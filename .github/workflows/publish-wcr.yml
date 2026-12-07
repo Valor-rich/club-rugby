@@ -44,6 +44,8 @@ jobs:
       - if: steps.data.outputs.rebuild == 'true'
         run: pip install pandas==2.2.3 numpy==1.26.4
       - if: steps.data.outputs.rebuild == 'true'
+        run: python -m unittest test_championship_bonus
+      - if: steps.data.outputs.rebuild == 'true'
         run: python publish_wcr.py
       - run: python maintain_site.py
       - name: Commit validated website changes
