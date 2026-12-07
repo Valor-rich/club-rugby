@@ -147,11 +147,11 @@ iowa_central_uni,Iowa Central,NCR Big Rivers Rugby Conference D1,,Fort Dodge,Iow
 drury_uni,Drury,NCR Big Rivers Rugby Conference D1,,Springfield,Missouri,USA,,,,,,,,,,,,,,,,,University,NCR,Drury University
 adrian_uni,Adrian,NCR Big Rivers Rugby Conference D1,,Adrian,Michigan,USA,,,,,,,,,,,,,,,,,University,NCR,Adrian College
 iowa_state_uni,Iowa State,USA Collegiate Rugby,,Ames,Iowa,USA,,,,,,,,,,,,,,,,,University,,Iowa State University
-arkansas_uni,Arkansas,USA Collegiate Rugby,,Fayetteville,Arkansas,USA,,,,,,,,,,,,,,,,,University,,University of Arkansas
+arkansas_uni,Arkansas,NCR Great Plains Rugby Conference D1AA,,Fayetteville,Arkansas,USA,,,,,,,,,,,,,,,,,University,NCR,University of Arkansas
 lindenwood_uni,Lindenwood,CRAA D1A Midwest,,St. Charles,Missouri,USA,,,,,,,,,,,,,,,,,University,CRAA,Lindenwood University
 davenport_uni,Davenport,CRAA D1A Midwest,,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,CRAA,Davenport University
 texas_am_uni,Texas A&M,USA Collegiate Rugby,,College Station,Texas,USA,,,,,,,,,,,,,,,,,University,,Texas A&M University
-oklahoma_uni,Oklahoma,USA Collegiate Rugby,,Norman,Oklahoma,USA,,,,,,,,,,,,,,,,,University,,University of Oklahoma
+oklahoma_uni,Oklahoma,NCR Great Plains Rugby Conference D1AA,,Norman,Oklahoma,USA,,,,,,,,,,,,,,,,,University,NCR,University of Oklahoma
 air_force_uni,Air Force,CRAA D1A Rocky Mountain,,Colorado Springs,Colorado,USA,,,,,,,,,,,,,,,,,University,CRAA,United States Air Force Academy
 byu_uni,BYU,CRAA D1A Rocky Mountain,,Provo,Utah,USA,,,,,,,,,,,,,,,,,University,CRAA,
 colorado_state_uni,Colorado State,CRAA D1A Rocky Mountain,,Fort Collins,Colorado,USA,,,,,,,,,,,,,,,,,University,CRAA,
@@ -176,3 +176,9 @@ grand_canyon_uni,Grand Canyon,CRAA D1A Independent,,Phoenix,Arizona,USA,,,,,,,,,
 arizona_uni,Arizona,CRAA D1A Independent,,Tucson,Arizona,USA,,,,,,,,,,,,,,,,,University,CRAA,
 california_uni,California,CRAA D1A Independent,,Berkeley,California,USA,,,,,,,,,,,,,,,,,University,CRAA,
 western_washington_uni,Western Washington,CRAA D1A Independent,,Bellingham,Washington,USA,,,,,,,,,,,,,,,,,University,CRAA,
+missouri_uni,Missouri,NCR Great Plains Rugby Conference D1AA,,Columbia,Missouri,USA,,,,,,,,,,,,,,,,,University,NCR,
+kansas_state_uni,Kansas State,NCR Great Plains Rugby Conference D1AA,,Manhattan,Kansas,USA,,,,,,,,,,,,,,,,,University,NCR,
+kansas_uni,Kansas,NCR Great Plains Rugby Conference D1AA,,Lawrence,Kansas,USA,,,,,,,,,,,,,,,,,University,NCR,
+oklahoma_state_uni,Oklahoma State,NCR Great Plains Rugby Conference D1AA,,Stillwater,Oklahoma,USA,,,,,,,,,,,,,,,,,University,NCR,
+nebraska_uni,Nebraska,NCR Great Plains Rugby Conference D1AA,,Lincoln,Nebraska,USA,,,,,,,,,,,,,,,,,University,NCR,
+northern_iowa_uni,Northern Iowa,USA Collegiate Rugby,,Cedar Falls,Iowa,USA,,,,,,,,,,,,,,,,,University,,

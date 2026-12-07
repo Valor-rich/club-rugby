@@ -223,9 +223,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,drury_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,adrian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,iowa_state_uni,usa-collegiate-pending,,,,
-2026,arkansas_uni,usa-collegiate-pending,,,,
 2026,texas_am_uni,usa-collegiate-pending,,,,
-2026,oklahoma_uni,usa-collegiate-pending,,,,
 2026,southern_nazarene_uni,ncr-d1-independents,D1,,NCR,Independent
 2026,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
 2026,byu_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
@@ -265,3 +263,11 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,arizona_uni,craa-d1a-independent,D1A,,CRAA,Independent
 2026,california_uni,craa-d1a-independent,D1A,,CRAA,Independent
 2026,western_washington_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2026,oklahoma_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,arkansas_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,missouri_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,kansas_state_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,kansas_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,oklahoma_state_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,nebraska_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
+2026,northern_iowa_uni,usa-collegiate-pending,,,,
