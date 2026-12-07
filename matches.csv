@@ -267,28 +267,28 @@ SNU-2026-0003,19/09/2026,2026,NCR D1 Independents,D1,southern_nazarene_uni,South
 SNU-2026-0004,10/10/2026,2026,NCR D1 Independents,D1,southern_nazarene_uni,Southern Nazarene,air_force_uni,Air Force,,Hays,USA,63,3,TRUE,FALSE,NONE,NON_CONFERENCE
 SNU-2026-0005,24/10/2026,2026,NCR D1 Independents,D1,southern_nazarene_uni,Southern Nazarene,iowa_central_uni,Iowa Central,SNU Rugby Pitch,Bethany,USA,45,7,FALSE,FALSE,NONE,NON_CONFERENCE
 SNU-2026-0006,31/10/2026,2026,NCR D1 Independents,D1,ucla_uni,UCLA,southern_nazarene_uni,Southern Nazarene,,Los Angeles,USA,33,35,FALSE,FALSE,NONE,NON_CONFERENCE
-GPRC-2026-0001,05/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,oklahoma_state_uni,Missouri university field,Columbia,USA,43,0,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0002,12/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_uni,Oklahoma,nebraska_uni,Oklahoma university field,Norman,USA,65,0,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0003,18/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,arkansas_uni,Oklahoma State university field,Stillwater,USA,13,38,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0004,19/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_uni,Oklahoma,kansas_uni,Oklahoma university field,Norman,USA,67,24,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0005,19/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,kansas_state_uni,Nebraska university field,Lincoln,USA,0,45,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0006,26/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,arkansas_uni,Nebraska university field,Lincoln,USA,5,43,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0007,26/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,kansas_state_uni,Oklahoma State university field,Stillwater,USA,15,48,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0008,26/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,oklahoma_uni,Missouri university field,Columbia,USA,10,21,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0009,03/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_state_uni,Kansas State,missouri_uni,Kansas State university field,Manhattan,USA,19,28,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0010,03/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,oklahoma_state_uni,Kansas university field,Lawrence,USA,71,3,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0011,10/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,arkansas_uni,Missouri university field,Columbia,USA,46,14,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0012,10/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,nebraska_uni,Kansas university field,Lawrence,USA,73,9,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0013,16/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_uni,Oklahoma,oklahoma_state_uni,Oklahoma university field,Norman,USA,70,10,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0014,17/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkansas_uni,Arkansas,kansas_state_uni,Arkansas university field,Fayetteville,USA,12,43,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0015,17/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,kansas_uni,Missouri university field,Columbia,USA,47,5,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0016,24/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkansas_uni,Arkansas,kansas_uni,Arkansas university field,Fayetteville,USA,31,20,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0017,24/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_state_uni,Kansas State,oklahoma_uni,Kansas State university field,Manhattan,USA,12,29,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0018,24/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,missouri_uni,Nebraska university field,Lincoln,USA,0,46,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0019,30/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkansas_uni,Arkansas,oklahoma_uni,Arkansas university field,Fayetteville,USA,15,20,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0020,31/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,nebraska_uni,Oklahoma State university field,Stillwater,USA,41,5,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0021,31/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,kansas_state_uni,Kansas university field,Lawrence,USA,20,27,FALSE,FALSE,NONE,CONFERENCE
-GPRC-2026-0022,05/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,northern_iowa_uni,Nebraska university field,Lincoln,USA,0,61,FALSE,FALSE,NONE,NON_CONFERENCE
+GPRC-2026-0001,05/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,oklahoma_state_uni,Oklahoma State,Missouri university field,Columbia,USA,43,0,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0002,12/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_uni,Oklahoma,nebraska_uni,Nebraska,Oklahoma university field,Norman,USA,65,0,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0003,18/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,arkansas_uni,Arkansas,Oklahoma State university field,Stillwater,USA,13,38,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0004,19/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_uni,Oklahoma,kansas_uni,Kansas,Oklahoma university field,Norman,USA,67,24,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0005,19/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,kansas_state_uni,Kansas State,Nebraska university field,Lincoln,USA,0,45,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0006,26/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,arkansas_uni,Arkansas,Nebraska university field,Lincoln,USA,5,43,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0007,26/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,kansas_state_uni,Kansas State,Oklahoma State university field,Stillwater,USA,15,48,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0008,26/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,oklahoma_uni,Oklahoma,Missouri university field,Columbia,USA,10,21,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0009,03/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_state_uni,Kansas State,missouri_uni,Missouri,Kansas State university field,Manhattan,USA,19,28,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0010,03/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,oklahoma_state_uni,Oklahoma State,Kansas university field,Lawrence,USA,71,3,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0011,10/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,arkansas_uni,Arkansas,Missouri university field,Columbia,USA,46,14,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0012,10/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,nebraska_uni,Nebraska,Kansas university field,Lawrence,USA,73,9,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0013,16/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_uni,Oklahoma,oklahoma_state_uni,Oklahoma State,Oklahoma university field,Norman,USA,70,10,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0014,17/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkansas_uni,Arkansas,kansas_state_uni,Kansas State,Arkansas university field,Fayetteville,USA,12,43,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0015,17/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,missouri_uni,Missouri,kansas_uni,Kansas,Missouri university field,Columbia,USA,47,5,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0016,24/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkansas_uni,Arkansas,kansas_uni,Kansas,Arkansas university field,Fayetteville,USA,31,20,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0017,24/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_state_uni,Kansas State,oklahoma_uni,Oklahoma,Kansas State university field,Manhattan,USA,12,29,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0018,24/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,missouri_uni,Missouri,Nebraska university field,Lincoln,USA,0,46,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0019,30/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkansas_uni,Arkansas,oklahoma_uni,Oklahoma,Arkansas university field,Fayetteville,USA,15,20,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0020,31/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,nebraska_uni,Nebraska,Oklahoma State university field,Stillwater,USA,41,5,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0021,31/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,kansas_state_uni,Kansas State,Kansas university field,Lawrence,USA,20,27,FALSE,FALSE,NONE,CONFERENCE
+GPRC-2026-0022,05/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,northern_iowa_uni,Northern Iowa,Nebraska university field,Lincoln,USA,0,61,FALSE,FALSE,NONE,NON_CONFERENCE
 CRAA-CAL-2025-0001,03/11/2024,2025,CRAA D1A California,D1A,san_diego_state_uni,San Diego State,saint_marys_uni,Saint Mary's,SDSU,San Diego,USA,0,115,FALSE,FALSE,NONE,CONFERENCE
 CRAA-CAL-2025-0002,10/11/2024,2025,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz,saint_marys_uni,Saint Mary's,UC Santa Cruz,Santa Cruz,USA,15,109,FALSE,FALSE,NONE,CONFERENCE
 CRAA-CAL-2025-0003,17/11/2024,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,sacramento_state_uni,Sacramento State,Cal Poly San Luis Obispo,San Luis Obispo,USA,81,0,FALSE,FALSE,NONE,CONFERENCE
