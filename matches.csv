@@ -510,3 +510,7 @@ CRAA-SPR-2026-0087,19/09/2025,2026,USA Collegiate Rugby,D1A,indiana_uni,Indiana,
 CRAA-SPR-2026-0088,13/09/2025,2026,USA Collegiate Rugby,D1A,wisconsin_uni,Wisconsin,michigan_state_uni,Michigan State,University Bay Fields,Madison,USA,35,14,FALSE,FALSE,NONE,NON_CONFERENCE
 CRAA-SPR-2026-0089,06/09/2025,2026,USA Collegiate Rugby,D1A,mount_st_marys_uni,Mount St. Mary's,davenport_uni,Davenport,Echo Field,Emmitsburg,USA,29,14,FALSE,FALSE,NONE,NON_CONFERENCE
 CRAA-SPR-2026-0090,06/09/2025,2026,USA Collegiate Rugby,D1A,navy_uni,Navy,queens_charlotte_uni,Queens,Prusmack Rugby Center,Annapolis,USA,50,14,FALSE,FALSE,NONE,NON_CONFERENCE
+BR-2026-0023,31/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,iowa_central_uni,Iowa Central,Marian University,Indianapolis,USA,40,11,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+BR-2026-0024,31/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,aquinas_uni,Aquinas,indiana_tech_uni,Indiana Tech,Aquinas College,Grand Rapids,USA,50,13,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+BR-2026-0025,07/11/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,aquinas_uni,Aquinas,Marian University,Indianapolis,USA,18,12,FALSE,TRUE,NONE,CONFERENCE_PLAYOFF
+BR-2026-0026,07/11/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,iowa_central_uni,Iowa Central,Indiana Tech,Fort Wayne,USA,25,22,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
