@@ -116,7 +116,7 @@ siena_uni,Siena,NCR Liberty Rugby Conference D1,,Loudonville,New York,USA,,,,,,,
 southern_nazarene_uni,Southern Nazarene,NCR D1 Independents,,Bethany,Oklahoma,USA,SNU Rugby Pitch,,,,,,,,,,,,,,,,University,NCR,Southern Nazarene University
 marian_uni,Marian,NCR Big Rivers Rugby Conference D1,,Indianapolis,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Marian University
 indiana_uni,Indiana,NCR Big Ten Men's Rugby,,Bloomington,Indiana,USA,,,,,,,,,,,,,,,,,University,NCR,Indiana University
-wingate_uni,Wingate,USA Collegiate Rugby,,Wingate,North Carolina,USA,,,,,,,,,,,,,,,,,University,,Wingate University
+wingate_uni,Wingate,NCR D1 Independents,,Wingate,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,Wingate University
 st_thomas_fl_uni,St. Thomas (FL),CRAA D1A Independent,,Miami Gardens,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,St. Thomas University
 brown_uni,Brown,NCR Liberty Rugby Conference D1,,Providence,Rhode Island,USA,,,,,,,,,,,,,,,,,University,NCR,Brown University
 dartmouth_uni,Dartmouth,NCR Liberty Rugby Conference D1,,Hanover,New Hampshire,USA,,,,,,,,,,,,,,,,,University,NCR,Dartmouth College
@@ -206,3 +206,8 @@ claremont_uni,Claremont,CRAA D1AA California Rugby Competition,,Claremont,Califo
 nevada_reno_uni,Nevada Reno,CRAA D1AA California Rugby Competition,,Reno,Nevada,USA,"University of Nevada, Reno",,,,,,,,,,,,,,,,University,CRAA,"University of Nevada, Reno"
 stanford_uni,Stanford,CRAA D1AA California Rugby Competition,,Stanford,California,USA,Steuber Rugby Stadium,,,,,,,,,,,,,,,,University,CRAA,Stanford University
 fresno_state_uni,Fresno State,CRAA D1AA California Rugby Competition,,Fresno,California,USA,Kinesiology Field,,,,,,,,,,,,,,,,University,CRAA,"California State University, Fresno"
+east_carolina_uni,East Carolina,USA Collegiate Rugby,,Greenville,North Carolina,USA,,,,,,,,,,,,,,,,,University,,East Carolina University
+charlotte_uni,Charlotte,USA Collegiate Rugby,,Charlotte,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina at Charlotte
+vmi_uni,VMI,USA Collegiate Rugby,,Lexington,Virginia,USA,,,,,,,,,,,,,,,,,University,,Virginia Military Institute
+north_carolina_uni,North Carolina,USA Collegiate Rugby,,Chapel Hill,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina at Chapel Hill
+unc_wilmington_uni,UNC Wilmington,USA Collegiate Rugby,,Wilmington,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina Wilmington

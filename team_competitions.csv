@@ -189,7 +189,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,kutztown_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
 2026,belmont_abbey_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
 2026,wheeling_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
-2026,wingate_uni,usa-collegiate-pending,,,,
 2026,brown_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
 2026,dartmouth_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
 2026,fairfield_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
@@ -305,3 +304,9 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2025,nevada_reno_uni,craa-california-d1aa,D1AA,,CRAA,California
 2025,stanford_uni,craa-california-d1aa,D1AA,,CRAA,California
 2025,fresno_state_uni,craa-california-d1aa,D1AA,,CRAA,California
+2026,east_carolina_uni,usa-collegiate-pending,,,,
+2026,charlotte_uni,usa-collegiate-pending,,,,
+2026,vmi_uni,usa-collegiate-pending,,,,
+2026,north_carolina_uni,usa-collegiate-pending,,,,
+2026,unc_wilmington_uni,usa-collegiate-pending,,,,
+2026,wingate_uni,ncr-d1-independents,D1,,NCR,Independent
