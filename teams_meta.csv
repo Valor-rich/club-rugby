@@ -190,8 +190,8 @@ auburn_uni,Auburn University Tigers,SEC Rugby Conference,assets/logos/,Auburn,Al
 georgia_uni,University of Georgia Bulldogs,SEC Rugby Conference,assets/logos/,Athens,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,University of Georgia,Bulldogs
 kennesaw_uni,Kennesaw State University Owls,SEC Rugby Conference,assets/logos/,Kennesaw,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,Kennesaw State University,Owls
 lander_uni,Lander University Bearcats,USA Collegiate Rugby,assets/logos/,Greenwood,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Lander University,Bearcats
-memphis_uni,University of Memphis Tigers,USA Collegiate Rugby,assets/logos/,Memphis,Tennessee,USA,,,,,,,,,,,,,,,,,University,,University of Memphis,Tigers
-tennessee_tech_uni,Tennessee Tech University Golden Eagles,USA Collegiate Rugby,assets/logos/,Cookeville,Tennessee,USA,,,,,,,,,,,,,,,,,University,,Tennessee Technological University,Golden Eagles
+memphis_uni,University of Memphis Tigers,SEC Rugby Conference,assets/logos/,Memphis,Tennessee,USA,,,,,,,,,,,,,,,,,University,,University of Memphis,Tigers
+tennessee_tech_uni,Tennessee Tech University Golden Eagles,SEC Rugby Conference,assets/logos/,Cookeville,Tennessee,USA,,,,,,,,,,,,,,,,,University,,Tennessee Technological University,Golden Eagles
 florida_uni,University of Florida Gators,USA Collegiate Rugby,assets/logos/,Gainesville,Florida,USA,,,,,,,,,,,,,,,,,University,,University of Florida,Gators
 virginia_tech_uni,Virginia Tech Hokies,USA Collegiate Rugby,assets/logos/,Blacksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,,Virginia Polytechnic Institute and State University,Hokies
 coastal_carolina_uni,Coastal Carolina University Chanticleers,USA Collegiate Rugby,assets/logos/,Conway,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Coastal Carolina University,Chanticleers
@@ -215,3 +215,19 @@ puketapapa_roskill_prem,Puketapapa Roskill,ARU Gallaher Shield,,Auckland,,New Ze
 waitakere_city_prem,Waitakere City,ARU Gallaher Shield,,Auckland,,New Zealand,Trust Stadium,,,,,,Central Park,Henderson,,,,User supplied venue,,Auckland Rugby Union,,Blues,Traditional,,,
 east_tamaki_prem,East Tamaki,ARU Gallaher Shield,,Auckland,,New Zealand,East Tamaki Reserve,,,,,,,East Tamaki,,,,User supplied venue,,Auckland Rugby Union,,Blues,Traditional,,,
 otahuhu_prem,Otahuhu,ARU Gallaher Shield,,Auckland,,New Zealand,Sturges Park,,,,,,,Otahuhu,,,,Usual home ground (inferred),,Auckland Rugby Union,,Blues,Traditional,,,
+vanderbilt_uni,Vanderbilt University Commodores,SEC Rugby Conference,,Nashville,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,,
+georgia_tech_uni,Georgia Tech Yellow Jackets,SEC Rugby Conference,,Atlanta,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+north_alabama_uni,University of North Alabama Lions,SEC Rugby Conference,,Florence,Alabama,USA,,,,,,,,,,,,,,,,,University,NCR,,
+middle_tennessee_uni,Middle Tennessee State University Blue Raiders,SEC Rugby Conference,,Murfreesboro,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,,
+eastern_kentucky_uni,Eastern Kentucky University Colonels,SEC Rugby Conference,,Richmond,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,,
+western_kentucky_uni,Western Kentucky University Hilltoppers,SEC Rugby Conference,,Bowling Green,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,,
+sewanee_uni,Sewanee Tigers,SEC Rugby Conference,,Sewanee,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,,
+tulane_uni,Tulane University Green Wave,SEC Rugby Conference,,New Orleans,Louisiana,USA,,,,,,,,,,,,,,,,,University,NCR,,
+ole_miss_uni,University of Mississippi Rebels,SEC Rugby Conference,,Oxford,Mississippi,USA,,,,,,,,,,,,,,,,,University,NCR,,
+mississippi_state_uni,Mississippi State University Bulldogs,SEC Rugby Conference,,Starkville,Mississippi,USA,,,,,,,,,,,,,,,,,University,NCR,,
+louisiana_tech_uni,Louisiana Tech University Bulldogs,SEC Rugby Conference,,Ruston,Louisiana,USA,,,,,,,,,,,,,,,,,University,NCR,,
+southeastern_louisiana_uni,Southeastern Louisiana University Lions,SEC Rugby Conference,,Hammond,Louisiana,USA,,,,,,,,,,,,,,,,,University,NCR,,
+north_georgia_uni,University of North Georgia Nighthawks,SEC Rugby Conference,,Dahlonega,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+georgia_college_uni,Georgia College & State University Bobcats,SEC Rugby Conference,,Milledgeville,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+lee_uni,Lee University Flames,SEC Rugby Conference,,Cleveland,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,,
+tennessee_reserves_uni,University of Tennessee Volunteers (Reserves),SEC Rugby Conference,,Knoxville,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,,

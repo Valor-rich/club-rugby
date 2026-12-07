@@ -1,0 +1,3 @@
+match_id,date_utc,season,competition_id,home_team_id,away_team_id,forfeit,home_score,away_score,match_type
+SCRC-2026-F001,31/10/2026,2026,ncr-sec-d1aa,georgia_tech_uni,ole_miss_uni,AWAY,0,0,CONFERENCE_PLAYOFF
+SCRC-2026-F002,07/11/2026,2026,ncr-sec-d1aa,vanderbilt_uni,tulane_uni,AWAY,0,0,CONFERENCE_FINAL

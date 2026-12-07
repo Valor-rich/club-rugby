@@ -283,8 +283,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,georgia_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,kennesaw_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,lander_uni,usa-collegiate-pending,,,,
-2026,memphis_uni,usa-collegiate-pending,,,,
-2026,tennessee_tech_uni,usa-collegiate-pending,,,,
 2026,florida_uni,usa-collegiate-pending,,,,
 2026,virginia_tech_uni,usa-collegiate-pending,,,,
 2026,coastal_carolina_uni,usa-collegiate-pending,,,,
@@ -406,3 +404,21 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2023,papatoetoe_prem,aru-gallaher-shield,D1,,,
 2023,eden_prem,aru-gallaher-shield,D1,,,
 2023,waitemata_prem,aru-gallaher-shield,D1,,,
+2026,vanderbilt_uni,ncr-sec-d1aa,D3,,NCR,East
+2026,tennessee_tech_uni,ncr-sec-d1aa,D2,,NCR,East
+2026,georgia_tech_uni,ncr-sec-d1aa,D2,,NCR,East
+2026,north_alabama_uni,ncr-sec-d1aa,D2/D3,,NCR,East
+2026,middle_tennessee_uni,ncr-sec-d1aa,D2/D3,,NCR,East
+2026,eastern_kentucky_uni,ncr-sec-d1aa,D2/D3,,NCR,East
+2026,western_kentucky_uni,ncr-sec-d1aa,D2/D3,,NCR,East
+2026,sewanee_uni,ncr-sec-d1aa,D2/D3,,NCR,East
+2026,memphis_uni,ncr-sec-d1aa,D2,,NCR,West
+2026,tulane_uni,ncr-sec-d1aa,D3,,NCR,West
+2026,ole_miss_uni,ncr-sec-d1aa,D2,,NCR,West
+2026,mississippi_state_uni,ncr-sec-d1aa,D2/D3,,NCR,West
+2026,louisiana_tech_uni,ncr-sec-d1aa,D2/D3,,NCR,West
+2026,southeastern_louisiana_uni,ncr-sec-d1aa,D2/D3,,NCR,West
+2026,north_georgia_uni,ncr-sec-d1aa,Developmental,,NCR,Developmental
+2026,georgia_college_uni,ncr-sec-d1aa,Developmental,,NCR,Developmental
+2026,lee_uni,ncr-sec-d1aa,Developmental,,NCR,Developmental
+2026,tennessee_reserves_uni,ncr-sec-d1aa,Developmental,,NCR,Reserves
