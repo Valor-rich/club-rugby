@@ -1,0 +1,4 @@
+match_id,date_utc,season,competition_id,home_team_id,away_team_id,forfeit,home_score,away_score,match_type
+MAC-2026-F17,17/10/2026,2026,ncr-mac-d1aa,cincinnati_uni,western_michigan_uni,HOME,0,0,CONFERENCE
+MAC-2026-F24,24/10/2026,2026,ncr-mac-d1aa,cincinnati_uni,bowling_green_uni,HOME,0,0,CONFERENCE
+MAC-2026-F31,31/10/2026,2026,ncr-mac-d1aa,louisville_uni,cincinnati_uni,AWAY,0,0,CONFERENCE

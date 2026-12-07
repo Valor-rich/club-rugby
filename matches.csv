@@ -353,3 +353,12 @@ SEC-2026-0025,07/11/2026,2026,SEC Rugby Conference,D1AA,clemson_uni,Clemson,geor
 SEC-2026-0026,05/09/2026,2026,SEC Rugby Conference,D1AA,tennessee_uni,Tennessee,louisville_uni,Louisville,,Knoxville,USA,27,29,FALSE,FALSE,NONE,NON_CONFERENCE
 SEC-2026-0027,12/09/2026,2026,SEC Rugby Conference,D1AA,tennessee_uni,Tennessee,virginia_tech_uni,Virginia Tech,,Knoxville,USA,45,0,FALSE,FALSE,NONE,NON_CONFERENCE
 SEC-2026-0028,19/09/2026,2026,SEC Rugby Conference,D1AA,south_carolina_uni,South Carolina,coastal_carolina_uni,Coastal Carolina,,Columbia,USA,61,0,FALSE,FALSE,NONE,NON_CONFERENCE
+MAC-2026-0001,26/09/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,bowling_green_uni,Bowling Green,western_michigan_uni,Western Michigan,,Bowling Green,USA,53,27,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0002,26/09/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,cincinnati_uni,Cincinnati,louisville_uni,Louisville,,Cincinnati,USA,0,75,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0003,03/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,western_michigan_uni,Western Michigan,cincinnati_uni,Cincinnati,,Kalamazoo,USA,102,0,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0004,03/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,louisville_uni,Louisville,bowling_green_uni,Bowling Green,,Louisville,USA,24,15,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0005,10/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,western_michigan_uni,Western Michigan,louisville_uni,Louisville,,Kalamazoo,USA,22,27,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0006,17/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,bowling_green_uni,Bowling Green,louisville_uni,Louisville,,Bowling Green,USA,43,24,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0007,31/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,western_michigan_uni,Western Michigan,bowling_green_uni,Bowling Green,,Kalamazoo,USA,19,47,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0008,07/11/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,bowling_green_uni,Bowling Green,cincinnati_uni,Cincinnati,,Bowling Green,USA,54,22,FALSE,FALSE,NONE,CONFERENCE
+MAC-2026-0009,07/11/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,louisville_uni,Louisville,western_michigan_uni,Western Michigan,,Louisville,USA,29,12,FALSE,FALSE,NONE,CONFERENCE

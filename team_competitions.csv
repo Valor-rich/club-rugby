@@ -205,13 +205,10 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,purdue_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,illinois_uni,ncr-big-ten-d1,D1,,NCR,West
-2026,western_michigan_uni,usa-collegiate-pending,,,,
 2026,grand_valley_state_dev_uni,usa-collegiate-pending,,,,
-2026,bowling_green_uni,usa-collegiate-pending,,,,
 2026,ucla_uni,usa-collegiate-pending,,,,
 2026,trine_uni,usa-collegiate-pending,,,,
 2026,iowa_uni,usa-collegiate-pending,,,,
-2026,louisville_uni,usa-collegiate-pending,,,,
 2026,marian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,aquinas_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,indiana_tech_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
@@ -293,3 +290,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,florida_uni,usa-collegiate-pending,,,,
 2026,virginia_tech_uni,usa-collegiate-pending,,,,
 2026,coastal_carolina_uni,usa-collegiate-pending,,,,
+2026,louisville_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
+2026,bowling_green_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
+2026,western_michigan_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
+2026,cincinnati_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
