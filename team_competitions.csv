@@ -205,7 +205,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,purdue_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,illinois_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,grand_valley_state_dev_uni,usa-collegiate-pending,,,,
-2026,ucla_uni,usa-collegiate-pending,,,,
 2026,trine_uni,usa-collegiate-pending,,,,
 2026,iowa_uni,usa-collegiate-pending,,,,
 2026,marian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
@@ -310,3 +309,8 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,north_carolina_uni,usa-collegiate-pending,,,,
 2026,unc_wilmington_uni,usa-collegiate-pending,,,,
 2026,wingate_uni,ncr-d1-independents,D1,,NCR,Independent
+2026,ucla_uni,ncr-d1-independents,D1,,NCR,Independent
+2026,brown_uni,ncr-scholars-cup-d1,D1,,NCR,Scholars Cup
+2026,dartmouth_uni,ncr-scholars-cup-d1,D1,,NCR,Scholars Cup
+2026,notre_dame_uni,ncr-scholars-cup-d1,D1,,NCR,Scholars Cup
+2026,ucla_uni,ncr-scholars-cup-d1,D1,,NCR,Scholars Cup
