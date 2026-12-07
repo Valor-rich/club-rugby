@@ -80,13 +80,13 @@ MWRU Men's D1,cincinnati_wolfhounds_prem,1457.7579373021285,Cincinnati,USA,Cinci
 MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,8,2,0,6,WLLLW,Traditional,,,41.76984161323216
 MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,Traditional,,,38.50800104451939
 MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,Traditional,,,33.28237012691446
-NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1587.2089103752612,St. Bonaventure,USA,St. Bonaventure University Bonnies,,,,,,,,,,12,9,0,3,WLWWW,University,NCR,St. Bonaventure University,62.293270971278496
-NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1576.9475300214997,Charlotte,USA,Queens University of Charlotte Royals,,,,,,,,,,15,10,0,5,WWWLW,University,NCR,Queens University of Charlotte,60.89606813691382
-NCR Atlantic Rugby Conference D1,walsh_uni,1556.5712033046416,North Canton,USA,Walsh University Cavaliers,,,,,,,,,,9,7,0,2,WLWWL,University,NCR,Walsh University,58.07005856734745
+NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1615.627329037637,St. Bonaventure,USA,St. Bonaventure University Bonnies,,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,66.05182155418517
+NCR Atlantic Rugby Conference D1,walsh_uni,1589.0116400344014,North Canton,USA,Walsh University Cavaliers,,,,,,,,,,11,9,0,2,WWLWW,University,NCR,Walsh University,62.53670916773941
+NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1560.7183646543676,Charlotte,USA,Queens University of Charlotte Royals,,,,,,,,,,16,10,0,6,WWLWL,University,NCR,Queens University of Charlotte,58.65019036855664
 NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1543.0764794586999,Belmont,USA,Belmont Abbey College Crusaders,,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,56.16763300014549
-NCR Atlantic Rugby Conference D1,kutztown_uni,1498.2520780971126,Kutztown,USA,Kutztown University Golden Bears,,,,,,,,,,10,5,1,4,LWLWL,University,NCR,Kutztown University,49.748455939874326
+NCR Atlantic Rugby Conference D1,kutztown_uni,1484.7626323149718,Kutztown,USA,Kutztown University Golden Bears,,,,,,,,,,11,5,1,5,WLWLL,University,NCR,Kutztown University,47.80857134278835
 NCR Atlantic Rugby Conference D1,wheeling_uni,1450.3410343492615,Wheeling,USA,Wheeling University Cardinals,,,,,,,,,,8,2,0,6,LLLWL,University,NCR,Wheeling University,42.90177120047006
-NCR Big Rivers Rugby Conference D1,marian_uni,1577.88493768231,Indianapolis,USA,Marian University Knights,,,,,,,,,,10,7,0,3,WLWWW,University,NCR,Marian University,61.02448958010679
+NCR Big Rivers Rugby Conference D1,marian_uni,1575.3872421352478,Indianapolis,USA,Marian University Knights,,,,,,,,,,12,8,0,4,WWWWL,University,NCR,Marian University,60.68198008769116
 NCR Big Rivers Rugby Conference D1,aquinas_uni,1550.959805726656,Grand Rapids,USA,Aquinas College Saints,,,,,,,,,,8,6,0,2,WWWWL,University,NCR,Aquinas College,57.281563492646846
 NCR Big Rivers Rugby Conference D1,indiana_tech_uni,1533.3149710280022,Fort Wayne,USA,Indiana Tech Warriors,,,,,,,,,,10,6,1,3,LWWLW,University,NCR,Indiana Institute of Technology,54.77976943087252
 NCR Big Rivers Rugby Conference D1,drury_uni,1478.0360618470588,Springfield,USA,Drury University Panthers,,,,,,,,,,3,1,0,2,WLL,University,NCR,Drury University,46.843339215076334
@@ -97,12 +97,12 @@ NCR Big Ten Men's Rugby,purdue_uni,1517.4324548259503,West Lafayette,USA,Purdue 
 NCR Big Ten Men's Rugby,ohio_state_uni,1516.6868759257409,Columbus,USA,Ohio State University Buckeyes,,,,,,,,,,13,7,0,6,LWWWW,University,NCR,Ohio State University,52.39958967986112
 NCR Big Ten Men's Rugby,michigan_uni,1470.0808363241404,Ann Arbor,USA,University of Michigan Wolverines,,,,,,,,,,9,4,0,5,WLLLW,University,NCR,University of Michigan,45.704898005110465
 NCR Big Ten Men's Rugby,notre_dame_uni,1462.305853768065,Notre Dame,USA,University of Notre Dame Fighting Irish,,,,,,,,,,9,3,1,5,LLWLL,University,NCR,University of Notre Dame,44.59656028821498
-NCR Big Ten Men's Rugby,indiana_uni,1460.5802158074166,Bloomington,USA,Indiana University Hoosiers,,,,,,,,,,11,4,0,7,WLLWL,University,NCR,Indiana University,44.351255029374926
 NCR Big Ten Men's Rugby,wisconsin_uni,1450.9133382394261,Madison,USA,University of Wisconsin–Madison Badgers,,,,,,,,,,8,3,0,5,LWLLW,University,NCR,University of Wisconsin–Madison,42.98249125226311
+NCR Big Ten Men's Rugby,indiana_uni,1447.4305428542968,Bloomington,USA,Indiana University Hoosiers,,,,,,,,,,12,4,0,8,LLWLL,University,NCR,Indiana University,42.491856429873614
 NCR Big Ten Men's Rugby,illinois_uni,1434.6969043670865,Urbana-Champaign,USA,University of Illinois Urbana-Champaign Fighting Illini,,,,,,,,,,9,2,1,6,WLWLL,University,NCR,University of Illinois Urbana-Champaign,40.71125654907121
 NCR Big Ten Men's Rugby,michigan_state_uni,1408.8581239465284,East Lansing,USA,Michigan State University Spartans,,,,,,,,,,11,2,1,8,WLWLL,University,NCR,Michigan State University,37.176442853562
 NCR D1 Independents,wingate_uni,1608.9789961930053,Wingate,USA,Wingate University Bulldogs,,,,,,,,,,9,8,0,1,WWWWW,University,NCR,Wingate University,65.18846026805124
-NCR D1 Independents,southern_nazarene_uni,1554.5537612381652,Bethany,USA,Southern Nazarene University Crimson Storm,,,,SNU Rugby Pitch,,,,,,8,6,0,2,LWWWW,University,NCR,Southern Nazarene University,57.78702651762414
+NCR D1 Independents,southern_nazarene_uni,1537.7606930085874,Bethany,USA,Southern Nazarene University Crimson Storm,,,,SNU Rugby Pitch,,,,,,9,6,0,3,WWWWL,University,NCR,Southern Nazarene University,55.412904520006656
 NCR D1 Independents,ucla_uni,1443.5030386198164,Los Angeles,USA,UCLA Bruins,,,,,,,,,,10,3,0,7,WLWLL,University,NCR,"University of California, Los Angeles",41.94034773428875
 NCR Great Plains Rugby Conference D1AA,oklahoma_uni,1583.3384570125393,Norman,USA,University of Oklahoma Sooners,,,,,,,,,,7,6,0,1,WWWWW,University,NCR,University of Oklahoma,61.768523127038385
 NCR Great Plains Rugby Conference D1AA,missouri_uni,1560.6155902802511,Columbia,USA,University of Missouri Tigers,,,,,,,,,,6,5,0,1,LWWWW,University,NCR,University of Missouri,58.63584189532182
@@ -111,7 +111,7 @@ NCR Great Plains Rugby Conference D1AA,arkansas_uni,1473.5248386542057,Fayettevi
 NCR Great Plains Rugby Conference D1AA,kansas_uni,1460.375586971194,Lawrence,USA,University of Kansas Jayhawks,,,,,,,,,,6,2,0,4,WWLLL,University,NCR,University of Kansas,44.32218437062779
 NCR Great Plains Rugby Conference D1AA,oklahoma_state_uni,1435.9158640797434,Stillwater,USA,Oklahoma State University Cowboys,,,,,,,,,,6,1,0,5,LLLLW,University,NCR,Oklahoma State University,40.880734489257144
 NCR Great Plains Rugby Conference D1AA,nebraska_uni,1387.0004912206289,Lincoln,USA,University of Nebraska–Lincoln Cornhuskers,,,,,,,,,,7,0,0,7,LLLLL,University,NCR,University of Nebraska–Lincoln,34.288195063128356
-NCR Liberty Rugby Conference D1,brown_uni,1611.2390572521238,Providence,USA,Brown University Bears,,,,,,,,,,8,8,0,0,WWWWW,University,NCR,Brown University,65.48311022900795
+NCR Liberty Rugby Conference D1,brown_uni,1612.5392497390208,Providence,USA,Brown University Bears,,,,,,,,,,10,9,0,1,WWWWL,University,NCR,Brown University,65.65208399936994
 NCR Liberty Rugby Conference D1,dartmouth_uni,1574.0105744935215,Hanover,USA,Dartmouth College Big Green,,,,,,,,,,8,7,0,1,WWWWL,University,NCR,Dartmouth College,60.49274498371824
 NCR Liberty Rugby Conference D1,fairfield_uni,1522.0517694798023,Fairfield,USA,Fairfield University Stags,,,,,,,,,,7,4,0,3,LWLWW,University,NCR,Fairfield University,53.16925014739894
 NCR Liberty Rugby Conference D1,siena_uni,1499.5684767589216,Loudonville,USA,Siena University Saints,,,,,,,,,,7,3,0,4,WLWLL,University,NCR,Siena University,49.937898845546165
