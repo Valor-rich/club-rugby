@@ -23,7 +23,7 @@ CMRFU McNamara Cup,manurewa_prem,1474.9810080378545,Auckland,New Zealand,Manurew
 CMRFU McNamara Cup,bombay_prem,1409.6365437736983,Auckland,New Zealand,Bombay,assets/logos/bombay.png,,,Bombay Hills,https://www.sporty.co.nz/bombayrugby/,https://www.instagram.com/bombayrugbyclub,https://www.facebook.com/bombayrugby/,,,14,4,0,10,WLWLL,Traditional,,,37.28115783981996
 CMRFU McNamara Cup,papakura_prem,1348.6018227537454,Auckland,New Zealand,Papakura,assets/logos/papakura.png,,,Massey Park,,,,,,14,2,0,12,LLLLW,Traditional,,,29.493854324029126
 CMRFU McNamara Cup,weymouth_prem,1310.346598805561,Auckland,New Zealand,Weymouth,assets/logos/weymouth.png,,,Laurie Gibbons,,,,,,14,0,0,14,LLLLL,Traditional,,,25.129213334174132
-CRAA D1A California,saint_marys_uni,1622.688562186027,Moraga,USA,Saint Mary's College of California Gaels,assets/logos/,,,,,,,,,7,5,0,2,WLWWL,University,CRAA,Saint Mary's College of California,66.9572490601055
+CRAA D1A California,saint_marys_uni,1622.688562186027,Moraga,USA,Saint Mary's California Gaels,assets/logos/Saint Mary's College of California Gaels.png,,,,,,,,,7,5,0,2,WLWWL,University,CRAA,Saint Mary's College of California,66.9572490601055
 CRAA D1A California,san_diego_uni,1565.7093603091325,San Diego,USA,University of San Diego Toreros,assets/logos/,,,,,,,,,3,1,0,2,LWL,University,CRAA,University of San Diego,59.34517954955325
 CRAA D1A California,uc_santa_barbara_uni,1556.4107956538749,Santa Barbara,USA,UC Santa Barbara Gauchos,assets/logos/,,,,,,,,,1,1,0,0,W,University,CRAA,"University of California, Santa Barbara",58.04757373630605
 CRAA D1A California,cal_poly_uni,1487.523671088892,San Luis Obispo,USA,Cal Poly Mustangs,assets/logos/,,,,,,,,,4,0,0,4,LLLL,University,CRAA,"California Polytechnic State University, San Luis Obispo",48.205283308922745
@@ -31,11 +31,11 @@ CRAA D1A California,sacramento_state_uni,1450.9241997164977,Sacramento,USA,Sacra
 CRAA D1A California,santa_clara_uni,1435.971360576452,Santa Clara,USA,Santa Clara University Broncos,assets/logos/,,,,,,,,,4,1,0,3,LLWL,University,CRAA,Santa Clara University,40.8884556329418
 CRAA D1A California,uc_davis_uni,1419.834195113052,Davis,USA,UC Davis Aggies,assets/logos/,,,,,,,,,1,0,0,1,L,University,CRAA,"University of California, Davis",38.66368087935694
 CRAA D1A California,uc_santa_cruz_uni,1407.6492065070759,Santa Cruz,USA,UC Santa Cruz Banana Slugs,assets/logos/,,,,,,,,,4,0,1,3,DLLL,University,CRAA,"University of California, Santa Cruz",37.01405499598653
-CRAA D1A Independent,california_uni,1709.0150777025303,Berkeley,USA,UC Berkeley Golden Bears,assets/logos/,,,,,,,,,13,13,0,0,WWWWW,University,CRAA,"University of California, Berkeley",76.90913375683341
+CRAA D1A Independent,california_uni,1709.0150777025303,Berkeley,USA,California Golden Bears,assets/logos/UC Berkeley Golden Bears.png,,,,,,,,,13,13,0,0,WWWWW,University,CRAA,"University of California, Berkeley",76.90913375683341
 CRAA D1A Independent,arizona_uni,1570.6020818908376,Tucson,USA,University of Arizona Wildcats,assets/logos/,,,,,,,,,13,9,0,4,WWWWL,University,CRAA,University of Arizona,60.02287330128605
 CRAA D1A Independent,grand_canyon_uni,1518.4883422015298,Phoenix,USA,Grand Canyon University Lopes,assets/logos/,,,,,,,,,11,6,0,5,WLWWL,University,CRAA,Grand Canyon University,52.65817774067234
 CRAA D1A Independent,st_thomas_fl_uni,1399.636602493054,Miami Gardens,USA,St. Thomas University Bobcats,assets/logos/,,,,,,,,,13,2,0,11,LLWLL,University,CRAA,St. Thomas University,35.945320949736285
-CRAA D1A Midwest,lindenwood_uni,1631.4011899922866,St. Charles,USA,Lindenwood University Lions,assets/logos/,,,,,,,,,10,9,0,1,WLWWW,University,CRAA,Lindenwood University,68.05729409781271
+CRAA D1A Midwest,lindenwood_uni,1631.4011899922866,St. Charles,USA,Lindenwood University Lions,assets/logos/Lindenwood University Lions.png,,,,,,,,,10,9,0,1,WLWWW,University,CRAA,Lindenwood University,68.05729409781271
 CRAA D1A Midwest,arkansas_state_uni,1540.8892830107875,Jonesboro,USA,Arkansas State University Red Wolves,assets/logos/,,,,,,,,,6,4,0,2,WWLLW,University,CRAA,Arkansas State University,55.85742273101456
 CRAA D1A Midwest,davenport_uni,1526.6632555100482,Grand Rapids,USA,Davenport University Panthers,assets/logos/,,,,,,,,,6,3,0,3,LLWWW,University,CRAA,Davenport University,53.829635665574585
 CRAA D1A Midwest,mckendree_uni,1495.8627762498,Lebanon,USA,McKendree University Bearcats,assets/logos/,,,,,,,,,4,2,0,2,WWLL,University,CRAA,McKendree University,49.40463378191988
@@ -80,7 +80,7 @@ MWRU Men's D1,cincinnati_wolfhounds_prem,1457.7579373021285,Cincinnati,USA,Cinci
 MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,8,2,0,6,WLLLW,Traditional,,,41.76984161323216
 MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,Traditional,,,38.50800104451939
 MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,Traditional,,,33.28237012691446
-NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1615.627329037637,St. Bonaventure,USA,St. Bonaventure University Bonnies,assets/logos/,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,66.05182155418517
+NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1615.627329037637,St. Bonaventure,USA,St. Bonaventure University Bonnies,assets/logos/St Bonaventure University Bonnies.png,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,66.05182155418517
 NCR Atlantic Rugby Conference D1,walsh_uni,1589.0116400344014,North Canton,USA,Walsh University Cavaliers,assets/logos/,,,,,,,,,11,9,0,2,WWLWW,University,NCR,Walsh University,62.53670916773941
 NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1560.7183646543676,Charlotte,USA,Queens University of Charlotte Royals,assets/logos/,,,,,,,,,16,10,0,6,WWLWL,University,NCR,Queens University of Charlotte,58.65019036855664
 NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1543.0764794586999,Belmont,USA,Belmont Abbey College Crusaders,assets/logos/,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,56.16763300014549
@@ -101,7 +101,7 @@ NCR Big Ten Men's Rugby,wisconsin_uni,1450.9133382394261,Madison,USA,University 
 NCR Big Ten Men's Rugby,indiana_uni,1447.4305428542968,Bloomington,USA,Indiana University Hoosiers,assets/logos/,,,,,,,,,12,4,0,8,LLWLL,University,NCR,Indiana University,42.491856429873614
 NCR Big Ten Men's Rugby,illinois_uni,1434.6969043670865,Urbana-Champaign,USA,University of Illinois Urbana-Champaign Fighting Illini,assets/logos/,,,,,,,,,9,2,1,6,WLWLL,University,NCR,University of Illinois Urbana-Champaign,40.71125654907121
 NCR Big Ten Men's Rugby,michigan_state_uni,1408.8581239465284,East Lansing,USA,Michigan State University Spartans,assets/logos/,,,,,,,,,11,2,1,8,WLWLL,University,NCR,Michigan State University,37.176442853562
-NCR D1 Independents,wingate_uni,1608.9789961930053,Wingate,USA,Wingate University Bulldogs,assets/logos/,,,,,,,,,9,8,0,1,WWWWW,University,NCR,Wingate University,65.18846026805124
+NCR D1 Independents,wingate_uni,1608.9789961930053,Wingate,USA,Wingate University Bulldogs,assets/logos/Wingate University Bulldogs.png,,,,,,,,,9,8,0,1,WWWWW,University,NCR,Wingate University,65.18846026805124
 NCR D1 Independents,southern_nazarene_uni,1537.7606930085874,Bethany,USA,Southern Nazarene University Crimson Storm,assets/logos/,,,SNU Rugby Pitch,,,,,,9,6,0,3,WWWWL,University,NCR,Southern Nazarene University,55.412904520006656
 NCR D1 Independents,ucla_uni,1443.5030386198164,Los Angeles,USA,UCLA Bruins,assets/logos/,,,,,,,,,10,3,0,7,WLWLL,University,NCR,"University of California, Los Angeles",41.94034773428875
 NCR Great Plains Rugby Conference D1AA,oklahoma_uni,1583.3384570125393,Norman,USA,University of Oklahoma Sooners,assets/logos/,,,,,,,,,7,6,0,1,WWWWW,University,NCR,University of Oklahoma,61.768523127038385
@@ -111,7 +111,7 @@ NCR Great Plains Rugby Conference D1AA,arkansas_uni,1473.5248386542057,Fayettevi
 NCR Great Plains Rugby Conference D1AA,kansas_uni,1460.375586971194,Lawrence,USA,University of Kansas Jayhawks,assets/logos/,,,,,,,,,6,2,0,4,WWLLL,University,NCR,University of Kansas,44.32218437062779
 NCR Great Plains Rugby Conference D1AA,oklahoma_state_uni,1435.9158640797434,Stillwater,USA,Oklahoma State University Cowboys,assets/logos/,,,,,,,,,6,1,0,5,LLLLW,University,NCR,Oklahoma State University,40.880734489257144
 NCR Great Plains Rugby Conference D1AA,nebraska_uni,1387.0004912206289,Lincoln,USA,University of Nebraska–Lincoln Cornhuskers,assets/logos/,,,,,,,,,7,0,0,7,LLLLL,University,NCR,University of Nebraska–Lincoln,34.288195063128356
-NCR Liberty Rugby Conference D1,brown_uni,1612.5392497390208,Providence,USA,Brown University Bears,assets/logos/,,,,,,,,,10,9,0,1,WWWWL,University,NCR,Brown University,65.65208399936994
+NCR Liberty Rugby Conference D1,brown_uni,1612.5392497390208,Providence,USA,Brown University Bears,assets/logos/Brown University Bears.png,,,,,,,,,10,9,0,1,WWWWL,University,NCR,Brown University,65.65208399936994
 NCR Liberty Rugby Conference D1,dartmouth_uni,1574.0105744935215,Hanover,USA,Dartmouth College Big Green,assets/logos/,,,,,,,,,8,7,0,1,WWWWL,University,NCR,Dartmouth College,60.49274498371824
 NCR Liberty Rugby Conference D1,fairfield_uni,1522.0517694798023,Fairfield,USA,Fairfield University Stags,assets/logos/,,,,,,,,,7,4,0,3,LWLWW,University,NCR,Fairfield University,53.16925014739894
 NCR Liberty Rugby Conference D1,siena_uni,1499.5684767589216,Loudonville,USA,Siena University Saints,assets/logos/,,,,,,,,,7,3,0,4,WLWLL,University,NCR,Siena University,49.937898845546165
@@ -122,7 +122,7 @@ NCR Mid-American Conference Men's Rugby D1AA,louisville_uni,1569.6498705118254,L
 NCR Mid-American Conference Men's Rugby D1AA,bowling_green_uni,1537.8741806795397,Bowling Green,USA,Bowling Green State University Falcons,assets/logos/,,,,,,,,,6,4,0,2,WLWWW,University,NCR,Bowling Green State University,55.42904472718003
 NCR Mid-American Conference Men's Rugby D1AA,cincinnati_uni,1452.5608060128666,Cincinnati,USA,University of Cincinnati Bearcats,assets/logos/,,,,,,,,,3,0,0,3,LLL,University,NCR,University of Cincinnati,43.21506372682332
 NCR Mid-American Conference Men's Rugby D1AA,western_michigan_uni,1440.372608897131,Kalamazoo,USA,Western Michigan University Broncos,assets/logos/,,,,,,,,,7,1,1,5,LWLLL,University,NCR,Western Michigan University,41.50219645772015
-NCRFU Men's D1/D2,life_west_prem,1664.1074844331831,Hayward,USA,Life West Gladiators,assets/logos/,,,,,,,,,8,8,0,0,WWWWW,Traditional,,,72.0043747010458
+NCRFU Men's D1/D2,life_west_prem,1664.1074844331831,Hayward,USA,Life West Gladiators,assets/logos/Life West Gladiators.png,,,,,,,,,8,8,0,0,WWWWW,Traditional,,,72.0043747010458
 NCRFU Men's D1/D2,silicon_valley_prem,1546.0231776547312,San Jose,USA,Silicon Valley,assets/logos/,,,,,,,,,8,6,0,2,WWLWL,Traditional,,,56.584798017459356
 NCRFU Men's D1/D2,olympic_club_prem,1519.3350370719752,San Francisco,USA,Olympic Club,assets/logos/,,,,,,,,,7,4,0,3,LWWWL,Traditional,,,52.77966655682075
 NCRFU Men's D1/D2,santa_rosa_prem,1464.5580238598934,Santa Rosa,USA,Santa Rosa,assets/logos/,,,For Pete's Sake Field,,,,,,8,3,0,5,LLLWL,Traditional,,,44.917108406675155
@@ -138,13 +138,13 @@ ORFU Speight's Championship Shield,dunedin_prem,1480.751988940204,Dunedin,New Ze
 ORFU Speight's Championship Shield,green_island_prem,1467.5767127457896,Dunedin,New Zealand,Green Island Grizzlies,assets/logos/greenisland.png,,,Miller Park,https://girugby.co.nz/,,,,,13,6,0,7,LWLLL,Traditional,,,45.34741242084665
 ORFU Speight's Championship Shield,alhambra_prem,1343.9485386741424,Dunedin,New Zealand,Alhambra Union Broncos,assets/logos/alhambra.png,,,North Ground,https://www.sporty.co.nz/alhambraunion,https://www.instagram.com/alhambra_union,https://www.facebook.com/aubroncos/,,,11,2,0,9,LLWWL,Traditional,,,28.9399063875854
 ORFU Speight's Championship Shield,zingari_prem,1294.2029520014423,Dunedin,New Zealand,Zingari Richmond Dragons,assets/logos/zingari.png,,,Montecillo Park,,,,,,12,1,0,11,LLLLL,Traditional,,,23.421480580835226
-PNW Rugby Premiership,seattle_orcas_prem,1665.9539109107316,Seattle,USA,Seattle Orcas,assets/logos/,,,Magnuson Park Field 5,,,,,,10,8,1,1,WWDWW,Traditional,,,72.21813061662515
-PNW Rugby Premiership,boise_united_prem,1593.2917204939765,Boise,USA,Boise United,assets/logos/,,,Willow Lane Athletic Complex,,,,,,8,4,0,4,LWWLL,Traditional,,,63.11213226682213
-PNW Rugby Premiership,tsunami_prem,1544.9865368699202,Portland,USA,Eastside Tsunami,assets/logos/,,,Lents Park,,,,,,2,1,0,1,LW,Traditional,,,56.43814365690123
-PNW Rugby Premiership,valley_kangaroos_prem,1522.9066076733689,Kent,USA,Valley Kangaroos,assets/logos/,,,Pat Ryan Field,,,,,,1,0,0,1,L,Traditional,,,53.29175764296362
-PNW Rugby Premiership,chuckanut_bay_prem,1469.350852972023,Ferndale,USA,Chuckanut Bay Geoducks,assets/logos/,,,Chuckanut Bay Rugby Field,,,,,,2,0,0,2,LL,Traditional,,,45.60063912999378
-PNW Rugby Premiership,orsu_jesters_prem,1447.2354702085918,West Linn,USA,ORSU Jesters,assets/logos/,,,Oregon Rugby Center,,,,,,1,0,1,0,D,Traditional,,,42.464418555370514
-PNW Rugby Premiership,tacoma_nomads_prem,1431.6761361004862,Tacoma,USA,Tacoma Nomads,assets/logos/,,,Portland Avenue Park,,,,,,2,0,0,2,LL,Traditional,,,40.29222374534321
+PNW Rugby Premiership,seattle_orcas_prem,1665.9539109107316,Seattle,USA,Seattle Orcas,assets/logos/seattle_orcas_rugby.png,,,Magnuson Park Field 5,,,,,,10,8,1,1,WWDWW,Traditional,,,72.21813061662515
+PNW Rugby Premiership,boise_united_prem,1593.2917204939765,Boise,USA,Boise United,assets/logos/boise united rugby logo.png,,,Willow Lane Athletic Complex,,,,,,8,4,0,4,LWWLL,Traditional,,,63.11213226682213
+PNW Rugby Premiership,tsunami_prem,1544.9865368699202,Portland,USA,Eastside Tsunami,assets/logos/Eastside Tsunami Shield Logo.png,,,Lents Park,,,,,,2,1,0,1,LW,Traditional,,,56.43814365690123
+PNW Rugby Premiership,valley_kangaroos_prem,1522.9066076733689,Kent,USA,Valley Kangaroos,assets/logos/valley kangaroos.png,,,Pat Ryan Field,,,,,,1,0,0,1,L,Traditional,,,53.29175764296362
+PNW Rugby Premiership,chuckanut_bay_prem,1469.350852972023,Ferndale,USA,Chuckanut Bay Geoducks,assets/logos/Chuckanut Bay Geoducks.png,,,Chuckanut Bay Rugby Field,,,,,,2,0,0,2,LL,Traditional,,,45.60063912999378
+PNW Rugby Premiership,orsu_jesters_prem,1447.2354702085918,West Linn,USA,Portland Jesters,assets/logos/Portland Jesters Rugby Club.png,,,Oregon Rugby Center,,,,,,1,0,1,0,D,Traditional,,,42.464418555370514
+PNW Rugby Premiership,tacoma_nomads_prem,1431.6761361004862,Tacoma,USA,Tacoma Nomads,assets/logos/Tacoma Nomads Rugby Crest.png,,,Portland Avenue Park,,,,,,2,0,0,2,LL,Traditional,,,40.29222374534321
 PNW Rugby Premiership,bend_roughriders_prem,1413.7590296789388,Bend,USA,Bend Roughriders,assets/logos/,,,High Desert Middle School,,,,,,2,0,0,2,LL,Traditional,,,37.837695646302194
 QPR Hospital Cup,brothersbrisbane_prem,1716.4800711223163,Brisbane,Australia,Brothers,assets/logos/brothers.png,,,Brothers Rugby Club Crosby Park,https://brothersrugby.com/,,,,,18,16,1,1,WWLWW,Traditional,,,77.66343376658041
 QPR Hospital Cup,westbrisbane_prem,1580.8328572153641,Brisbane,Australia,Wests Bulldogs,assets/logos/west_brisbane.png,,,Sci-Fleet Stadium,,,,,,19,10,2,7,LWWWL,Traditional,,,61.42734124536894

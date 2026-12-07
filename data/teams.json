@@ -1,7 +1,7 @@
 [
   {
     "team_id": "california_uni",
-    "name": "UC Berkeley Golden Bears",
+    "name": "California Golden Bears",
     "slug": "california",
     "rank": 1,
     "league": "CRAA D1A Independent",
@@ -15,7 +15,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/UC Berkeley Golden Bears.png",
     "recent_matches": [
       {
         "date": "2025-11-20",
@@ -67,7 +67,7 @@
       },
       {
         "date": "2026-03-28",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "66–35",
         "result": "W"
       },
@@ -85,7 +85,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "59–19",
         "result": "W"
       },
@@ -114,7 +114,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WLWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Lindenwood University Lions.png",
     "recent_matches": [
       {
         "date": "2025-09-19",
@@ -181,7 +181,7 @@
   },
   {
     "team_id": "saint_marys_uni",
-    "name": "Saint Mary's College of California Gaels",
+    "name": "Saint Mary's California Gaels",
     "slug": "saint-mary-s",
     "rank": 3,
     "league": "CRAA D1A California",
@@ -195,7 +195,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Saint Mary's College of California Gaels.png",
     "recent_matches": [
       {
         "date": "2026-01-10",
@@ -217,7 +217,7 @@
       },
       {
         "date": "2026-03-28",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "35–66",
         "result": "L"
       },
@@ -235,7 +235,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "19–59",
         "result": "L"
       }
@@ -258,7 +258,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/St Bonaventure University Bonnies.png",
     "recent_matches": [
       {
         "date": "2025-10-19",
@@ -698,7 +698,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Brown University Bears.png",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -1156,7 +1156,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Life West Gladiators.png",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -1504,7 +1504,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Wingate University Bulldogs.png",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -1579,7 +1579,7 @@
     "drawn": 1,
     "lost": 1,
     "form": "WWDWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/seattle_orcas_rugby.png",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -1625,7 +1625,7 @@
       },
       {
         "date": "2026-03-08",
-        "opponent": "ORSU Jesters",
+        "opponent": "Portland Jesters",
         "score": "0–0",
         "result": "D"
       },
@@ -2562,7 +2562,7 @@
       },
       {
         "date": "2026-03-07",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "45–52",
         "result": "L"
       },
@@ -2592,7 +2592,7 @@
       },
       {
         "date": "2026-05-02",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "22–36",
         "result": "L"
       },
@@ -2844,7 +2844,7 @@
       },
       {
         "date": "2026-01-17",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "15–68",
         "result": "L"
       },
@@ -2856,7 +2856,7 @@
       },
       {
         "date": "2026-02-14",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "51–57",
         "result": "L"
       },
@@ -2886,7 +2886,7 @@
       },
       {
         "date": "2026-04-18",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "19–48",
         "result": "L"
       }
@@ -3822,7 +3822,7 @@
       },
       {
         "date": "2026-04-11",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "5–88",
         "result": "L"
       }
@@ -5750,7 +5750,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWWLL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/boise united rugby logo.png",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -6992,7 +6992,7 @@
       },
       {
         "date": "2026-03-14",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "18–70",
         "result": "L"
       },
@@ -10597,7 +10597,7 @@
       },
       {
         "date": "2026-01-10",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "0–53",
         "result": "L"
       },
@@ -10621,7 +10621,7 @@
       },
       {
         "date": "2026-02-16",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "14–76",
         "result": "L"
       },
@@ -12208,7 +12208,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "LW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Eastside Tsunami Shield Logo.png",
     "recent_matches": [
       {
         "date": "2025-09-21",
@@ -12395,7 +12395,7 @@
       },
       {
         "date": "2026-04-11",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "10–69",
         "result": "L"
       }
@@ -13956,7 +13956,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/valley kangaroos.png",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -14771,7 +14771,7 @@
       },
       {
         "date": "2026-02-21",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "21–64",
         "result": "L"
       },
@@ -14789,7 +14789,7 @@
       },
       {
         "date": "2026-03-21",
-        "opponent": "Saint Mary's College of California Gaels",
+        "opponent": "Saint Mary's California Gaels",
         "score": "12–45",
         "result": "L"
       },
@@ -14801,7 +14801,7 @@
       },
       {
         "date": "2026-04-18",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "12–96",
         "result": "L"
       }
@@ -15276,7 +15276,7 @@
       },
       {
         "date": "2026-01-10",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "0–101",
         "result": "L"
       },
@@ -18868,7 +18868,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Chuckanut Bay Geoducks.png",
     "recent_matches": [
       {
         "date": "2025-09-21",
@@ -21017,7 +21017,7 @@
   },
   {
     "team_id": "orsu_jesters_prem",
-    "name": "ORSU Jesters",
+    "name": "Portland Jesters",
     "slug": "orsu-jesters",
     "rank": null,
     "league": "PNW Rugby Premiership",
@@ -21031,7 +21031,7 @@
     "drawn": 1,
     "lost": 0,
     "form": "D",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Portland Jesters Rugby Club.png",
     "recent_matches": [
       {
         "date": "2026-03-08",
@@ -21781,7 +21781,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Tacoma Nomads Rugby Crest.png",
     "recent_matches": [
       {
         "date": "2025-10-26",
@@ -21962,7 +21962,7 @@
       },
       {
         "date": "2026-01-31",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "14–60",
         "result": "L"
       },
@@ -25278,7 +25278,7 @@
       },
       {
         "date": "2025-11-20",
-        "opponent": "UC Berkeley Golden Bears",
+        "opponent": "California Golden Bears",
         "score": "0–99",
         "result": "L"
       },
