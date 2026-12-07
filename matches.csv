@@ -362,3 +362,18 @@ MAC-2026-0006,17/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,
 MAC-2026-0007,31/10/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,western_michigan_uni,Western Michigan,bowling_green_uni,Bowling Green,,Kalamazoo,USA,19,47,FALSE,FALSE,NONE,CONFERENCE
 MAC-2026-0008,07/11/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,bowling_green_uni,Bowling Green,cincinnati_uni,Cincinnati,,Bowling Green,USA,54,22,FALSE,FALSE,NONE,CONFERENCE
 MAC-2026-0009,07/11/2026,2026,NCR Mid-American Conference Men's Rugby D1AA,D1AA,louisville_uni,Louisville,western_michigan_uni,Western Michigan,,Louisville,USA,29,12,FALSE,FALSE,NONE,CONFERENCE
+CRAA-NAT-2026-0001,10/04/2026,2026,CRAA D1A National Championship,D1A,army_uni,Army,arkansas_state_uni,Arkansas State,,West Point,USA,42,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0002,11/04/2026,2026,CRAA D1A National Championship,D1A,navy_uni,Navy,mary_washington_uni,Mary Washington,,Annapolis,USA,40,11,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0003,11/04/2026,2026,CRAA D1A National Championship,D1A,life_uni,Life,mount_st_marys_uni,Mount St. Mary's,,Marietta,USA,61,5,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0004,11/04/2026,2026,CRAA D1A National Championship,D1A,lindenwood_uni,Lindenwood,penn_state_uni,Penn State,,St. Charles,USA,31,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0005,11/04/2026,2026,CRAA D1A National Championship,D1A,byu_uni,BYU,cal_poly_uni,Cal Poly,,Provo,USA,36,19,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0006,11/04/2026,2026,CRAA D1A National Championship,D1A,arizona_uni,Arizona,grand_canyon_uni,Grand Canyon,,Tucson,USA,41,35,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0007,11/04/2026,2026,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's,colorado_state_uni,Colorado State,,Moraga,USA,69,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0008,11/04/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,san_diego_uni,San Diego,,Berkeley,USA,88,5,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0009,18/04/2026,2026,CRAA D1A National Championship,D1A,navy_uni,Navy,army_uni,Army,,Annapolis,USA,38,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0010,18/04/2026,2026,CRAA D1A National Championship,D1A,life_uni,Life,lindenwood_uni,Lindenwood,,Marietta,USA,31,24,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0011,18/04/2026,2026,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's,arizona_uni,Arizona,,Moraga,USA,48,19,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0012,18/04/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,byu_uni,BYU,,Berkeley,USA,96,12,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0013,25/04/2026,2026,CRAA D1A National Championship,D1A,navy_uni,Navy,life_uni,Life,,Annapolis,USA,35,21,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0014,25/04/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,saint_marys_uni,Saint Mary's,,Berkeley,USA,59,19,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0015,02/05/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,navy_uni,Navy,Kuntz Memorial Soccer Stadium,Indianapolis,USA,36,22,TRUE,TRUE,NONE,NATIONAL_PLAYOFF
