@@ -1,0 +1,5 @@
+match_id,date_utc,season,competition_id,home_team_id,away_team_id,forfeit,home_score,away_score,match_type
+AKL-D1-2023-F001,06/05/2023,2023,aru-gallaher-shield,waitakere_city_prem,ponsonby_prem,HOME,0,0,CONFERENCE
+AKL-D1-2023-F002,10/06/2023,2023,aru-gallaher-shield,waitakere_city_prem,marist_prem,HOME,0,0,CONFERENCE
+AKL-D1-2023-F003,08/07/2023,2023,aru-gallaher-shield,grammar_tec_prem,waitakere_city_prem,AWAY,0,0,CONFERENCE
+AKL-D1-2023-F004,15/07/2023,2023,aru-gallaher-shield,marist_prem,otahuhu_prem,HOME,0,0,BOWL_PLAYOFF
