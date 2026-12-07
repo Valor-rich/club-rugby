@@ -1427,9 +1427,9 @@
     "league": "NCRFU Men's D1/D2",
     "city": "Hayward",
     "country": "USA",
-    "global_rating": 1784.9452256679942,
-    "league_rating": 1664.1074844331831,
-    "wcr_rating": 83.7572567152806,
+    "global_rating": 1790.7248077913005,
+    "league_rating": 1685.3061335861173,
+    "wcr_rating": 84.20480919209878,
     "played": 8,
     "won": 8,
     "drawn": 0,
@@ -9766,75 +9766,6 @@
     "history": []
   },
   {
-    "team_id": "silicon_valley_prem",
-    "name": "Silicon Valley",
-    "slug": "silicon-valley",
-    "rank": null,
-    "league": "NCRFU Men's D1/D2",
-    "city": "San Jose",
-    "country": "USA",
-    "global_rating": 1579.911557891956,
-    "league_rating": 1546.0231776547312,
-    "wcr_rating": 61.30160513996341,
-    "played": 8,
-    "won": 6,
-    "drawn": 0,
-    "lost": 2,
-    "form": "WWLWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-25",
-        "opponent": "Santa Rosa",
-        "score": "71–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Olympic Club",
-        "score": "38–33",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-15",
-        "opponent": "Sacramento",
-        "score": "105–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "San Jose",
-        "score": "67–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "East Palo Alto",
-        "score": "65–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-23",
-        "opponent": "Life West Gladiators",
-        "score": "14–43",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-05",
-        "opponent": "Santa Rosa",
-        "score": "36–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-12",
-        "opponent": "Life West Gladiators",
-        "score": "0–69",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "indiana_tech_uni",
     "name": "Indiana Tech Warriors",
     "slug": "indiana-tech",
@@ -10224,6 +10155,75 @@
         "opponent": "Santa Clara University Broncos",
         "score": "69–21",
         "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "silicon_valley_prem",
+    "name": "Silicon Valley",
+    "slug": "silicon-valley",
+    "rank": null,
+    "league": "NCRFU Men's D1/D2",
+    "city": "San Jose",
+    "country": "USA",
+    "global_rating": 1574.467202999009,
+    "league_rating": 1547.4649190468285,
+    "wcr_rating": 60.55554776086246,
+    "played": 8,
+    "won": 6,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WWLWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-25",
+        "opponent": "Santa Rosa",
+        "score": "71–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Olympic Club",
+        "score": "38–33",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-15",
+        "opponent": "Sacramento",
+        "score": "105–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "San Jose",
+        "score": "67–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "East Palo Alto",
+        "score": "65–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-23",
+        "opponent": "Life West Gladiators",
+        "score": "14–43",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-05",
+        "opponent": "Santa Rosa",
+        "score": "36–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-12",
+        "opponent": "Life West Gladiators",
+        "score": "0–69",
+        "result": "L"
       }
     ],
     "history": []
@@ -12715,10 +12715,73 @@
     "history": []
   },
   {
+    "team_id": "olympic_club_prem",
+    "name": "Olympic Club",
+    "slug": "olympic-club",
+    "rank": 83,
+    "league": "NCRFU Men's D1/D2",
+    "city": "San Francisco",
+    "country": "USA",
+    "global_rating": 1536.8863557806085,
+    "league_rating": 1523.511127322486,
+    "wcr_rating": 55.28851832544047,
+    "played": 7,
+    "won": 4,
+    "drawn": 0,
+    "lost": 3,
+    "form": "LWWWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-02-01",
+        "opponent": "Silicon Valley",
+        "score": "33–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "San Jose",
+        "score": "143–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-15",
+        "opponent": "Life West Gladiators",
+        "score": "11–82",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "East Palo Alto",
+        "score": "20–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Santa Rosa",
+        "score": "26–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Sacramento",
+        "score": "20–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "Santa Rosa",
+        "score": "22–31",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "queanbeyan_prem",
     "name": "Queanbeyan Whites",
     "slug": "queanbeyan-whites",
-    "rank": 83,
+    "rank": 84,
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
@@ -12966,69 +13029,6 @@
         "result": "L"
       }
     ]
-  },
-  {
-    "team_id": "olympic_club_prem",
-    "name": "Olympic Club",
-    "slug": "olympic-club",
-    "rank": 84,
-    "league": "NCRFU Men's D1/D2",
-    "city": "San Francisco",
-    "country": "USA",
-    "global_rating": 1533.5720611451832,
-    "league_rating": 1519.3350370719752,
-    "wcr_rating": 54.816426965458454,
-    "played": 7,
-    "won": 4,
-    "drawn": 0,
-    "lost": 3,
-    "form": "LWWWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-02-01",
-        "opponent": "Silicon Valley",
-        "score": "33–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "San Jose",
-        "score": "143–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-15",
-        "opponent": "Life West Gladiators",
-        "score": "11–82",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "East Palo Alto",
-        "score": "20–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Santa Rosa",
-        "score": "26–14",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Sacramento",
-        "score": "20–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "Santa Rosa",
-        "score": "22–31",
-        "result": "L"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "uqrfc_prem",
@@ -18146,75 +18146,6 @@
     "history": []
   },
   {
-    "team_id": "santa_rosa_prem",
-    "name": "Santa Rosa",
-    "slug": "santa-rosa",
-    "rank": null,
-    "league": "NCRFU Men's D1/D2",
-    "city": "Santa Rosa",
-    "country": "USA",
-    "global_rating": 1438.460930503909,
-    "league_rating": 1464.5580238598934,
-    "wcr_rating": 41.235282764271794,
-    "played": 8,
-    "won": 3,
-    "drawn": 0,
-    "lost": 5,
-    "form": "LLLWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-25",
-        "opponent": "Silicon Valley",
-        "score": "15–71",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Sacramento",
-        "score": "19–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "East Palo Alto",
-        "score": "52–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Life West Gladiators",
-        "score": "41–73",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "San Jose",
-        "score": "0–20",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Olympic Club",
-        "score": "14–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "Olympic Club",
-        "score": "31–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-05",
-        "opponent": "Silicon Valley",
-        "score": "17–36",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "two_blues_prem",
     "name": "Two Blues",
     "slug": "two-blues",
@@ -18713,75 +18644,6 @@
         "result": "W"
       }
     ]
-  },
-  {
-    "team_id": "east_palo_alto_prem",
-    "name": "East Palo Alto",
-    "slug": "east-palo-alto",
-    "rank": null,
-    "league": "NCRFU Men's D1/D2",
-    "city": "East Palo Alto",
-    "country": "USA",
-    "global_rating": 1432.1169594620021,
-    "league_rating": 1460.9043633131562,
-    "wcr_rating": 40.35328689455616,
-    "played": 8,
-    "won": 3,
-    "drawn": 0,
-    "lost": 5,
-    "form": "LLWWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-25",
-        "opponent": "Life West Gladiators",
-        "score": "29–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Santa Rosa",
-        "score": "17–52",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-15",
-        "opponent": "San Jose",
-        "score": "90–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Olympic Club",
-        "score": "0–20",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Silicon Valley",
-        "score": "12–65",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Sacramento",
-        "score": "20–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "San Jose",
-        "score": "21–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-05",
-        "opponent": "Life West Gladiators",
-        "score": "15–101",
-        "result": "L"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "arkansas_uni",
@@ -19390,6 +19252,144 @@
         "date": "2026-11-07",
         "opponent": "Wingate University Bulldogs",
         "score": "24–47",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "santa_rosa_prem",
+    "name": "Santa Rosa",
+    "slug": "santa-rosa",
+    "rank": null,
+    "league": "NCRFU Men's D1/D2",
+    "city": "Santa Rosa",
+    "country": "USA",
+    "global_rating": 1420.6591411021955,
+    "league_rating": 1449.4286438455295,
+    "wcr_rating": 38.776357850113875,
+    "played": 8,
+    "won": 3,
+    "drawn": 0,
+    "lost": 5,
+    "form": "LLLWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-25",
+        "opponent": "Silicon Valley",
+        "score": "15–71",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Sacramento",
+        "score": "19–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "East Palo Alto",
+        "score": "52–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Life West Gladiators",
+        "score": "41–73",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "San Jose",
+        "score": "0–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Olympic Club",
+        "score": "14–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "Olympic Club",
+        "score": "31–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-05",
+        "opponent": "Silicon Valley",
+        "score": "17–36",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "east_palo_alto_prem",
+    "name": "East Palo Alto",
+    "slug": "east-palo-alto",
+    "rank": null,
+    "league": "NCRFU Men's D1/D2",
+    "city": "East Palo Alto",
+    "country": "USA",
+    "global_rating": 1419.4992930284388,
+    "league_rating": 1448.689364099408,
+    "wcr_rating": 38.61797212169637,
+    "played": 8,
+    "won": 3,
+    "drawn": 0,
+    "lost": 5,
+    "form": "LLWWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-25",
+        "opponent": "Life West Gladiators",
+        "score": "29–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Santa Rosa",
+        "score": "17–52",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-15",
+        "opponent": "San Jose",
+        "score": "90–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Olympic Club",
+        "score": "0–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Silicon Valley",
+        "score": "12–65",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Sacramento",
+        "score": "20–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "San Jose",
+        "score": "21–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-05",
+        "opponent": "Life West Gladiators",
+        "score": "15–101",
         "result": "L"
       }
     ],
@@ -20463,6 +20463,69 @@
     ]
   },
   {
+    "team_id": "san_jose_prem",
+    "name": "San Jose",
+    "slug": "san-jose",
+    "rank": null,
+    "league": "NCRFU Men's D1/D2",
+    "city": "San Jose",
+    "country": "USA",
+    "global_rating": 1405.8857571885558,
+    "league_rating": 1440.0121834002787,
+    "wcr_rating": 36.77770633475852,
+    "played": 7,
+    "won": 2,
+    "drawn": 0,
+    "lost": 5,
+    "form": "LLLWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-25",
+        "opponent": "Sacramento",
+        "score": "22–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Life West Gladiators",
+        "score": "0–118",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Olympic Club",
+        "score": "0–143",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-15",
+        "opponent": "East Palo Alto",
+        "score": "5–90",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Silicon Valley",
+        "score": "17–67",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Santa Rosa",
+        "score": "20–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "East Palo Alto",
+        "score": "17–21",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "notre_dame_uni",
     "name": "University of Notre Dame Fighting Irish",
     "slug": "notre-dame",
@@ -20947,69 +21010,6 @@
         "date": "2026-11-21",
         "opponent": "Walsh University Cavaliers",
         "score": "37–50",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
-    "team_id": "san_jose_prem",
-    "name": "San Jose",
-    "slug": "san-jose",
-    "rank": null,
-    "league": "NCRFU Men's D1/D2",
-    "city": "San Jose",
-    "country": "USA",
-    "global_rating": 1394.7865804148873,
-    "league_rating": 1439.4048116572278,
-    "wcr_rating": 35.305050089398975,
-    "played": 7,
-    "won": 2,
-    "drawn": 0,
-    "lost": 5,
-    "form": "LLLWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-25",
-        "opponent": "Sacramento",
-        "score": "22–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Life West Gladiators",
-        "score": "0–118",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Olympic Club",
-        "score": "0–143",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-15",
-        "opponent": "East Palo Alto",
-        "score": "5–90",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Silicon Valley",
-        "score": "17–67",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Santa Rosa",
-        "score": "20–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "East Palo Alto",
-        "score": "17–21",
         "result": "L"
       }
     ],
@@ -22683,6 +22683,63 @@
     "history": []
   },
   {
+    "team_id": "sacramento_prem",
+    "name": "Sacramento",
+    "slug": "sacramento",
+    "rank": null,
+    "league": "NCRFU Men's D1/D2",
+    "city": "Sacramento",
+    "country": "USA",
+    "global_rating": 1351.8774421098926,
+    "league_rating": 1405.5876286993525,
+    "wcr_rating": 29.88747438718385,
+    "played": 6,
+    "won": 0,
+    "drawn": 0,
+    "lost": 6,
+    "form": "LLLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-25",
+        "opponent": "San Jose",
+        "score": "17–22",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Santa Rosa",
+        "score": "12–19",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Life West Gladiators",
+        "score": "35–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-15",
+        "opponent": "Silicon Valley",
+        "score": "5–105",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "East Palo Alto",
+        "score": "0–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Olympic Club",
+        "score": "0–20",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "manukau_prem",
     "name": "Manukau Rovers",
     "slug": "manukau",
@@ -23483,63 +23540,6 @@
         "date": "2026-05-01",
         "opponent": "University of Utah Utes",
         "score": "28–42",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
-    "team_id": "sacramento_prem",
-    "name": "Sacramento",
-    "slug": "sacramento",
-    "rank": null,
-    "league": "NCRFU Men's D1/D2",
-    "city": "Sacramento",
-    "country": "USA",
-    "global_rating": 1336.206684914068,
-    "league_rating": 1405.667102009833,
-    "wcr_rating": 28.032095764403014,
-    "played": 6,
-    "won": 0,
-    "drawn": 0,
-    "lost": 6,
-    "form": "LLLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-25",
-        "opponent": "San Jose",
-        "score": "17–22",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Santa Rosa",
-        "score": "12–19",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Life West Gladiators",
-        "score": "35–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-15",
-        "opponent": "Silicon Valley",
-        "score": "5–105",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "East Palo Alto",
-        "score": "0–20",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Olympic Club",
-        "score": "0–20",
         "result": "L"
       }
     ],
