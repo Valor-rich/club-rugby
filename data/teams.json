@@ -1724,8 +1724,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1761.1243637768887,
-    "wcr_rating": 81.80442148389629,
+    "global_rating": 1762.1540618917659,
+    "wcr_rating": 81.89248358408736,
     "played": 15,
     "won": 13,
     "drawn": 0,
@@ -1887,7 +1887,7 @@
       }
     ],
     "replayed_elo_current": 1651.6,
-    "league_rating": 1759.4431040174518,
+    "league_rating": 1771.746693097548,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -2650,8 +2650,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1739.4957122519656,
-    "wcr_rating": 79.87737981996484,
+    "global_rating": 1741.2848275576282,
+    "wcr_rating": 80.04241032991939,
     "played": 13,
     "won": 10,
     "drawn": 0,
@@ -2805,7 +2805,7 @@
       }
     ],
     "replayed_elo_current": 1676.0,
-    "league_rating": 1740.420466700157,
+    "league_rating": 1753.0554370238306,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -7287,265 +7287,10 @@
     "history": []
   },
   {
-    "team_id": "marist_prem",
-    "name": "Auckland Marist",
-    "slug": "marist",
-    "rank": 50,
-    "league": "ARU Gallaher Shield",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1618.519723895605,
-    "wcr_rating": 66.42416643774393,
-    "played": 14,
-    "won": 9,
-    "drawn": 0,
-    "lost": 5,
-    "form": "WWWWL",
-    "logo": "assets/logos/marist.png",
-    "stadium": "Mount Wellington War Memorial Park",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2025-04-19",
-        "elo": 1500.0
-      },
-      {
-        "date": "2025-04-19",
-        "elo": 1487.4
-      },
-      {
-        "date": "2025-04-26",
-        "elo": 1468.0
-      },
-      {
-        "date": "2025-05-03",
-        "elo": 1490.5
-      },
-      {
-        "date": "2025-05-10",
-        "elo": 1507.1
-      },
-      {
-        "date": "2025-05-17",
-        "elo": 1491.5
-      },
-      {
-        "date": "2025-05-19",
-        "elo": 1507.3
-      },
-      {
-        "date": "2025-05-19",
-        "elo": 1492.9
-      },
-      {
-        "date": "2025-06-14",
-        "elo": 1508.1
-      },
-      {
-        "date": "2025-06-21",
-        "elo": 1525.7
-      },
-      {
-        "date": "2025-06-28",
-        "elo": 1544.0
-      },
-      {
-        "date": "2025-07-05",
-        "elo": 1552.5
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1567.2
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1585.6
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1593.3
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1608.3
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1584.5
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1574.4
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1585.0
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1605.3
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1614.0
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1623.6
-      },
-      {
-        "date": "2026-07-04",
-        "elo": 1605.9
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-09",
-        "opponent": "Pakuranga United",
-        "score": "27–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Auckland University",
-        "score": "19–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Ponsonby",
-        "score": "26–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Manukau",
-        "score": "31–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Grammar TEC",
-        "score": "31–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Eden",
-        "score": "34–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Pakuranga United",
-        "score": "36–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Grammar TEC",
-        "score": "21–27",
-        "result": "L"
-      }
-    ],
-    "replayed_elo_current": 1605.9,
-    "league_rating": 1634.0207520460779,
-    "recent_matches": [
-      {
-        "date": "2026-03-28",
-        "opponent": "Grammar TEC",
-        "score": "31–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-02",
-        "opponent": "Ponsonby",
-        "score": "14–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Waitemata",
-        "score": "19–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Suburbs",
-        "score": "85–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "College Rifles",
-        "score": "40–18",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Waitemata",
-        "score": "47–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Pakuranga United",
-        "score": "27–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Auckland University Vipers",
-        "score": "19–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Ponsonby",
-        "score": "26–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Manukau Rovers",
-        "score": "31–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Grammar TEC",
-        "score": "31–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Eden Eagles",
-        "score": "34–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Pakuranga United",
-        "score": "36–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Grammar TEC",
-        "score": "21–27",
-        "result": "L"
-      }
-    ]
-  },
-  {
     "team_id": "university of canterbury_prem",
     "name": "University of Canterbury",
     "slug": "university-of-canterbury",
-    "rank": 51,
+    "rank": 50,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -7820,7 +7565,7 @@
     "team_id": "penn_state_uni",
     "name": "Penn State University Nittany Lions",
     "slug": "penn-state",
-    "rank": 52,
+    "rank": 51,
     "league": "CRAA D1A Rugby East",
     "city": "University Park",
     "country": "USA",
@@ -7896,6 +7641,261 @@
       }
     ],
     "history": []
+  },
+  {
+    "team_id": "marist_prem",
+    "name": "Auckland Marist",
+    "slug": "marist",
+    "rank": 52,
+    "league": "ARU Gallaher Shield",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1612.6228552250568,
+    "wcr_rating": 65.66293592127701,
+    "played": 14,
+    "won": 9,
+    "drawn": 0,
+    "lost": 5,
+    "form": "WWWWL",
+    "logo": "assets/logos/marist.png",
+    "stadium": "Mount Wellington War Memorial Park",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2025-04-19",
+        "elo": 1500.0
+      },
+      {
+        "date": "2025-04-19",
+        "elo": 1487.4
+      },
+      {
+        "date": "2025-04-26",
+        "elo": 1468.0
+      },
+      {
+        "date": "2025-05-03",
+        "elo": 1490.5
+      },
+      {
+        "date": "2025-05-10",
+        "elo": 1507.1
+      },
+      {
+        "date": "2025-05-17",
+        "elo": 1491.5
+      },
+      {
+        "date": "2025-05-19",
+        "elo": 1507.3
+      },
+      {
+        "date": "2025-05-19",
+        "elo": 1492.9
+      },
+      {
+        "date": "2025-06-14",
+        "elo": 1508.1
+      },
+      {
+        "date": "2025-06-21",
+        "elo": 1525.7
+      },
+      {
+        "date": "2025-06-28",
+        "elo": 1544.0
+      },
+      {
+        "date": "2025-07-05",
+        "elo": 1552.5
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1567.2
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1585.6
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1593.3
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1608.3
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1584.5
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1574.4
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1585.0
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1605.3
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1614.0
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1623.6
+      },
+      {
+        "date": "2026-07-04",
+        "elo": 1605.9
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-09",
+        "opponent": "Pakuranga United",
+        "score": "27–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Auckland University",
+        "score": "19–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Ponsonby",
+        "score": "26–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Manukau",
+        "score": "31–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Grammar TEC",
+        "score": "31–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Eden",
+        "score": "34–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Pakuranga United",
+        "score": "36–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Grammar TEC",
+        "score": "21–27",
+        "result": "L"
+      }
+    ],
+    "replayed_elo_current": 1605.9,
+    "league_rating": 1637.8210286448032,
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Grammar TEC",
+        "score": "31–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-02",
+        "opponent": "Ponsonby",
+        "score": "14–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Waitemata",
+        "score": "19–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Suburbs",
+        "score": "85–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "College Rifles",
+        "score": "40–18",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Waitemata",
+        "score": "47–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Pakuranga United",
+        "score": "27–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Auckland University Vipers",
+        "score": "19–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Ponsonby",
+        "score": "26–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Manukau Rovers",
+        "score": "31–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Grammar TEC",
+        "score": "31–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Eden Eagles",
+        "score": "34–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Pakuranga United",
+        "score": "36–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Grammar TEC",
+        "score": "21–27",
+        "result": "L"
+      }
+    ]
   },
   {
     "team_id": "kaikorai_prem",
@@ -8478,8 +8478,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1603.0282073003432,
-    "wcr_rating": 64.40710779436897,
+    "global_rating": 1605.1690286549237,
+    "wcr_rating": 64.68911312875075,
     "played": 14,
     "won": 10,
     "drawn": 0,
@@ -8633,7 +8633,7 @@
       }
     ],
     "replayed_elo_current": 1562.8,
-    "league_rating": 1620.39579251742,
+    "league_rating": 1631.145106619071,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -12311,33 +12311,6 @@
     "history": []
   },
   {
-    "team_id": "northern_iowa_uni",
-    "name": "University of Northern Iowa Panthers",
-    "slug": "northern-iowa",
-    "rank": null,
-    "league": "USA Collegiate Rugby",
-    "city": "Cedar Falls",
-    "country": "USA",
-    "global_rating": 1546.1689104051252,
-    "league_rating": 1521.5726722267018,
-    "wcr_rating": 56.605405760916625,
-    "played": 1,
-    "won": 1,
-    "drawn": 0,
-    "lost": 0,
-    "form": "W",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-09-05",
-        "opponent": "University of Nebraska–Lincoln Cornhuskers",
-        "score": "61–0",
-        "result": "W"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "memphis_uni",
     "name": "University of Memphis Tigers",
     "slug": "memphis",
@@ -12365,6 +12338,33 @@
     "history": []
   },
   {
+    "team_id": "northern_iowa_uni",
+    "name": "University of Northern Iowa Panthers",
+    "slug": "northern-iowa",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Cedar Falls",
+    "country": "USA",
+    "global_rating": 1546.1689104051252,
+    "league_rating": 1521.5726722267018,
+    "wcr_rating": 56.605405760916625,
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "form": "W",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
+        "score": "61–0",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
@@ -12372,8 +12372,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1542.494348743271,
-    "wcr_rating": 56.08511539402866,
+    "global_rating": 1541.2194266172742,
+    "wcr_rating": 55.90427694914911,
     "played": 13,
     "won": 8,
     "drawn": 0,
@@ -12527,7 +12527,7 @@
       }
     ],
     "replayed_elo_current": 1540.5,
-    "league_rating": 1567.1555969638184,
+    "league_rating": 1573.8694841232914,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -16249,8 +16249,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1487.8980343626506,
-    "wcr_rating": 48.259091162044534,
+    "global_rating": 1490.458308308092,
+    "wcr_rating": 48.62718530495294,
     "played": 13,
     "won": 5,
     "drawn": 0,
@@ -16400,7 +16400,7 @@
       }
     ],
     "replayed_elo_current": 1478.5,
-    "league_rating": 1519.1375369323462,
+    "league_rating": 1528.4059541387162,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -18419,265 +18419,10 @@
     "history": []
   },
   {
-    "team_id": "eden_prem",
-    "name": "Eden Eagles",
-    "slug": "eden",
-    "rank": 111,
-    "league": "ARU Gallaher Shield",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1441.1002611113943,
-    "wcr_rating": 41.603925316518584,
-    "played": 14,
-    "won": 4,
-    "drawn": 0,
-    "lost": 10,
-    "form": "LLLLW",
-    "logo": "assets/logos/eden.png",
-    "stadium": "Gribblehirst Park",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2025-04-19",
-        "elo": 1500.0
-      },
-      {
-        "date": "2025-04-19",
-        "elo": 1515.4
-      },
-      {
-        "date": "2025-04-26",
-        "elo": 1498.7
-      },
-      {
-        "date": "2025-05-03",
-        "elo": 1483.2
-      },
-      {
-        "date": "2025-05-10",
-        "elo": 1491.7
-      },
-      {
-        "date": "2025-05-12",
-        "elo": 1504.3
-      },
-      {
-        "date": "2025-05-17",
-        "elo": 1519.9
-      },
-      {
-        "date": "2025-05-19",
-        "elo": 1534.3
-      },
-      {
-        "date": "2025-06-14",
-        "elo": 1545.5
-      },
-      {
-        "date": "2025-06-21",
-        "elo": 1553.8
-      },
-      {
-        "date": "2025-06-28",
-        "elo": 1541.8
-      },
-      {
-        "date": "2025-07-05",
-        "elo": 1541.8
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1523.8
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1539.2
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1518.5
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1496.6
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1485.5
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1494.8
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1476.5
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1456.4
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1447.7
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1429.6
-      },
-      {
-        "date": "2026-07-04",
-        "elo": 1448.6
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-09",
-        "opponent": "Manukau",
-        "score": "12–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Ponsonby",
-        "score": "18–24",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Waitemata",
-        "score": "36–34",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "College Rifles",
-        "score": "8–24",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Pakuranga United",
-        "score": "19–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Marist",
-        "score": "21–34",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Suburbs",
-        "score": "15–18",
-        "result": "L"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Manukau",
-        "score": "39–24",
-        "result": "W"
-      }
-    ],
-    "replayed_elo_current": 1448.6,
-    "league_rating": 1477.978379747265,
-    "recent_matches": [
-      {
-        "date": "2026-03-28",
-        "opponent": "Auckland University Vipers",
-        "score": "15–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-04",
-        "opponent": "Waitemata",
-        "score": "55–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Ponsonby",
-        "score": "21–36",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Grammar TEC",
-        "score": "36–51",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "Suburbs",
-        "score": "39–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Auckland University Vipers",
-        "score": "14–64",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Manukau Rovers",
-        "score": "12–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Ponsonby",
-        "score": "18–24",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Waitemata",
-        "score": "36–34",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "College Rifles",
-        "score": "8–24",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Pakuranga United",
-        "score": "19–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Auckland Marist",
-        "score": "21–34",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Suburbs",
-        "score": "15–18",
-        "result": "L"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Manukau Rovers",
-        "score": "39–24",
-        "result": "W"
-      }
-    ]
-  },
-  {
     "team_id": "two_blues_prem",
     "name": "Two Blues",
     "slug": "two-blues",
-    "rank": 112,
+    "rank": 111,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -18932,6 +18677,261 @@
         "date": "2026-08-15",
         "opponent": "Hunter Wildfires",
         "score": "34–33",
+        "result": "W"
+      }
+    ]
+  },
+  {
+    "team_id": "eden_prem",
+    "name": "Eden Eagles",
+    "slug": "eden",
+    "rank": 112,
+    "league": "ARU Gallaher Shield",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1435.7074534119722,
+    "wcr_rating": 40.8517426479354,
+    "played": 14,
+    "won": 4,
+    "drawn": 0,
+    "lost": 10,
+    "form": "LLLLW",
+    "logo": "assets/logos/eden.png",
+    "stadium": "Gribblehirst Park",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2025-04-19",
+        "elo": 1500.0
+      },
+      {
+        "date": "2025-04-19",
+        "elo": 1515.4
+      },
+      {
+        "date": "2025-04-26",
+        "elo": 1498.7
+      },
+      {
+        "date": "2025-05-03",
+        "elo": 1483.2
+      },
+      {
+        "date": "2025-05-10",
+        "elo": 1491.7
+      },
+      {
+        "date": "2025-05-12",
+        "elo": 1504.3
+      },
+      {
+        "date": "2025-05-17",
+        "elo": 1519.9
+      },
+      {
+        "date": "2025-05-19",
+        "elo": 1534.3
+      },
+      {
+        "date": "2025-06-14",
+        "elo": 1545.5
+      },
+      {
+        "date": "2025-06-21",
+        "elo": 1553.8
+      },
+      {
+        "date": "2025-06-28",
+        "elo": 1541.8
+      },
+      {
+        "date": "2025-07-05",
+        "elo": 1541.8
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1523.8
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1539.2
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1518.5
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1496.6
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1485.5
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1494.8
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1476.5
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1456.4
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1447.7
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1429.6
+      },
+      {
+        "date": "2026-07-04",
+        "elo": 1448.6
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-09",
+        "opponent": "Manukau",
+        "score": "12–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Ponsonby",
+        "score": "18–24",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Waitemata",
+        "score": "36–34",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "College Rifles",
+        "score": "8–24",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Pakuranga United",
+        "score": "19–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Marist",
+        "score": "21–34",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Suburbs",
+        "score": "15–18",
+        "result": "L"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Manukau",
+        "score": "39–24",
+        "result": "W"
+      }
+    ],
+    "replayed_elo_current": 1448.6,
+    "league_rating": 1479.3690688973484,
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Auckland University Vipers",
+        "score": "15–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-04",
+        "opponent": "Waitemata",
+        "score": "55–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Ponsonby",
+        "score": "21–36",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Grammar TEC",
+        "score": "36–51",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Suburbs",
+        "score": "39–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Auckland University Vipers",
+        "score": "14–64",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Manukau Rovers",
+        "score": "12–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Ponsonby",
+        "score": "18–24",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Waitemata",
+        "score": "36–34",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "College Rifles",
+        "score": "8–24",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Pakuranga United",
+        "score": "19–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Auckland Marist",
+        "score": "21–34",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Suburbs",
+        "score": "15–18",
+        "result": "L"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Manukau Rovers",
+        "score": "39–24",
         "result": "W"
       }
     ]
@@ -19870,78 +19870,15 @@
     "history": []
   },
   {
-    "team_id": "mary_washington_uni",
-    "name": "University of Mary Washington Eagles",
-    "slug": "mary-washington",
-    "rank": 121,
-    "league": "CRAA D1A Rugby East",
-    "city": "Fredericksburg",
-    "country": "USA",
-    "global_rating": 1412.0731657602964,
-    "league_rating": 1453.6613446213516,
-    "wcr_rating": 37.60970643497218,
-    "played": 7,
-    "won": 2,
-    "drawn": 0,
-    "lost": 5,
-    "form": "LLLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2025-11-15",
-        "opponent": "Ohio State University Buckeyes",
-        "score": "25–17",
-        "result": "W"
-      },
-      {
-        "date": "2025-12-07",
-        "opponent": "St. Thomas University Bobcats",
-        "score": "24–16",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-21",
-        "opponent": "Lindenwood University Lions",
-        "score": "13–22",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-14",
-        "opponent": "Mount St. Mary's University Mountaineers",
-        "score": "25–34",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-28",
-        "opponent": "Penn State University Nittany Lions",
-        "score": "5–20",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Navy Midshipmen",
-        "score": "11–40",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "St. Bonaventure University Bonnies",
-        "score": "7–12",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "suburbs_prem",
     "name": "Suburbs",
     "slug": "suburbs",
-    "rank": 122,
+    "rank": 121,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1410.1346631199654,
-    "wcr_rating": 37.348228819455095,
+    "global_rating": 1413.3053353118848,
+    "wcr_rating": 37.77628655154355,
     "played": 11,
     "won": 4,
     "drawn": 0,
@@ -20099,7 +20036,7 @@
       }
     ],
     "replayed_elo_current": 1416.5,
-    "league_rating": 1450.7437951396516,
+    "league_rating": 1459.3049055793176,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -20168,6 +20105,69 @@
         "result": "W"
       }
     ]
+  },
+  {
+    "team_id": "mary_washington_uni",
+    "name": "University of Mary Washington Eagles",
+    "slug": "mary-washington",
+    "rank": 122,
+    "league": "CRAA D1A Rugby East",
+    "city": "Fredericksburg",
+    "country": "USA",
+    "global_rating": 1412.0731657602964,
+    "league_rating": 1453.6613446213516,
+    "wcr_rating": 37.60970643497218,
+    "played": 7,
+    "won": 2,
+    "drawn": 0,
+    "lost": 5,
+    "form": "LLLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2025-11-15",
+        "opponent": "Ohio State University Buckeyes",
+        "score": "25–17",
+        "result": "W"
+      },
+      {
+        "date": "2025-12-07",
+        "opponent": "St. Thomas University Bobcats",
+        "score": "24–16",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-21",
+        "opponent": "Lindenwood University Lions",
+        "score": "13–22",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-14",
+        "opponent": "Mount St. Mary's University Mountaineers",
+        "score": "25–34",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-28",
+        "opponent": "Penn State University Nittany Lions",
+        "score": "5–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Navy Midshipmen",
+        "score": "11–40",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "St. Bonaventure University Bonnies",
+        "score": "7–12",
+        "result": "L"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "san_jose_state_uni",
@@ -21923,8 +21923,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1376.835182529678,
-    "wcr_rating": 32.98212378620023,
+    "global_rating": 1378.9945805124246,
+    "wcr_rating": 33.257465331404106,
     "played": 11,
     "won": 2,
     "drawn": 0,
@@ -22038,7 +22038,7 @@
       }
     ],
     "replayed_elo_current": 1381.5,
-    "league_rating": 1421.456535071986,
+    "league_rating": 1428.5749279590946,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -24364,8 +24364,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1319.3695029082369,
-    "wcr_rating": 26.118998977399286,
+    "global_rating": 1319.0841225089775,
+    "wcr_rating": 26.087310695373684,
     "played": 14,
     "won": 1,
     "drawn": 0,
@@ -24523,7 +24523,7 @@
       }
     ],
     "replayed_elo_current": 1357.1,
-    "league_rating": 1370.9148366969912,
+    "league_rating": 1374.916911852372,
     "recent_matches": [
       {
         "date": "2026-03-28",
