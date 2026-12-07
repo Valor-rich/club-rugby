@@ -1615,11 +1615,11 @@ SYD-D1-2024-0004,06/04/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbo
 SYD-D1-2024-0005,06/04/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,randwick_prem,Randwick,Newcastle No. 2 Sportsground,Newcastle,Australia,17,64,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0006,07/04/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,warringah_prem,Warringah Rats,Forshaw Rugby Park,Sydney,Australia,25,36,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0007,13/04/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,gordon_prem,Gordon Highlanders,Woollahra Oval,Sydney,Australia,40,36,FALSE,FALSE,NONE,CONFERENCE
-SYD-D1-2024-0008,13/04/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,eastwood_prem,Eastwood,,Cowra,Australia,38,27,TRUE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0008,13/04/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,eastwood_prem,Eastwood,Cowra Rugby Club,Cowra,Australia,38,27,TRUE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0009,13/04/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,manly_prem,Manly Marlins,Sydney University Football Ground,Sydney,Australia,29,31,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0010,13/04/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,randwick_prem,Randwick,Pittwater Rugby Park,Sydney,Australia,26,13,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0011,13/04/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,westharbour_prem,West Harbour,Eric Tweedale Stadium,Sydney,Australia,52,36,FALSE,FALSE,NONE,CONFERENCE
-SYD-D1-2024-0012,13/04/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,southern_districts_prem,Southern Districts,Newcastle No. 2 Sportsground,Newcastle,Australia,23,21,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0012,13/04/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,southern_districts_prem,Southern Districts,Woy Woy Oval,Woy Woy,Australia,23,21,TRUE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0013,20/04/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,southern_districts_prem,Southern Districts,North Sydney Oval,Sydney,Australia,32,0,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0014,20/04/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,sydney_university_prem,Sydney University,Coogee Oval,Sydney,Australia,27,8,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0015,20/04/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,warringah_prem,Warringah Rats,T G Millner Field,Sydney,Australia,20,17,FALSE,FALSE,NONE,CONFERENCE
@@ -1656,7 +1656,7 @@ SYD-D1-2024-0045,25/05/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbo
 SYD-D1-2024-0046,25/05/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,randwick_prem,Randwick,Manly Oval,Sydney,Australia,31,21,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0047,25/05/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,eastern_suburbs_prem,Eastern Suburbs,Newcastle No. 2 Sportsground,Newcastle,Australia,28,41,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0048,25/05/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,southern_districts_prem,Southern Districts,Chatswood Oval,Sydney,Australia,40,33,FALSE,FALSE,NONE,CONFERENCE
-SYD-D1-2024-0049,31/05/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,manly_prem,Manly Marlins,North Sydney Oval,Sydney,Australia,23,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0049,31/05/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,manly_prem,Manly Marlins,Allianz Stadium,Sydney,Australia,23,28,TRUE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0050,01/06/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,two_blues_prem,Two Blues,Coogee Oval,Sydney,Australia,35,18,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0051,01/06/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,eastern_suburbs_prem,Eastern Suburbs,Sydney University Football Ground,Sydney,Australia,18,20,FALSE,FALSE,NONE,CONFERENCE
 SYD-D1-2024-0052,01/06/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,gordon_prem,Gordon Highlanders,Pittwater Rugby Park,Sydney,Australia,18,13,FALSE,FALSE,NONE,CONFERENCE
