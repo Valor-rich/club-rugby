@@ -420,3 +420,93 @@ WING-2026-0007,31/10/2026,2026,NCR D1 Independents,D1,unc_wilmington_uni,UNC Wil
 WING-2026-0008,07/11/2026,2026,NCR D1 Independents,D1,lander_uni,Lander,wingate_uni,Wingate,,Greenwood,USA,24,47,FALSE,FALSE,NONE,NON_CONFERENCE
 SCHOLARS-2026-0001,10/10/2026,2026,FirstPoint USA Scholars Cup,D1,ucla_uni,UCLA,brown_uni,Brown,UCLA,Los Angeles,USA,17,32,FALSE,FALSE,NONE,CONFERENCE
 SCHOLARS-2026-0002,24/10/2026,2026,FirstPoint USA Scholars Cup,D1,dartmouth_uni,Dartmouth,ucla_uni,UCLA,Dartmouth College,Hanover,USA,50,26,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0001,03/05/2026,2026,CRAA D1A Challenger Cup,D1A,davenport_uni,Davenport,utah_uni,Utah,"Kuntz Stadium, Field 1",Indianapolis,USA,37,17,TRUE,TRUE,NONE,NATIONAL_PLAYOFF
+CRAA-SPR-2026-0002,01/05/2026,2026,CRAA D1A Challenger Cup,D1A,utah_uni,Utah,santa_clara_uni,Santa Clara,"Kuntz Stadium, Field 1",Indianapolis,USA,42,28,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-SPR-2026-0003,01/05/2026,2026,CRAA D1A Challenger Cup,D1A,davenport_uni,Davenport,st_thomas_fl_uni,St. Thomas (FL),"Kuntz Stadium, Field 1",Indianapolis,USA,30,23,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-SPR-2026-0004,11/04/2026,2026,CRAA D1A Challenger Cup,D1A,ohio_state_uni,Ohio State,st_thomas_fl_uni,St. Thomas (FL),Lincoln Tower Park,Columbus,USA,24,47,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-SPR-2026-0005,10/04/2026,2026,CRAA D1A Challenger Cup,D1A,santa_clara_uni,Santa Clara,uc_santa_cruz_uni,UC Santa Cruz,Santa Clara University,Santa Clara,USA,41,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+CRAA-SPR-2026-0006,28/03/2026,2026,USA Collegiate Rugby,D1A,arizona_uni,Arizona,colorado_state_uni,Colorado State,University of Arizona,Tucson,USA,47,0,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0007,28/03/2026,2026,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's,california_uni,California,Saint Marys College Stadium,Moraga,USA,35,66,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0008,28/03/2026,2026,USA Collegiate Rugby,D1A,mount_st_marys_uni,Mount St. Mary's,st_thomas_fl_uni,St. Thomas (FL),Echo Field,Emmitsburg,USA,48,12,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0009,28/03/2026,2026,CRAA D1A Rugby East,D1A,mary_washington_uni,Mary Washington,penn_state_uni,Penn State,Hanover Recreation Field,Fredericksburg,USA,5,20,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0010,28/03/2026,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree,ohio_state_uni,Ohio State,Leemon Field,Lebanon,USA,14,34,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0011,21/03/2026,2026,USA Collegiate Rugby,D1A,sacramento_state_uni,Sacramento State,utah_uni,Utah,Sacramento State University,Sacramento,USA,24,38,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0012,21/03/2026,2026,USA Collegiate Rugby,D1A,byu_uni,BYU,saint_marys_uni,Saint Mary's,BYU,Provo,USA,12,45,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0013,21/03/2026,2026,USA Collegiate Rugby,D1A,life_uni,Life,arkansas_state_uni,Arkansas State,Life University Lupo Field,Marietta,USA,31,14,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0014,21/03/2026,2026,USA Collegiate Rugby,D1A,penn_state_uni,Penn State,st_thomas_fl_uni,St. Thomas (FL),Penn State Rugby Pitch (West Fields),University Park,USA,41,40,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0015,21/03/2026,2026,USA Collegiate Rugby,D1A,san_diego_uni,San Diego,air_force_uni,Air Force,University of San Diego,San Diego,USA,40,12,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0016,20/03/2026,2026,USA Collegiate Rugby,D1A,uc_davis_uni,UC Davis,utah_uni,Utah,UC Davis,Davis,USA,12,44,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0017,14/03/2026,2026,USA Collegiate Rugby,D1A,arkansas_state_uni,Arkansas State,penn_state_uni,Penn State,Curt Huckaby Field,Jonesboro,USA,32,17,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0018,14/03/2026,2026,USA Collegiate Rugby,D1A,army_uni,Army,california_uni,California,Anderson Rugby Complex,West Point,USA,18,70,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0019,14/03/2026,2026,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's,mary_washington_uni,Mary Washington,Echo Field,Emmitsburg,USA,34,25,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0020,14/03/2026,2026,USA Collegiate Rugby,D1A,davenport_uni,Davenport,life_uni,Life,Davenport University,Grand Rapids,USA,19,45,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0021,13/03/2026,2026,USA Collegiate Rugby,D1A,byu_uni,BYU,navy_uni,Navy,BYU,Provo,USA,28,54,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0022,07/03/2026,2026,USA Collegiate Rugby,D1A,byu_uni,BYU,arizona_uni,Arizona,BYU,Provo,USA,31,39,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0023,07/03/2026,2026,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood,penn_state_uni,Penn State,Harlen C. Hunter Stadium,St. Charles,USA,71,17,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0024,07/03/2026,2026,USA Collegiate Rugby,D1A,st_thomas_fl_uni,St. Thomas (FL),life_uni,Life,St Thomas University,Miami Gardens,USA,7,49,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0025,07/03/2026,2026,USA Collegiate Rugby,D1A,utah_valley_uni,Utah Valley,grand_canyon_uni,Grand Canyon,Orem Community Park 1,Orem,USA,0,71,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0026,07/03/2026,2026,USA Collegiate Rugby,D1A,california_uni,California,navy_uni,Navy,Witter Field,Berkeley,USA,52,45,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0027,28/02/2026,2026,USA Collegiate Rugby,D1A,arizona_uni,Arizona,ucla_uni,UCLA,University of Arizona,Tucson,USA,38,29,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0028,28/02/2026,2026,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's,southern_virginia_uni,Southern Virginia,Echo Field,Emmitsburg,USA,48,17,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0029,28/02/2026,2026,USA Collegiate Rugby,D1A,life_uni,Life,lindenwood_uni,Lindenwood,Life University Lupo Field,Marietta,USA,15,18,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0030,28/02/2026,2026,USA Collegiate Rugby,D1A,st_thomas_fl_uni,St. Thomas (FL),army_uni,Army,St Thomas University,Miami Gardens,USA,14,57,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0031,27/02/2026,2026,USA Collegiate Rugby,D1A,queens_charlotte_uni,Queens,ohio_state_uni,Ohio State,Mecklenburg/Matthews,Charlotte,USA,24,20,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0032,21/02/2026,2026,USA Collegiate Rugby,D1A,california_uni,California,byu_uni,BYU,Witter Field,Berkeley,USA,64,21,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0033,21/02/2026,2026,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon,utah_uni,Utah,Grand Canyon University Stadium,Phoenix,USA,55,5,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0034,21/02/2026,2026,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood,mary_washington_uni,Mary Washington,Harlen C. Hunter Stadium,St. Charles,USA,22,13,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0035,21/02/2026,2026,USA Collegiate Rugby,D1A,queens_charlotte_uni,Queens,st_thomas_fl_uni,St. Thomas (FL),Charlotte Royals - Shopton Rd,Charlotte,USA,36,48,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0036,21/02/2026,2026,USA Collegiate Rugby,D1A,ohio_state_uni,Ohio State,illinois_uni,Illinois,Lincoln Tower Park,Columbus,USA,60,19,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0037,21/02/2026,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy,mount_st_marys_uni,Mount St. Mary's,Prusmack Rugby Center,Annapolis,USA,52,8,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0038,16/02/2026,2026,CRAA D1A Independent,D1A,grand_canyon_uni,Grand Canyon,california_uni,California,Grand Canyon University Stadium,Phoenix,USA,14,76,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0039,14/02/2026,2026,CRAA D1A Independent,D1A,arizona_uni,Arizona,california_uni,California,University of Arizona,Tucson,USA,51,57,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0040,14/02/2026,2026,USA Collegiate Rugby,D1A,southern_virginia_uni,Southern Virginia,queens_charlotte_uni,Queens,The Fields at Southern Virginia,Buena Vista,USA,26,32,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0041,12/02/2026,2026,USA Collegiate Rugby,D1A,ucla_uni,UCLA,byu_uni,BYU,UCLA,Los Angeles,USA,24,47,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0042,07/02/2026,2026,USA Collegiate Rugby,D1A,ucla_uni,UCLA,grand_canyon_uni,Grand Canyon,UCLA,Los Angeles,USA,24,31,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0043,07/02/2026,2026,CRAA D1A Rocky Mountain,D1A,utah_uni,Utah,utah_valley_uni,Utah Valley,University of Utah,Salt Lake City,USA,38,0,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0044,31/01/2026,2026,USA Collegiate Rugby,D1A,ucla_uni,UCLA,california_uni,California,UCLA,Los Angeles,USA,14,60,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0045,31/01/2026,2026,CRAA D1A Independent,D1A,arizona_uni,Arizona,st_thomas_fl_uni,St. Thomas (FL),University of Arizona,Tucson,USA,66,40,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0046,24/01/2026,2026,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon,byu_uni,BYU,Grand Canyon University Stadium,Phoenix,USA,26,29,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0047,17/01/2026,2026,USA Collegiate Rugby,D1A,stanford_uni,Stanford,uc_santa_barbara_uni,UC Santa Barbara,"Palo, Alto",Stanford,USA,21,48,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0048,17/01/2026,2026,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's,arizona_uni,Arizona,Saint Marys College Stadium,Moraga,USA,68,15,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0049,17/01/2026,2026,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon,arizona_state_uni,Arizona State,Grand Canyon University,Phoenix,USA,94,0,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0050,10/01/2026,2026,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon,saint_marys_uni,Saint Mary's,Grand Canyon University Stadium,Phoenix,USA,0,53,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0051,10/01/2026,2026,USA Collegiate Rugby,D1A,uc_santa_cruz_uni,UC Santa Cruz,american_river_uni,American River,UC Santa Cruz,Santa Cruz,USA,17,45,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0052,10/01/2026,2026,USA Collegiate Rugby,D1A,california_uni,California,cal_poly_uni,Cal Poly,Witter Field,Berkeley,USA,101,0,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0053,07/12/2025,2026,USA Collegiate Rugby,D1A,mary_washington_uni,Mary Washington,st_thomas_fl_uni,St. Thomas (FL),Spartanburg Regional Field at County University Stadium,Spartanburg,USA,24,16,TRUE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0054,07/12/2025,2026,USA Collegiate Rugby,D1A,mount_st_marys_uni,Mount St. Mary's,arkansas_state_uni,Arkansas State,Spartanburg Regional Field at County University Stadium,Spartanburg,USA,27,33,TRUE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0055,22/11/2025,2026,USA Collegiate Rugby,D1A,davenport_uni,Davenport,penn_state_uni,Penn State,Davenport University,Grand Rapids,USA,17,40,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0056,22/11/2025,2026,USA Collegiate Rugby,D1A,san_diego_uni,San Diego,grand_canyon_uni,Grand Canyon,University of San Diego,San Diego,USA,23,26,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0057,20/11/2025,2026,USA Collegiate Rugby,D1A,uc_santa_cruz_uni,UC Santa Cruz,california_uni,California,UC Santa Cruz,Santa Cruz,USA,0,99,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0058,15/11/2025,2026,USA Collegiate Rugby,D1A,cal_poly_uni,Cal Poly,byu_uni,BYU,Cal Poly San Luis Obispo,San Luis Obispo,USA,12,21,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0059,15/11/2025,2026,USA Collegiate Rugby,D1A,arizona_uni,Arizona,lindenwood_uni,Lindenwood,University of Arizona,Tucson,USA,21,34,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0060,15/11/2025,2026,USA Collegiate Rugby,D1A,mary_washington_uni,Mary Washington,ohio_state_uni,Ohio State,Hanover Recreation Field,Fredericksburg,USA,25,17,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0061,15/11/2025,2026,USA Collegiate Rugby,D1A,st_thomas_fl_uni,St. Thomas (FL),mount_st_marys_uni,Mount St. Mary's,St Thomas University,Miami Gardens,USA,19,46,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0062,15/11/2025,2026,USA Collegiate Rugby,D1A,san_jose_state_uni,San Jose State,santa_clara_uni,Santa Clara,San Jose State University,San Jose,USA,69,21,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0063,08/11/2025,2026,USA Collegiate Rugby,D1A,arizona_state_uni,Arizona State,arizona_uni,Arizona,Arizona State University,Tempe,USA,14,58,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0064,08/11/2025,2026,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon,colorado_state_uni,Colorado State,Grand Canyon University Stadium,Phoenix,USA,26,54,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0065,01/11/2025,2026,USA Collegiate Rugby,D1A,colorado_state_uni,Colorado State,santa_clara_uni,Santa Clara,Greenbrier Park,Fort Collins,USA,86,26,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0066,01/11/2025,2026,USA Collegiate Rugby,D1A,arizona_uni,Arizona,cal_poly_uni,Cal Poly,University of Arizona,Tucson,USA,46,22,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0067,01/11/2025,2026,USA Collegiate Rugby,D1A,penn_state_uni,Penn State,st_bonaventure_uni,St. Bonaventure,Penn State Rugby Pitch (West Fields),University Park,USA,45,38,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0068,01/11/2025,2026,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon,colorado_uni,Colorado,Grand Canyon University Stadium,Phoenix,USA,31,7,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0069,01/11/2025,2026,USA Collegiate Rugby,D1A,arizona_uni,Arizona,utah_valley_uni,Utah Valley,University of Arizona,Tucson,USA,111,7,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0070,31/10/2025,2026,USA Collegiate Rugby,D1A,air_force_uni,Air Force,army_uni,Army,Air Force Academy,Colorado Springs,USA,7,52,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0071,25/10/2025,2026,USA Collegiate Rugby,D1A,sacramento_state_uni,Sacramento State,american_river_uni,American River,Sacramento State University,Sacramento,USA,35,38,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0072,25/10/2025,2026,USA Collegiate Rugby,D1A,ohio_state_uni,Ohio State,southern_virginia_uni,Southern Virginia,Lincoln Tower Park,Columbus,USA,26,21,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0073,25/10/2025,2026,USA Collegiate Rugby,D1A,uc_santa_cruz_uni,UC Santa Cruz,san_jose_state_uni,San Jose State,UC Santa Cruz,Santa Cruz,USA,7,7,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0074,25/10/2025,2026,USA Collegiate Rugby,D1A,sacramento_state_uni,Sacramento State,fresno_state_uni,Fresno State,Sacramento State University,Sacramento,USA,35,38,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0075,19/10/2025,2026,USA Collegiate Rugby,D1A,st_bonaventure_uni,St. Bonaventure,st_thomas_fl_uni,St. Thomas (FL),St. Bonaventure University Rugby Fields,St. Bonaventure,USA,20,11,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0076,18/10/2025,2026,USA Collegiate Rugby,D1A,life_uni,Life,ohio_state_uni,Ohio State,Life University Lupo Field,Marietta,USA,55,16,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0077,18/10/2025,2026,USA Collegiate Rugby,D1A,sacramento_state_uni,Sacramento State,san_jose_state_uni,San Jose State,Sacramento State University,Sacramento,USA,35,17,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0078,17/10/2025,2026,USA Collegiate Rugby,D1A,colorado_uni,Colorado,arizona_uni,Arizona,Pleasant View Fields Sports Complex,Boulder,USA,0,45,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0079,11/10/2025,2026,USA Collegiate Rugby,D1A,illinois_uni,Illinois,mckendree_uni,McKendree,Florida & Lincoln Playfields,Urbana-Champaign,USA,15,59,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0080,11/10/2025,2026,USA Collegiate Rugby,D1A,st_thomas_fl_uni,St. Thomas (FL),arkansas_state_uni,Arkansas State,St Thomas University,Miami Gardens,USA,14,45,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0081,04/10/2025,2026,USA Collegiate Rugby,D1A,ucla_uni,UCLA,indiana_uni,Indiana,UCLA,Los Angeles,USA,28,27,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0082,04/10/2025,2026,USA Collegiate Rugby,D1A,michigan_state_uni,Michigan State,mckendree_uni,McKendree,Vet Med Field,East Lansing,USA,5,36,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0083,04/10/2025,2026,USA Collegiate Rugby,D1A,nevada_reno_uni,Nevada Reno,sacramento_state_uni,Sacramento State,"University of Nevada, Reno",Reno,USA,5,40,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0084,04/10/2025,2026,USA Collegiate Rugby,D1A,michigan_uni,Michigan,illinois_uni,Illinois,Mitchell Field,Ann Arbor,USA,55,25,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0085,20/09/2025,2026,USA Collegiate Rugby,D1A,ohio_state_uni,Ohio State,penn_state_uni,Penn State,Lincoln Tower Park,Columbus,USA,13,33,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0086,20/09/2025,2026,CRAA D1A Big Ten,D1A,michigan_state_uni,Michigan State,illinois_uni,Illinois,Vet Med Field,East Lansing,USA,34,34,FALSE,FALSE,NONE,CONFERENCE
+CRAA-SPR-2026-0087,19/09/2025,2026,USA Collegiate Rugby,D1A,indiana_uni,Indiana,lindenwood_uni,Lindenwood,Sembower Field,Bloomington,USA,7,78,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0088,13/09/2025,2026,USA Collegiate Rugby,D1A,wisconsin_uni,Wisconsin,michigan_state_uni,Michigan State,University Bay Fields,Madison,USA,35,14,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0089,06/09/2025,2026,USA Collegiate Rugby,D1A,mount_st_marys_uni,Mount St. Mary's,davenport_uni,Davenport,Echo Field,Emmitsburg,USA,29,14,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-SPR-2026-0090,06/09/2025,2026,USA Collegiate Rugby,D1A,navy_uni,Navy,queens_charlotte_uni,Queens,Prusmack Rugby Center,Annapolis,USA,50,14,FALSE,FALSE,NONE,NON_CONFERENCE
