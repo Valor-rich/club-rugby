@@ -771,8 +771,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1802.573968419984,
-    "wcr_rating": 85.09099439803596,
+    "global_rating": 1799.6832816806075,
+    "wcr_rating": 84.87865905688227,
     "played": 21,
     "won": 19,
     "drawn": 0,
@@ -1010,7 +1010,7 @@
       }
     ],
     "replayed_elo_current": 1773.1,
-    "league_rating": 1790.2173627962507,
+    "league_rating": 1790.670235146716,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -3144,8 +3144,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1694.913461211775,
-    "wcr_rating": 75.4361745038675,
+    "global_rating": 1692.38570689703,
+    "wcr_rating": 75.1655488776778,
     "played": 21,
     "won": 16,
     "drawn": 0,
@@ -3383,7 +3383,7 @@
       }
     ],
     "replayed_elo_current": 1687.2,
-    "league_rating": 1677.5630028761607,
+    "league_rating": 1677.6751175484337,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -6124,8 +6124,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1635.231987777871,
-    "wcr_rating": 68.53476604971415,
+    "global_rating": 1635.6261269718345,
+    "wcr_rating": 68.5836723084862,
     "played": 20,
     "won": 14,
     "drawn": 0,
@@ -6347,7 +6347,7 @@
       }
     ],
     "replayed_elo_current": 1613.9,
-    "league_rating": 1615.1131931629136,
+    "league_rating": 1617.9015819264691,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -8850,8 +8850,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1595.9329492370196,
-    "wcr_rating": 63.46538442705342,
+    "global_rating": 1595.000735820935,
+    "wcr_rating": 63.34086836162448,
     "played": 20,
     "won": 12,
     "drawn": 0,
@@ -9073,7 +9073,7 @@
       }
     ],
     "replayed_elo_current": 1573.9,
-    "league_rating": 1573.9912613877586,
+    "league_rating": 1575.1189667571027,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -9331,8 +9331,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1586.9815088919522,
-    "wcr_rating": 62.262518585237125,
+    "global_rating": 1589.3235607573997,
+    "wcr_rating": 62.578766624466084,
     "played": 18,
     "won": 10,
     "drawn": 1,
@@ -9554,7 +9554,7 @@
       }
     ],
     "replayed_elo_current": 1569.1,
-    "league_rating": 1564.6246068123144,
+    "league_rating": 1569.1403314969477,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -9838,96 +9838,15 @@
     "history": []
   },
   {
-    "team_id": "indiana_tech_uni",
-    "name": "Indiana Tech Warriors",
-    "slug": "indiana-tech",
-    "rank": 65,
-    "league": "NCR Big Rivers Rugby Conference D1",
-    "city": "Fort Wayne",
-    "country": "USA",
-    "global_rating": 1578.5614039003183,
-    "league_rating": 1534.3867969555222,
-    "wcr_rating": 61.11706822652037,
-    "played": 10,
-    "won": 6,
-    "drawn": 1,
-    "lost": 3,
-    "form": "LWWLW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-08-29",
-        "opponent": "University of Notre Dame Fighting Irish",
-        "score": "0–0",
-        "result": "D"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Iowa Central Community College Tritons",
-        "score": "27–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-12",
-        "opponent": "Trine University Thunder",
-        "score": "32–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "Thomas More University Saints",
-        "score": "22–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Aquinas College Saints",
-        "score": "29–32",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Marian University Knights",
-        "score": "0–61",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "University of Rio Grande RedStorm",
-        "score": "34–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Michigan State University Spartans",
-        "score": "25–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Aquinas College Saints",
-        "score": "13–50",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Iowa Central Community College Tritons",
-        "score": "25–22",
-        "result": "W"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 66,
+    "rank": 65,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1576.8967996074243,
-    "wcr_rating": 60.88911393012311,
+    "global_rating": 1581.0114670226576,
+    "wcr_rating": 61.451699784104036,
     "played": 19,
     "won": 10,
     "drawn": 0,
@@ -10149,7 +10068,7 @@
       }
     ],
     "replayed_elo_current": 1551.1,
-    "league_rating": 1554.072116406231,
+    "league_rating": 1560.3868623627238,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -10266,6 +10185,87 @@
         "result": "L"
       }
     ]
+  },
+  {
+    "team_id": "indiana_tech_uni",
+    "name": "Indiana Tech Warriors",
+    "slug": "indiana-tech",
+    "rank": 66,
+    "league": "NCR Big Rivers Rugby Conference D1",
+    "city": "Fort Wayne",
+    "country": "USA",
+    "global_rating": 1578.5614039003183,
+    "league_rating": 1534.3867969555222,
+    "wcr_rating": 61.11706822652037,
+    "played": 10,
+    "won": 6,
+    "drawn": 1,
+    "lost": 3,
+    "form": "LWWLW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "University of Notre Dame Fighting Irish",
+        "score": "0–0",
+        "result": "D"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Iowa Central Community College Tritons",
+        "score": "27–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Trine University Thunder",
+        "score": "32–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Thomas More University Saints",
+        "score": "22–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Aquinas College Saints",
+        "score": "29–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Marian University Knights",
+        "score": "0–61",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "University of Rio Grande RedStorm",
+        "score": "34–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Michigan State University Spartans",
+        "score": "25–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Aquinas College Saints",
+        "score": "13–50",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Iowa Central Community College Tritons",
+        "score": "25–22",
+        "result": "W"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "kansas_state_uni",
@@ -14391,8 +14391,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1511.001775698182,
-    "wcr_rating": 51.582753813959215,
+    "global_rating": 1512.427224396845,
+    "wcr_rating": 51.78765905243014,
     "played": 19,
     "won": 9,
     "drawn": 0,
@@ -14618,7 +14618,7 @@
       }
     ],
     "replayed_elo_current": 1494.8,
-    "league_rating": 1485.120539519654,
+    "league_rating": 1488.1607698669318,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -15643,102 +15643,15 @@
     "history": []
   },
   {
-    "team_id": "kutztown_uni",
-    "name": "Kutztown University Golden Bears",
-    "slug": "kutztown",
-    "rank": 98,
-    "league": "NCR Atlantic Rugby Conference D1",
-    "city": "Kutztown",
-    "country": "USA",
-    "global_rating": 1491.0968233226085,
-    "league_rating": 1486.7189745166145,
-    "wcr_rating": 48.71901026122886,
-    "played": 11,
-    "won": 5,
-    "drawn": 1,
-    "lost": 5,
-    "form": "WLWLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-08-29",
-        "opponent": "Fairfield University Stags",
-        "score": "52–38",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "University of Rio Grande RedStorm",
-        "score": "73–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-12",
-        "opponent": "Thomas More University Saints",
-        "score": "0–0",
-        "result": "D"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "Queens University of Charlotte Royals",
-        "score": "21–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Wheeling University Cardinals",
-        "score": "37–36",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Belmont Abbey College Crusaders",
-        "score": "14–19",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "Walsh University Cavaliers",
-        "score": "32–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "St. Bonaventure University Bonnies",
-        "score": "24–57",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Indiana University Hoosiers",
-        "score": "19–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Queens University of Charlotte Royals",
-        "score": "7–43",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "St. Bonaventure University Bonnies",
-        "score": "19–54",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "manly_prem",
     "name": "Manly Marlins",
     "slug": "manly",
-    "rank": 99,
+    "rank": 98,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1490.4882753240659,
-    "wcr_rating": 48.63149466436853,
+    "global_rating": 1491.3311048583175,
+    "wcr_rating": 48.75270453126364,
     "played": 18,
     "won": 7,
     "drawn": 1,
@@ -15952,7 +15865,7 @@
       }
     ],
     "replayed_elo_current": 1451.0,
-    "league_rating": 1463.6555166037078,
+    "league_rating": 1465.9444382030385,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -16063,6 +15976,93 @@
         "result": "W"
       }
     ]
+  },
+  {
+    "team_id": "kutztown_uni",
+    "name": "Kutztown University Golden Bears",
+    "slug": "kutztown",
+    "rank": 99,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "Kutztown",
+    "country": "USA",
+    "global_rating": 1491.0968233226085,
+    "league_rating": 1486.7189745166145,
+    "wcr_rating": 48.71901026122886,
+    "played": 11,
+    "won": 5,
+    "drawn": 1,
+    "lost": 5,
+    "form": "WLWLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "Fairfield University Stags",
+        "score": "52–38",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "University of Rio Grande RedStorm",
+        "score": "73–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Thomas More University Saints",
+        "score": "0–0",
+        "result": "D"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Queens University of Charlotte Royals",
+        "score": "21–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Wheeling University Cardinals",
+        "score": "37–36",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Belmont Abbey College Crusaders",
+        "score": "14–19",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Walsh University Cavaliers",
+        "score": "32–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "St. Bonaventure University Bonnies",
+        "score": "24–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Indiana University Hoosiers",
+        "score": "19–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Queens University of Charlotte Royals",
+        "score": "7–43",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "St. Bonaventure University Bonnies",
+        "score": "19–54",
+        "result": "L"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "mckendree_uni",
@@ -18261,8 +18261,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1436.0644451999176,
-    "wcr_rating": 40.901407364989275,
+    "global_rating": 1437.6814397071953,
+    "wcr_rating": 41.12659495832655,
     "played": 18,
     "won": 7,
     "drawn": 0,
@@ -18404,7 +18404,7 @@
       }
     ],
     "replayed_elo_current": 1437.7,
-    "league_rating": 1406.707226966,
+    "league_rating": 1409.445955035203,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -19988,8 +19988,8 @@
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
-    "global_rating": 1408.301101166961,
-    "wcr_rating": 37.10158452967226,
+    "global_rating": 1408.8002262433283,
+    "wcr_rating": 37.16865910454366,
     "played": 18,
     "won": 5,
     "drawn": 0,
@@ -20207,7 +20207,7 @@
       }
     ],
     "replayed_elo_current": 1392.1,
-    "league_rating": 1377.6560750405752,
+    "league_rating": 1379.0311379406583,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -22424,6 +22424,63 @@
     "history": []
   },
   {
+    "team_id": "sacramento_prem",
+    "name": "Sacramento",
+    "slug": "sacramento",
+    "rank": null,
+    "league": "NCRFU Men's D1/D2",
+    "city": "Sacramento",
+    "country": "USA",
+    "global_rating": 1351.8774421098926,
+    "league_rating": 1405.5876286993525,
+    "wcr_rating": 29.88747438718385,
+    "played": 6,
+    "won": 0,
+    "drawn": 0,
+    "lost": 6,
+    "form": "LLLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-01-25",
+        "opponent": "San Jose",
+        "score": "17–22",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Santa Rosa",
+        "score": "12–19",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Life West Gladiators",
+        "score": "35–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-15",
+        "opponent": "Silicon Valley",
+        "score": "5–105",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "East Palo Alto",
+        "score": "0–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Olympic Club",
+        "score": "0–20",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "westharbour_prem",
     "name": "West Harbour",
     "slug": "west-harbour",
@@ -22431,8 +22488,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1352.5918701057751,
-    "wcr_rating": 29.97372411842496,
+    "global_rating": 1351.0123009749675,
+    "wcr_rating": 29.783220608587577,
     "played": 18,
     "won": 4,
     "drawn": 0,
@@ -22646,7 +22703,7 @@
       }
     ],
     "replayed_elo_current": 1306.4,
-    "league_rating": 1319.362760903562,
+    "league_rating": 1318.1746514391702,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -22757,63 +22814,6 @@
         "result": "L"
       }
     ]
-  },
-  {
-    "team_id": "sacramento_prem",
-    "name": "Sacramento",
-    "slug": "sacramento",
-    "rank": null,
-    "league": "NCRFU Men's D1/D2",
-    "city": "Sacramento",
-    "country": "USA",
-    "global_rating": 1351.8774421098926,
-    "league_rating": 1405.5876286993525,
-    "wcr_rating": 29.88747438718385,
-    "played": 6,
-    "won": 0,
-    "drawn": 0,
-    "lost": 6,
-    "form": "LLLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-01-25",
-        "opponent": "San Jose",
-        "score": "17–22",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Santa Rosa",
-        "score": "12–19",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Life West Gladiators",
-        "score": "35–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-15",
-        "opponent": "Silicon Valley",
-        "score": "5–105",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "East Palo Alto",
-        "score": "0–20",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Olympic Club",
-        "score": "0–20",
-        "result": "L"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "western_michigan_uni",
@@ -25397,15 +25397,60 @@
     "history": []
   },
   {
+    "team_id": "uc_santa_cruz_uni",
+    "name": "UC Santa Cruz Banana Slugs",
+    "slug": "uc-santa-cruz",
+    "rank": 166,
+    "league": "CRAA D1A California",
+    "city": "Santa Cruz",
+    "country": "USA",
+    "global_rating": 1267.0745456106283,
+    "league_rating": 1407.983585196013,
+    "wcr_rating": 20.737414130788242,
+    "played": 4,
+    "won": 0,
+    "drawn": 1,
+    "lost": 3,
+    "form": "DLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2025-10-25",
+        "opponent": "San Jose State University Spartans",
+        "score": "7–7",
+        "result": "D"
+      },
+      {
+        "date": "2025-11-20",
+        "opponent": "California Golden Bears",
+        "score": "0–99",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-10",
+        "opponent": "American River College Beavers",
+        "score": "17–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-10",
+        "opponent": "Santa Clara University Broncos",
+        "score": "17–41",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "southern_districts_prem",
     "name": "Southern Districts",
     "slug": "southern-districts",
-    "rank": 166,
+    "rank": 167,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1269.0218573590716,
-    "wcr_rating": 20.92227133576943,
+    "global_rating": 1265.716824668881,
+    "wcr_rating": 20.609241670939284,
     "played": 18,
     "won": 0,
     "drawn": 0,
@@ -25619,7 +25664,7 @@
       }
     ],
     "replayed_elo_current": 1230.9,
-    "league_rating": 1231.9163375248713,
+    "league_rating": 1228.3499522766044,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -25730,51 +25775,6 @@
         "result": "L"
       }
     ]
-  },
-  {
-    "team_id": "uc_santa_cruz_uni",
-    "name": "UC Santa Cruz Banana Slugs",
-    "slug": "uc-santa-cruz",
-    "rank": 167,
-    "league": "CRAA D1A California",
-    "city": "Santa Cruz",
-    "country": "USA",
-    "global_rating": 1267.0745456106283,
-    "league_rating": 1407.983585196013,
-    "wcr_rating": 20.737414130788242,
-    "played": 4,
-    "won": 0,
-    "drawn": 1,
-    "lost": 3,
-    "form": "DLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2025-10-25",
-        "opponent": "San Jose State University Spartans",
-        "score": "7–7",
-        "result": "D"
-      },
-      {
-        "date": "2025-11-20",
-        "opponent": "California Golden Bears",
-        "score": "0–99",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-10",
-        "opponent": "American River College Beavers",
-        "score": "17–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-10",
-        "opponent": "Santa Clara University Broncos",
-        "score": "17–41",
-        "result": "L"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "alabama_uni",
