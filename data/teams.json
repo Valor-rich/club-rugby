@@ -355,8 +355,8 @@
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
-    "global_rating": 1823.2879261713208,
-    "wcr_rating": 86.54128694699243,
+    "global_rating": 1823.287926171321,
+    "wcr_rating": 86.54128694699244,
     "played": 18,
     "won": 16,
     "drawn": 1,
@@ -771,8 +771,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1804.5218135267646,
-    "wcr_rating": 85.23268218534805,
+    "global_rating": 1804.6028998266395,
+    "wcr_rating": 85.23855626097237,
     "played": 21,
     "won": 19,
     "drawn": 0,
@@ -1010,7 +1010,7 @@
       }
     ],
     "replayed_elo_current": 1773.1,
-    "league_rating": 1771.8298523242443,
+    "league_rating": 1771.8315145949773,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -1148,8 +1148,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1796.7876098687339,
-    "wcr_rating": 84.66347205535648,
+    "global_rating": 1796.8193586123734,
+    "wcr_rating": 84.66584494670711,
     "played": 14,
     "won": 10,
     "drawn": 2,
@@ -1331,7 +1331,7 @@
       }
     ],
     "replayed_elo_current": 1724.9,
-    "league_rating": 1724.8233218735093,
+    "league_rating": 1724.840056289217,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -1738,102 +1738,15 @@
     "history": []
   },
   {
-    "team_id": "walsh_uni",
-    "name": "Walsh University Cavaliers",
-    "slug": "walsh",
-    "rank": 13,
-    "league": "NCR Atlantic Rugby Conference D1",
-    "city": "North Canton",
-    "country": "USA",
-    "global_rating": 1748.0417397162894,
-    "league_rating": 1590.9887432502728,
-    "wcr_rating": 80.65650124845476,
-    "played": 11,
-    "won": 9,
-    "drawn": 0,
-    "lost": 2,
-    "form": "WWLWW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-08-29",
-        "opponent": "University of Rio Grande RedStorm",
-        "score": "38–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Thomas More University Saints",
-        "score": "55–3",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-18",
-        "opponent": "Marian University Knights",
-        "score": "32–20",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-02",
-        "opponent": "St. Bonaventure University Bonnies",
-        "score": "20–14",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Wheeling University Cardinals",
-        "score": "16–13",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "Kutztown University Golden Bears",
-        "score": "26–32",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Belmont Abbey College Crusaders",
-        "score": "52–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Queens University of Charlotte Royals",
-        "score": "24–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "St. Bonaventure University Bonnies",
-        "score": "19–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Indiana University Hoosiers",
-        "score": "50–37",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Marian University Knights",
-        "score": "23–5",
-        "result": "W"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "auckland_university_prem",
     "name": "Auckland University Vipers",
     "slug": "auckland-university",
-    "rank": 14,
+    "rank": 13,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1747.436827081831,
-    "wcr_rating": 80.60211536563288,
+    "global_rating": 1748.076380882721,
+    "wcr_rating": 80.65961222017506,
     "played": 12,
     "won": 10,
     "drawn": 0,
@@ -1995,7 +1908,7 @@
       }
     ],
     "replayed_elo_current": 1651.6,
-    "league_rating": 1669.590449646091,
+    "league_rating": 1670.0596021192334,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -2072,6 +1985,93 @@
     ]
   },
   {
+    "team_id": "walsh_uni",
+    "name": "Walsh University Cavaliers",
+    "slug": "walsh",
+    "rank": 14,
+    "league": "NCR Atlantic Rugby Conference D1",
+    "city": "North Canton",
+    "country": "USA",
+    "global_rating": 1748.0417397162894,
+    "league_rating": 1590.9887432502728,
+    "wcr_rating": 80.65650124845476,
+    "played": 11,
+    "won": 9,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WWLWW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "University of Rio Grande RedStorm",
+        "score": "38–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Thomas More University Saints",
+        "score": "55–3",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-18",
+        "opponent": "Marian University Knights",
+        "score": "32–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-02",
+        "opponent": "St. Bonaventure University Bonnies",
+        "score": "20–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Wheeling University Cardinals",
+        "score": "16–13",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Kutztown University Golden Bears",
+        "score": "26–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Belmont Abbey College Crusaders",
+        "score": "52–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Queens University of Charlotte Royals",
+        "score": "24–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "St. Bonaventure University Bonnies",
+        "score": "19–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "Indiana University Hoosiers",
+        "score": "50–37",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Marian University Knights",
+        "score": "23–5",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "tuggeranong_prem",
     "name": "Tuggeranong Vikings",
     "slug": "tuggeranong-vikings",
@@ -2079,8 +2079,8 @@
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
-    "global_rating": 1745.0392683018542,
-    "wcr_rating": 80.38541632253971,
+    "global_rating": 1745.0392683018547,
+    "wcr_rating": 80.38541632253975,
     "played": 17,
     "won": 15,
     "drawn": 0,
@@ -2404,8 +2404,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1728.4429477151184,
-    "wcr_rating": 78.83525242113168,
+    "global_rating": 1727.5932399570129,
+    "wcr_rating": 78.75352440812416,
     "played": 10,
     "won": 8,
     "drawn": 0,
@@ -2559,7 +2559,7 @@
       }
     ],
     "replayed_elo_current": 1676.0,
-    "league_rating": 1655.8614677369535,
+    "league_rating": 1655.2505467239523,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -3108,8 +3108,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1697.3106689424335,
-    "wcr_rating": 75.69097979004546,
+    "global_rating": 1697.6329387614887,
+    "wcr_rating": 75.72509749848103,
     "played": 21,
     "won": 16,
     "drawn": 0,
@@ -3347,7 +3347,7 @@
       }
     ],
     "replayed_elo_current": 1687.2,
-    "league_rating": 1666.9718130008312,
+    "league_rating": 1667.2396111090566,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -3554,8 +3554,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1691.3586859170982,
-    "wcr_rating": 75.0550255977256,
+    "global_rating": 1691.359754819235,
+    "wcr_rating": 75.05514079860997,
     "played": 14,
     "won": 11,
     "drawn": 1,
@@ -3741,7 +3741,7 @@
       }
     ],
     "replayed_elo_current": 1647.4,
-    "league_rating": 1637.2950773296927,
+    "league_rating": 1637.2901447613183,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -5582,8 +5582,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1646.8332272995879,
-    "wcr_rating": 69.95676717136017,
+    "global_rating": 1647.230648297802,
+    "wcr_rating": 70.00482725003451,
     "played": 11,
     "won": 8,
     "drawn": 0,
@@ -5741,7 +5741,7 @@
       }
     ],
     "replayed_elo_current": 1605.9,
-    "league_rating": 1596.8730771316016,
+    "league_rating": 1597.1493953475074,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -6044,8 +6044,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1634.436790819378,
-    "wcr_rating": 68.43596986474073,
+    "global_rating": 1634.2281761543463,
+    "wcr_rating": 68.41002367935769,
     "played": 20,
     "won": 14,
     "drawn": 0,
@@ -6267,7 +6267,7 @@
       }
     ],
     "replayed_elo_current": 1613.9,
-    "league_rating": 1605.47791131548,
+    "league_rating": 1605.244404743459,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -7306,8 +7306,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1614.9223780609734,
-    "wcr_rating": 65.9607677115122,
+    "global_rating": 1614.8981336756756,
+    "wcr_rating": 65.95763412271191,
     "played": 14,
     "won": 9,
     "drawn": 0,
@@ -7485,7 +7485,7 @@
       }
     ],
     "replayed_elo_current": 1582.7,
-    "league_rating": 1573.8368194314478,
+    "league_rating": 1573.813629340976,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -7812,8 +7812,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1610.6281451088707,
-    "wcr_rating": 65.40358013484554,
+    "global_rating": 1610.6282179346492,
+    "wcr_rating": 65.4035896206351,
     "played": 14,
     "won": 9,
     "drawn": 0,
@@ -7995,7 +7995,7 @@
       }
     ],
     "replayed_elo_current": 1576.3,
-    "league_rating": 1570.2717003173404,
+    "league_rating": 1570.2688526500667,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -8280,8 +8280,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1602.1648971823854,
-    "wcr_rating": 64.29310125393188,
+    "global_rating": 1601.878017784977,
+    "wcr_rating": 64.25518075982147,
     "played": 20,
     "won": 12,
     "drawn": 0,
@@ -8503,7 +8503,7 @@
       }
     ],
     "replayed_elo_current": 1573.9,
-    "league_rating": 1573.9143317534038,
+    "league_rating": 1573.6134252775269,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -8635,8 +8635,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1599.932012588264,
-    "wcr_rating": 63.997483102853565,
+    "global_rating": 1600.0429921416298,
+    "wcr_rating": 64.01220133261937,
     "played": 11,
     "won": 8,
     "drawn": 0,
@@ -8790,7 +8790,7 @@
       }
     ],
     "replayed_elo_current": 1562.8,
-    "league_rating": 1562.9723707063094,
+    "league_rating": 1563.0333085361738,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -8868,8 +8868,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1597.8215170468713,
-    "wcr_rating": 63.71708845981668,
+    "global_rating": 1597.8219458624544,
+    "wcr_rating": 63.71714552670099,
     "played": 13,
     "won": 6,
     "drawn": 1,
@@ -9043,7 +9043,7 @@
       }
     ],
     "replayed_elo_current": 1579.5,
-    "league_rating": 1559.6394977795755,
+    "league_rating": 1559.6374075602284,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -9403,8 +9403,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1582.5829334474347,
-    "wcr_rating": 61.66576559583292,
+    "global_rating": 1582.6006705325624,
+    "wcr_rating": 61.668179186936456,
     "played": 18,
     "won": 10,
     "drawn": 1,
@@ -9626,7 +9626,7 @@
       }
     ],
     "replayed_elo_current": 1569.1,
-    "league_rating": 1554.7621593620906,
+    "league_rating": 1554.7646342411244,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -10380,8 +10380,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1569.7565715711385,
-    "wcr_rating": 59.90602725469039,
+    "global_rating": 1569.7803647016217,
+    "wcr_rating": 59.90931691459259,
     "played": 19,
     "won": 10,
     "drawn": 0,
@@ -10603,7 +10603,7 @@
       }
     ],
     "replayed_elo_current": 1551.1,
-    "league_rating": 1542.2173146706596,
+    "league_rating": 1542.2293376328266,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -10729,8 +10729,8 @@
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
-    "global_rating": 1568.4458527306501,
-    "wcr_rating": 59.724668923881126,
+    "global_rating": 1568.4458527306504,
+    "wcr_rating": 59.72466892388115,
     "played": 18,
     "won": 11,
     "drawn": 0,
@@ -10940,7 +10940,7 @@
       }
     ],
     "replayed_elo_current": 1559.1,
-    "league_rating": 1556.0808179585097,
+    "league_rating": 1556.0808179585094,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -11060,8 +11060,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1564.3103256562015,
-    "wcr_rating": 59.15073028971768,
+    "global_rating": 1564.0727449601188,
+    "wcr_rating": 59.11768074036079,
     "played": 10,
     "won": 6,
     "drawn": 0,
@@ -11215,7 +11215,7 @@
       }
     ],
     "replayed_elo_current": 1540.5,
-    "league_rating": 1537.2246292354273,
+    "league_rating": 1537.0272684945126,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -11606,8 +11606,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1556.0260410281476,
-    "wcr_rating": 57.993627898820726,
+    "global_rating": 1555.573109272805,
+    "wcr_rating": 57.93009858008294,
     "played": 13,
     "won": 8,
     "drawn": 1,
@@ -11785,7 +11785,7 @@
       }
     ],
     "replayed_elo_current": 1521.7,
-    "league_rating": 1524.940436946229,
+    "league_rating": 1524.56348567412,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -12785,8 +12785,8 @@
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
-    "global_rating": 1534.2520743853142,
-    "wcr_rating": 54.91336225986031,
+    "global_rating": 1534.2520743853145,
+    "wcr_rating": 54.91336225986034,
     "played": 17,
     "won": 10,
     "drawn": 0,
@@ -12924,7 +12924,7 @@
       }
     ],
     "replayed_elo_current": 1526.5,
-    "league_rating": 1528.2259572271657,
+    "league_rating": 1528.2259572271655,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -13975,8 +13975,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1514.9487921117486,
-    "wcr_rating": 52.149977570027666,
+    "global_rating": 1515.4721286293984,
+    "wcr_rating": 52.22514757045071,
     "played": 14,
     "won": 7,
     "drawn": 1,
@@ -14154,7 +14154,7 @@
       }
     ],
     "replayed_elo_current": 1476.2,
-    "league_rating": 1490.837656100328,
+    "league_rating": 1491.2726597916446,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -14301,8 +14301,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1513.3117409324916,
-    "wcr_rating": 51.91477665285398,
+    "global_rating": 1513.3106485991452,
+    "wcr_rating": 51.914619683970535,
     "played": 19,
     "won": 9,
     "drawn": 0,
@@ -14528,7 +14528,7 @@
       }
     ],
     "replayed_elo_current": 1494.8,
-    "league_rating": 1487.0113536331385,
+    "league_rating": 1487.0150042100977,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -15692,8 +15692,8 @@
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
-    "global_rating": 1485.1630594800129,
-    "wcr_rating": 47.866089627577345,
+    "global_rating": 1485.1630594800133,
+    "wcr_rating": 47.86608962757741,
     "played": 15,
     "won": 5,
     "drawn": 0,
@@ -15993,8 +15993,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1483.1716882462513,
-    "wcr_rating": 47.58010334633077,
+    "global_rating": 1483.230583057459,
+    "wcr_rating": 47.58855920725826,
     "played": 10,
     "won": 4,
     "drawn": 0,
@@ -16144,7 +16144,7 @@
       }
     ],
     "replayed_elo_current": 1478.5,
-    "league_rating": 1478.5767425332772,
+    "league_rating": 1478.579393813916,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -16216,8 +16216,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1483.143073457257,
-    "wcr_rating": 47.57599500939125,
+    "global_rating": 1483.1111355660883,
+    "wcr_rating": 47.57140960044878,
     "played": 18,
     "won": 7,
     "drawn": 1,
@@ -16431,7 +16431,7 @@
       }
     ],
     "replayed_elo_current": 1451.0,
-    "league_rating": 1457.5048379372372,
+    "league_rating": 1457.4868589156301,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -16551,8 +16551,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1475.530079693183,
-    "wcr_rating": 46.48430655018155,
+    "global_rating": 1475.5217352758864,
+    "wcr_rating": 46.48311163111095,
     "played": 13,
     "won": 4,
     "drawn": 0,
@@ -16726,7 +16726,7 @@
       }
     ],
     "replayed_elo_current": 1460.6,
-    "league_rating": 1458.111810375512,
+    "league_rating": 1458.1068476910657,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -16816,8 +16816,8 @@
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
-    "global_rating": 1474.0153530025525,
-    "wcr_rating": 46.2674654379807,
+    "global_rating": 1474.0153530025527,
+    "wcr_rating": 46.267465437980725,
     "played": 16,
     "won": 7,
     "drawn": 0,
@@ -17011,7 +17011,7 @@
       }
     ],
     "replayed_elo_current": 1470.5,
-    "league_rating": 1479.156051348851,
+    "league_rating": 1479.1560513488507,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -17347,8 +17347,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1468.5364268770118,
-    "wcr_rating": 45.48436536245002,
+    "global_rating": 1468.5630684405728,
+    "wcr_rating": 45.48816814616355,
     "played": 14,
     "won": 6,
     "drawn": 0,
@@ -17526,7 +17526,7 @@
       }
     ],
     "replayed_elo_current": 1441.9,
-    "league_rating": 1452.3056033973473,
+    "league_rating": 1452.329937444192,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -18153,8 +18153,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1435.6204152173336,
-    "wcr_rating": 40.83963671683267,
+    "global_rating": 1435.6045974115539,
+    "wcr_rating": 40.83743677592326,
     "played": 18,
     "won": 7,
     "drawn": 0,
@@ -18296,7 +18296,7 @@
       }
     ],
     "replayed_elo_current": 1437.7,
-    "league_rating": 1411.025222540954,
+    "league_rating": 1411.036442330146,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -18416,8 +18416,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1432.619393263067,
-    "wcr_rating": 40.42292081749318,
+    "global_rating": 1432.6318778767659,
+    "wcr_rating": 40.42465159281367,
     "played": 11,
     "won": 3,
     "drawn": 0,
@@ -18575,7 +18575,7 @@
       }
     ],
     "replayed_elo_current": 1448.6,
-    "league_rating": 1442.036995708001,
+    "league_rating": 1441.9971611051656,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -19529,8 +19529,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1413.0781959691542,
-    "wcr_rating": 37.7455571725652,
+    "global_rating": 1412.5664719902732,
+    "wcr_rating": 37.67636282821159,
     "played": 11,
     "won": 4,
     "drawn": 0,
@@ -19688,7 +19688,7 @@
       }
     ],
     "replayed_elo_current": 1416.5,
-    "league_rating": 1427.9124064678913,
+    "league_rating": 1427.490122932669,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -19766,8 +19766,8 @@
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
-    "global_rating": 1412.1497264549837,
-    "wcr_rating": 37.62004838046047,
+    "global_rating": 1412.0963083267773,
+    "wcr_rating": 37.61283245213423,
     "played": 18,
     "won": 5,
     "drawn": 0,
@@ -19985,7 +19985,7 @@
       }
     ],
     "replayed_elo_current": 1392.1,
-    "league_rating": 1388.0696761308118,
+    "league_rating": 1388.0507678605018,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -20201,8 +20201,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1407.150609096207,
-    "wcr_rating": 36.947166120461915,
+    "global_rating": 1407.0451711902701,
+    "wcr_rating": 36.93302760553965,
     "played": 13,
     "won": 4,
     "drawn": 0,
@@ -20380,7 +20380,7 @@
       }
     ],
     "replayed_elo_current": 1398.4,
-    "league_rating": 1401.3424267959695,
+    "league_rating": 1401.2593258741836,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -20608,8 +20608,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1400.2722479965907,
-    "wcr_rating": 36.02961303916398,
+    "global_rating": 1400.2915212912594,
+    "wcr_rating": 36.03217019364624,
     "played": 13,
     "won": 4,
     "drawn": 0,
@@ -20783,7 +20783,7 @@
       }
     ],
     "replayed_elo_current": 1373.2,
-    "league_rating": 1395.6319362605252,
+    "league_rating": 1395.6526155331453,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -21296,9 +21296,9 @@
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
-    "global_rating": 1380.723086303159,
+    "global_rating": 1380.7230863031593,
     "league_rating": 1406.2972466325782,
-    "wcr_rating": 33.47869271468439,
+    "wcr_rating": 33.47869271468442,
     "played": 11,
     "won": 3,
     "drawn": 0,
@@ -22268,8 +22268,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1356.1033283010588,
-    "wcr_rating": 30.39970655419903,
+    "global_rating": 1356.0448452265052,
+    "wcr_rating": 30.392583968304315,
     "played": 18,
     "won": 4,
     "drawn": 0,
@@ -22483,7 +22483,7 @@
       }
     ],
     "replayed_elo_current": 1306.4,
-    "league_rating": 1333.2534026515448,
+    "league_rating": 1333.2453892247397,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -22747,8 +22747,8 @@
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1350.8990930967414,
-    "wcr_rating": 29.769594003072378,
+    "global_rating": 1350.9836141295896,
+    "wcr_rating": 29.779767290728326,
     "played": 11,
     "won": 2,
     "drawn": 0,
@@ -22862,7 +22862,7 @@
       }
     ],
     "replayed_elo_current": 1381.5,
-    "league_rating": 1382.968676860036,
+    "league_rating": 1382.9664848457985,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -23099,8 +23099,8 @@
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
-    "global_rating": 1342.2262134557375,
-    "wcr_rating": 28.736443903608233,
+    "global_rating": 1342.2262134557373,
+    "wcr_rating": 28.736443903608205,
     "played": 16,
     "won": 4,
     "drawn": 0,
@@ -23654,90 +23654,15 @@
     "history": []
   },
   {
-    "team_id": "rio_grande_uni",
-    "name": "University of Rio Grande RedStorm",
-    "slug": "rio-grande",
-    "rank": 155,
-    "league": "NCR Big Rivers Rugby Conference D1",
-    "city": "Rio Grande",
-    "country": "USA",
-    "global_rating": 1333.3015149264652,
-    "league_rating": 1434.858881549077,
-    "wcr_rating": 27.69595669222235,
-    "played": 9,
-    "won": 2,
-    "drawn": 0,
-    "lost": 7,
-    "form": "WLLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-08-22",
-        "opponent": "Queens University of Charlotte Royals",
-        "score": "0–47",
-        "result": "L"
-      },
-      {
-        "date": "2026-08-29",
-        "opponent": "Walsh University Cavaliers",
-        "score": "7–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Kutztown University Golden Bears",
-        "score": "7–73",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Michigan State University Spartans",
-        "score": "50–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-03",
-        "opponent": "Thomas More University Saints",
-        "score": "38–29",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Purdue University Boilermakers",
-        "score": "10–11",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "Indiana Tech Warriors",
-        "score": "17–34",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Marian University Knights",
-        "score": "12–33",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Wheeling University Cardinals",
-        "score": "20–33",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "waitemata_prem",
     "name": "Waitemata",
     "slug": "waitemata",
-    "rank": 156,
+    "rank": 155,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1333.2762890837835,
-    "wcr_rating": 27.693048880591075,
+    "global_rating": 1333.5714467066286,
+    "wcr_rating": 27.727083825460863,
     "played": 11,
     "won": 1,
     "drawn": 0,
@@ -23895,7 +23820,7 @@
       }
     ],
     "replayed_elo_current": 1357.1,
-    "league_rating": 1370.2307230797155,
+    "league_rating": 1370.3777049875832,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -23964,6 +23889,81 @@
         "result": "L"
       }
     ]
+  },
+  {
+    "team_id": "rio_grande_uni",
+    "name": "University of Rio Grande RedStorm",
+    "slug": "rio-grande",
+    "rank": 156,
+    "league": "NCR Big Rivers Rugby Conference D1",
+    "city": "Rio Grande",
+    "country": "USA",
+    "global_rating": 1333.3015149264652,
+    "league_rating": 1434.858881549077,
+    "wcr_rating": 27.69595669222235,
+    "played": 9,
+    "won": 2,
+    "drawn": 0,
+    "lost": 7,
+    "form": "WLLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-08-22",
+        "opponent": "Queens University of Charlotte Royals",
+        "score": "0–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-08-29",
+        "opponent": "Walsh University Cavaliers",
+        "score": "7–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Kutztown University Golden Bears",
+        "score": "7–73",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Michigan State University Spartans",
+        "score": "50–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-03",
+        "opponent": "Thomas More University Saints",
+        "score": "38–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Purdue University Boilermakers",
+        "score": "10–11",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Indiana Tech Warriors",
+        "score": "17–34",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Marian University Knights",
+        "score": "12–33",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Wheeling University Cardinals",
+        "score": "20–33",
+        "result": "L"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "weymouth_prem",
@@ -24503,8 +24503,8 @@
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
-    "global_rating": 1301.8349119401246,
-    "wcr_rating": 24.21863675539165,
+    "global_rating": 1301.8349119401244,
+    "wcr_rating": 24.21863675539162,
     "played": 11,
     "won": 2,
     "drawn": 0,
@@ -24754,8 +24754,8 @@
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
-    "global_rating": 1283.0843920996156,
-    "wcr_rating": 22.293103984359878,
+    "global_rating": 1283.084392099616,
+    "wcr_rating": 22.29310398435992,
     "played": 15,
     "won": 1,
     "drawn": 0,
@@ -25260,8 +25260,8 @@
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
-    "global_rating": 1268.8980401473416,
-    "wcr_rating": 20.91048144675723,
+    "global_rating": 1269.1093971082964,
+    "wcr_rating": 20.930609830221382,
     "played": 18,
     "won": 0,
     "drawn": 0,
@@ -25475,7 +25475,7 @@
       }
     ],
     "replayed_elo_current": 1230.9,
-    "league_rating": 1247.9621246796048,
+    "league_rating": 1248.2426098599144,
     "recent_matches": [
       {
         "date": "2026-04-11",
@@ -25796,8 +25796,8 @@
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
-    "global_rating": 1240.2377325135494,
-    "wcr_rating": 18.312579170997264,
+    "global_rating": 1240.2377325135492,
+    "wcr_rating": 18.312579170997243,
     "played": 12,
     "won": 1,
     "drawn": 0,
@@ -26003,8 +26003,8 @@
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
-    "global_rating": 1226.0174671945651,
-    "wcr_rating": 17.119661854050435,
+    "global_rating": 1226.005854995422,
+    "wcr_rating": 17.118713419593366,
     "played": 13,
     "won": 0,
     "drawn": 0,
@@ -26178,7 +26178,7 @@
       }
     ],
     "replayed_elo_current": 1217.1,
-    "league_rating": 1250.9637133925235,
+    "league_rating": 1250.9650373898426,
     "recent_matches": [
       {
         "date": "2026-04-11",
