@@ -1,3 +1,4 @@
+function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competition_id!=="usa-collegiate-pending").map(m=>JSON.stringify([String(m.season),String(m.team_id).trim().toLowerCase()])));return rows.filter(m=>m.competition_id!=="usa-collegiate-pending"||!confirmed.has(JSON.stringify([String(m.season),String(m.team_id).trim().toLowerCase()])));}
 (() => {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function parseCSV(text) {
@@ -26,7 +27,7 @@
       get(`${root}competitions_meta.csv`), get(`${root}team_competitions.csv`), get(`${root}match_competitions.csv`)
     ]);
     const [baseTeams,csv,matches,compCsv,membershipCsv, associationCsv] = await Promise.all([teamRes.json(),metaRes.text(),matchRes.json(),compRes.text(),membershipRes.text(),associationRes.text()]);
-    const metaRows=parseCSV(csv), competitions=parseCSV(compCsv), teamCompetitions=parseCSV(membershipCsv), matchCompetitions=parseCSV(associationCsv);
+    const metaRows=parseCSV(csv), competitions=parseCSV(compCsv), teamCompetitions=cleanMemberships(parseCSV(membershipCsv)), matchCompetitions=parseCSV(associationCsv);
     const meta=new Map();
     for(const row of metaRows){ const k=key(row.team_id); if(!k) continue; if(meta.has(k)) throw new Error(`Duplicate team_id in teams_meta.csv: ${row.team_id}`); meta.set(k,row); }
     const competitionsById=new Map(competitions.map(c=>[c.competition_id,c]));

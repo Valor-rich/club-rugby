@@ -36,6 +36,12 @@ old = {t["team_id"]:t for t in json.loads((root/"data/teams.json").read_text())}
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
 assert not comps.competition_id.duplicated().any()
+# Pending is a placeholder, never a second affiliation for the same season.
+confirmed_keys = set(zip(members.loc[members.competition_id.ne("usa-collegiate-pending"), "season"], members.loc[members.competition_id.ne("usa-collegiate-pending"), "team_id"]))
+stale_pending = members.competition_id.eq("usa-collegiate-pending") & pd.Series([(s, t) in confirmed_keys for s, t in zip(members.season, members.team_id)], index=members.index)
+if stale_pending.any():
+    members = members.loc[~stale_pending].copy()
+    members.to_csv(root/"team_competitions.csv", index=False)
 assert not members.duplicated(["season","team_id","competition_id"]).any()
 assert set(members.competition_id) <= set(comps.competition_id)
 assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
