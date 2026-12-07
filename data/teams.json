@@ -1,7 +1,7 @@
 [
   {
     "team_id": "california_uni",
-    "name": "California",
+    "name": "UC Berkeley Golden Bears",
     "slug": "california",
     "rank": 1,
     "league": "CRAA D1A Independent",
@@ -19,79 +19,79 @@
     "recent_matches": [
       {
         "date": "2025-11-20",
-        "opponent": "UC Santa Cruz",
+        "opponent": "UC Santa Cruz Banana Slugs",
         "score": "99–0",
         "result": "W"
       },
       {
         "date": "2026-01-10",
-        "opponent": "Cal Poly",
+        "opponent": "Cal Poly Mustangs",
         "score": "101–0",
         "result": "W"
       },
       {
         "date": "2026-01-31",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "60–14",
         "result": "W"
       },
       {
         "date": "2026-02-14",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "57–51",
         "result": "W"
       },
       {
         "date": "2026-02-16",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "76–14",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "64–21",
         "result": "W"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "52–45",
         "result": "W"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Army",
+        "opponent": "Army West Point Black Knights",
         "score": "70–18",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "66–35",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "San Diego",
+        "opponent": "University of San Diego Toreros",
         "score": "88–5",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "96–12",
         "result": "W"
       },
       {
         "date": "2026-04-25",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "59–19",
         "result": "W"
       },
       {
         "date": "2026-05-02",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "36–22",
         "result": "W"
       }
@@ -100,7 +100,7 @@
   },
   {
     "team_id": "lindenwood_uni",
-    "name": "Lindenwood",
+    "name": "Lindenwood University Lions",
     "slug": "lindenwood",
     "rank": 2,
     "league": "CRAA D1A Midwest",
@@ -118,61 +118,61 @@
     "recent_matches": [
       {
         "date": "2025-09-19",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "78–7",
         "result": "W"
       },
       {
         "date": "2025-11-15",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "34–21",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "22–13",
         "result": "W"
       },
       {
         "date": "2026-02-28",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "18–15",
         "result": "W"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "71–17",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "31–10",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "24–31",
         "result": "L"
       },
       {
         "date": "2026-09-17",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "62–14",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "29–24",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "29–3",
         "result": "W"
       }
@@ -181,7 +181,7 @@
   },
   {
     "team_id": "saint_marys_uni",
-    "name": "Saint Mary's",
+    "name": "Saint Mary's College of California Gaels",
     "slug": "saint-mary-s",
     "rank": 3,
     "league": "CRAA D1A California",
@@ -199,43 +199,43 @@
     "recent_matches": [
       {
         "date": "2026-01-10",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "53–0",
         "result": "W"
       },
       {
         "date": "2026-01-17",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "68–15",
         "result": "W"
       },
       {
         "date": "2026-03-21",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "45–12",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "35–66",
         "result": "L"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Colorado State",
+        "opponent": "Colorado State University Rams",
         "score": "69–10",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "48–19",
         "result": "W"
       },
       {
         "date": "2026-04-25",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "19–59",
         "result": "L"
       }
@@ -1025,7 +1025,7 @@
   },
   {
     "team_id": "brown_uni",
-    "name": "Brown",
+    "name": "Brown University Bears",
     "slug": "brown",
     "rank": 7,
     "league": "NCR Liberty Rugby Conference D1",
@@ -1043,49 +1043,49 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Fordham",
+        "opponent": "Fordham University Rams",
         "score": "85–5",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "21–8",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "27–16",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "32–17",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Syracuse",
+        "opponent": "Syracuse University Orange",
         "score": "134–0",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "90–0",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "American International",
+        "opponent": "American International College Yellow Jackets",
         "score": "57–3",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "52–7",
         "result": "W"
       }
@@ -1373,7 +1373,7 @@
   },
   {
     "team_id": "wingate_uni",
-    "name": "Wingate",
+    "name": "Wingate University Bulldogs",
     "slug": "wingate",
     "rank": 9,
     "league": "NCR D1 Independents",
@@ -1391,55 +1391,55 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "19–10",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Virginia Tech",
+        "opponent": "Virginia Tech Hokies",
         "score": "33–12",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "East Carolina",
+        "opponent": "East Carolina University Pirates",
         "score": "74–0",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "26–45",
         "result": "L"
       },
       {
         "date": "2026-10-02",
-        "opponent": "Charlotte",
+        "opponent": "UNC Charlotte 49ers",
         "score": "28–5",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "VMI",
+        "opponent": "Virginia Military Institute Keydets",
         "score": "58–7",
         "result": "W"
       },
       {
         "date": "2026-10-23",
-        "opponent": "North Carolina",
+        "opponent": "UNC Chapel Hill Tar Heels",
         "score": "74–0",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "UNC Wilmington",
+        "opponent": "UNC Wilmington Seahawks",
         "score": "31–10",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Lander",
+        "opponent": "Lander University Bearcats",
         "score": "47–24",
         "result": "W"
       }
@@ -2328,7 +2328,7 @@
   },
   {
     "team_id": "navy_uni",
-    "name": "Navy",
+    "name": "Navy Midshipmen",
     "slug": "navy",
     "rank": 14,
     "league": "CRAA D1A Rugby East",
@@ -2346,55 +2346,55 @@
     "recent_matches": [
       {
         "date": "2025-09-06",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "50–14",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "52–8",
         "result": "W"
       },
       {
         "date": "2026-03-07",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "45–52",
         "result": "L"
       },
       {
         "date": "2026-03-13",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "54–28",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "40–11",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "Army",
+        "opponent": "Army West Point Black Knights",
         "score": "38–10",
         "result": "W"
       },
       {
         "date": "2026-04-25",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "35–21",
         "result": "W"
       },
       {
         "date": "2026-05-02",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "22–36",
         "result": "L"
       },
       {
         "date": "2026-08-29",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "50–0",
         "result": "W"
       }
@@ -2403,7 +2403,7 @@
   },
   {
     "team_id": "st_bonaventure_uni",
-    "name": "St. Bonaventure",
+    "name": "St. Bonaventure University Bonnies",
     "slug": "st-bonaventure",
     "rank": 15,
     "league": "NCR Atlantic Rugby Conference D1",
@@ -2421,73 +2421,73 @@
     "recent_matches": [
       {
         "date": "2025-10-19",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "20–11",
         "result": "W"
       },
       {
         "date": "2025-11-01",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "38–45",
         "result": "L"
       },
       {
         "date": "2026-08-29",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "0–50",
         "result": "L"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "12–7",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "13–12",
         "result": "W"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "28–23",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "14–13",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "22–21",
         "result": "W"
       },
       {
         "date": "2026-10-02",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "14–20",
         "result": "L"
       },
       {
         "date": "2026-10-16",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "29–7",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "57–24",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "29–19",
         "result": "W"
       }
@@ -2496,7 +2496,7 @@
   },
   {
     "team_id": "oklahoma_uni",
-    "name": "Oklahoma",
+    "name": "University of Oklahoma Sooners",
     "slug": "oklahoma",
     "rank": 16,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -2514,43 +2514,43 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "7–54",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Nebraska",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
         "score": "65–0",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Kansas",
+        "opponent": "University of Kansas Jayhawks",
         "score": "67–24",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Missouri",
+        "opponent": "University of Missouri Tigers",
         "score": "21–10",
         "result": "W"
       },
       {
         "date": "2026-10-16",
-        "opponent": "Oklahoma State",
+        "opponent": "Oklahoma State University Cowboys",
         "score": "70–10",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Kansas State",
+        "opponent": "Kansas State University Wildcats",
         "score": "29–12",
         "result": "W"
       },
       {
         "date": "2026-10-30",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "20–15",
         "result": "W"
       }
@@ -2559,7 +2559,7 @@
   },
   {
     "team_id": "american_river_uni",
-    "name": "American River",
+    "name": "American River College Beavers",
     "slug": "american-river",
     "rank": 17,
     "league": "CRAA D1AA California Rugby Competition",
@@ -2577,13 +2577,13 @@
     "recent_matches": [
       {
         "date": "2025-10-25",
-        "opponent": "Sacramento State",
+        "opponent": "Sacramento State University Hornets",
         "score": "38–35",
         "result": "W"
       },
       {
         "date": "2026-01-10",
-        "opponent": "UC Santa Cruz",
+        "opponent": "UC Santa Cruz Banana Slugs",
         "score": "45–17",
         "result": "W"
       }
@@ -2592,7 +2592,7 @@
   },
   {
     "team_id": "arizona_uni",
-    "name": "Arizona",
+    "name": "University of Arizona Wildcats",
     "slug": "arizona",
     "rank": 18,
     "league": "CRAA D1A Independent",
@@ -2610,79 +2610,79 @@
     "recent_matches": [
       {
         "date": "2025-10-17",
-        "opponent": "Colorado",
+        "opponent": "University of Colorado Boulder Buffaloes",
         "score": "45–0",
         "result": "W"
       },
       {
         "date": "2025-11-01",
-        "opponent": "Cal Poly",
+        "opponent": "Cal Poly Mustangs",
         "score": "46–22",
         "result": "W"
       },
       {
         "date": "2025-11-01",
-        "opponent": "Utah Valley",
+        "opponent": "Utah Valley University Wolverines",
         "score": "111–7",
         "result": "W"
       },
       {
         "date": "2025-11-08",
-        "opponent": "Arizona State",
+        "opponent": "Arizona State University Sun Devils",
         "score": "58–14",
         "result": "W"
       },
       {
         "date": "2025-11-15",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "21–34",
         "result": "L"
       },
       {
         "date": "2026-01-17",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "15–68",
         "result": "L"
       },
       {
         "date": "2026-01-31",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "66–40",
         "result": "W"
       },
       {
         "date": "2026-02-14",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "51–57",
         "result": "L"
       },
       {
         "date": "2026-02-28",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "38–29",
         "result": "W"
       },
       {
         "date": "2026-03-07",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "39–31",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Colorado State",
+        "opponent": "Colorado State University Rams",
         "score": "47–0",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "41–35",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "19–48",
         "result": "L"
       }
@@ -3519,7 +3519,7 @@
   },
   {
     "team_id": "life_uni",
-    "name": "Life",
+    "name": "Life University Running Eagles",
     "slug": "life",
     "rank": 23,
     "league": "CRAA D1A Rugby East",
@@ -3537,49 +3537,49 @@
     "recent_matches": [
       {
         "date": "2025-10-18",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "55–16",
         "result": "W"
       },
       {
         "date": "2026-02-28",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "15–18",
         "result": "L"
       },
       {
         "date": "2026-03-07",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "49–7",
         "result": "W"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Davenport",
+        "opponent": "Davenport University Panthers",
         "score": "45–19",
         "result": "W"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Arkansas State",
+        "opponent": "Arkansas State University Red Wolves",
         "score": "31–14",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "61–5",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "31–24",
         "result": "W"
       },
       {
         "date": "2026-04-25",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "21–35",
         "result": "L"
       }
@@ -3588,7 +3588,7 @@
   },
   {
     "team_id": "marian_uni",
-    "name": "Marian",
+    "name": "Marian University Knights",
     "slug": "marian",
     "rank": 24,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -3606,61 +3606,61 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "27–20",
         "result": "W"
       },
       {
         "date": "2026-09-12",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "23–28",
         "result": "L"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "20–32",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Thomas More",
+        "opponent": "Thomas More University Saints",
         "score": "20–0",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "29–14",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "61–0",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "3–29",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "33–12",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "40–11",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "18–12",
         "result": "W"
       }
@@ -3669,7 +3669,7 @@
   },
   {
     "team_id": "san_diego_uni",
-    "name": "San Diego",
+    "name": "University of San Diego Toreros",
     "slug": "san-diego",
     "rank": 25,
     "league": "CRAA D1A California",
@@ -3687,19 +3687,19 @@
     "recent_matches": [
       {
         "date": "2025-11-22",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "23–26",
         "result": "L"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Air Force",
+        "opponent": "Air Force Falcons",
         "score": "40–12",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "5–88",
         "result": "L"
       }
@@ -3708,7 +3708,7 @@
   },
   {
     "team_id": "queens_charlotte_uni",
-    "name": "Queens",
+    "name": "Queens University of Charlotte Royals",
     "slug": "queens",
     "rank": 26,
     "league": "NCR Atlantic Rugby Conference D1",
@@ -3726,91 +3726,91 @@
     "recent_matches": [
       {
         "date": "2025-09-06",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "14–50",
         "result": "L"
       },
       {
         "date": "2026-02-14",
-        "opponent": "Southern Virginia",
+        "opponent": "Southern Virginia University Knights",
         "score": "32–26",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "36–48",
         "result": "L"
       },
       {
         "date": "2026-02-27",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "24–20",
         "result": "W"
       },
       {
         "date": "2026-08-22",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "47–0",
         "result": "W"
       },
       {
         "date": "2026-08-29",
-        "opponent": "Army",
+        "opponent": "Army West Point Black Knights",
         "score": "7–75",
         "result": "L"
       },
       {
         "date": "2026-09-04",
-        "opponent": "Southern Virginia",
+        "opponent": "Southern Virginia University Knights",
         "score": "45–3",
         "result": "W"
       },
       {
         "date": "2026-09-11",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "22–16",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "41–21",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "21–22",
         "result": "L"
       },
       {
         "date": "2026-10-02",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "26–12",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "33–29",
         "result": "W"
       },
       {
         "date": "2026-10-23",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "38–14",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "21–24",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "43–7",
         "result": "W"
       }
@@ -3819,7 +3819,7 @@
   },
   {
     "team_id": "dartmouth_uni",
-    "name": "Dartmouth",
+    "name": "Dartmouth College Big Green",
     "slug": "dartmouth",
     "rank": 27,
     "league": "NCR Liberty Rugby Conference D1",
@@ -3837,49 +3837,49 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "American International",
+        "opponent": "American International College Yellow Jackets",
         "score": "59–7",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "50–33",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "48–3",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Fordham",
+        "opponent": "Fordham University Rams",
         "score": "62–22",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "31–17",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "50–26",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Syracuse",
+        "opponent": "Syracuse University Orange",
         "score": "28–0",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "7–52",
         "result": "L"
       }
@@ -4109,7 +4109,7 @@
   },
   {
     "team_id": "louisville_uni",
-    "name": "Louisville",
+    "name": "University of Louisville Cardinals",
     "slug": "louisville",
     "rank": 29,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
@@ -4127,43 +4127,43 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "29–27",
         "result": "W"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "45–7",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Cincinnati",
+        "opponent": "University of Cincinnati Bearcats",
         "score": "75–0",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Bowling Green",
+        "opponent": "Bowling Green State University Falcons",
         "score": "24–15",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "27–22",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Bowling Green",
+        "opponent": "Bowling Green State University Falcons",
         "score": "24–43",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "29–12",
         "result": "W"
       }
@@ -4820,7 +4820,7 @@
   },
   {
     "team_id": "penn_state_uni",
-    "name": "Penn State",
+    "name": "Penn State University Nittany Lions",
     "slug": "penn-state",
     "rank": 34,
     "league": "CRAA D1A Rugby East",
@@ -4838,55 +4838,55 @@
     "recent_matches": [
       {
         "date": "2025-09-20",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "33–13",
         "result": "W"
       },
       {
         "date": "2025-11-01",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "45–38",
         "result": "W"
       },
       {
         "date": "2025-11-22",
-        "opponent": "Davenport",
+        "opponent": "Davenport University Panthers",
         "score": "40–17",
         "result": "W"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "17–71",
         "result": "L"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Arkansas State",
+        "opponent": "Arkansas State University Red Wolves",
         "score": "17–32",
         "result": "L"
       },
       {
         "date": "2026-03-21",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "41–40",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "20–5",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "10–31",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "14–7",
         "result": "W"
       }
@@ -5180,7 +5180,7 @@
   },
   {
     "team_id": "missouri_uni",
-    "name": "Missouri",
+    "name": "University of Missouri Tigers",
     "slug": "missouri",
     "rank": 36,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -5198,37 +5198,37 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Oklahoma State",
+        "opponent": "Oklahoma State University Cowboys",
         "score": "43–0",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "10–21",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Kansas State",
+        "opponent": "Kansas State University Wildcats",
         "score": "28–19",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "46–14",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Kansas",
+        "opponent": "University of Kansas Jayhawks",
         "score": "47–5",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Nebraska",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
         "score": "46–0",
         "result": "W"
       }
@@ -5676,7 +5676,7 @@
   },
   {
     "team_id": "walsh_uni",
-    "name": "Walsh",
+    "name": "Walsh University Cavaliers",
     "slug": "walsh",
     "rank": 40,
     "league": "NCR Atlantic Rugby Conference D1",
@@ -5694,55 +5694,55 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "38–7",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Thomas More",
+        "opponent": "Thomas More University Saints",
         "score": "55–3",
         "result": "W"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "32–20",
         "result": "W"
       },
       {
         "date": "2026-10-02",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "20–14",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "16–13",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "26–32",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "52–17",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "24–21",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "19–29",
         "result": "L"
       }
@@ -5751,7 +5751,7 @@
   },
   {
     "team_id": "uc_santa_barbara_uni",
-    "name": "UC Santa Barbara",
+    "name": "UC Santa Barbara Gauchos",
     "slug": "uc-santa-barbara",
     "rank": 41,
     "league": "CRAA D1A California",
@@ -5769,7 +5769,7 @@
     "recent_matches": [
       {
         "date": "2026-01-17",
-        "opponent": "Stanford",
+        "opponent": "Stanford University Cardinal",
         "score": "48–21",
         "result": "W"
       }
@@ -6707,7 +6707,7 @@
   },
   {
     "team_id": "southern_nazarene_uni",
-    "name": "Southern Nazarene",
+    "name": "Southern Nazarene University Crimson Storm",
     "slug": "southern-nazarene",
     "rank": 45,
     "league": "NCR D1 Independents",
@@ -6725,49 +6725,49 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Texas A&M",
+        "opponent": "Texas A&M University Aggies",
         "score": "32–15",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "54–7",
         "result": "W"
       },
       {
         "date": "2026-09-11",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "16–22",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "24–29",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "54–7",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Air Force",
+        "opponent": "Air Force Falcons",
         "score": "63–3",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "45–7",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "35–33",
         "result": "W"
       }
@@ -6776,7 +6776,7 @@
   },
   {
     "team_id": "arkansas_state_uni",
-    "name": "Arkansas State",
+    "name": "Arkansas State University Red Wolves",
     "slug": "arkansas-state",
     "rank": 46,
     "league": "CRAA D1A Midwest",
@@ -6794,37 +6794,37 @@
     "recent_matches": [
       {
         "date": "2025-10-11",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "45–14",
         "result": "W"
       },
       {
         "date": "2025-12-07",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "33–27",
         "result": "W"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "32–17",
         "result": "W"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "14–31",
         "result": "L"
       },
       {
         "date": "2026-04-10",
-        "opponent": "Army",
+        "opponent": "Army West Point Black Knights",
         "score": "17–42",
         "result": "L"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "38–26",
         "result": "W"
       }
@@ -6833,7 +6833,7 @@
   },
   {
     "team_id": "aquinas_uni",
-    "name": "Aquinas",
+    "name": "Aquinas College Saints",
     "slug": "aquinas",
     "rank": 47,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -6851,49 +6851,49 @@
     "recent_matches": [
       {
         "date": "2026-09-11",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "27–13",
         "result": "W"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "40–7",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Davenport",
+        "opponent": "Davenport University Panthers",
         "score": "7–18",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "32–29",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Drury",
+        "opponent": "Drury University Panthers",
         "score": "123–7",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "72–17",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "50–13",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "12–18",
         "result": "L"
       }
@@ -6902,7 +6902,7 @@
   },
   {
     "team_id": "army_uni",
-    "name": "Army",
+    "name": "Army West Point Black Knights",
     "slug": "army",
     "rank": 48,
     "league": "CRAA D1A Rugby East",
@@ -6920,37 +6920,37 @@
     "recent_matches": [
       {
         "date": "2025-10-31",
-        "opponent": "Air Force",
+        "opponent": "Air Force Falcons",
         "score": "52–7",
         "result": "W"
       },
       {
         "date": "2026-02-28",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "57–14",
         "result": "W"
       },
       {
         "date": "2026-03-14",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "18–70",
         "result": "L"
       },
       {
         "date": "2026-04-10",
-        "opponent": "Arkansas State",
+        "opponent": "Arkansas State University Red Wolves",
         "score": "42–17",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "10–38",
         "result": "L"
       },
       {
         "date": "2026-08-29",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "75–7",
         "result": "W"
       }
@@ -7513,7 +7513,7 @@
   },
   {
     "team_id": "south_carolina_uni",
-    "name": "South Carolina",
+    "name": "University of South Carolina Gamecocks",
     "slug": "south-carolina",
     "rank": 51,
     "league": "SEC Rugby Conference",
@@ -7531,43 +7531,43 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "10–19",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Coastal Carolina",
+        "opponent": "Coastal Carolina University Chanticleers",
         "score": "61–0",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Alabama",
+        "opponent": "University of Alabama Crimson Tide",
         "score": "100–0",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Louisiana",
+        "opponent": "University of Louisiana at Lafayette Ragin' Cajuns",
         "score": "39–12",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "15–3",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "21–38",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "41–10",
         "result": "W"
       }
@@ -8676,7 +8676,7 @@
   },
   {
     "team_id": "belmont_abbey_uni",
-    "name": "Belmont Abbey",
+    "name": "Belmont Abbey College Crusaders",
     "slug": "belmont-abbey",
     "rank": 56,
     "league": "NCR Atlantic Rugby Conference D1",
@@ -8694,49 +8694,49 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "36–0",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "26–20",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "13–14",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "45–26",
         "result": "W"
       },
       {
         "date": "2026-10-02",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "12–26",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "19–14",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "17–52",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "29–23",
         "result": "W"
       }
@@ -9010,7 +9010,7 @@
   },
   {
     "team_id": "kentucky_uni",
-    "name": "Kentucky",
+    "name": "University of Kentucky Wildcats",
     "slug": "kentucky",
     "rank": 58,
     "league": "SEC Rugby Conference",
@@ -9028,49 +9028,49 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "13–22",
         "result": "L"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "20–27",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Louisiana",
+        "opponent": "University of Louisiana at Lafayette Ragin' Cajuns",
         "score": "52–14",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "55–20",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Alabama",
+        "opponent": "University of Alabama Crimson Tide",
         "score": "80–11",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "38–21",
         "result": "W"
       },
       {
         "date": "2026-10-23",
-        "opponent": "Thomas More",
+        "opponent": "Thomas More University Saints",
         "score": "28–37",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "36–5",
         "result": "W"
       }
@@ -9154,7 +9154,7 @@
   },
   {
     "team_id": "bowling_green_uni",
-    "name": "Bowling Green",
+    "name": "Bowling Green State University Falcons",
     "slug": "bowling-green",
     "rank": 60,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
@@ -9172,37 +9172,37 @@
     "recent_matches": [
       {
         "date": "2026-09-18",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "19–32",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "53–27",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "15–24",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "43–24",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "47–19",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Cincinnati",
+        "opponent": "University of Cincinnati Bearcats",
         "score": "54–22",
         "result": "W"
       }
@@ -9211,7 +9211,7 @@
   },
   {
     "team_id": "mount_st_marys_uni",
-    "name": "Mount St. Mary's",
+    "name": "Mount St. Mary's University Mountaineers",
     "slug": "mount-st-mary-s",
     "rank": 61,
     "league": "CRAA D1A Rugby East",
@@ -9229,49 +9229,49 @@
     "recent_matches": [
       {
         "date": "2025-09-06",
-        "opponent": "Davenport",
+        "opponent": "Davenport University Panthers",
         "score": "29–14",
         "result": "W"
       },
       {
         "date": "2025-11-15",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "46–19",
         "result": "W"
       },
       {
         "date": "2025-12-07",
-        "opponent": "Arkansas State",
+        "opponent": "Arkansas State University Red Wolves",
         "score": "27–33",
         "result": "L"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "8–52",
         "result": "L"
       },
       {
         "date": "2026-02-28",
-        "opponent": "Southern Virginia",
+        "opponent": "Southern Virginia University Knights",
         "score": "48–17",
         "result": "W"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "34–25",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "48–12",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "5–61",
         "result": "L"
       }
@@ -9280,7 +9280,7 @@
   },
   {
     "team_id": "fresno_state_uni",
-    "name": "Fresno State",
+    "name": "Fresno State Bulldogs",
     "slug": "fresno-state",
     "rank": 62,
     "league": "CRAA D1AA California Rugby Competition",
@@ -9298,7 +9298,7 @@
     "recent_matches": [
       {
         "date": "2025-10-25",
-        "opponent": "Sacramento State",
+        "opponent": "Sacramento State University Hornets",
         "score": "38–35",
         "result": "W"
       }
@@ -9650,7 +9650,7 @@
   },
   {
     "team_id": "indiana_tech_uni",
-    "name": "Indiana Tech",
+    "name": "Indiana Tech Warriors",
     "slug": "indiana-tech",
     "rank": 64,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -9668,61 +9668,61 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "0–0",
         "result": "D"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "27–21",
         "result": "W"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Trine",
+        "opponent": "Trine University Thunder",
         "score": "32–15",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Thomas More",
+        "opponent": "Thomas More University Saints",
         "score": "22–7",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "29–32",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "0–61",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "34–17",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "25–21",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "13–50",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "25–22",
         "result": "W"
       }
@@ -9948,7 +9948,7 @@
   },
   {
     "team_id": "san_jose_state_uni",
-    "name": "San Jose State",
+    "name": "San Jose State University Spartans",
     "slug": "san-jose-state",
     "rank": 66,
     "league": "CRAA D1AA California Rugby Competition",
@@ -9966,19 +9966,19 @@
     "recent_matches": [
       {
         "date": "2025-10-18",
-        "opponent": "Sacramento State",
+        "opponent": "Sacramento State University Hornets",
         "score": "17–35",
         "result": "L"
       },
       {
         "date": "2025-10-25",
-        "opponent": "UC Santa Cruz",
+        "opponent": "UC Santa Cruz Banana Slugs",
         "score": "7–7",
         "result": "D"
       },
       {
         "date": "2025-11-15",
-        "opponent": "Santa Clara",
+        "opponent": "Santa Clara University Broncos",
         "score": "69–21",
         "result": "W"
       }
@@ -10056,7 +10056,7 @@
   },
   {
     "team_id": "kansas_state_uni",
-    "name": "Kansas State",
+    "name": "Kansas State University Wildcats",
     "slug": "kansas-state",
     "rank": 67,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -10074,37 +10074,37 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Nebraska",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
         "score": "45–0",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Oklahoma State",
+        "opponent": "Oklahoma State University Cowboys",
         "score": "48–15",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Missouri",
+        "opponent": "University of Missouri Tigers",
         "score": "19–28",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "43–12",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "12–29",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Kansas",
+        "opponent": "University of Kansas Jayhawks",
         "score": "27–20",
         "result": "W"
       }
@@ -10113,7 +10113,7 @@
   },
   {
     "team_id": "auburn_uni",
-    "name": "Auburn",
+    "name": "Auburn University Tigers",
     "slug": "auburn",
     "rank": 68,
     "league": "SEC Rugby Conference",
@@ -10131,37 +10131,37 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Memphis",
+        "opponent": "University of Memphis Tigers",
         "score": "33–56",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Florida",
+        "opponent": "University of Florida Gators",
         "score": "24–22",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "7–53",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Kennesaw",
+        "opponent": "Kennesaw State University Owls",
         "score": "71–15",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Alabama",
+        "opponent": "University of Alabama Crimson Tide",
         "score": "28–10",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Georgia",
+        "opponent": "University of Georgia Bulldogs",
         "score": "40–29",
         "result": "W"
       }
@@ -10501,7 +10501,7 @@
   },
   {
     "team_id": "grand_canyon_uni",
-    "name": "Grand Canyon",
+    "name": "Grand Canyon University Lopes",
     "slug": "grand-canyon",
     "rank": 70,
     "league": "CRAA D1A Independent",
@@ -10519,67 +10519,67 @@
     "recent_matches": [
       {
         "date": "2025-11-01",
-        "opponent": "Colorado",
+        "opponent": "University of Colorado Boulder Buffaloes",
         "score": "31–7",
         "result": "W"
       },
       {
         "date": "2025-11-08",
-        "opponent": "Colorado State",
+        "opponent": "Colorado State University Rams",
         "score": "26–54",
         "result": "L"
       },
       {
         "date": "2025-11-22",
-        "opponent": "San Diego",
+        "opponent": "University of San Diego Toreros",
         "score": "26–23",
         "result": "W"
       },
       {
         "date": "2026-01-10",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "0–53",
         "result": "L"
       },
       {
         "date": "2026-01-17",
-        "opponent": "Arizona State",
+        "opponent": "Arizona State University Sun Devils",
         "score": "94–0",
         "result": "W"
       },
       {
         "date": "2026-01-24",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "26–29",
         "result": "L"
       },
       {
         "date": "2026-02-07",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "31–24",
         "result": "W"
       },
       {
         "date": "2026-02-16",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "14–76",
         "result": "L"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Utah",
+        "opponent": "University of Utah Utes",
         "score": "55–5",
         "result": "W"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Utah Valley",
+        "opponent": "Utah Valley University Wolverines",
         "score": "71–0",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "35–41",
         "result": "L"
       }
@@ -11164,7 +11164,7 @@
   },
   {
     "team_id": "davenport_uni",
-    "name": "Davenport",
+    "name": "Davenport University Panthers",
     "slug": "davenport",
     "rank": 73,
     "league": "CRAA D1A Midwest",
@@ -11182,37 +11182,37 @@
     "recent_matches": [
       {
         "date": "2025-09-06",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "14–29",
         "result": "L"
       },
       {
         "date": "2025-11-22",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "17–40",
         "result": "L"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "19–45",
         "result": "L"
       },
       {
         "date": "2026-05-01",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "30–23",
         "result": "W"
       },
       {
         "date": "2026-05-03",
-        "opponent": "Utah",
+        "opponent": "University of Utah Utes",
         "score": "37–17",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "18–7",
         "result": "W"
       }
@@ -12167,7 +12167,7 @@
   },
   {
     "team_id": "tennessee_uni",
-    "name": "Tennessee",
+    "name": "University of Tennessee Volunteers",
     "slug": "tennessee",
     "rank": 77,
     "league": "SEC Rugby Conference",
@@ -12185,49 +12185,49 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "27–29",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Virginia Tech",
+        "opponent": "Virginia Tech Hokies",
         "score": "45–0",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "38–17",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Auburn",
+        "opponent": "Auburn University Tigers",
         "score": "53–7",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "3–15",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Alabama",
+        "opponent": "University of Alabama Crimson Tide",
         "score": "110–0",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Louisiana",
+        "opponent": "University of Louisiana at Lafayette Ragin' Cajuns",
         "score": "61–17",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "5–36",
         "result": "L"
       }
@@ -12236,7 +12236,7 @@
   },
   {
     "team_id": "fairfield_uni",
-    "name": "Fairfield",
+    "name": "Fairfield University Stags",
     "slug": "fairfield",
     "rank": 78,
     "league": "NCR Liberty Rugby Conference D1",
@@ -12254,43 +12254,43 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "38–52",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Fordham",
+        "opponent": "Fordham University Rams",
         "score": "31–20",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "33–50",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Syracuse",
+        "opponent": "Syracuse University Orange",
         "score": "55–28",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "16–27",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "American International",
+        "opponent": "American International College Yellow Jackets",
         "score": "22–16",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "33–28",
         "result": "W"
       }
@@ -12299,7 +12299,7 @@
   },
   {
     "team_id": "colorado_state_uni",
-    "name": "Colorado State",
+    "name": "Colorado State University Rams",
     "slug": "colorado-state",
     "rank": 79,
     "league": "CRAA D1A Rocky Mountain",
@@ -12317,25 +12317,25 @@
     "recent_matches": [
       {
         "date": "2025-11-01",
-        "opponent": "Santa Clara",
+        "opponent": "Santa Clara University Broncos",
         "score": "86–26",
         "result": "W"
       },
       {
         "date": "2025-11-08",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "54–26",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "0–47",
         "result": "L"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "10–69",
         "result": "L"
       }
@@ -12343,35 +12343,8 @@
     "history": []
   },
   {
-    "team_id": "northern_iowa_uni",
-    "name": "Northern Iowa",
-    "slug": "northern-iowa",
-    "rank": null,
-    "league": "USA Collegiate Rugby",
-    "city": "Cedar Falls",
-    "country": "USA",
-    "global_rating": 1549.7100848822543,
-    "league_rating": 1520.5726722267018,
-    "wcr_rating": 57.10543703222884,
-    "played": 1,
-    "won": 1,
-    "drawn": 0,
-    "lost": 0,
-    "form": "W",
-    "logo": "",
-    "recent_matches": [
-      {
-        "date": "2026-09-05",
-        "opponent": "Nebraska",
-        "score": "61–0",
-        "result": "W"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "memphis_uni",
-    "name": "Memphis",
+    "name": "University of Memphis Tigers",
     "slug": "memphis",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -12389,8 +12362,35 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Auburn",
+        "opponent": "Auburn University Tigers",
         "score": "56–33",
+        "result": "W"
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "northern_iowa_uni",
+    "name": "University of Northern Iowa Panthers",
+    "slug": "northern-iowa",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "Cedar Falls",
+    "country": "USA",
+    "global_rating": 1549.7100848822543,
+    "league_rating": 1520.5726722267018,
+    "wcr_rating": 57.10543703222884,
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "form": "W",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
+        "score": "61–0",
         "result": "W"
       }
     ],
@@ -12467,7 +12467,7 @@
   },
   {
     "team_id": "iowa_state_uni",
-    "name": "Iowa State",
+    "name": "Iowa State University Cyclones",
     "slug": "iowa-state",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -12485,7 +12485,7 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "26–22",
         "result": "W"
       }
@@ -12494,7 +12494,7 @@
   },
   {
     "team_id": "purdue_uni",
-    "name": "Purdue",
+    "name": "Purdue University Boilermakers",
     "slug": "purdue",
     "rank": 81,
     "league": "NCR Big Ten Men's Rugby",
@@ -12512,43 +12512,43 @@
     "recent_matches": [
       {
         "date": "2026-09-11",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "17–17",
         "result": "D"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "12–43",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "17–21",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Iowa",
+        "opponent": "University of Iowa Hawkeyes",
         "score": "26–17",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "11–10",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "17–13",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Trine",
+        "opponent": "Trine University Thunder",
         "score": "79–0",
         "result": "W"
       }
@@ -12810,7 +12810,7 @@
   },
   {
     "team_id": "ohio_state_uni",
-    "name": "Ohio State",
+    "name": "Ohio State University Buckeyes",
     "slug": "ohio-state",
     "rank": 83,
     "league": "NCR Big Ten Men's Rugby",
@@ -12828,79 +12828,79 @@
     "recent_matches": [
       {
         "date": "2025-09-20",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "13–33",
         "result": "L"
       },
       {
         "date": "2025-10-18",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "16–55",
         "result": "L"
       },
       {
         "date": "2025-10-25",
-        "opponent": "Southern Virginia",
+        "opponent": "Southern Virginia University Knights",
         "score": "26–21",
         "result": "W"
       },
       {
         "date": "2025-11-15",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "17–25",
         "result": "L"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "60–19",
         "result": "W"
       },
       {
         "date": "2026-02-27",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "20–24",
         "result": "L"
       },
       {
         "date": "2026-03-28",
-        "opponent": "McKendree",
+        "opponent": "McKendree University Bearcats",
         "score": "34–14",
         "result": "W"
       },
       {
         "date": "2026-04-11",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "24–47",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "7–14",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "49–0",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "31–24",
         "result": "W"
       },
       {
         "date": "2026-10-16",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "42–25",
         "result": "W"
       },
       {
         "date": "2026-10-23",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "45–14",
         "result": "W"
       }
@@ -13825,7 +13825,7 @@
   },
   {
     "team_id": "utah_uni",
-    "name": "Utah",
+    "name": "University of Utah Utes",
     "slug": "utah",
     "rank": 88,
     "league": "CRAA D1A Rocky Mountain",
@@ -13843,37 +13843,37 @@
     "recent_matches": [
       {
         "date": "2026-02-07",
-        "opponent": "Utah Valley",
+        "opponent": "Utah Valley University Wolverines",
         "score": "38–0",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "5–55",
         "result": "L"
       },
       {
         "date": "2026-03-20",
-        "opponent": "UC Davis",
+        "opponent": "UC Davis Aggies",
         "score": "44–12",
         "result": "W"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Sacramento State",
+        "opponent": "Sacramento State University Hornets",
         "score": "38–24",
         "result": "W"
       },
       {
         "date": "2026-05-01",
-        "opponent": "Santa Clara",
+        "opponent": "Santa Clara University Broncos",
         "score": "42–28",
         "result": "W"
       },
       {
         "date": "2026-05-03",
-        "opponent": "Davenport",
+        "opponent": "Davenport University Panthers",
         "score": "17–37",
         "result": "L"
       }
@@ -14184,7 +14184,7 @@
   },
   {
     "team_id": "georgia_uni",
-    "name": "Georgia",
+    "name": "University of Georgia Bulldogs",
     "slug": "georgia",
     "rank": 90,
     "league": "SEC Rugby Conference",
@@ -14202,31 +14202,31 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Lander",
+        "opponent": "Lander University Bearcats",
         "score": "41–22",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Tennessee Tech",
+        "opponent": "Tennessee Tech University Golden Eagles",
         "score": "61–19",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Kennesaw",
+        "opponent": "Kennesaw State University Owls",
         "score": "20–0",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Auburn",
+        "opponent": "Auburn University Tigers",
         "score": "29–40",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "19–22",
         "result": "L"
       }
@@ -14675,7 +14675,7 @@
   },
   {
     "team_id": "byu_uni",
-    "name": "BYU",
+    "name": "Brigham Young University Cougars",
     "slug": "byu",
     "rank": 93,
     "league": "CRAA D1A Rocky Mountain",
@@ -14693,55 +14693,55 @@
     "recent_matches": [
       {
         "date": "2025-11-15",
-        "opponent": "Cal Poly",
+        "opponent": "Cal Poly Mustangs",
         "score": "21–12",
         "result": "W"
       },
       {
         "date": "2026-01-24",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "29–26",
         "result": "W"
       },
       {
         "date": "2026-02-12",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "47–24",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "21–64",
         "result": "L"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "31–39",
         "result": "L"
       },
       {
         "date": "2026-03-13",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "28–54",
         "result": "L"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Saint Mary's",
+        "opponent": "Saint Mary's College of California Gaels",
         "score": "12–45",
         "result": "L"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Cal Poly",
+        "opponent": "Cal Poly Mustangs",
         "score": "36–19",
         "result": "W"
       },
       {
         "date": "2026-04-18",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "12–96",
         "result": "L"
       }
@@ -14750,7 +14750,7 @@
   },
   {
     "team_id": "iowa_uni",
-    "name": "Iowa",
+    "name": "University of Iowa Hawkeyes",
     "slug": "iowa",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -14768,13 +14768,13 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "61–17",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "17–26",
         "result": "L"
       }
@@ -15090,7 +15090,7 @@
   },
   {
     "team_id": "grand_valley_state_dev_uni",
-    "name": "Grand Valley State (Dev)",
+    "name": "Grand Valley State University Lakers (Dev)",
     "slug": "grand-valley-state-dev",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -15108,13 +15108,13 @@
     "recent_matches": [
       {
         "date": "2026-09-18",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "48–19",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "26–31",
         "result": "L"
       }
@@ -15123,7 +15123,7 @@
   },
   {
     "team_id": "siena_uni",
-    "name": "Siena",
+    "name": "Siena University Saints",
     "slug": "siena",
     "rank": 95,
     "league": "NCR Liberty Rugby Conference D1",
@@ -15141,43 +15141,43 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "12–13",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Syracuse",
+        "opponent": "Syracuse University Orange",
         "score": "52–0",
         "result": "W"
       },
       {
         "date": "2026-09-19",
-        "opponent": "American International",
+        "opponent": "American International College Yellow Jackets",
         "score": "61–25",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "8–21",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Fordham",
+        "opponent": "Fordham University Rams",
         "score": "41–23",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "17–31",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "28–33",
         "result": "L"
       }
@@ -15186,7 +15186,7 @@
   },
   {
     "team_id": "cal_poly_uni",
-    "name": "Cal Poly",
+    "name": "Cal Poly Mustangs",
     "slug": "cal-poly",
     "rank": 96,
     "league": "CRAA D1A California",
@@ -15204,25 +15204,25 @@
     "recent_matches": [
       {
         "date": "2025-11-01",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "22–46",
         "result": "L"
       },
       {
         "date": "2025-11-15",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "12–21",
         "result": "L"
       },
       {
         "date": "2026-01-10",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "0–101",
         "result": "L"
       },
       {
         "date": "2026-04-11",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "19–36",
         "result": "L"
       }
@@ -15231,7 +15231,7 @@
   },
   {
     "team_id": "kutztown_uni",
-    "name": "Kutztown",
+    "name": "Kutztown University Golden Bears",
     "slug": "kutztown",
     "rank": 97,
     "league": "NCR Atlantic Rugby Conference D1",
@@ -15249,61 +15249,61 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "52–38",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "73–7",
         "result": "W"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Thomas More",
+        "opponent": "Thomas More University Saints",
         "score": "0–0",
         "result": "D"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "21–41",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "37–36",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "14–19",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "32–26",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "24–57",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "19–12",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "7–43",
         "result": "L"
       }
@@ -15312,7 +15312,7 @@
   },
   {
     "team_id": "mckendree_uni",
-    "name": "McKendree",
+    "name": "McKendree University Bearcats",
     "slug": "mckendree",
     "rank": 98,
     "league": "CRAA D1A Midwest",
@@ -15330,25 +15330,25 @@
     "recent_matches": [
       {
         "date": "2025-10-04",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "36–5",
         "result": "W"
       },
       {
         "date": "2025-10-11",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "59–15",
         "result": "W"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "14–34",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "19–32",
         "result": "L"
       }
@@ -17248,7 +17248,7 @@
   },
   {
     "team_id": "florida_uni",
-    "name": "Florida",
+    "name": "University of Florida Gators",
     "slug": "florida",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17266,7 +17266,7 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Auburn",
+        "opponent": "Auburn University Tigers",
         "score": "22–24",
         "result": "L"
       }
@@ -17550,7 +17550,7 @@
   },
   {
     "team_id": "vmi_uni",
-    "name": "VMI",
+    "name": "Virginia Military Institute Keydets",
     "slug": "vmi",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17568,7 +17568,7 @@
     "recent_matches": [
       {
         "date": "2026-10-17",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "7–58",
         "result": "L"
       }
@@ -17577,7 +17577,7 @@
   },
   {
     "team_id": "clemson_uni",
-    "name": "Clemson",
+    "name": "Clemson University Tigers",
     "slug": "clemson",
     "rank": 107,
     "league": "SEC Rugby Conference",
@@ -17595,43 +17595,43 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "0–36",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Alabama",
+        "opponent": "University of Alabama Crimson Tide",
         "score": "118–10",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "20–55",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "17–38",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Louisiana",
+        "opponent": "University of Louisiana at Lafayette Ragin' Cajuns",
         "score": "29–19",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "10–41",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Georgia",
+        "opponent": "University of Georgia Bulldogs",
         "score": "22–19",
         "result": "W"
       }
@@ -17640,7 +17640,7 @@
   },
   {
     "team_id": "east_carolina_uni",
-    "name": "East Carolina",
+    "name": "East Carolina University Pirates",
     "slug": "east-carolina",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17658,7 +17658,7 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "0–74",
         "result": "L"
       }
@@ -17667,7 +17667,7 @@
   },
   {
     "team_id": "tennessee_tech_uni",
-    "name": "Tennessee Tech",
+    "name": "Tennessee Tech University Golden Eagles",
     "slug": "tennessee-tech",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17685,7 +17685,7 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Georgia",
+        "opponent": "University of Georgia Bulldogs",
         "score": "19–61",
         "result": "L"
       }
@@ -17694,7 +17694,7 @@
   },
   {
     "team_id": "texas_am_uni",
-    "name": "Texas A&M",
+    "name": "Texas A&M University Aggies",
     "slug": "texas-a-m",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17712,7 +17712,7 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "15–32",
         "result": "L"
       }
@@ -17934,7 +17934,7 @@
   },
   {
     "team_id": "coastal_carolina_uni",
-    "name": "Coastal Carolina",
+    "name": "Coastal Carolina University Chanticleers",
     "slug": "coastal-carolina",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17952,7 +17952,7 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "0–61",
         "result": "L"
       }
@@ -17961,7 +17961,7 @@
   },
   {
     "team_id": "unc_wilmington_uni",
-    "name": "UNC Wilmington",
+    "name": "UNC Wilmington Seahawks",
     "slug": "unc-wilmington",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -17979,7 +17979,7 @@
     "recent_matches": [
       {
         "date": "2026-10-31",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "10–31",
         "result": "L"
       }
@@ -17988,7 +17988,7 @@
   },
   {
     "team_id": "north_carolina_uni",
-    "name": "North Carolina",
+    "name": "UNC Chapel Hill Tar Heels",
     "slug": "north-carolina",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -18006,7 +18006,7 @@
     "recent_matches": [
       {
         "date": "2026-10-23",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "0–74",
         "result": "L"
       }
@@ -18015,7 +18015,7 @@
   },
   {
     "team_id": "charlotte_uni",
-    "name": "Charlotte",
+    "name": "UNC Charlotte 49ers",
     "slug": "charlotte",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -18033,7 +18033,7 @@
     "recent_matches": [
       {
         "date": "2026-10-02",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "5–28",
         "result": "L"
       }
@@ -18042,7 +18042,7 @@
   },
   {
     "team_id": "drury_uni",
-    "name": "Drury",
+    "name": "Drury University Panthers",
     "slug": "drury",
     "rank": 109,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -18060,19 +18060,19 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "24–8",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "0–28",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "7–123",
         "result": "L"
       }
@@ -18719,7 +18719,7 @@
   },
   {
     "team_id": "arkansas_uni",
-    "name": "Arkansas",
+    "name": "University of Arkansas Razorbacks",
     "slug": "arkansas",
     "rank": 112,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -18737,49 +18737,49 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Drury",
+        "opponent": "Drury University Panthers",
         "score": "8–24",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "14–33",
         "result": "L"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Oklahoma State",
+        "opponent": "Oklahoma State University Cowboys",
         "score": "38–13",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Nebraska",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
         "score": "43–5",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Missouri",
+        "opponent": "University of Missouri Tigers",
         "score": "14–46",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Kansas State",
+        "opponent": "Kansas State University Wildcats",
         "score": "12–43",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Kansas",
+        "opponent": "University of Kansas Jayhawks",
         "score": "31–20",
         "result": "W"
       },
       {
         "date": "2026-10-30",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "15–20",
         "result": "L"
       }
@@ -18890,7 +18890,7 @@
   },
   {
     "team_id": "kennesaw_uni",
-    "name": "Kennesaw",
+    "name": "Kennesaw State University Owls",
     "slug": "kennesaw",
     "rank": 114,
     "league": "SEC Rugby Conference",
@@ -18908,13 +18908,13 @@
     "recent_matches": [
       {
         "date": "2026-10-17",
-        "opponent": "Auburn",
+        "opponent": "Auburn University Tigers",
         "score": "15–71",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Georgia",
+        "opponent": "University of Georgia Bulldogs",
         "score": "0–20",
         "result": "L"
       }
@@ -18923,7 +18923,7 @@
   },
   {
     "team_id": "michigan_uni",
-    "name": "Michigan",
+    "name": "University of Michigan Wolverines",
     "slug": "michigan",
     "rank": 115,
     "league": "NCR Big Ten Men's Rugby",
@@ -18941,55 +18941,55 @@
     "recent_matches": [
       {
         "date": "2025-10-04",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "55–25",
         "result": "W"
       },
       {
         "date": "2026-09-04",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "29–15",
         "result": "W"
       },
       {
         "date": "2026-09-11",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "13–27",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "7–40",
         "result": "L"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Bowling Green",
+        "opponent": "Bowling Green State University Falcons",
         "score": "32–19",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "30–33",
         "result": "L"
       },
       {
         "date": "2026-10-09",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "26–52",
         "result": "L"
       },
       {
         "date": "2026-10-23",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "14–45",
         "result": "L"
       },
       {
         "date": "2026-10-30",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "55–22",
         "result": "W"
       }
@@ -18998,7 +18998,7 @@
   },
   {
     "team_id": "virginia_tech_uni",
-    "name": "Virginia Tech",
+    "name": "Virginia Tech Hokies",
     "slug": "virginia-tech",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -19016,13 +19016,13 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "12–33",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "0–45",
         "result": "L"
       }
@@ -19031,7 +19031,7 @@
   },
   {
     "team_id": "lander_uni",
-    "name": "Lander",
+    "name": "Lander University Bearcats",
     "slug": "lander",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -19049,13 +19049,13 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Georgia",
+        "opponent": "University of Georgia Bulldogs",
         "score": "22–41",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Wingate",
+        "opponent": "Wingate University Bulldogs",
         "score": "24–47",
         "result": "L"
       }
@@ -19133,7 +19133,7 @@
   },
   {
     "team_id": "fordham_uni",
-    "name": "Fordham",
+    "name": "Fordham University Rams",
     "slug": "fordham",
     "rank": 117,
     "league": "NCR Liberty Rugby Conference D1",
@@ -19151,37 +19151,37 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "American International",
+        "opponent": "American International College Yellow Jackets",
         "score": "39–24",
         "result": "W"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "20–31",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "5–85",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "22–62",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "23–41",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Syracuse",
+        "opponent": "Syracuse University Orange",
         "score": "81–5",
         "result": "W"
       }
@@ -20033,7 +20033,7 @@
   },
   {
     "team_id": "colorado_uni",
-    "name": "Colorado",
+    "name": "University of Colorado Boulder Buffaloes",
     "slug": "colorado",
     "rank": 121,
     "league": "CRAA D1A Rocky Mountain",
@@ -20051,13 +20051,13 @@
     "recent_matches": [
       {
         "date": "2025-10-17",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "0–45",
         "result": "L"
       },
       {
         "date": "2025-11-01",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "7–31",
         "result": "L"
       }
@@ -20066,7 +20066,7 @@
   },
   {
     "team_id": "mary_washington_uni",
-    "name": "Mary Washington",
+    "name": "University of Mary Washington Eagles",
     "slug": "mary-washington",
     "rank": 122,
     "league": "CRAA D1A Rugby East",
@@ -20084,43 +20084,43 @@
     "recent_matches": [
       {
         "date": "2025-11-15",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "25–17",
         "result": "W"
       },
       {
         "date": "2025-12-07",
-        "opponent": "St. Thomas (FL)",
+        "opponent": "St. Thomas University Bobcats",
         "score": "24–16",
         "result": "W"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "13–22",
         "result": "L"
       },
       {
         "date": "2026-03-14",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "25–34",
         "result": "L"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "5–20",
         "result": "L"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Navy",
+        "opponent": "Navy Midshipmen",
         "score": "11–40",
         "result": "L"
       },
       {
         "date": "2026-09-05",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "7–12",
         "result": "L"
       }
@@ -20398,7 +20398,7 @@
   },
   {
     "team_id": "notre_dame_uni",
-    "name": "Notre Dame",
+    "name": "University of Notre Dame Fighting Irish",
     "slug": "notre-dame",
     "rank": 124,
     "league": "NCR Big Ten Men's Rugby",
@@ -20416,55 +20416,55 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "0–0",
         "result": "D"
       },
       {
         "date": "2026-09-06",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "62–14",
         "result": "W"
       },
       {
         "date": "2026-09-13",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "50–10",
         "result": "W"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Grand Valley State (Dev)",
+        "opponent": "Grand Valley State University Lakers (Dev)",
         "score": "19–48",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "3–48",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "24–31",
         "result": "L"
       },
       {
         "date": "2026-10-09",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "52–26",
         "result": "W"
       },
       {
         "date": "2026-10-16",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "21–33",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "0–90",
         "result": "L"
       }
@@ -20473,7 +20473,7 @@
   },
   {
     "team_id": "indiana_uni",
-    "name": "Indiana",
+    "name": "Indiana University Hoosiers",
     "slug": "indiana",
     "rank": 125,
     "league": "NCR Big Ten Men's Rugby",
@@ -20491,67 +20491,67 @@
     "recent_matches": [
       {
         "date": "2025-09-19",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "7–78",
         "result": "L"
       },
       {
         "date": "2025-10-04",
-        "opponent": "UCLA",
+        "opponent": "UCLA Bruins",
         "score": "27–28",
         "result": "L"
       },
       {
         "date": "2026-08-29",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "22–13",
         "result": "W"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Arkansas State",
+        "opponent": "Arkansas State University Red Wolves",
         "score": "26–38",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "24–39",
         "result": "L"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "43–12",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "69–10",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "14–29",
         "result": "L"
       },
       {
         "date": "2026-10-16",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "25–42",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "55–3",
         "result": "W"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "12–19",
         "result": "L"
       }
@@ -20560,7 +20560,7 @@
   },
   {
     "team_id": "kansas_uni",
-    "name": "Kansas",
+    "name": "University of Kansas Jayhawks",
     "slug": "kansas",
     "rank": 126,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -20578,37 +20578,37 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "24–67",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Oklahoma State",
+        "opponent": "Oklahoma State University Cowboys",
         "score": "71–3",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Nebraska",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
         "score": "73–9",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Missouri",
+        "opponent": "University of Missouri Tigers",
         "score": "5–47",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "20–31",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Kansas State",
+        "opponent": "Kansas State University Wildcats",
         "score": "20–27",
         "result": "L"
       }
@@ -21122,7 +21122,7 @@
   },
   {
     "team_id": "thomas_more_uni",
-    "name": "Thomas More",
+    "name": "Thomas More University Saints",
     "slug": "thomas-more",
     "rank": 130,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -21140,37 +21140,37 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "3–55",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "0–0",
         "result": "D"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "7–22",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "0–20",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "29–38",
         "result": "L"
       },
       {
         "date": "2026-10-23",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "37–28",
         "result": "W"
       }
@@ -21179,7 +21179,7 @@
   },
   {
     "team_id": "trine_uni",
-    "name": "Trine",
+    "name": "Trine University Thunder",
     "slug": "trine",
     "rank": null,
     "league": "USA Collegiate Rugby",
@@ -21197,19 +21197,19 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "15–32",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "8–58",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "0–79",
         "result": "L"
       }
@@ -21218,7 +21218,7 @@
   },
   {
     "team_id": "air_force_uni",
-    "name": "Air Force",
+    "name": "Air Force Falcons",
     "slug": "air-force",
     "rank": 131,
     "league": "CRAA D1A Rocky Mountain",
@@ -21236,19 +21236,19 @@
     "recent_matches": [
       {
         "date": "2025-10-31",
-        "opponent": "Army",
+        "opponent": "Army West Point Black Knights",
         "score": "7–52",
         "result": "L"
       },
       {
         "date": "2026-03-21",
-        "opponent": "San Diego",
+        "opponent": "University of San Diego Toreros",
         "score": "12–40",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "3–63",
         "result": "L"
       }
@@ -21257,7 +21257,7 @@
   },
   {
     "team_id": "cincinnati_uni",
-    "name": "Cincinnati",
+    "name": "University of Cincinnati Bearcats",
     "slug": "cincinnati",
     "rank": 132,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
@@ -21275,19 +21275,19 @@
     "recent_matches": [
       {
         "date": "2026-09-26",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "0–75",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Western Michigan",
+        "opponent": "Western Michigan University Broncos",
         "score": "0–102",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Bowling Green",
+        "opponent": "Bowling Green State University Falcons",
         "score": "22–54",
         "result": "L"
       }
@@ -21296,7 +21296,7 @@
   },
   {
     "team_id": "utah_valley_uni",
-    "name": "Utah Valley",
+    "name": "Utah Valley University Wolverines",
     "slug": "utah-valley",
     "rank": 133,
     "league": "CRAA D1A Rocky Mountain",
@@ -21314,19 +21314,19 @@
     "recent_matches": [
       {
         "date": "2025-11-01",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "7–111",
         "result": "L"
       },
       {
         "date": "2026-02-07",
-        "opponent": "Utah",
+        "opponent": "University of Utah Utes",
         "score": "0–38",
         "result": "L"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "0–71",
         "result": "L"
       }
@@ -21422,7 +21422,7 @@
   },
   {
     "team_id": "sacramento_state_uni",
-    "name": "Sacramento State",
+    "name": "Sacramento State University Hornets",
     "slug": "sacramento-state",
     "rank": 135,
     "league": "CRAA D1A California",
@@ -21440,31 +21440,31 @@
     "recent_matches": [
       {
         "date": "2025-10-04",
-        "opponent": "Nevada Reno",
+        "opponent": "University of Nevada Wolf Pack",
         "score": "40–5",
         "result": "W"
       },
       {
         "date": "2025-10-18",
-        "opponent": "San Jose State",
+        "opponent": "San Jose State University Spartans",
         "score": "35–17",
         "result": "W"
       },
       {
         "date": "2025-10-25",
-        "opponent": "American River",
+        "opponent": "American River College Beavers",
         "score": "35–38",
         "result": "L"
       },
       {
         "date": "2025-10-25",
-        "opponent": "Fresno State",
+        "opponent": "Fresno State Bulldogs",
         "score": "35–38",
         "result": "L"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Utah",
+        "opponent": "University of Utah Utes",
         "score": "24–38",
         "result": "L"
       }
@@ -21473,7 +21473,7 @@
   },
   {
     "team_id": "wisconsin_uni",
-    "name": "Wisconsin",
+    "name": "University of Wisconsin–Madison Badgers",
     "slug": "wisconsin",
     "rank": 136,
     "league": "NCR Big Ten Men's Rugby",
@@ -21491,49 +21491,49 @@
     "recent_matches": [
       {
         "date": "2025-09-13",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "35–14",
         "result": "W"
       },
       {
         "date": "2026-09-06",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "14–62",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Iowa",
+        "opponent": "University of Iowa Hawkeyes",
         "score": "17–61",
         "result": "L"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "7–45",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "21–17",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Iowa Central",
+        "opponent": "Iowa Central Community College Tritons",
         "score": "12–78",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "3–55",
         "result": "L"
       },
       {
         "date": "2026-10-30",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "31–22",
         "result": "W"
       }
@@ -21542,7 +21542,7 @@
   },
   {
     "team_id": "wheeling_uni",
-    "name": "Wheeling",
+    "name": "Wheeling University Cardinals",
     "slug": "wheeling",
     "rank": 137,
     "league": "NCR Atlantic Rugby Conference D1",
@@ -21560,49 +21560,49 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "20–26",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "39–24",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "36–37",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "13–16",
         "result": "L"
       },
       {
         "date": "2026-10-16",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "7–29",
         "result": "L"
       },
       {
         "date": "2026-10-23",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "14–38",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "33–20",
         "result": "W"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Belmont Abbey",
+        "opponent": "Belmont Abbey College Crusaders",
         "score": "23–29",
         "result": "L"
       }
@@ -21611,7 +21611,7 @@
   },
   {
     "team_id": "arizona_state_uni",
-    "name": "Arizona State",
+    "name": "Arizona State University Sun Devils",
     "slug": "arizona-state",
     "rank": 138,
     "league": "CRAA D1AA California Rugby Competition",
@@ -21629,13 +21629,13 @@
     "recent_matches": [
       {
         "date": "2025-11-08",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "14–58",
         "result": "L"
       },
       {
         "date": "2026-01-17",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "0–94",
         "result": "L"
       }
@@ -21644,7 +21644,7 @@
   },
   {
     "team_id": "louisiana_uni",
-    "name": "Louisiana",
+    "name": "University of Louisiana at Lafayette Ragin' Cajuns",
     "slug": "louisiana",
     "rank": 139,
     "league": "SEC Rugby Conference",
@@ -21662,31 +21662,31 @@
     "recent_matches": [
       {
         "date": "2026-09-19",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "14–52",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "12–39",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "19–29",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "17–61",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Alabama",
+        "opponent": "University of Alabama Crimson Tide",
         "score": "38–10",
         "result": "W"
       }
@@ -21809,7 +21809,7 @@
   },
   {
     "team_id": "american_international_uni",
-    "name": "American International",
+    "name": "American International College Yellow Jackets",
     "slug": "american-international",
     "rank": 141,
     "league": "NCR Liberty Rugby Conference D1",
@@ -21827,37 +21827,37 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Fordham",
+        "opponent": "Fordham University Rams",
         "score": "24–39",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "7–59",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "25–61",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Syracuse",
+        "opponent": "Syracuse University Orange",
         "score": "60–0",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "16–22",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "3–57",
         "result": "L"
       }
@@ -21866,7 +21866,7 @@
   },
   {
     "team_id": "ucla_uni",
-    "name": "UCLA",
+    "name": "UCLA Bruins",
     "slug": "ucla",
     "rank": 142,
     "league": "NCR D1 Independents",
@@ -21884,61 +21884,61 @@
     "recent_matches": [
       {
         "date": "2025-10-04",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "28–27",
         "result": "W"
       },
       {
         "date": "2026-01-31",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "14–60",
         "result": "L"
       },
       {
         "date": "2026-02-07",
-        "opponent": "Grand Canyon",
+        "opponent": "Grand Canyon University Lopes",
         "score": "24–31",
         "result": "L"
       },
       {
         "date": "2026-02-12",
-        "opponent": "BYU",
+        "opponent": "Brigham Young University Cougars",
         "score": "24–47",
         "result": "L"
       },
       {
         "date": "2026-02-28",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "29–38",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "33–30",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "17–32",
         "result": "L"
       },
       {
         "date": "2026-10-16",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "33–21",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "26–50",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "33–35",
         "result": "L"
       }
@@ -21947,7 +21947,7 @@
   },
   {
     "team_id": "iowa_central_uni",
-    "name": "Iowa Central",
+    "name": "Iowa Central Community College Tritons",
     "slug": "iowa-central",
     "rank": 143,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -21965,67 +21965,67 @@
     "recent_matches": [
       {
         "date": "2026-08-29",
-        "opponent": "Iowa State",
+        "opponent": "Iowa State University Cyclones",
         "score": "22–26",
         "result": "L"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "21–27",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "33–14",
         "result": "W"
       },
       {
         "date": "2026-09-17",
-        "opponent": "Lindenwood",
+        "opponent": "Lindenwood University Lions",
         "score": "14–62",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "7–54",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Drury",
+        "opponent": "Drury University Panthers",
         "score": "28–0",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "78–12",
         "result": "W"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Aquinas",
+        "opponent": "Aquinas College Saints",
         "score": "17–72",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Southern Nazarene",
+        "opponent": "Southern Nazarene University Crimson Storm",
         "score": "7–45",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "11–40",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "22–25",
         "result": "L"
       }
@@ -22369,7 +22369,7 @@
   },
   {
     "team_id": "stanford_uni",
-    "name": "Stanford",
+    "name": "Stanford University Cardinal",
     "slug": "stanford",
     "rank": 145,
     "league": "CRAA D1AA California Rugby Competition",
@@ -22387,7 +22387,7 @@
     "recent_matches": [
       {
         "date": "2026-01-17",
-        "opponent": "UC Santa Barbara",
+        "opponent": "UC Santa Barbara Gauchos",
         "score": "21–48",
         "result": "L"
       }
@@ -22396,7 +22396,7 @@
   },
   {
     "team_id": "western_michigan_uni",
-    "name": "Western Michigan",
+    "name": "Western Michigan University Broncos",
     "slug": "western-michigan",
     "rank": 146,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
@@ -22414,43 +22414,43 @@
     "recent_matches": [
       {
         "date": "2026-09-04",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "15–29",
         "result": "L"
       },
       {
         "date": "2026-09-11",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "17–17",
         "result": "D"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Bowling Green",
+        "opponent": "Bowling Green State University Falcons",
         "score": "27–53",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Cincinnati",
+        "opponent": "University of Cincinnati Bearcats",
         "score": "102–0",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "22–27",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Bowling Green",
+        "opponent": "Bowling Green State University Falcons",
         "score": "19–47",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Louisville",
+        "opponent": "University of Louisville Cardinals",
         "score": "12–29",
         "result": "L"
       }
@@ -22964,7 +22964,7 @@
   },
   {
     "team_id": "santa_clara_uni",
-    "name": "Santa Clara",
+    "name": "Santa Clara University Broncos",
     "slug": "santa-clara",
     "rank": 150,
     "league": "CRAA D1A California",
@@ -22982,25 +22982,25 @@
     "recent_matches": [
       {
         "date": "2025-11-01",
-        "opponent": "Colorado State",
+        "opponent": "Colorado State University Rams",
         "score": "26–86",
         "result": "L"
       },
       {
         "date": "2025-11-15",
-        "opponent": "San Jose State",
+        "opponent": "San Jose State University Spartans",
         "score": "21–69",
         "result": "L"
       },
       {
         "date": "2026-04-10",
-        "opponent": "UC Santa Cruz",
+        "opponent": "UC Santa Cruz Banana Slugs",
         "score": "41–17",
         "result": "W"
       },
       {
         "date": "2026-05-01",
-        "opponent": "Utah",
+        "opponent": "University of Utah Utes",
         "score": "28–42",
         "result": "L"
       }
@@ -23316,7 +23316,7 @@
   },
   {
     "team_id": "oklahoma_state_uni",
-    "name": "Oklahoma State",
+    "name": "Oklahoma State University Cowboys",
     "slug": "oklahoma-state",
     "rank": 152,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -23334,37 +23334,37 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Missouri",
+        "opponent": "University of Missouri Tigers",
         "score": "0–43",
         "result": "L"
       },
       {
         "date": "2026-09-18",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "13–38",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Kansas State",
+        "opponent": "Kansas State University Wildcats",
         "score": "15–48",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Kansas",
+        "opponent": "University of Kansas Jayhawks",
         "score": "3–71",
         "result": "L"
       },
       {
         "date": "2026-10-16",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "10–70",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Nebraska",
+        "opponent": "University of Nebraska–Lincoln Cornhuskers",
         "score": "41–5",
         "result": "W"
       }
@@ -23373,7 +23373,7 @@
   },
   {
     "team_id": "southern_virginia_uni",
-    "name": "Southern Virginia",
+    "name": "Southern Virginia University Knights",
     "slug": "southern-virginia",
     "rank": 153,
     "league": "CRAA D1A Rugby East",
@@ -23391,25 +23391,25 @@
     "recent_matches": [
       {
         "date": "2025-10-25",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "21–26",
         "result": "L"
       },
       {
         "date": "2026-02-14",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "26–32",
         "result": "L"
       },
       {
         "date": "2026-02-28",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "17–48",
         "result": "L"
       },
       {
         "date": "2026-09-04",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "3–45",
         "result": "L"
       }
@@ -23475,7 +23475,7 @@
   },
   {
     "team_id": "illinois_uni",
-    "name": "Illinois",
+    "name": "University of Illinois Urbana-Champaign Fighting Illini",
     "slug": "illinois",
     "rank": 154,
     "league": "NCR Big Ten Men's Rugby",
@@ -23493,55 +23493,55 @@
     "recent_matches": [
       {
         "date": "2025-09-20",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "34–34",
         "result": "D"
       },
       {
         "date": "2025-10-04",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "25–55",
         "result": "L"
       },
       {
         "date": "2025-10-11",
-        "opponent": "McKendree",
+        "opponent": "McKendree University Bearcats",
         "score": "15–59",
         "result": "L"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "19–60",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "McKendree",
+        "opponent": "McKendree University Bearcats",
         "score": "32–19",
         "result": "W"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Indiana",
+        "opponent": "Indiana University Hoosiers",
         "score": "10–69",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "71–28",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "13–17",
         "result": "L"
       },
       {
         "date": "2026-10-30",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "22–31",
         "result": "L"
       }
@@ -23583,7 +23583,7 @@
   },
   {
     "team_id": "rio_grande_uni",
-    "name": "Rio Grande",
+    "name": "University of Rio Grande RedStorm",
     "slug": "rio-grande",
     "rank": 155,
     "league": "NCR Big Rivers Rugby Conference D1",
@@ -23601,55 +23601,55 @@
     "recent_matches": [
       {
         "date": "2026-08-22",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "0–47",
         "result": "L"
       },
       {
         "date": "2026-08-29",
-        "opponent": "Walsh",
+        "opponent": "Walsh University Cavaliers",
         "score": "7–38",
         "result": "L"
       },
       {
         "date": "2026-09-05",
-        "opponent": "Kutztown",
+        "opponent": "Kutztown University Golden Bears",
         "score": "7–73",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Michigan State",
+        "opponent": "Michigan State University Spartans",
         "score": "50–12",
         "result": "W"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Thomas More",
+        "opponent": "Thomas More University Saints",
         "score": "38–29",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Purdue",
+        "opponent": "Purdue University Boilermakers",
         "score": "10–11",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "17–34",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Marian",
+        "opponent": "Marian University Knights",
         "score": "12–33",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Wheeling",
+        "opponent": "Wheeling University Cardinals",
         "score": "20–33",
         "result": "L"
       }
@@ -24622,7 +24622,7 @@
   },
   {
     "team_id": "uc_davis_uni",
-    "name": "UC Davis",
+    "name": "UC Davis Aggies",
     "slug": "uc-davis",
     "rank": 160,
     "league": "CRAA D1A California",
@@ -24640,7 +24640,7 @@
     "recent_matches": [
       {
         "date": "2026-03-20",
-        "opponent": "Utah",
+        "opponent": "University of Utah Utes",
         "score": "12–44",
         "result": "L"
       }
@@ -24649,7 +24649,7 @@
   },
   {
     "team_id": "nevada_reno_uni",
-    "name": "Nevada Reno",
+    "name": "University of Nevada Wolf Pack",
     "slug": "nevada-reno",
     "rank": 161,
     "league": "CRAA D1AA California Rugby Competition",
@@ -24667,7 +24667,7 @@
     "recent_matches": [
       {
         "date": "2025-10-04",
-        "opponent": "Sacramento State",
+        "opponent": "Sacramento State University Hornets",
         "score": "5–40",
         "result": "L"
       }
@@ -24969,7 +24969,7 @@
   },
   {
     "team_id": "syracuse_uni",
-    "name": "Syracuse",
+    "name": "Syracuse University Orange",
     "slug": "syracuse",
     "rank": 163,
     "league": "NCR Liberty Rugby Conference D1",
@@ -24987,37 +24987,37 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Siena",
+        "opponent": "Siena University Saints",
         "score": "0–52",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Fairfield",
+        "opponent": "Fairfield University Stags",
         "score": "28–55",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "American International",
+        "opponent": "American International College Yellow Jackets",
         "score": "0–60",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Brown",
+        "opponent": "Brown University Bears",
         "score": "0–134",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Fordham",
+        "opponent": "Fordham University Rams",
         "score": "5–81",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Dartmouth",
+        "opponent": "Dartmouth College Big Green",
         "score": "0–28",
         "result": "L"
       }
@@ -25026,7 +25026,7 @@
   },
   {
     "team_id": "michigan_state_uni",
-    "name": "Michigan State",
+    "name": "Michigan State University Spartans",
     "slug": "michigan-state",
     "rank": 164,
     "league": "NCR Big Ten Men's Rugby",
@@ -25044,67 +25044,67 @@
     "recent_matches": [
       {
         "date": "2025-09-13",
-        "opponent": "Wisconsin",
+        "opponent": "University of Wisconsin–Madison Badgers",
         "score": "14–35",
         "result": "L"
       },
       {
         "date": "2025-09-20",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "34–34",
         "result": "D"
       },
       {
         "date": "2025-10-04",
-        "opponent": "McKendree",
+        "opponent": "McKendree University Bearcats",
         "score": "5–36",
         "result": "L"
       },
       {
         "date": "2026-09-13",
-        "opponent": "Notre Dame",
+        "opponent": "University of Notre Dame Fighting Irish",
         "score": "10–50",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "0–49",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Rio Grande",
+        "opponent": "University of Rio Grande RedStorm",
         "score": "12–50",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Grand Valley State (Dev)",
+        "opponent": "Grand Valley State University Lakers (Dev)",
         "score": "31–26",
         "result": "W"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Illinois",
+        "opponent": "University of Illinois Urbana-Champaign Fighting Illini",
         "score": "28–71",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Trine",
+        "opponent": "Trine University Thunder",
         "score": "58–8",
         "result": "W"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Indiana Tech",
+        "opponent": "Indiana Tech Warriors",
         "score": "21–25",
         "result": "L"
       },
       {
         "date": "2026-10-30",
-        "opponent": "Michigan",
+        "opponent": "University of Michigan Wolverines",
         "score": "22–55",
         "result": "L"
       }
@@ -25182,7 +25182,7 @@
   },
   {
     "team_id": "uc_santa_cruz_uni",
-    "name": "UC Santa Cruz",
+    "name": "UC Santa Cruz Banana Slugs",
     "slug": "uc-santa-cruz",
     "rank": 166,
     "league": "CRAA D1A California",
@@ -25200,25 +25200,25 @@
     "recent_matches": [
       {
         "date": "2025-10-25",
-        "opponent": "San Jose State",
+        "opponent": "San Jose State University Spartans",
         "score": "7–7",
         "result": "D"
       },
       {
         "date": "2025-11-20",
-        "opponent": "California",
+        "opponent": "UC Berkeley Golden Bears",
         "score": "0–99",
         "result": "L"
       },
       {
         "date": "2026-01-10",
-        "opponent": "American River",
+        "opponent": "American River College Beavers",
         "score": "17–45",
         "result": "L"
       },
       {
         "date": "2026-04-10",
-        "opponent": "Santa Clara",
+        "opponent": "Santa Clara University Broncos",
         "score": "17–41",
         "result": "L"
       }
@@ -25562,7 +25562,7 @@
   },
   {
     "team_id": "alabama_uni",
-    "name": "Alabama",
+    "name": "University of Alabama Crimson Tide",
     "slug": "alabama",
     "rank": 168,
     "league": "SEC Rugby Conference",
@@ -25580,37 +25580,37 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Clemson",
+        "opponent": "Clemson University Tigers",
         "score": "10–118",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "South Carolina",
+        "opponent": "University of South Carolina Gamecocks",
         "score": "0–100",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Kentucky",
+        "opponent": "University of Kentucky Wildcats",
         "score": "11–80",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Tennessee",
+        "opponent": "University of Tennessee Volunteers",
         "score": "0–110",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Auburn",
+        "opponent": "Auburn University Tigers",
         "score": "10–28",
         "result": "L"
       },
       {
         "date": "2026-11-07",
-        "opponent": "Louisiana",
+        "opponent": "University of Louisiana at Lafayette Ragin' Cajuns",
         "score": "10–38",
         "result": "L"
       }
@@ -25619,7 +25619,7 @@
   },
   {
     "team_id": "st_thomas_fl_uni",
-    "name": "St. Thomas (FL)",
+    "name": "St. Thomas University Bobcats",
     "slug": "st-thomas-fl",
     "rank": 169,
     "league": "CRAA D1A Independent",
@@ -25637,79 +25637,79 @@
     "recent_matches": [
       {
         "date": "2025-10-11",
-        "opponent": "Arkansas State",
+        "opponent": "Arkansas State University Red Wolves",
         "score": "14–45",
         "result": "L"
       },
       {
         "date": "2025-10-19",
-        "opponent": "St. Bonaventure",
+        "opponent": "St. Bonaventure University Bonnies",
         "score": "11–20",
         "result": "L"
       },
       {
         "date": "2025-11-15",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "19–46",
         "result": "L"
       },
       {
         "date": "2025-12-07",
-        "opponent": "Mary Washington",
+        "opponent": "University of Mary Washington Eagles",
         "score": "16–24",
         "result": "L"
       },
       {
         "date": "2026-01-31",
-        "opponent": "Arizona",
+        "opponent": "University of Arizona Wildcats",
         "score": "40–66",
         "result": "L"
       },
       {
         "date": "2026-02-21",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "48–36",
         "result": "W"
       },
       {
         "date": "2026-02-28",
-        "opponent": "Army",
+        "opponent": "Army West Point Black Knights",
         "score": "14–57",
         "result": "L"
       },
       {
         "date": "2026-03-07",
-        "opponent": "Life",
+        "opponent": "Life University Running Eagles",
         "score": "7–49",
         "result": "L"
       },
       {
         "date": "2026-03-21",
-        "opponent": "Penn State",
+        "opponent": "Penn State University Nittany Lions",
         "score": "40–41",
         "result": "L"
       },
       {
         "date": "2026-03-28",
-        "opponent": "Mount St. Mary's",
+        "opponent": "Mount St. Mary's University Mountaineers",
         "score": "12–48",
         "result": "L"
       },
       {
         "date": "2026-04-11",
-        "opponent": "Ohio State",
+        "opponent": "Ohio State University Buckeyes",
         "score": "47–24",
         "result": "W"
       },
       {
         "date": "2026-05-01",
-        "opponent": "Davenport",
+        "opponent": "Davenport University Panthers",
         "score": "23–30",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Queens",
+        "opponent": "Queens University of Charlotte Royals",
         "score": "29–33",
         "result": "L"
       }
@@ -26190,7 +26190,7 @@
   },
   {
     "team_id": "nebraska_uni",
-    "name": "Nebraska",
+    "name": "University of Nebraska–Lincoln Cornhuskers",
     "slug": "nebraska",
     "rank": 172,
     "league": "NCR Great Plains Rugby Conference D1AA",
@@ -26208,43 +26208,43 @@
     "recent_matches": [
       {
         "date": "2026-09-05",
-        "opponent": "Northern Iowa",
+        "opponent": "University of Northern Iowa Panthers",
         "score": "0–61",
         "result": "L"
       },
       {
         "date": "2026-09-12",
-        "opponent": "Oklahoma",
+        "opponent": "University of Oklahoma Sooners",
         "score": "0–65",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Kansas State",
+        "opponent": "Kansas State University Wildcats",
         "score": "0–45",
         "result": "L"
       },
       {
         "date": "2026-09-26",
-        "opponent": "Arkansas",
+        "opponent": "University of Arkansas Razorbacks",
         "score": "5–43",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Kansas",
+        "opponent": "University of Kansas Jayhawks",
         "score": "9–73",
         "result": "L"
       },
       {
         "date": "2026-10-24",
-        "opponent": "Missouri",
+        "opponent": "University of Missouri Tigers",
         "score": "0–46",
         "result": "L"
       },
       {
         "date": "2026-10-31",
-        "opponent": "Oklahoma State",
+        "opponent": "Oklahoma State University Cowboys",
         "score": "5–41",
         "result": "L"
       }
