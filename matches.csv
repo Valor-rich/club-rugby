@@ -2076,3 +2076,67 @@ SCRC-2026-0034,31/10/2026,2026,SEC Rugby Conference,D2,memphis_uni,University of
 SCRC-2026-0035,31/10/2026,2026,SEC Rugby Conference,D2/D3,southeastern_louisiana_uni,Southeastern Louisiana University Lions,tulane_uni,Tulane University Green Wave,,Hammond,USA,0,20,FALSE,FALSE,NONE,CONFERENCE
 SCRC-2026-0036,31/10/2026,2026,SEC Rugby Conference,D2/D3,vanderbilt_uni,Vanderbilt University Commodores,north_alabama_uni,University of North Alabama Lions,,Nashville,USA,44,19,FALSE,FALSE,NONE,CONFERENCE
 SCRC-2026-0037,07/11/2026,2026,SEC Rugby Conference,D2,memphis_uni,University of Memphis Tigers,georgia_tech_uni,Georgia Tech Yellow Jackets,,Nashville,USA,55,10,TRUE,TRUE,NONE,CONFERENCE_FINAL
+NHRFU-2025-0001,29/03/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,silverdale_prem,Silverdale,Helensville RFC- Rugby Park 1,Auckland,New Zealand,12,30,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0002,29/03/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,kumeu_prem,Kumeu,Vauxhall Sportsfields 1,Auckland,New Zealand,59,3,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0003,29/03/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,northcote_prem,Northcote,Warkworth Showgrounds 3,Auckland,New Zealand,19,32,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0004,29/03/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,east_coast_bays_prem,East Coast Bays,Moire Park 1,Auckland,New Zealand,14,15,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0005,05/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,takapuna_prem,Takapuna,Silverdale WM Park 1,Auckland,New Zealand,13,50,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0006,05/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,northcote_prem,Northcote,helensville_prem,Helensville,Harvey Wright 1,Auckland,New Zealand,61,7,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0007,05/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,east_coast_bays_prem,East Coast Bays,kumeu_prem,Kumeu,Windsor Park 1,Auckland,New Zealand,64,0,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0008,05/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,mahurangi_prem,Mahurangi,Moire Park 1,Auckland,New Zealand,32,3,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0009,12/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,north_shore_prem,North Shore,Onewa Domain 1,Auckland,New Zealand,17,48,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0010,12/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,northcote_prem,Northcote,Silverdale WM Park 1,Auckland,New Zealand,28,34,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0011,12/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,massey_prem,Massey,Helensville RFC- Rugby Park 1,Auckland,New Zealand,12,41,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0012,12/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,kumeu_prem,Kumeu,Warkworth Showgrounds 1,Auckland,New Zealand,29,22,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0013,17/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,kumeu_prem,Kumeu,helensville_prem,Helensville,Riverhead WM Park 1,Auckland,New Zealand,0,22,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0014,18/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,silverdale_prem,Silverdale,Moire Park 1,Auckland,New Zealand,65,17,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0015,18/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,east_coast_bays_prem,East Coast Bays,north_shore_prem,North Shore,Windsor Park 1,Auckland,New Zealand,5,23,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0016,19/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,northcote_prem,Northcote,takapuna_prem,Takapuna,Harvey Wright 1,Auckland,New Zealand,30,31,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0017,25/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,mahurangi_prem,Mahurangi,Vauxhall Sportsfields 1,Auckland,New Zealand,97,12,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0018,25/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,kumeu_prem,Kumeu,Silverdale WM Park 1,Auckland,New Zealand,41,20,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0019,26/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,east_coast_bays_prem,East Coast Bays,Onewa Domain 1,Auckland,New Zealand,54,5,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0020,26/04/2025,2025,NHRFU Kennards Hire Premier 1,D1,northcote_prem,Northcote,massey_prem,Massey,Harvey Wright 1,Auckland,New Zealand,22,45,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0021,03/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,takapuna_prem,Takapuna,Moire Park 1,Auckland,New Zealand,26,27,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0022,03/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,east_coast_bays_prem,East Coast Bays,Warkworth Showgrounds 1,Auckland,New Zealand,17,36,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0023,03/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,kumeu_prem,Kumeu,northcote_prem,Northcote,Riverhead WM Park 1,Auckland,New Zealand,5,80,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0024,03/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,north_shore_prem,North Shore,Helensville RFC- Rugby Park 1,Auckland,New Zealand,0,65,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0025,10/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,east_coast_bays_prem,East Coast Bays,helensville_prem,Helensville,Windsor Park 1,Auckland,New Zealand,43,20,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0026,10/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,silverdale_prem,Silverdale,Vauxhall Sportsfields 1,Auckland,New Zealand,85,0,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0027,10/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,mahurangi_prem,Mahurangi,Onewa Domain 1,Auckland,New Zealand,10,0,FALSE,FALSE,AWAY,CONFERENCE
+NHRFU-2025-0028,10/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,kumeu_prem,Kumeu,massey_prem,Massey,Riverhead WM Park 1,Auckland,New Zealand,0,10,FALSE,FALSE,HOME,CONFERENCE
+NHRFU-2025-0029,17/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,kumeu_prem,Kumeu,takapuna_prem,Takapuna,Riverhead WM Park 1,Auckland,New Zealand,0,106,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0030,17/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,mahurangi_prem,Mahurangi,Helensville RFC- Rugby Park 1,Auckland,New Zealand,7,26,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0031,17/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,east_coast_bays_prem,East Coast Bays,Silverdale WM Park 1,Auckland,New Zealand,10,38,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0032,17/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,northcote_prem,Northcote,Vauxhall Sportsfields 1,Auckland,New Zealand,41,10,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0033,24/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,helensville_prem,Helensville,Onewa Domain 1,Auckland,New Zealand,82,0,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0034,24/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,silverdale_prem,Silverdale,Warkworth Showgrounds 1,Auckland,New Zealand,14,3,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0035,24/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,north_shore_prem,North Shore,Moire Park 1,Auckland,New Zealand,24,31,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0036,24/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,east_coast_bays_prem,East Coast Bays,northcote_prem,Northcote,Windsor Park 1,Auckland,New Zealand,24,28,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0037,31/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,northcote_prem,Northcote,silverdale_prem,Silverdale,Harvey Wright 1,Auckland,New Zealand,47,26,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0038,31/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,east_coast_bays_prem,East Coast Bays,massey_prem,Massey,Windsor Park 1,Auckland,New Zealand,22,31,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0039,31/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,helensville_prem,Helensville,Warkworth Showgrounds 1,Auckland,New Zealand,50,5,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0040,31/05/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,kumeu_prem,Kumeu,Onewa Domain 1,Auckland,New Zealand,83,7,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0041,07/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,takapuna_prem,Takapuna,Vauxhall Sportsfields 1,Auckland,New Zealand,20,22,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0042,07/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,silverdale_prem,Silverdale,Moire Park 1,Auckland,New Zealand,34,22,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0043,07/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,east_coast_bays_prem,East Coast Bays,Helensville RFC- Rugby Park 1,Auckland,New Zealand,21,31,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0044,07/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,kumeu_prem,Kumeu,mahurangi_prem,Mahurangi,Riverhead WM Park 1,Auckland,New Zealand,12,68,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0045,14/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,north_shore_prem,North Shore,Warkworth Showgrounds 1,Auckland,New Zealand,15,29,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0046,14/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,northcote_prem,Northcote,Onewa Domain 1,Auckland,New Zealand,38,22,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0047,14/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,helensville_prem,Helensville,Silverdale WM Park 1,Auckland,New Zealand,31,3,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0048,14/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,east_coast_bays_prem,East Coast Bays,kumeu_prem,Kumeu,Windsor Park 1,Auckland,New Zealand,83,12,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0049,20/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,east_coast_bays_prem,East Coast Bays,Vauxhall Sportsfields 1,Auckland,New Zealand,47,12,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0050,20/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,northcote_prem,Northcote,mahurangi_prem,Mahurangi,Harvey Wright 1,Auckland,New Zealand,21,25,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0051,21/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,massey_prem,Massey,Onewa Domain 1,Auckland,New Zealand,17,46,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0052,21/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,kumeu_prem,Kumeu,silverdale_prem,Silverdale,Riverhead WM Park 1,Auckland,New Zealand,10,31,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0053,28/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,northcote_prem,Northcote,east_coast_bays_prem,East Coast Bays,Harvey Wright 1,Auckland,New Zealand,19,15,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0054,28/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,north_shore_prem,North Shore,Silverdale WM Park 1,Auckland,New Zealand,16,15,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0055,28/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,mahurangi_prem,Mahurangi,massey_prem,Massey,Warkworth Showgrounds 1,Auckland,New Zealand,13,22,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0056,28/06/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,takapuna_prem,Takapuna,Helensville RFC- Rugby Park 1,Auckland,New Zealand,7,27,FALSE,FALSE,NONE,CONFERENCE
+NHRFU-2025-0057,05/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,mahurangi_prem,Mahurangi,Vauxhall Sportsfields 1,Auckland,New Zealand,50,3,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+NHRFU-2025-0058,05/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,takapuna_prem,Takapuna,east_coast_bays_prem,East Coast Bays,Onewa Domain 1,Auckland,New Zealand,22,44,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+NHRFU-2025-0059,05/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,northcote_prem,Northcote,Moire Park 5,Auckland,New Zealand,40,26,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+NHRFU-2025-0060,05/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,helensville_prem,Helensville,kumeu_prem,Kumeu,Helensville RFC- Rugby Park 1,Auckland,New Zealand,10,0,FALSE,FALSE,AWAY,PLATE_SEMI_FINAL
+NHRFU-2025-0061,12/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,massey_prem,Massey,takapuna_prem,Takapuna,Moire Park 1,Auckland,New Zealand,14,15,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+NHRFU-2025-0062,12/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,east_coast_bays_prem,East Coast Bays,Vauxhall Sportsfields 1,Auckland,New Zealand,60,5,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+NHRFU-2025-0063,12/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,silverdale_prem,Silverdale,helensville_prem,Helensville,Silverdale WM Park 1,Auckland,New Zealand,19,22,FALSE,FALSE,NONE,PLATE_FINAL
+NHRFU-2025-0064,19/07/2025,2025,NHRFU Kennards Hire Premier 1,D1,north_shore_prem,North Shore,takapuna_prem,Takapuna,Vauxhall Sportsfields 1,Auckland,New Zealand,33,15,FALSE,TRUE,NONE,CONFERENCE_FINAL
