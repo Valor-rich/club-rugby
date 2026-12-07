@@ -140,30 +140,11 @@ def _clean_team_columns(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 def load_matches_any(base_dir):
-    xlsx = os.path.join(base_dir, "matches.xlsx")
-    csv  = os.path.join(base_dir, "matches.csv")
-    dir_ = os.path.join(base_dir, "matches")
-    frames = []
-    if os.path.exists(xlsx):
-        import openpyxl
-        sheets = pd.read_excel(xlsx, sheet_name=None, dtype=str)
-        for sn, df in sheets.items():
-            if df is None or df.empty: continue
-            if "league_id" not in df.columns: df["league_id"] = sn
-            frames.append(df)
-        if os.path.exists(csv):
-            frames.append(pd.read_csv(csv, dtype=str))
-    elif os.path.exists(csv):
-        frames.append(pd.read_csv(csv, dtype=str))
-    elif os.path.isdir(dir_):
-        for f in os.listdir(dir_):
-            if f.lower().endswith(".csv"):
-                df = pd.read_csv(os.path.join(dir_, f), dtype=str)
-                if "league_id" not in df.columns: df["league_id"] = os.path.splitext(f)[0]
-                frames.append(df)
-    else:
-        raise FileNotFoundError("No matches.xlsx, matches.csv, or matches/ folder found.")
-    return pd.concat(frames, ignore_index=True)
+    """Read the single authoritative WCR match database."""
+    csv = os.path.join(base_dir, "matches.csv")
+    if not os.path.isfile(csv):
+        raise FileNotFoundError("Master matches.csv not found.")
+    return pd.read_csv(csv, dtype=str)
 
 def load_teams_meta(base_dir):
     p = os.path.join(base_dir, TEAMS_META_CSV)
