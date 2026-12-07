@@ -514,3 +514,9 @@ BR-2026-0023,31/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Ma
 BR-2026-0024,31/10/2026,2026,NCR Big Rivers Rugby Conference D1,D1,aquinas_uni,Aquinas,indiana_tech_uni,Indiana Tech,Aquinas College,Grand Rapids,USA,50,13,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
 BR-2026-0025,07/11/2026,2026,NCR Big Rivers Rugby Conference D1,D1,marian_uni,Marian,aquinas_uni,Aquinas,Marian University,Indianapolis,USA,18,12,FALSE,TRUE,NONE,CONFERENCE_FINAL
 BR-2026-0026,07/11/2026,2026,NCR Big Rivers Rugby Conference D1,D1,indiana_tech_uni,Indiana Tech,iowa_central_uni,Iowa Central,Indiana Tech,Fort Wayne,USA,25,22,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+NCR-NAT-2026-0001,21/11/2026,2026,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure,kutztown_uni,Kutztown,,,USA,54,19,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+NCR-NAT-2026-0002,21/11/2026,2026,NCR XVs National Championship,D1,brown_uni,Brown,queens_charlotte_uni,Queens,,,USA,31,0,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+NCR-NAT-2026-0003,21/11/2026,2026,NCR XVs National Championship,D1,indiana_uni,Indiana,walsh_uni,Walsh,,,USA,37,50,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+NCR-NAT-2026-0004,21/11/2026,2026,NCR XVs National Championship,D1,marian_uni,Marian,southern_nazarene_uni,Southern Nazarene,,,USA,38,24,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+NCR-NAT-2026-0005,05/12/2026,2026,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure,brown_uni,Brown,,,USA,21,18,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+NCR-NAT-2026-0006,05/12/2026,2026,NCR XVs National Championship,D1,walsh_uni,Walsh,marian_uni,Marian,,,USA,23,5,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
