@@ -6,11 +6,11 @@ ACT John I Dent Cup,uni_north_prem,1488.2371715534543,Canberra,Australia,Uni-Nor
 ACT John I Dent Cup,gungahlin_prem,1479.1560513488507,Canberra,Australia,Gungahlin Eagles,assets/logos/gungahlin_eagles.png,,,Nicholls Enclosed,https://www.gungahlineagles.com.au/,,,,,16,7,0,9,WLLWL,Traditional,,,47.00390835339457
 ACT John I Dent Cup,western_districts_prem,1323.6202906750557,Canberra,Australia,Western Districts Lions,assets/logos/western_district.png,,,Jamison Oval,,,,,,15,1,0,14,LLLLL,Traditional,,,26.593938042783893
 ARU Gallaher Shield,auckland_university_prem,1771.746693097548,Auckland,New Zealand,Auckland University Vipers,assets/logos/uoa.png,,,Colin Maiden Park 10,https://www.aurfc.co.nz/,https://www.instagram.com/aurfc,https://www.facebook.com/aurfc1/,,,15,13,0,2,WWWWW,Traditional,,,82.69694680871974
-ARU Gallaher Shield,ponsonby_prem,1753.0554370238306,Auckland,New Zealand,Ponsonby,assets/logos/ponsonby.png,,,Western Springs Stadium,,,,,,13,10,0,3,WLWWL,Traditional,,,81.10280719746979
+ARU Gallaher Shield,ponsonby_prem,1753.0554370238306,Auckland,New Zealand,Ponsonby,assets/logos/ponsonby.png,,,Western Springs Stadium,https://www.ponsonbyrugby.co.nz/,,,,,13,10,0,3,WLWWL,Traditional,,,81.10280719746979
 ARU Gallaher Shield,marist_prem,1637.8210286448032,Auckland,New Zealand,Auckland Marist,assets/logos/marist.png,,,Mount Wellington War Memorial Park,https://aucklandmarist.co.nz/,,,,,14,9,0,5,WWWWL,Traditional,,,68.85526783904245
 ARU Gallaher Shield,grammar_tec_prem,1631.145106619071,Auckland,New Zealand,Grammar TEC,assets/logos/grammar_tec.png,,,Orakei Domain,https://www.grammartec.co.nz/,,,,,14,10,0,4,WLWWL,Traditional,,,68.02523886015456
 ARU Gallaher Shield,college_rifles_prem,1573.8694841232914,Auckland,New Zealand,College Rifles,assets/logos/college_rifles.png,,,College Rifles Park,https://www.collegerifles.co.nz/,,,,,13,8,0,5,WWWLL,Traditional,,,60.47333298712216
-ARU Gallaher Shield,pakuranga_united_prem,1528.4059541387162,Auckland,New Zealand,Pakuranga United,assets/logos/pakuranga.png,,,Lloyd Elsmore Park,,,,,,13,5,0,8,WWWLL,Traditional,,,54.07886104888461
+ARU Gallaher Shield,pakuranga_united_prem,1528.4059541387162,Auckland,New Zealand,Pakuranga United,assets/logos/pakuranga.png,,,Bell Park,https://www.purc.co.nz/,,,,,13,5,0,8,WWWLL,Traditional,,,54.07886104888461
 ARU Gallaher Shield,eden_prem,1479.3690688973484,Auckland,New Zealand,Eden Eagles,assets/logos/eden.png,,,Gribblehirst Park,https://www.edenrugby.co.nz/,,,,,14,4,0,10,LLLLW,Traditional,,,47.03445508818518
 ARU Gallaher Shield,suburbs_prem,1459.3049055793176,Auckland,New Zealand,Suburbs,assets/logos/suburbs.png,,,Shadbolt Park,,,,,,11,4,0,7,LLWWW,Traditional,,,44.17014153148243
 ARU Gallaher Shield,manukau_prem,1428.5749279590946,Auckland,New Zealand,Manukau Rovers,assets/logos/manukau_rovers.png,,,Williams Park 1,https://manukauroversrugby.co.nz/,,https://www.facebook.com/ManukauRovers/,,,11,2,0,9,LLLLL,Traditional,,,39.86350227028763
@@ -24,7 +24,7 @@ CMRFU McNamara Cup,bombay_prem,1412.2444678735194,Auckland,New Zealand,Bombay,as
 CMRFU McNamara Cup,papakura_prem,1332.7709181523824,Auckland,New Zealand,Papakura,assets/logos/papakura.png,,,Massey Park,,,,,,14,2,0,12,LLLLW,Traditional,,,27.63483390357366
 CMRFU McNamara Cup,weymouth_prem,1315.3497311150445,Auckland,New Zealand,Weymouth,assets/logos/weymouth.png,,,Laurie Gibbons,,,,,,14,0,0,14,LLLLL,Traditional,,,25.674946981701186
 CRAA D1A California,saint_marys_uni,1621.6913943102716,Moraga,USA,Saint Mary's California Gaels,assets/logos/Saint Mary's College of California Gaels.png,,,,,,,,,9,6,0,3,WWLLW,University,CRAA,Saint Mary's College of California,66.83012741090954
-CRAA D1A California,san_diego_uni,1575.2485326388673,San Diego,USA,University of San Diego Toreros,assets/logos/,,,,,,,,,3,1,0,2,LWL,University,CRAA,University of San Diego,60.662927661186174
+CRAA D1A California,san_diego_uni,1575.2485326388673,San Diego,USA,University of San Diego Toreros,assets/logos/San Diego Toreros rugby.png,,,,https://usdrugby.org/,,,,,3,1,0,2,LWL,University,CRAA,University of San Diego,60.662927661186174
 CRAA D1A California,uc_santa_barbara_uni,1566.640577828285,Santa Barbara,USA,UC Santa Barbara Gauchos,assets/logos/,,,,,,,,,2,2,0,0,WW,University,CRAA,"University of California, Santa Barbara",59.47444598877658
 CRAA D1A California,cal_state_long_beach_uni,1512.9472200304713,Long Beach,USA,Long Beach State Beach,assets/logos/,,,,,,,,,1,0,0,1,L,University,CRAA,"California State University, Long Beach",51.862392725966
 CRAA D1A California,cal_poly_uni,1504.3207701012157,San Luis Obispo,USA,Cal Poly Mustangs,assets/logos/,,,,,,,,,5,1,0,4,LLLLW,University,CRAA,"California Polytechnic State University, San Luis Obispo",50.62177674756488
@@ -39,7 +39,7 @@ CRAA D1A Independent,grand_canyon_uni,1567.4789023191613,Phoenix,USA,Grand Canyo
 CRAA D1A Independent,western_washington_uni,1483.0855508128311,Bellingham,USA,Western Washington University Vikings,assets/logos/,,,,,,,,,2,0,0,2,LL,University,CRAA,Western Washington University,47.567736358140756
 CRAA D1A Independent,st_thomas_fl_uni,1383.3526619955555,Miami Gardens,USA,St. Thomas University Bobcats,assets/logos/,,,,,,,,,15,2,0,13,WLLLL,University,CRAA,St. Thomas University,33.816640642926615
 CRAA D1A Midwest,lindenwood_uni,1616.7967818426241,St. Charles,USA,Lindenwood University Lions,assets/logos/Lindenwood University Lions.png,,,,,,,,,11,9,0,2,LWWWL,University,CRAA,Lindenwood University,66.20261032166246
-CRAA D1A Midwest,davenport_uni,1583.7528376116127,Grand Rapids,USA,Davenport University Panthers,assets/logos/,,,,,,,,,9,6,0,3,WWWWW,University,CRAA,Davenport University,61.82483776532642
+CRAA D1A Midwest,davenport_uni,1583.7528376116127,Grand Rapids,USA,Davenport University Panthers,assets/logos/Davenport University Panthers rugby.png,,,,,,,,,9,6,0,3,WWWWW,University,CRAA,Davenport University,61.82483776532642
 CRAA D1A Midwest,arkansas_state_uni,1541.6391820330673,Jonesboro,USA,Arkansas State University Red Wolves,assets/logos/,,,,,,,,,6,4,0,2,WWLLW,University,CRAA,Arkansas State University,55.96383374750652
 CRAA D1A Midwest,mckendree_uni,1527.6353946756742,Lebanon,USA,McKendree University Bearcats,assets/logos/,,,,,,,,,4,3,0,1,WWLW,University,CRAA,McKendree University,53.96868684700457
 CRAA D1A Rocky Mountain,utah_uni,1509.5603601219723,Salt Lake City,USA,University of Utah Utes,assets/logos/,,,,,,,,,6,4,0,2,LWWWL,University,CRAA,University of Utah,51.37549926884191
@@ -84,7 +84,7 @@ MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,asse
 MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,Traditional,,,38.50800104451939
 MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,Traditional,,,33.28237012691446
 NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1634.6737401611938,St. Bonaventure,USA,St. Bonaventure University Bonnies,assets/logos/St Bonaventure University Bonnies.png,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,68.46542620693795
-NCR Atlantic Rugby Conference D1,walsh_uni,1590.663008954344,North Canton,USA,Walsh University Cavaliers,assets/logos/,,,,,,,,,11,9,0,2,WWLWW,University,NCR,Walsh University,62.75915292650046
+NCR Atlantic Rugby Conference D1,walsh_uni,1590.663008954344,North Canton,USA,Walsh University Cavaliers,assets/logos/Walsh University Cavaliers.png,,,,,,,,,11,9,0,2,WWLWW,University,NCR,Walsh University,62.75915292650046
 NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1560.9886172358417,Charlotte,USA,Queens University of Charlotte Royals,assets/logos/,,,,,,,,,16,10,0,6,WWLWL,University,NCR,Queens University of Charlotte,58.68791369327118
 NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1543.8257985203788,Belmont,USA,Belmont Abbey College Crusaders,assets/logos/,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,56.2737994580817
 NCR Atlantic Rugby Conference D1,kutztown_uni,1486.3839369496764,Kutztown,USA,Kutztown University Golden Bears,assets/logos/,,,,,,,,,11,5,1,5,WLWLL,University,NCR,Kutztown University,48.04149358008332
@@ -132,15 +132,15 @@ NCRFU Men's D1/D2,santa_rosa_prem,1449.4286438455295,Santa Rosa,USA,Santa Rosa,a
 NCRFU Men's D1/D2,east_palo_alto_prem,1448.689364099408,East Palo Alto,USA,East Palo Alto,assets/logos/,,,,,,,,,8,3,0,5,LLWWL,Traditional,,,42.66902605372613
 NCRFU Men's D1/D2,san_jose_prem,1440.0121834002787,San Jose,USA,San Jose,assets/logos/,,,,,,,,,7,2,0,5,LLLWL,Traditional,,,41.45183420766254
 NCRFU Men's D1/D2,sacramento_prem,1405.5876286993525,Sacramento,USA,Sacramento,assets/logos/,,,,,,,,,6,0,0,6,LLLLL,Traditional,,,36.7378116147803
-NHRFU Kennards Hire Premier 1,north_shore_prem,1687.0299723512028,Auckland,New Zealand,North Shore,,,,Vauxhall Sportsfields 1,,,,,,15,13,0,2,WLWWW,Traditional,,,74.58559145345814
-NHRFU Kennards Hire Premier 1,massey_prem,1614.4165192613018,Auckland,New Zealand,Massey,,,,Moire Park 1,,,,,,14,10,0,4,WWWWL,Traditional,,,65.89535652122076
-NHRFU Kennards Hire Premier 1,takapuna_prem,1553.2321445807963,Auckland,New Zealand,Takapuna,,,,Onewa Domain 1,,,,,,16,12,0,4,LWLWL,Traditional,,,57.60133470268869
-NHRFU Kennards Hire Premier 1,northcote_prem,1522.0569448882673,Auckland,New Zealand,Northcote,,,,Harvey Wright 1,,,,,,13,7,0,6,WLLWL,Traditional,,,53.169991955490595
-NHRFU Kennards Hire Premier 1,east_coast_bays_prem,1513.970059727987,Auckland,New Zealand,East Coast Bays,,,,Windsor Park 1,,,,,,15,8,0,7,WLLWL,Traditional,,,52.0093704257424
-NHRFU Kennards Hire Premier 1,mahurangi_prem,1481.2762433824448,Auckland,New Zealand,Mahurangi,,,,Warkworth Showgrounds 1,,,,,,14,6,0,8,WLWLL,Traditional,,,47.30804037755804
-NHRFU Kennards Hire Premier 1,silverdale_prem,1438.1699390836047,Auckland,New Zealand,Silverdale,,,,Silverdale WM Park 1,,,,,,14,5,0,9,LWWWL,Traditional,,,41.19469850244641
-NHRFU Kennards Hire Premier 1,helensville_prem,1391.8870143235545,Auckland,New Zealand,Helensville,,,,Helensville RFC- Rugby Park 1,,,,,,14,3,0,11,LLLWW,Traditional,,,34.92475392567376
-NHRFU Kennards Hire Premier 1,kumeu_prem,1317.9611624008407,Auckland,New Zealand,Kumeu,,,,Riverhead WM Park 1,,,,,,13,0,0,13,LLLLL,Traditional,,,25.962860373424647
+NHRFU Kennards Hire Premier 1,north_shore_prem,1687.0299723512028,North Shore,New Zealand,North Shore,assets/logos/North Shore rugby.png,,,Vauxhall Sportsfields 1,,,,,,15,13,0,2,WLWWW,,,,74.58559145345814
+NHRFU Kennards Hire Premier 1,massey_prem,1614.4165192613018,North Shore,New Zealand,Massey,assets/logos/Massey rugby.png,,,Moire Park 1,,,,,,14,10,0,4,WWWWL,,,,65.89535652122076
+NHRFU Kennards Hire Premier 1,takapuna_prem,1553.2321445807963,North Shore,New Zealand,Takapuna,assets/logos/Takapuna rugby.png,,,Onewa Domain 1,,,,,,16,12,0,4,LWLWL,,,,57.60133470268869
+NHRFU Kennards Hire Premier 1,northcote_prem,1522.0569448882673,North Shore,New Zealand,Northcote,assets/logos/Northcote rugby.png,,,Harvey Wright 1,,,,,,13,7,0,6,WLLWL,,,,53.169991955490595
+NHRFU Kennards Hire Premier 1,east_coast_bays_prem,1513.970059727987,North Shore,New Zealand,East Coast Bays,assets/logos/East Coast Bays.png,,,Windsor Park 1,,,,,,15,8,0,7,WLLWL,,,,52.0093704257424
+NHRFU Kennards Hire Premier 1,mahurangi_prem,1481.2762433824448,North Shore,New Zealand,Mahurangi,assets/logos/Mahurangi rugby.png,,,Warkworth Showgrounds 1,,,,,,14,6,0,8,WLWLL,,,,47.30804037755804
+NHRFU Kennards Hire Premier 1,silverdale_prem,1438.1699390836047,North Shore,New Zealand,Silverdale,assets/logos/Silverdale rugby.png,,,Silverdale WM Park 1,,,,,,14,5,0,9,LWWWL,,,,41.19469850244641
+NHRFU Kennards Hire Premier 1,helensville_prem,1391.8870143235545,North Shore,New Zealand,Helensville,assets/logos/Helensville rugby.png,,,Helensville RFC- Rugby Park 1,,,,,,14,3,0,11,LLLWW,,,,34.92475392567376
+NHRFU Kennards Hire Premier 1,kumeu_prem,1317.9611624008407,North Shore,New Zealand,Kumeu,assets/logos/Kumeu rugby.png,,,Riverhead WM Park 1,,,,,,13,0,0,13,LLLLL,,,,25.962860373424647
 ORFU Speight's Championship Shield,taieri_prem,1638.4741217634971,Dunedin,New Zealand,Taieri Eels,assets/logos/taieri.png,,,Peter Johnstone Park,,,,,,13,11,0,2,WWWWL,Traditional,,,68.93583245094369
 ORFU Speight's Championship Shield,harbourhawks_prem,1629.2086586025403,Dunedin,New Zealand,Harbour Hawks,assets/logos/harbourhawks.png,,,Watson Park,https://harbourrugbyclub.co.nz/,,,,,15,9,0,6,LWWWW,Traditional,,,67.78229388561813
 ORFU Speight's Championship Shield,kaikorai_prem,1594.6259798893743,Dunedin,New Zealand,Kaikorai Demons,assets/logos/Kaikourai Demons logo.png,,,Bishopscourt,https://xplorer.rugby/kaikorai-rugby-football-club,,,,,14,9,0,5,WWLWL,Traditional,,,63.29076172661262
@@ -158,7 +158,7 @@ PNW Rugby Premiership,chuckanut_bay_prem,1469.917797722383,Ferndale,USA,Chuckanu
 PNW Rugby Premiership,orsu_jesters_prem,1447.568803541925,West Linn,USA,Portland Jesters,assets/logos/Portland Jesters Rugby Club.png,,,Oregon Rugby Center,,,,,,1,0,1,0,D,Traditional,,,42.51130624122934
 PNW Rugby Premiership,tacoma_nomads_prem,1432.2848795246937,Tacoma,USA,Tacoma Nomads,assets/logos/Tacoma Nomads Rugby Crest.png,,,Portland Avenue Park,,,,,,2,0,0,2,LL,Traditional,,,40.37655516921412
 PNW Rugby Premiership,bend_roughriders_prem,1414.4085001406452,Bend,USA,Bend Roughriders,assets/logos/,,,High Desert Middle School,,,,,,2,0,0,2,LL,Traditional,,,37.92567158338395
-QPR Hospital Cup,brothersbrisbane_prem,1738.0212756354983,Brisbane,Australia,Brothers,assets/logos/brothers.png,,,Brothers Rugby Club Crosby Park,https://brothersrugby.com/,,,,,18,16,1,1,WWLWW,Traditional,,,79.7406100117483
+QPR Hospital Cup,brothersbrisbane_prem,1738.0212756354983,Brisbane,Australia,Brothers,assets/logos/Brothers Rugby.png,,,Brothers Rugby Club Crosby Park,https://brothersrugby.com/,,,,,18,16,1,1,WWLWW,Traditional,,,79.7406100117483
 QPR Hospital Cup,westbrisbane_prem,1582.1490121522609,Brisbane,Australia,Wests Bulldogs,assets/logos/west_brisbane.png,,,Sci-Fleet Stadium,,,,,,19,10,2,7,LWWWL,Traditional,,,61.606701450158006
 QPR Hospital Cup,bonduniversity_prem,1530.5593906113097,Gold Coast,Australia,Bond University Bullsharks,assets/logos/bond_university.png,,,Bond University,https://bond.edu.au/rugby,https://www.instagram.com/bonduniversityrugby,https://www.facebook.com/bonduniversityrugby/,,,16,7,0,9,LLWWL,Traditional,,,54.38654359234555
 QPR Hospital Cup,eastbrisbane_prem,1523.6628719613213,Brisbane,Australia,Easts Tigers,assets/logos/easts tigers brisbane logo.png,,,Easts Rugby Union Club (David Wilson Field 1),https://www.eaststigers.com/,,,,,17,9,1,7,WWLWL,Traditional,,,53.400105404190725
@@ -174,30 +174,30 @@ SCRFU SoCal D1,santa_monica_prem,1412.3534478636225,Santa Monica,USA,Santa Monic
 SCRFU SoCal D1,old_aztecs_prem,1406.2972466325782,San Diego,USA,Old Aztecs,assets/logos/old_aztecslogo.png,,,"Robb Field, Ocean Beach",,,,,,11,3,0,8,LWLLL,Traditional,,,36.832800438634614
 SCRFU SoCal D1,oceanside_prem,1393.3714747004597,San Diego,USA,Oceanside Chiefs,assets/logos/oceanside_chiefslogo.png,,,SoCal Sports Complex,https://xplorer.rugby/oceanside-rugby,,https://www.facebook.com/oceansiderugby/,,,10,1,0,9,LLLLL,Traditional,,,35.119214095561084
 SEC Rugby Conference,memphis_uni,1652.3760366958,Memphis,USA,University of Memphis Tigers,assets/logos/,,,,,,,,,8,8,0,0,WWWWW,University,,University of Memphis,70.62306558790964
-SEC Rugby Conference,georgia_tech_uni,1566.9202671084847,Atlanta,USA,Georgia Tech Yellow Jackets,,,,,,,,,,7,6,0,1,WWWWL,University,NCR,,59.51324534755443
-SEC Rugby Conference,tulane_uni,1547.299548256836,New Orleans,USA,Tulane University Green Wave,,,,,,,,,,3,3,0,0,WWW,University,NCR,,56.765208624555285
+SEC Rugby Conference,georgia_tech_uni,1566.9202671084847,Atlanta,USA,Georgia Tech Yellow Jackets,assets/logos/,,,,,,,,,7,6,0,1,WWWWL,University,NCR,,59.51324534755443
+SEC Rugby Conference,tulane_uni,1547.299548256836,New Orleans,USA,Tulane University Green Wave,assets/logos/,,,,,,,,,3,3,0,0,WWW,University,NCR,,56.765208624555285
 SEC Rugby Conference,south_carolina_uni,1546.2462114330776,Columbia,USA,University of South Carolina Gamecocks,assets/logos/,,,,,,,,,7,5,0,2,WWWLW,University,NCR,University of South Carolina,56.61633580048648
 SEC Rugby Conference,kentucky_uni,1539.4154658998646,Lexington,USA,University of Kentucky Wildcats,assets/logos/,,,,,,,,,8,5,0,3,WWWLW,University,NCR,University of Kentucky,55.6481314492852
-SEC Rugby Conference,north_georgia_uni,1534.140929110305,Dahlonega,USA,University of North Georgia Nighthawks,,,,,,,,,,2,2,0,0,WW,University,NCR,,54.897521127402406
+SEC Rugby Conference,north_georgia_uni,1534.140929110305,Dahlonega,USA,University of North Georgia Nighthawks,assets/logos/,,,,,,,,,2,2,0,0,WW,University,NCR,,54.897521127402406
 SEC Rugby Conference,auburn_uni,1532.6355227105073,Auburn,USA,Auburn University Tigers,assets/logos/,,,,,,,,,6,4,0,2,WLWWW,University,NCR,Auburn University,54.68286453007777
-SEC Rugby Conference,vanderbilt_uni,1530.6019510733258,Nashville,USA,Vanderbilt University Commodores,,,,,,,,,,6,4,0,2,LWLWW,University,NCR,,54.392621327951446
+SEC Rugby Conference,vanderbilt_uni,1530.6019510733258,Nashville,USA,Vanderbilt University Commodores,assets/logos/,,,,,,,,,6,4,0,2,LWLWW,University,NCR,,54.392621327951446
 SEC Rugby Conference,tennessee_uni,1523.5189639563996,Knoxville,USA,University of Tennessee Volunteers,assets/logos/,,,,,,,,,8,5,0,3,WLWWL,University,NCR,"University of Tennessee, Knoxville",53.37949056714169
-SEC Rugby Conference,ole_miss_uni,1521.9811878513794,Oxford,USA,University of Mississippi Rebels,,,,,,,,,,3,2,0,1,LWW,University,NCR,,53.159133313845345
+SEC Rugby Conference,ole_miss_uni,1521.9811878513794,Oxford,USA,University of Mississippi Rebels,assets/logos/,,,,,,,,,3,2,0,1,LWW,University,NCR,,53.159133313845345
 SEC Rugby Conference,georgia_uni,1520.7001677781793,Athens,USA,University of Georgia Bulldogs,assets/logos/,,,,,,,,,6,4,0,2,WWWLL,University,NCR,University of Georgia,52.975473701850156
 SEC Rugby Conference,tennessee_tech_uni,1518.222933016603,Cookeville,USA,Tennessee Tech University Golden Eagles,assets/logos/,,,,,,,,,7,4,0,3,LLWWL,University,,Tennessee Technological University,52.62008870339141
-SEC Rugby Conference,north_alabama_uni,1499.393560505157,Florence,USA,University of North Alabama Lions,,,,,,,,,,6,3,0,3,WLWLL,University,NCR,,49.91272642984216
-SEC Rugby Conference,tennessee_reserves_uni,1493.1273485691506,Knoxville,USA,University of Tennessee Volunteers (Reserves),,,,,,,,,,3,1,0,2,LWL,University,NCR,,49.01107493663841
+SEC Rugby Conference,north_alabama_uni,1499.393560505157,Florence,USA,University of North Alabama Lions,assets/logos/,,,,,,,,,6,3,0,3,WLWLL,University,NCR,,49.91272642984216
+SEC Rugby Conference,tennessee_reserves_uni,1493.1273485691506,Knoxville,USA,University of Tennessee Volunteers (Reserves),assets/logos/,,,,,,,,,3,1,0,2,LWL,University,NCR,,49.01107493663841
 SEC Rugby Conference,clemson_uni,1486.9957729930052,Clemson,USA,Clemson University Tigers,assets/logos/,,,,,,,,,7,3,0,4,LLWLW,University,NCR,Clemson University,48.12941474298146
-SEC Rugby Conference,middle_tennessee_uni,1483.441856128296,Murfreesboro,USA,Middle Tennessee State University Blue Raiders,,,,,,,,,,5,2,0,3,LWLWL,University,NCR,,47.618894010374156
-SEC Rugby Conference,eastern_kentucky_uni,1469.6267723554931,Richmond,USA,Eastern Kentucky University Colonels,,,,,,,,,,4,1,0,3,WLLL,University,NCR,,45.64004245689858
-SEC Rugby Conference,mississippi_state_uni,1469.0054055142602,Starkville,USA,Mississippi State University Bulldogs,,,,,,,,,,4,1,0,3,WLLL,University,NCR,,45.551314448432294
-SEC Rugby Conference,louisiana_tech_uni,1467.582851178625,Ruston,USA,Louisiana Tech University Bulldogs,,,,,,,,,,2,0,0,2,LL,University,NCR,,45.348288164823884
-SEC Rugby Conference,georgia_college_uni,1455.5775680685165,Milledgeville,USA,Georgia College & State University Bobcats,,,,,,,,,,3,0,0,3,LLL,University,NCR,,43.641708218563274
-SEC Rugby Conference,western_kentucky_uni,1451.859831166923,Bowling Green,USA,Western Kentucky University Hilltoppers,,,,,,,,,,3,0,0,3,LLL,University,NCR,,43.11607016350942
+SEC Rugby Conference,middle_tennessee_uni,1483.441856128296,Murfreesboro,USA,Middle Tennessee State University Blue Raiders,assets/logos/,,,,,,,,,5,2,0,3,LWLWL,University,NCR,,47.618894010374156
+SEC Rugby Conference,eastern_kentucky_uni,1469.6267723554931,Richmond,USA,Eastern Kentucky University Colonels,assets/logos/,,,,,,,,,4,1,0,3,WLLL,University,NCR,,45.64004245689858
+SEC Rugby Conference,mississippi_state_uni,1469.0054055142602,Starkville,USA,Mississippi State University Bulldogs,assets/logos/,,,,,,,,,4,1,0,3,WLLL,University,NCR,,45.551314448432294
+SEC Rugby Conference,louisiana_tech_uni,1467.582851178625,Ruston,USA,Louisiana Tech University Bulldogs,assets/logos/,,,,,,,,,2,0,0,2,LL,University,NCR,,45.348288164823884
+SEC Rugby Conference,georgia_college_uni,1455.5775680685165,Milledgeville,USA,Georgia College & State University Bobcats,assets/logos/,,,,,,,,,3,0,0,3,LLL,University,NCR,,43.641708218563274
+SEC Rugby Conference,western_kentucky_uni,1451.859831166923,Bowling Green,USA,Western Kentucky University Hilltoppers,assets/logos/,,,,,,,,,3,0,0,3,LLL,University,NCR,,43.11607016350942
 SEC Rugby Conference,kennesaw_uni,1451.725436280433,Kennesaw,USA,Kennesaw State University Owls,assets/logos/,,,,,,,,,3,0,0,3,LLL,University,NCR,Kennesaw State University,43.097096811941206
 SEC Rugby Conference,louisiana_uni,1448.0196320485131,Baton Rouge,USA,University of Louisiana at Lafayette Ragin' Cajuns,assets/logos/,,,,,,,,,5,1,0,4,LLLLW,University,NCR,University of Louisiana at Lafayette,42.57474258217389
-SEC Rugby Conference,southeastern_louisiana_uni,1438.5647739129013,Hammond,USA,Southeastern Louisiana University Lions,,,,,,,,,,4,0,0,4,LLLL,University,NCR,,41.249768581575815
-SEC Rugby Conference,sewanee_uni,1435.18978617063,Sewanee,USA,Sewanee Tigers,,,,,,,,,,4,0,0,4,LLLL,University,NCR,,40.779757944021156
+SEC Rugby Conference,southeastern_louisiana_uni,1438.5647739129013,Hammond,USA,Southeastern Louisiana University Lions,assets/logos/,,,,,,,,,4,0,0,4,LLLL,University,NCR,,41.249768581575815
+SEC Rugby Conference,sewanee_uni,1435.18978617063,Sewanee,USA,Sewanee Tigers,assets/logos/,,,,,,,,,4,0,0,4,LLLL,University,NCR,,40.779757944021156
 SEC Rugby Conference,alabama_uni,1406.8072648552175,Tuscaloosa,USA,University of Alabama Crimson Tide,assets/logos/,,,,,,,,,6,0,0,6,LLLLL,University,NCR,University of Alabama,36.901134205621396
 SRU Shute Shield,eastern_suburbs_prem,1790.670235146716,Sydney,Australia,Eastern Suburbs,assets/logos/Eastern Suburbs RUFC Crest Logo.png,,,Woollahra Oval,https://www.eastsrugby.com.au/,,,,,21,19,0,2,LWWWW,Traditional,,,84.20063051189831
 SRU Shute Shield,warringah_prem,1677.6751175484337,Sydney,Australia,Warringah Rats,assets/logos/warringah.png,,,Pittwater Rugby Park,,,,,,21,16,0,5,LWWWL,Traditional,,,73.5513793399442

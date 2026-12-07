@@ -236,7 +236,7 @@
     "drawn": 1,
     "lost": 1,
     "form": "WWLWW",
-    "logo": "assets/logos/brothers.png",
+    "logo": "assets/logos/Brothers Rugby.png",
     "stadium": "Brothers Rugby Club Crosby Park",
     "website": "",
     "instagram": "",
@@ -1727,7 +1727,7 @@
     "slug": "north-shore",
     "rank": 11,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1777.275995745193,
     "league_rating": 1687.0299723512028,
@@ -1737,7 +1737,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWW",
-    "logo": "",
+    "logo": "assets/logos/North Shore rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -2505,7 +2505,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Walsh University Cavaliers.png",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -3380,7 +3380,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/San Diego Toreros rugby.png",
     "recent_matches": [
       {
         "date": "2025-11-22",
@@ -3429,7 +3429,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/Davenport University Panthers rugby.png",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -4380,7 +4380,7 @@
     "slug": "massey",
     "rank": 28,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1680.1179279435416,
     "league_rating": 1614.4165192613018,
@@ -4390,7 +4390,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/Massey rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -9389,7 +9389,7 @@
     "slug": "takapuna",
     "rank": 57,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1598.2521665638924,
     "league_rating": 1553.2321445807963,
@@ -9399,7 +9399,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLWL",
-    "logo": "",
+    "logo": "assets/logos/Takapuna rugby.png",
     "recent_matches": [
       {
         "date": "2025-04-05",
@@ -12132,7 +12132,7 @@
     "slug": "northcote",
     "rank": 70,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1556.5392051694423,
     "league_rating": 1522.0569448882673,
@@ -12142,7 +12142,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "WLLWL",
-    "logo": "",
+    "logo": "assets/logos/Northcote rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -13003,7 +13003,7 @@
     "slug": "east-coast-bays",
     "rank": 75,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1545.7188116573213,
     "league_rating": 1513.970059727987,
@@ -13013,7 +13013,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "WLLWL",
-    "logo": "",
+    "logo": "assets/logos/East Coast Bays.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -16010,7 +16010,7 @@
     "slug": "mahurangi",
     "rank": 94,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1501.973914671604,
     "league_rating": 1481.2762433824448,
@@ -16020,7 +16020,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/Mahurangi rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -19466,7 +19466,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -20037,7 +20037,7 @@
     "slug": "silverdale",
     "rank": 117,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1444.2969270401234,
     "league_rating": 1438.1699390836047,
@@ -20047,7 +20047,7 @@
     "drawn": 0,
     "lost": 9,
     "form": "LWWWL",
-    "logo": "",
+    "logo": "assets/logos/Silverdale rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -23205,7 +23205,7 @@
     "slug": "helensville",
     "rank": 139,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1382.369565779279,
     "league_rating": 1391.8870143235545,
@@ -23215,7 +23215,7 @@
     "drawn": 0,
     "lost": 11,
     "form": "LLLWW",
-    "logo": "",
+    "logo": "assets/logos/Helensville rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -24906,7 +24906,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "LWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-26",
@@ -26736,7 +26736,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -27114,7 +27114,7 @@
     "slug": "kumeu",
     "rank": 172,
     "league": "NHRFU Kennards Hire Premier 1",
-    "city": "Auckland",
+    "city": "North Shore",
     "country": "New Zealand",
     "global_rating": 1283.4554854296034,
     "league_rating": 1317.9611624008407,
@@ -27124,7 +27124,7 @@
     "drawn": 0,
     "lost": 13,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/Kumeu rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -27938,7 +27938,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -28523,7 +28523,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -29632,7 +29632,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -29763,7 +29763,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-26",
@@ -29802,7 +29802,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -29853,7 +29853,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -29967,7 +29967,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -30155,7 +30155,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -30269,7 +30269,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -30320,7 +30320,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -30371,7 +30371,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -30416,7 +30416,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-26",
