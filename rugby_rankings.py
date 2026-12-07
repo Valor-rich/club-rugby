@@ -27,6 +27,7 @@ HGA = 50.0
 K_REGULAR = 20.0
 K_PLAYOFF = 30.0
 K_FINAL = 35.0
+CHAMPIONSHIP_WIN_BONUS = 20.0
 MARGIN_CAP = 1.8
 SD_FLOOR = 60.0
 SIGMA_GLOBAL = 150.0
@@ -197,7 +198,9 @@ def update_match(rh, ra, hs, as_, stage, neutral):
     sh, sa = (1,0) if hs>as_ else ((0,1) if hs<as_ else (0.5,0.5))
     M = margin_multiplier(hs-as_)
     K = k_by_stage(stage)
-    return rh + K*M*(sh-eh), ra + K*M*(sa-ea)
+    bonus_h = CHAMPIONSHIP_WIN_BONUS if stage == "final" and hs > as_ else 0.0
+    bonus_a = CHAMPIONSHIP_WIN_BONUS if stage == "final" and as_ > hs else 0.0
+    return rh + K*M*(sh-eh) + bonus_h, ra + K*M*(sa-ea) + bonus_a
 
 def stage_from_row(row):
     return "final" if str(row.get("is_grand_final","")).strip().upper()=="TRUE" else "regular"
