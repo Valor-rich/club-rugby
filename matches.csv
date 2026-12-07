@@ -376,7 +376,7 @@ CRAA-NAT-2026-0011,18/04/2026,2026,CRAA D1A National Championship,D1A,saint_mary
 CRAA-NAT-2026-0012,18/04/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,byu_uni,BYU,,Berkeley,USA,96,12,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
 CRAA-NAT-2026-0013,25/04/2026,2026,CRAA D1A National Championship,D1A,navy_uni,Navy,life_uni,Life,,Annapolis,USA,35,21,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
 CRAA-NAT-2026-0014,25/04/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,saint_marys_uni,Saint Mary's,,Berkeley,USA,59,19,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
-CRAA-NAT-2026-0015,02/05/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,navy_uni,Navy,Kuntz Memorial Soccer Stadium,Indianapolis,USA,36,22,TRUE,TRUE,NONE,NATIONAL_PLAYOFF
+CRAA-NAT-2026-0015,02/05/2026,2026,CRAA D1A National Championship,D1A,california_uni,California,navy_uni,Navy,Kuntz Memorial Soccer Stadium,Indianapolis,USA,36,22,TRUE,TRUE,NONE,NATIONAL_CHAMPIONSHIP_FINAL
 CRAA-CAL-AA-2025-0001,06/04/2025,2025,CRAA D1AA California Rugby Competition,D1AA,san_diego_uni,San Diego,american_river_uni,American River,University of San Diego,San Diego,USA,68,22,FALSE,TRUE,NONE,CONFERENCE_PLAYOFF
 CRAA-CAL-AA-2025-0002,30/03/2025,2025,CRAA D1AA California Rugby Competition,D1AA,american_river_uni,American River,san_jose_state_uni,San Jose State,American River College,Sacramento,USA,45,21,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
 CRAA-CAL-AA-2025-0003,23/03/2025,2025,CRAA D1AA California Rugby Competition,D1AA,san_diego_uni,San Diego,arizona_state_uni,Arizona State,University of San Diego,San Diego,USA,53,0,FALSE,FALSE,NONE,CONFERENCE
