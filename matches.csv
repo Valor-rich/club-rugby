@@ -1858,3 +1858,102 @@ CRAA-FALL-2026-0030,04/10/2026,2026,USA Collegiate Rugby,D1A,davenport_uni,Daven
 CRAA-FALL-2026-0040,12/09/2026,2026,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,st_thomas_fl_uni,St. Thomas University Bobcats,Anderson Rugby Complex,West Point,USA,73,17,FALSE,FALSE,NONE,NON_CONFERENCE
 CRAA-FALL-2026-0041,12/09/2026,2026,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,air_force_uni,Air Force Falcons,Prusmack Rugby Center,Annapolis,USA,78,0,FALSE,FALSE,NONE,NON_CONFERENCE
 CRAA-FALL-2026-0042,06/09/2026,2026,USA Collegiate Rugby,D1A,davenport_uni,Davenport University Panthers,mount_st_marys_uni,Mount St. Mary's University Mountaineers,Davenport University,Grand Rapids,USA,33,3,FALSE,FALSE,NONE,NON_CONFERENCE
+AKL-D1-2024-0001,06/04/2024,2024,ARU Gallaher Shield,D1,puketapapa_roskill_prem,Puketapapa Roskill,college_rifles_prem,College Rifles,Fearon Park,Auckland,New Zealand,3,55,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0002,06/04/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,pakuranga_united_prem,Pakuranga United,Colin Maiden Park 10,Auckland,New Zealand,10,11,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0003,06/04/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,waitakere_city_prem,Waitakere City,Mount Wellington War Memorial Park,Auckland,New Zealand,112,3,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0004,06/04/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,suburbs_prem,Suburbs,Williams Park 1,Auckland,New Zealand,0,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0005,06/04/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,grammar_tec_prem,Grammar TEC,Western Springs Stadium,Auckland,New Zealand,24,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0006,06/04/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,papatoetoe_prem,Papatoetoe,East Tamaki Reserve,Auckland,New Zealand,17,26,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0007,13/04/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,grammar_tec_prem,Grammar TEC,College Rifles Park,Auckland,New Zealand,12,36,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0008,13/04/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,east_tamaki_prem,East Tamaki,Williams Park 1,Auckland,New Zealand,10,34,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0009,13/04/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,eden_prem,Eden Eagles,Mount Wellington War Memorial Park,Auckland,New Zealand,17,11,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0010,13/04/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,papatoetoe_prem,Papatoetoe,Lloyd Elsmore Park,Auckland,New Zealand,30,22,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0011,13/04/2024,2024,ARU Gallaher Shield,D1,puketapapa_roskill_prem,Puketapapa Roskill,ponsonby_prem,Ponsonby,Fearon Park,Auckland,New Zealand,3,63,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0012,13/04/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,suburbs_prem,Suburbs,Colin Maiden Park 10,Auckland,New Zealand,88,17,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0013,13/04/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,waitemata_prem,Waitemata,Trust Stadium,Auckland,New Zealand,0,100,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0014,19/04/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,puketapapa_roskill_prem,Puketapapa Roskill,Trust Stadium,Auckland,New Zealand,10,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0015,20/04/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,college_rifles_prem,College Rifles,East Tamaki Reserve,Auckland,New Zealand,18,55,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0016,20/04/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,manukau_prem,Manukau Rovers,Papatoetoe Recreation Ground,Auckland,New Zealand,42,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0017,20/04/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,marist_prem,Auckland Marist,Western Springs Stadium,Auckland,New Zealand,41,3,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0018,20/04/2024,2024,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,pakuranga_united_prem,Pakuranga United,Shadbolt Park,Auckland,New Zealand,0,12,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0019,20/04/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,auckland_university_prem,Auckland University Vipers,Waitemata Park,Auckland,New Zealand,28,44,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0020,27/04/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,college_rifles_prem,College Rifles,Lloyd Elsmore Park,Auckland,New Zealand,41,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0021,27/04/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,puketapapa_roskill_prem,Puketapapa Roskill,Mount Wellington War Memorial Park,Auckland,New Zealand,90,10,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0022,27/04/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,manukau_prem,Manukau Rovers,Colin Maiden Park 10,Auckland,New Zealand,70,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0023,27/04/2024,2024,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,waitemata_prem,Waitemata,Orakei Domain,Auckland,New Zealand,56,16,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0024,27/04/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,waitakere_city_prem,Waitakere City,East Tamaki Reserve,Auckland,New Zealand,31,12,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0025,27/04/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,ponsonby_prem,Ponsonby,Papatoetoe Recreation Ground,Auckland,New Zealand,24,40,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0026,27/04/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,suburbs_prem,Suburbs,Gribblehirst Park,Auckland,New Zealand,40,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0027,04/05/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,eden_prem,Eden Eagles,College Rifles Park,Auckland,New Zealand,25,30,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0028,04/05/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,marist_prem,Auckland Marist,Waitemata Park,Auckland,New Zealand,24,35,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0029,04/05/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,papatoetoe_prem,Papatoetoe,Trust Stadium,Auckland,New Zealand,15,65,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0030,04/05/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,suburbs_prem,Suburbs,Western Springs Stadium,Auckland,New Zealand,71,3,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0031,04/05/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,east_tamaki_prem,East Tamaki,Colin Maiden Park 10,Auckland,New Zealand,74,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0032,04/05/2024,2024,ARU Gallaher Shield,D1,puketapapa_roskill_prem,Puketapapa Roskill,grammar_tec_prem,Grammar TEC,Fearon Park,Auckland,New Zealand,7,123,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0033,04/05/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,pakuranga_united_prem,Pakuranga United,Williams Park 1,Auckland,New Zealand,12,60,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0034,11/05/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,college_rifles_prem,College Rifles,Papatoetoe Recreation Ground,Auckland,New Zealand,28,25,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0035,11/05/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,auckland_university_prem,Auckland University Vipers,Mount Wellington War Memorial Park,Auckland,New Zealand,27,30,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0036,11/05/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,ponsonby_prem,Ponsonby,Gribblehirst Park,Auckland,New Zealand,16,32,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0037,11/05/2024,2024,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,east_tamaki_prem,East Tamaki,Shadbolt Park,Auckland,New Zealand,35,22,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0038,11/05/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,puketapapa_roskill_prem,Puketapapa Roskill,Lloyd Elsmore Park,Auckland,New Zealand,92,3,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0039,11/05/2024,2024,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,waitakere_city_prem,Waitakere City,Orakei Domain,Auckland,New Zealand,134,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0040,11/05/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,manukau_prem,Manukau Rovers,Waitemata Park,Auckland,New Zealand,85,12,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0041,17/05/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,auckland_university_prem,Auckland University Vipers,Trust Stadium,Auckland,New Zealand,0,55,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0042,18/05/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,waitemata_prem,Waitemata,College Rifles Park,Auckland,New Zealand,20,27,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0043,18/05/2024,2024,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,puketapapa_roskill_prem,Puketapapa Roskill,Shadbolt Park,Auckland,New Zealand,21,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0044,18/05/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,pakuranga_united_prem,Pakuranga United,Western Springs Stadium,Auckland,New Zealand,40,29,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0045,18/05/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,marist_prem,Auckland Marist,Papatoetoe Recreation Ground,Auckland,New Zealand,22,27,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0046,18/05/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,manukau_prem,Manukau Rovers,Gribblehirst Park,Auckland,New Zealand,53,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0047,18/05/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,grammar_tec_prem,Grammar TEC,East Tamaki Reserve,Auckland,New Zealand,0,53,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0048,25/05/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,college_rifles_prem,College Rifles,Trust Stadium,Auckland,New Zealand,0,65,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0049,25/05/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,suburbs_prem,Suburbs,Waitemata Park,Auckland,New Zealand,27,28,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0050,25/05/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,ponsonby_prem,Ponsonby,Colin Maiden Park 10,Auckland,New Zealand,15,18,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0051,25/05/2024,2024,ARU Gallaher Shield,D1,puketapapa_roskill_prem,Puketapapa Roskill,papatoetoe_prem,Papatoetoe,Fearon Park,Auckland,New Zealand,5,60,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0052,25/05/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,pakuranga_united_prem,Pakuranga United,Gribblehirst Park,Auckland,New Zealand,16,22,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0053,25/05/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,east_tamaki_prem,East Tamaki,Mount Wellington War Memorial Park,Auckland,New Zealand,62,3,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0054,25/05/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,grammar_tec_prem,Grammar TEC,Williams Park 1,Auckland,New Zealand,5,61,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0055,01/06/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,waitemata_prem,Waitemata,Gribblehirst Park,Auckland,New Zealand,22,13,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0056,08/06/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,auckland_university_prem,Auckland University Vipers,College Rifles Park,Auckland,New Zealand,13,34,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0057,08/06/2024,2024,ARU Gallaher Shield,D1,puketapapa_roskill_prem,Puketapapa Roskill,waitemata_prem,Waitemata,Fearon Park,Auckland,New Zealand,12,27,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0058,08/06/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,waitakere_city_prem,Waitakere City,Lloyd Elsmore Park,Auckland,New Zealand,99,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0059,08/06/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,suburbs_prem,Suburbs,Mount Wellington War Memorial Park,Auckland,New Zealand,92,7,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0060,08/06/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,manukau_prem,Manukau Rovers,Western Springs Stadium,Auckland,New Zealand,100,5,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0061,08/06/2024,2024,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,papatoetoe_prem,Papatoetoe,Orakei Domain,Auckland,New Zealand,48,22,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0062,08/06/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,eden_prem,Eden Eagles,East Tamaki Reserve,Auckland,New Zealand,5,44,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0063,15/06/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,marist_prem,Auckland Marist,College Rifles Park,Auckland,New Zealand,14,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0064,15/06/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,eden_prem,Eden Eagles,Papatoetoe Recreation Ground,Auckland,New Zealand,17,22,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0065,15/06/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,east_tamaki_prem,East Tamaki,Western Springs Stadium,Auckland,New Zealand,90,5,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0066,15/06/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,puketapapa_roskill_prem,Puketapapa Roskill,Colin Maiden Park 10,Auckland,New Zealand,52,20,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0067,15/06/2024,2024,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,grammar_tec_prem,Grammar TEC,Shadbolt Park,Auckland,New Zealand,7,56,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0068,15/06/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,waitakere_city_prem,Waitakere City,Williams Park 1,Auckland,New Zealand,24,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0069,15/06/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,pakuranga_united_prem,Pakuranga United,Waitemata Park,Auckland,New Zealand,8,31,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0070,21/06/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,ponsonby_prem,Ponsonby,Trust Stadium,Auckland,New Zealand,0,85,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0071,22/06/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,suburbs_prem,Suburbs,College Rifles Park,Auckland,New Zealand,46,17,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0072,22/06/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,waitemata_prem,Waitemata,Papatoetoe Recreation Ground,Auckland,New Zealand,41,34,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0073,22/06/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,auckland_university_prem,Auckland University Vipers,Gribblehirst Park,Auckland,New Zealand,24,5,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0074,22/06/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,puketapapa_roskill_prem,Puketapapa Roskill,East Tamaki Reserve,Auckland,New Zealand,19,34,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0075,22/06/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,grammar_tec_prem,Grammar TEC,Lloyd Elsmore Park,Auckland,New Zealand,24,13,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0076,22/06/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,manukau_prem,Manukau Rovers,Mount Wellington War Memorial Park,Auckland,New Zealand,97,7,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0077,29/06/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,college_rifles_prem,College Rifles,Western Springs Stadium,Auckland,New Zealand,97,7,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0078,29/06/2024,2024,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,papatoetoe_prem,Papatoetoe,Shadbolt Park,Auckland,New Zealand,29,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0079,29/06/2024,2024,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,eden_prem,Eden Eagles,Trust Stadium,Auckland,New Zealand,0,55,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0080,29/06/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,east_tamaki_prem,East Tamaki,Waitemata Park,Auckland,New Zealand,50,14,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0081,29/06/2024,2024,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,auckland_university_prem,Auckland University Vipers,Orakei Domain,Auckland,New Zealand,19,13,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0082,29/06/2024,2024,ARU Gallaher Shield,D1,puketapapa_roskill_prem,Puketapapa Roskill,manukau_prem,Manukau Rovers,Fearon Park,Auckland,New Zealand,33,17,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0083,29/06/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,marist_prem,Auckland Marist,Lloyd Elsmore Park,Auckland,New Zealand,24,20,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0084,06/07/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,college_rifles_prem,College Rifles,Williams Park 1,Auckland,New Zealand,21,62,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0085,06/07/2024,2024,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,marist_prem,Auckland Marist,Orakei Domain,Auckland,New Zealand,5,13,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0086,06/07/2024,2024,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,pakuranga_united_prem,Pakuranga United,East Tamaki Reserve,Auckland,New Zealand,0,67,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0087,06/07/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,puketapapa_roskill_prem,Puketapapa Roskill,Gribblehirst Park,Auckland,New Zealand,59,8,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0088,06/07/2024,2024,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,papatoetoe_prem,Papatoetoe,Colin Maiden Park 10,Auckland,New Zealand,36,17,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0089,06/07/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,ponsonby_prem,Ponsonby,Waitemata Park,Auckland,New Zealand,7,38,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0090,06/07/2024,2024,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,waitakere_city_prem,Waitakere City,Shadbolt Park,Auckland,New Zealand,43,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2024-0091,13/07/2024,2024,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,auckland_university_prem,Auckland University Vipers,Gribblehirst Park,Auckland,New Zealand,32,17,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+AKL-D1-2024-0092,13/07/2024,2024,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,grammar_tec_prem,Grammar TEC,Mount Wellington War Memorial Park,Auckland,New Zealand,34,31,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+AKL-D1-2024-0093,13/07/2024,2024,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,east_tamaki_prem,East Tamaki,Waitemata Park,Auckland,New Zealand,76,0,FALSE,FALSE,NONE,PLATE_PLAYOFF
+AKL-D1-2024-0094,13/07/2024,2024,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,waitakere_city_prem,Waitakere City,Williams Park 1,Auckland,New Zealand,12,31,FALSE,FALSE,NONE,PLACEMENT
+AKL-D1-2024-0095,20/07/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,eden_prem,Eden Eagles,Western Springs Stadium,Auckland,New Zealand,28,3,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+AKL-D1-2024-0096,20/07/2024,2024,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,marist_prem,Auckland Marist,Lloyd Elsmore Park,Auckland,New Zealand,21,16,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+AKL-D1-2024-0097,20/07/2024,2024,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,waitemata_prem,Waitemata,College Rifles Park,Auckland,New Zealand,51,12,FALSE,FALSE,NONE,PLATE_PLAYOFF
+AKL-D1-2024-0098,27/07/2024,2024,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,college_rifles_prem,College Rifles,Papatoetoe Recreation Ground,Auckland,New Zealand,42,33,FALSE,FALSE,NONE,PLATE_FINAL
+AKL-D1-2024-0099,27/07/2024,2024,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,pakuranga_united_prem,Pakuranga United,Western Springs Stadium,Auckland,New Zealand,59,24,FALSE,TRUE,NONE,CONFERENCE_FINAL

@@ -1,0 +1,4 @@
+match_id,date_utc,season,competition_id,home_team_id,away_team_id,forfeit,home_score,away_score,match_type
+AKL-D1-2024-F001,13/07/2024,2024,aru-gallaher-shield,suburbs_prem,puketapapa_roskill_prem,AWAY,0,0,PLATE_PLAYOFF
+AKL-D1-2024-F002,20/07/2024,2024,aru-gallaher-shield,papatoetoe_prem,suburbs_prem,AWAY,0,0,PLATE_PLAYOFF
+AKL-D1-2024-F003,20/07/2024,2024,aru-gallaher-shield,auckland_university_prem,grammar_tec_prem,AWAY,0,0,PLACEMENT
