@@ -23,17 +23,27 @@ CMRFU McNamara Cup,manurewa_prem,1474.9810080378545,Auckland,New Zealand,Manurew
 CMRFU McNamara Cup,bombay_prem,1409.6365437736983,Auckland,New Zealand,Bombay,assets/logos/bombay.png,,,Bombay Hills,https://www.sporty.co.nz/bombayrugby/,https://www.instagram.com/bombayrugbyclub,https://www.facebook.com/bombayrugby/,,,14,4,0,10,WLWLL,Traditional,,,37.28115783981996
 CMRFU McNamara Cup,papakura_prem,1348.6018227537454,Auckland,New Zealand,Papakura,assets/logos/papakura.png,,,Massey Park,,,,,,14,2,0,12,LLLLW,Traditional,,,29.493854324029126
 CMRFU McNamara Cup,weymouth_prem,1310.346598805561,Auckland,New Zealand,Weymouth,assets/logos/weymouth.png,,,Laurie Gibbons,,,,,,14,0,0,14,LLLLL,Traditional,,,25.129213334174132
-CRAA D1A Independent,st_thomas_fl_uni,1489.0198175684059,Miami Gardens,USA,St. Thomas (FL),,,,,,,,,,1,0,0,1,L,University,CRAA,St. Thomas University,48.420350599131794
-CRAA D1A Midwest,lindenwood_uni,1560.5690306256304,St. Charles,USA,Lindenwood,,,,,,,,,,3,3,0,0,WWW,University,CRAA,Lindenwood University,58.629341154498526
+CRAA D1A California,saint_marys_uni,1591.8254811509582,Moraga,USA,Saint Mary's,,,,,,,,,,3,2,0,1,WWL,University,CRAA,,62.91541825555463
+CRAA D1A California,san_diego_uni,1565.6030138364565,San Diego,USA,San Diego,,,,,,,,,,1,0,0,1,L,University,CRAA,,59.33040884826422
+CRAA D1A California,cal_poly_uni,1540.2444479792396,San Luis Obispo,USA,Cal Poly,,,,,,,,,,1,0,0,1,L,University,CRAA,,55.765877265371216
+CRAA D1A Independent,california_uni,1585.2826368461724,Berkeley,USA,California,,,,,,,,,,4,4,0,0,WWWW,University,CRAA,,62.03246255444474
+CRAA D1A Independent,arizona_uni,1504.061554287253,Tucson,USA,Arizona,,,,,,,,,,2,1,0,1,WL,University,CRAA,,50.58447802292025
+CRAA D1A Independent,st_thomas_fl_uni,1489.0244826898568,Miami Gardens,USA,St. Thomas (FL),,,,,,,,,,1,0,0,1,L,University,CRAA,St. Thomas University,48.421021294259944
+CRAA D1A Independent,grand_canyon_uni,1484.5726722267018,Phoenix,USA,Grand Canyon,,,,,,,,,,1,0,0,1,L,University,CRAA,,47.781287058820915
+CRAA D1A Midwest,lindenwood_uni,1560.567353966711,St. Charles,USA,Lindenwood,,,,,,,,,,5,4,0,1,WLWWW,University,CRAA,Lindenwood University,58.629107050822206
 CRAA D1A Midwest,davenport_uni,1522.5866549972263,Grand Rapids,USA,Davenport,,,,,,,,,,1,1,0,0,W,University,CRAA,Davenport University,53.2459095557318
-CRAA D1A Midwest,arkansas_state_uni,1521.3501613390572,Jonesboro,USA,Arkansas State,,,,,,,,,,1,1,0,0,W,University,CRAA,Arkansas State University,53.06867354361827
+CRAA D1A Midwest,arkansas_state_uni,1506.6875854021087,Jonesboro,USA,Arkansas State,,,,,,,,,,2,1,0,1,LW,University,CRAA,Arkansas State University,50.96230206155689
 CRAA D1A Midwest,mckendree_uni,1484.5726722267018,Lebanon,USA,McKendree,,,,,,,,,,1,0,0,1,L,University,CRAA,McKendree University,47.781287058820915
+CRAA D1A Rocky Mountain,byu_uni,1503.0929836290434,Provo,USA,BYU,,,,,,,,,,2,1,0,1,WL,University,CRAA,,50.44510436650813
+CRAA D1A Rocky Mountain,colorado_state_uni,1488.8236821765577,Fort Collins,USA,Colorado State,,,,,,,,,,1,0,0,1,L,University,CRAA,,48.3921531261848
 CRAA D1A Rocky Mountain,air_force_uni,1482.6696623166165,Colorado Springs,USA,Air Force,,,,,,,,,,1,0,0,1,L,University,CRAA,United States Air Force Academy,47.508030327136616
-CRAA D1A Rugby East,navy_uni,1520.5726722267018,Annapolis,USA,Navy,,,,,,,,,,1,1,0,0,W,University,CRAA,United States Naval Academy,52.95719019612979
-CRAA D1A Rugby East,penn_state_uni,1520.5726722267018,University Park,USA,Penn State,,,,,,,,,,1,1,0,0,W,University,CRAA,Pennsylvania State University,52.95719019612979
-CRAA D1A Rugby East,army_uni,1516.4790594272188,West Point,USA,Army,,,,,,,,,,1,1,0,0,W,University,CRAA,United States Military Academy,52.36975051125842
+CRAA D1A Rugby East,navy_uni,1535.3096808199978,Annapolis,USA,Navy,,,,,,,,,,5,4,0,1,WWWLW,University,CRAA,United States Naval Academy,55.064048791085064
+CRAA D1A Rugby East,army_uni,1516.4790594272188,West Point,USA,Army,,,,,,,,,,3,2,0,1,WLW,University,CRAA,United States Military Academy,52.36975051125842
+CRAA D1A Rugby East,life_uni,1515.4273277732982,Marietta,USA,Life,,,,,,,,,,3,2,0,1,WWL,University,CRAA,,52.21871294117909
+CRAA D1A Rugby East,penn_state_uni,1505.922833565759,University Park,USA,Penn State,,,,,,,,,,2,1,0,1,LW,University,CRAA,Pennsylvania State University,50.85228170838819
 CRAA D1A Rugby East,southern_virginia_uni,1484.7800635433932,Buena Vista,USA,Southern Virginia,,,,,,,,,,1,0,0,1,L,University,CRAA,Southern Virginia University,47.81107508491748
-CRAA D1A Rugby East,mary_washington_uni,1483.9207680725888,Fredericksburg,USA,Mary Washington,,,,,,,,,,1,0,0,1,L,University,CRAA,University of Mary Washington,47.687663146493364
+CRAA D1A Rugby East,mount_st_marys_uni,1484.5726722267018,Emmitsburg,USA,Mount St. Mary's,,,,,,,,,,1,0,0,1,L,University,CRAA,,47.781287058820915
+CRAA D1A Rugby East,mary_washington_uni,1469.3157832757763,Fredericksburg,USA,Mary Washington,,,,,,,,,,2,0,0,2,LL,University,CRAA,University of Mary Washington,45.5956313116108
 CRFU Bascik Transport Cup,marist_albion_prem,1695.847318337271,Christchurch,New Zealand,Marist Albion,assets/logos/marist_albion.png,,,Edgar MacIntosh Park,http://maristalbion.co.nz/,,,,,14,10,2,2,WWWWW,Traditional,,,75.53565027433382
 CRFU Bascik Transport Cup,linwood_prem,1636.1815000960207,Christchurch,New Zealand,Linwood Bulls,assets/logos/Linwood Bulls logo.png,,,Tane Norton Park,https://www.linwoodrugby.co.nz/,,https://www.facebook.com/linwoodrugby/,,,14,11,1,2,WWWWL,Traditional,,,68.65251508788046
 CRFU Bascik Transport Cup,university of canterbury_prem,1572.6322417374902,Christchurch,New Zealand,University of Canterbury,assets/logos/uoc.png,,,Ilam Fields,,,,,,14,9,0,5,WWLWL,Traditional,,,60.302965458837285
@@ -56,35 +66,48 @@ MWRU Men's D1,cincinnati_wolfhounds_prem,1457.7579373021285,Cincinnati,USA,Cinci
 MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,8,2,0,6,WLLLW,Traditional,,,41.76984161323216
 MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,Traditional,,,38.50800104451939
 MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,Traditional,,,33.28237012691446
-NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1586.936986789506,St. Bonaventure,USA,St. Bonaventure,,,,,,,,,,10,8,0,2,WLWWW,University,NCR,St. Bonaventure University,62.25649653179649
-NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1584.4015061841276,Charlotte,USA,Queens,,,,,,,,,,11,8,0,3,WWWLW,University,NCR,Queens University of Charlotte,61.9129284953898
-NCR Atlantic Rugby Conference D1,walsh_uni,1556.786564323317,North Canton,USA,Walsh,,,,,,,,,,9,7,0,2,WLWWL,University,NCR,Walsh University,58.100241109174924
-NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1541.5838183784704,Belmont,USA,Belmont Abbey,,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,55.95597948053376
-NCR Atlantic Rugby Conference D1,kutztown_uni,1499.7151009628758,Kutztown,USA,Kutztown,,,,,,,,,,10,5,1,4,LWLWL,University,NCR,Kutztown University,49.958999741946485
-NCR Atlantic Rugby Conference D1,wheeling_uni,1451.518826504835,Wheeling,USA,Wheeling,,,,,,,,,,8,2,0,6,LLLWL,University,NCR,Wheeling University,43.06793239498966
-NCR Big Rivers Rugby Conference D1,aquinas_uni,1565.373243056851,Grand Rapids,USA,Aquinas,,,,,,,,,,6,5,0,1,WLWWW,University,NCR,Aquinas College,59.2984897084468
-NCR Big Rivers Rugby Conference D1,indiana_tech_uni,1539.5578084751949,Fort Wayne,USA,Indiana Tech,,,,,,,,,,8,5,1,2,WLLWW,University,NCR,Indiana Tech,55.66835385880564
-NCR Big Rivers Rugby Conference D1,marian_uni,1533.383192905127,Indianapolis,USA,Marian,,,,,,,,,,8,5,0,3,WWWLW,University,NCR,Marian University,54.78949744464893
+NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1586.916915227853,St. Bonaventure,USA,St. Bonaventure,,,,,,,,,,10,8,0,2,WLWWW,University,NCR,St. Bonaventure University,62.25378153139377
+NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1584.500773917597,Charlotte,USA,Queens,,,,,,,,,,11,8,0,3,WWWLW,University,NCR,Queens University of Charlotte,61.926402390316554
+NCR Atlantic Rugby Conference D1,walsh_uni,1556.8762572369856,North Canton,USA,Walsh,,,,,,,,,,9,7,0,2,WLWWL,University,NCR,Walsh University,58.112809657391054
+NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1543.3878134272638,Belmont,USA,Belmont Abbey,,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,56.21175093068938
+NCR Atlantic Rugby Conference D1,kutztown_uni,1499.7775381320218,Kutztown,USA,Kutztown,,,,,,,,,,10,5,1,4,LWLWL,University,NCR,Kutztown University,49.967985168064764
+NCR Atlantic Rugby Conference D1,wheeling_uni,1451.586000635815,Wheeling,USA,Wheeling,,,,,,,,,,8,2,0,6,LLLWL,University,NCR,Wheeling University,43.07741396747036
+NCR Big Rivers Rugby Conference D1,aquinas_uni,1565.3746987335223,Grand Rapids,USA,Aquinas,,,,,,,,,,6,5,0,1,WLWWW,University,NCR,Aquinas College,59.2986919518842
+NCR Big Rivers Rugby Conference D1,indiana_tech_uni,1539.554564884397,Fort Wayne,USA,Indiana Tech,,,,,,,,,,8,5,1,2,WLLWW,University,NCR,Indiana Tech,55.6678930673114
+NCR Big Rivers Rugby Conference D1,marian_uni,1533.3531808604182,Indianapolis,USA,Marian,,,,,,,,,,8,5,0,3,WWWLW,University,NCR,Marian University,54.785217959474735
 NCR Big Rivers Rugby Conference D1,drury_uni,1477.7509498629856,Springfield,USA,Drury,,,,,,,,,,3,1,0,2,WLL,University,NCR,Drury University,46.80247396976662
-NCR Big Rivers Rugby Conference D1,iowa_central_uni,1459.3701436660565,Fort Dodge,USA,Iowa Central,,,,,,,,,,9,3,0,6,LWWLL,University,NCR,Iowa Central Community College,44.179402613580436
-NCR Big Rivers Rugby Conference D1,thomas_more_uni,1450.6737968464038,Crestview Hills,USA,Thomas More,,,,,,,,,,6,1,1,4,DLLLW,University,NCR,Thomas More University,42.9487008004997
-NCR Big Rivers Rugby Conference D1,rio_grande_uni,1435.3481618526055,Rio Grande,USA,Rio Grande,,,,,,,,,,9,2,0,7,WLLLL,University,NCR,University of Rio Grande,40.80177683773817
-NCR Big Ten Men's Rugby,ohio_state_uni,1541.8347485820036,Columbus,USA,Ohio State,,,,,,,,,,5,4,0,1,LWWWW,University,NCR,Ohio State University,55.99157576407744
-NCR Big Ten Men's Rugby,purdue_uni,1519.747023861789,West Lafayette,USA,Purdue,,,,,,,,,,7,4,1,2,LWWWW,University,NCR,Purdue University,52.83876905626484
-NCR Big Ten Men's Rugby,indiana_uni,1478.7146309866987,Bloomington,USA,Indiana,,,,,,,,,,9,4,0,5,WLLWL,University,NCR,Indiana University,46.9406158056945
-NCR Big Ten Men's Rugby,illinois_uni,1474.1407917194972,Urbana-Champaign,USA,Illinois,,,,,,,,,,5,2,0,3,WLWLL,University,NCR,University of Illinois Urbana-Champaign,46.28541740422075
-NCR Big Ten Men's Rugby,michigan_uni,1464.2092972313892,Ann Arbor,USA,Michigan,,,,,,,,,,8,3,0,5,WLLLW,University,NCR,University of Michigan,44.8674463304447
-NCR Big Ten Men's Rugby,notre_dame_uni,1457.732630289651,Notre Dame,USA,Notre Dame,,,,,,,,,,9,3,1,5,LLWLL,University,NCR,University of Notre Dame,43.94706825413115
-NCR Big Ten Men's Rugby,wisconsin_uni,1442.6345487239337,Madison,USA,Wisconsin,,,,,,,,,,7,2,0,5,LWLLW,University,NCR,University of Wisconsin–Madison,41.81865880698771
-NCR Big Ten Men's Rugby,michigan_state_uni,1434.8586652551862,East Lansing,USA,Michigan State,,,,,,,,,,8,2,0,6,WLWLL,University,NCR,Michigan State University,40.73373433378205
-NCR D1 Independents,southern_nazarene_uni,1555.1364403928417,Bethany,USA,Southern Nazarene,,,,SNU Rugby Pitch,,,,,,8,6,0,2,LWWWW,University,NCR,Southern Nazarene University,57.868825452028254
-NCR Liberty Rugby Conference D1,brown_uni,1602.3118384243662,Providence,USA,Brown,,,,,,,,,,7,7,0,0,WWWWW,University,NCR,Brown University,64.31251741570276
-NCR Liberty Rugby Conference D1,dartmouth_uni,1568.3291944087337,Hanover,USA,Dartmouth,,,,,,,,,,7,6,0,1,WWWWL,University,NCR,Dartmouth College,59.70851445668855
-NCR Liberty Rugby Conference D1,fairfield_uni,1522.0624598411368,Fairfield,USA,Fairfield,,,,,,,,,,7,4,0,3,LWLWW,University,NCR,Fairfield University,53.17078243004168
-NCR Liberty Rugby Conference D1,siena_uni,1499.7739351728596,Loudonville,USA,Siena,,,,,,,,,,7,3,0,4,WLWLL,University,NCR,Siena University,49.967466660777205
-NCR Liberty Rugby Conference D1,fordham_uni,1467.718047331912,Bronx,USA,Fordham,,,,,,,,,,6,2,0,4,LLLLW,University,NCR,Fordham University,45.36757675120837
-NCR Liberty Rugby Conference D1,american_international_uni,1443.5957162081472,Springfield,USA,American International,,,,,,,,,,6,1,0,5,LLWLL,University,NCR,American International College,41.95333912195874
-NCR Liberty Rugby Conference D1,syracuse_uni,1410.2017336442077,Syracuse,USA,Syracuse,,,,,,,,,,6,0,0,6,LLLLL,University,NCR,Syracuse University,37.35726348274199
+NCR Big Rivers Rugby Conference D1,iowa_central_uni,1459.3988154506408,Fort Dodge,USA,Iowa Central,,,,,,,,,,9,3,0,6,LWWLL,University,NCR,Iowa Central Community College,44.183472936943524
+NCR Big Rivers Rugby Conference D1,thomas_more_uni,1454.2027404629027,Crestview Hills,USA,Thomas More,,,,,,,,,,6,1,1,4,DLLLW,University,NCR,Thomas More University,43.44715305830372
+NCR Big Rivers Rugby Conference D1,rio_grande_uni,1435.343431640659,Rio Grande,USA,Rio Grande,,,,,,,,,,9,2,0,7,WLLLL,University,NCR,University of Rio Grande,40.80111914513441
+NCR Big Ten Men's Rugby,ohio_state_uni,1541.4164962699988,Columbus,USA,Ohio State,,,,,,,,,,5,4,0,1,LWWWW,University,NCR,Ohio State University,55.93224021021224
+NCR Big Ten Men's Rugby,purdue_uni,1519.7407530726648,West Lafayette,USA,Purdue,,,,,,,,,,7,4,1,2,LWWWW,University,NCR,Purdue University,52.83786952520754
+NCR Big Ten Men's Rugby,indiana_uni,1478.1928747196848,Bloomington,USA,Indiana,,,,,,,,,,9,4,0,5,WLLWL,University,NCR,Indiana University,46.86581709212566
+NCR Big Ten Men's Rugby,illinois_uni,1474.1369022303732,Urbana-Champaign,USA,Illinois,,,,,,,,,,5,2,0,3,WLWLL,University,NCR,University of Illinois Urbana-Champaign,46.2848607515624
+NCR Big Ten Men's Rugby,notre_dame_uni,1466.6067553743576,Notre Dame,USA,Notre Dame,,,,,,,,,,9,3,1,5,LLWLL,University,NCR,University of Notre Dame,45.20906927367082
+NCR Big Ten Men's Rugby,michigan_uni,1464.4093254848067,Ann Arbor,USA,Michigan,,,,,,,,,,8,3,0,5,WLLLW,University,NCR,University of Michigan,44.895931061300494
+NCR Big Ten Men's Rugby,wisconsin_uni,1443.1346365457903,Madison,USA,Wisconsin,,,,,,,,,,7,2,0,5,LWLLW,University,NCR,University of Wisconsin–Madison,41.88871681769842
+NCR Big Ten Men's Rugby,michigan_state_uni,1434.839074555944,East Lansing,USA,Michigan State,,,,,,,,,,8,2,0,6,WLWLL,University,NCR,Michigan State University,40.73101186514094
+NCR D1 Independents,wingate_uni,1608.9785137498907,Wingate,USA,Wingate,,,,,,,,,,9,8,0,1,WWWWW,University,NCR,Wingate University,65.18839724550449
+NCR D1 Independents,southern_nazarene_uni,1554.1839235522302,Bethany,USA,Southern Nazarene,,,,SNU Rugby Pitch,,,,,,8,6,0,2,LWWWW,University,NCR,Southern Nazarene University,57.73508495705752
+NCR D1 Independents,ucla_uni,1493.2231105921057,Los Angeles,USA,UCLA,,,,,,,,,,5,2,0,3,WLWLL,University,NCR,"University of California, Los Angeles",49.02485088321672
+NCR Great Plains Rugby Conference D1AA,oklahoma_uni,1583.3384570125393,Norman,USA,Oklahoma,,,,,,,,,,7,6,0,1,WWWWW,University,NCR,University of Oklahoma,61.768523127038385
+NCR Great Plains Rugby Conference D1AA,missouri_uni,1560.6155902802511,Columbia,USA,Missouri,,,,,,,,,,6,5,0,1,LWWWW,University,NCR,,58.63584189532182
+NCR Great Plains Rugby Conference D1AA,kansas_state_uni,1532.2597950247675,Manhattan,USA,Kansas State,,,,,,,,,,6,4,0,2,WLWLW,University,NCR,,54.62926186023527
+NCR Great Plains Rugby Conference D1AA,arkansas_uni,1473.5248386542057,Fayetteville,USA,Arkansas,,,,,,,,,,8,3,0,5,WLLWL,University,NCR,University of Arkansas,46.19727557552425
+NCR Great Plains Rugby Conference D1AA,kansas_uni,1460.375586971194,Lawrence,USA,Kansas,,,,,,,,,,6,2,0,4,WWLLL,University,NCR,,44.32218437062779
+NCR Great Plains Rugby Conference D1AA,oklahoma_state_uni,1435.9158640797434,Stillwater,USA,Oklahoma State,,,,,,,,,,6,1,0,5,LLLLW,University,NCR,,40.880734489257144
+NCR Great Plains Rugby Conference D1AA,nebraska_uni,1387.0004912206289,Lincoln,USA,Nebraska,,,,,,,,,,7,0,0,7,LLLLL,University,NCR,,34.288195063128356
+NCR Liberty Rugby Conference D1,brown_uni,1614.1034779705753,Providence,USA,Brown,,,,,,,,,,8,8,0,0,WWWWW,University,NCR,Brown University,65.8548476681917
+NCR Liberty Rugby Conference D1,dartmouth_uni,1576.4183557338993,Hanover,USA,Dartmouth,,,,,,,,,,8,7,0,1,WWWWL,University,NCR,Dartmouth College,60.82350635367354
+NCR Liberty Rugby Conference D1,fairfield_uni,1522.0503837126848,Fairfield,USA,Fairfield,,,,,,,,,,7,4,0,3,LWLWW,University,NCR,Fairfield University,53.16905152066284
+NCR Liberty Rugby Conference D1,siena_uni,1499.5466645766087,Loudonville,USA,Siena,,,,,,,,,,7,3,0,4,WLWLL,University,NCR,Siena University,49.934759825272415
+NCR Liberty Rugby Conference D1,fordham_uni,1467.54273897967,Bronx,USA,Fordham,,,,,,,,,,6,2,0,4,LLLLW,University,NCR,Fordham University,45.342565580921665
+NCR Liberty Rugby Conference D1,american_international_uni,1444.0966061711565,Springfield,USA,American International,,,,,,,,,,6,1,0,5,LLWLL,University,NCR,American International College,42.023572292517755
+NCR Liberty Rugby Conference D1,syracuse_uni,1411.202257326956,Syracuse,USA,Syracuse,,,,,,,,,,6,0,0,6,LLLLL,University,NCR,Syracuse University,37.49214237640619
+NCR Mid-American Conference Men's Rugby D1AA,louisville_uni,1568.9624943675276,Louisville,USA,Louisville,,,,,,,,,,7,6,0,1,WWWLW,University,NCR,University of Louisville,59.796186381134646
+NCR Mid-American Conference Men's Rugby D1AA,bowling_green_uni,1537.2152304215094,Bowling Green,USA,Bowling Green,,,,,,,,,,6,4,0,2,WLWWW,University,NCR,Bowling Green State University,55.33531300619027
+NCR Mid-American Conference Men's Rugby D1AA,cincinnati_uni,1452.4572202342054,Cincinnati,USA,Cincinnati,,,,,,,,,,3,0,0,3,LLL,University,NCR,University of Cincinnati,43.20043163055538
+NCR Mid-American Conference Men's Rugby D1AA,western_michigan_uni,1439.6446606236236,Kalamazoo,USA,Western Michigan,,,,,,,,,,7,1,1,5,LWLLL,University,NCR,Western Michigan University,41.40049864732582
 NCRFU Men's D1/D2,life_west_prem,1664.1074844331831,Hayward,USA,Life West Gladiators,,,,,,,,,,8,8,0,0,WWWWW,Traditional,,,72.0043747010458
 NCRFU Men's D1/D2,silicon_valley_prem,1546.0231776547312,San Jose,USA,Silicon Valley,,,,,,,,,,8,6,0,2,WWLWL,Traditional,,,56.584798017459356
 NCRFU Men's D1/D2,olympic_club_prem,1519.3350370719752,San Francisco,USA,Olympic Club,,,,,,,,,,7,4,0,3,LWWWL,Traditional,,,52.77966655682075
@@ -124,6 +147,15 @@ SCRFU SoCal D1,eagle_rock_prem,1510.1828513299033,Sun Valley,USA,Eagle Rock,asse
 SCRFU SoCal D1,santa_monica_prem,1410.0101828271584,Santa Monica,USA,Santa Monica,assets/logos/santa_monicalogo.png,,,,,,,,,10,3,0,7,LLLWL,Traditional,,,37.33146317417151
 SCRFU SoCal D1,old_aztecs_prem,1404.027398002307,San Diego,USA,Old Aztecs,assets/logos/old_aztecslogo.png,,,"Robb Field, Ocean Beach",,,,,,11,3,0,8,LWLLL,Traditional,,,36.52932311722823
 SCRFU SoCal D1,oceanside_prem,1389.4313752403818,San Diego,USA,Oceanside Chiefs,assets/logos/oceanside_chiefslogo.png,,,SoCal Sports Complex,https://xplorer.rugby/oceanside-rugby,,https://www.facebook.com/oceansiderugby/,,,10,1,0,9,LLLLL,Traditional,,,34.604172989802905
+SEC Rugby Conference,south_carolina_uni,1545.5555232228792,Columbia,USA,South Carolina,,,,,,,,,,7,5,0,2,WWWLW,University,NCR,,56.51865270423283
+SEC Rugby Conference,kentucky_uni,1539.6034558941544,Lexington,USA,Kentucky,,,,,,,,,,8,5,0,3,WWWLW,University,NCR,University of Kentucky,55.67483852596382
+SEC Rugby Conference,auburn_uni,1532.1934190950317,Auburn,USA,Auburn,,,,,,,,,,6,4,0,2,WLWWW,University,NCR,,54.61979131094724
+SEC Rugby Conference,tennessee_uni,1522.8254076861458,Knoxville,USA,Tennessee,,,,,,,,,,8,5,0,3,WLWWL,University,NCR,,53.28012249523366
+SEC Rugby Conference,georgia_uni,1507.135020364717,Athens,USA,Georgia,,,,,,,,,,5,3,0,2,WWWLL,University,NCR,,51.026667646727816
+SEC Rugby Conference,clemson_uni,1485.768377650411,Clemson,USA,Clemson,,,,,,,,,,7,3,0,4,LLWLW,University,NCR,Clemson University,47.95304962393117
+SEC Rugby Conference,kennesaw_uni,1470.2034131726546,Kennesaw,USA,Kennesaw,,,,,,,,,,2,0,0,2,LL,University,NCR,,45.72240859151729
+SEC Rugby Conference,louisiana_uni,1447.3310699010597,Baton Rouge,USA,Louisiana,,,,,,,,,,5,1,0,4,LLLLW,University,NCR,,42.477864517390955
+SEC Rugby Conference,alabama_uni,1406.1615896266665,Tuscaloosa,USA,Alabama,,,,,,,,,,6,0,0,6,LLLLL,University,NCR,,36.81463358936086
 SRU Shute Shield,eastern_suburbs_prem,1750.2500765537568,Sydney,Australia,Eastern Suburbs,assets/logos/Eastern Suburbs RUFC Crest Logo.png,,,Woollahra Oval,https://www.eastsrugby.com.au/,,,,,21,19,0,2,LWWWW,Traditional,,,80.85406187274289
 SRU Shute Shield,warringah_prem,1660.42918878686,Sydney,Australia,Warringah Rats,assets/logos/warringah.png,,,Pittwater Rugby Park,,,,,,21,16,0,5,LWWWL,Traditional,,,71.57556630723994
 SRU Shute Shield,gordon_prem,1603.8362819058943,Sydney,Australia,Gordon Highlanders,assets/logos/Gordon Highlanders Stag Crest Logo.png,,,Chatswood Oval,https://gordonrugby.com.au/,,,,,20,14,0,6,WWLWL,Traditional,,,64.5136722811286
@@ -136,17 +168,20 @@ SRU Shute Shield,two_blues_prem,1410.0483518956082,Sydney,Australia,Two Blues,as
 SRU Shute Shield,wildfires_prem,1387.1346875799948,Newcastle,Australia,Hunter Wildfires,assets/logos/wildfires.png,,,Newcastle No. 2 Sportsground,https://hunterwildfires.com/,,,,,18,5,0,13,LLLLL,Traditional,,,34.30560259284728
 SRU Shute Shield,westharbour_prem,1332.3851461350891,Sydney,Australia,West Harbour,assets/logos/west_harbour.png,,,Concord Oval,,,,,,18,4,0,14,WLLWL,Traditional,,,27.590446778175654
 SRU Shute Shield,southern_districts_prem,1246.956074276616,Sydney,Australia,Southern Districts,assets/logos/southern_districts.png,,,Forshaw Rugby Park,,,,,,18,0,0,18,LLLLL,Traditional,,,18.898208401421446
-USA Collegiate Rugby,ucla_uni,1522.6365638368663,Los Angeles,USA,UCLA,,,,,,,,,,3,2,0,1,WWL,University,,"University of California, Los Angeles",53.2530616788187
-USA Collegiate Rugby,louisville_uni,1518.5130927007494,Louisville,USA,Louisville,,,,,,,,,,1,1,0,0,W,University,,University of Louisville,52.66172954319721
+USA Collegiate Rugby,northern_iowa_uni,1520.5726722267018,Cedar Falls,USA,Northern Iowa,,,,,,,,,,1,1,0,0,W,University,,,52.95719019612979
+USA Collegiate Rugby,memphis_uni,1520.5726722267018,Memphis,USA,Memphis,,,,,,,,,,1,1,0,0,W,University,,,52.95719019612979
 USA Collegiate Rugby,iowa_state_uni,1518.3946881342965,Ames,USA,Iowa State,,,,,,,,,,1,1,0,0,W,University,,Iowa State University,52.64473773815521
-USA Collegiate Rugby,grand_valley_state_dev_uni,1502.9040188000583,Allendale,USA,Grand Valley State (Dev),,,,,,,,,,2,1,0,1,WL,University,,Grand Valley State University,50.417912167702696
-USA Collegiate Rugby,iowa_uni,1501.4275506529405,Iowa City,USA,Iowa,,,,,,,,,,2,1,0,1,WL,University,,University of Iowa,50.205439897204066
-USA Collegiate Rugby,wingate_uni,1485.9229019289846,Wingate,USA,Wingate,,,,,,,,,,1,0,0,1,L,University,,Wingate University,47.975250587314804
-USA Collegiate Rugby,oklahoma_uni,1485.3501613390572,Norman,USA,Oklahoma,,,,,,,,,,1,0,0,1,L,University,,University of Oklahoma,47.892967320653014
-USA Collegiate Rugby,clemson_uni,1484.5726722267018,Clemson,USA,Clemson,,,,,,,,,,1,0,0,1,L,University,,Clemson University,47.781287058820915
+USA Collegiate Rugby,grand_valley_state_dev_uni,1502.9021099675044,Allendale,USA,Grand Valley State (Dev),,,,,,,,,,2,1,0,1,WL,University,,Grand Valley State University,50.41763748379443
+USA Collegiate Rugby,iowa_uni,1501.4272649691445,Iowa City,USA,Iowa,,,,,,,,,,2,1,0,1,WL,University,,University of Iowa,50.20539878469489
+USA Collegiate Rugby,florida_uni,1489.942168226425,Gainesville,USA,Florida,,,,,,,,,,1,0,0,1,L,University,,,48.55296585293857
+USA Collegiate Rugby,vmi_uni,1486.891868017499,Lexington,USA,VMI,,,,,,,,,,1,0,0,1,L,University,,Virginia Military Institute,48.11448271144371
+USA Collegiate Rugby,east_carolina_uni,1486.0767184971278,Greenville,USA,East Carolina,,,,,,,,,,1,0,0,1,L,University,,East Carolina University,47.99735066607197
+USA Collegiate Rugby,tennessee_tech_uni,1485.3501613390572,Cookeville,USA,Tennessee Tech,,,,,,,,,,1,0,0,1,L,University,,,47.892967320653014
 USA Collegiate Rugby,texas_am_uni,1484.5726722267018,College Station,USA,Texas A&M,,,,,,,,,,1,0,0,1,L,University,,Texas A&M University,47.781287058820915
-USA Collegiate Rugby,western_michigan_uni,1484.5726722267018,Kalamazoo,USA,Western Michigan,,,,,,,,,,2,0,1,1,LD,University,,Western Michigan University,47.781287058820915
-USA Collegiate Rugby,bowling_green_uni,1483.287891264465,Bowling Green,USA,Bowling Green,,,,,,,,,,1,0,0,1,L,University,,Bowling Green State University,47.596787403181416
-USA Collegiate Rugby,arkansas_uni,1468.2531341309746,Fayetteville,USA,Arkansas,,,,,,,,,,2,0,0,2,LL,University,,University of Arkansas,45.44393177394042
-USA Collegiate Rugby,trine_uni,1454.477778499532,Angola,USA,Trine,,,,,,,,,,3,0,0,3,LLL,University,,Trine University,43.486058398909925
-USA Collegiate Rugby,kentucky_uni,1452.619165579018,Lexington,USA,Kentucky,,,,,,,,,,3,0,0,3,LLL,University,,University of Kentucky,43.22330787801288
+USA Collegiate Rugby,coastal_carolina_uni,1483.7852581135362,Conway,USA,Coastal Carolina,,,,,,,,,,1,0,0,1,L,University,,,47.668203756687234
+USA Collegiate Rugby,unc_wilmington_uni,1483.419090376818,Wilmington,USA,UNC Wilmington,,,,,,,,,,1,0,0,1,L,University,,University of North Carolina Wilmington,47.61562519568829
+USA Collegiate Rugby,north_carolina_uni,1482.5160907648963,Chapel Hill,USA,North Carolina,,,,,,,,,,1,0,0,1,L,University,,University of North Carolina at Chapel Hill,47.48598498879419
+USA Collegiate Rugby,charlotte_uni,1480.846394187895,Charlotte,USA,Charlotte,,,,,,,,,,1,0,0,1,L,University,,University of North Carolina at Charlotte,47.2463635574148
+USA Collegiate Rugby,virginia_tech_uni,1470.0289861718322,Blacksburg,USA,Virginia Tech,,,,,,,,,,2,0,0,2,LL,University,,,45.697491325471866
+USA Collegiate Rugby,lander_uni,1469.6232804354433,Greenwood,USA,Lander,,,,,,,,,,2,0,0,2,LL,University,,,45.63954375071061
+USA Collegiate Rugby,trine_uni,1454.4757249916818,Angola,USA,Trine,,,,,,,,,,3,0,0,3,LLL,University,,Trine University,43.48576789139346
