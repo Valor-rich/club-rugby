@@ -67,7 +67,13 @@ assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
 current = members.assign(_year=members.season.astype(int)).sort_values("_year").drop_duplicates("team_id", keep="last")
 assert set(g.team_id) <= set(current.team_id), "Ranked team missing current membership"
 latest_members = members[members.season.eq(members.groupby("team_id").season.transform("max"))]
-eligible = set(latest_members.loc[latest_members.division.str.upper().isin(["D1", "D1A", "D1AA", "D1-AA"]), "team_id"])
+DIVISION_ADJUSTMENT = {"D1": 0, "D1A": 0, "D1AA": -30, "D1-AA": -30, "D2": -60, "D2/D3": -75, "D3": -90, "DEVELOPMENTAL": -120}
+division_adjustments = latest_members.assign(adjustment=latest_members.division.str.upper().map(DIVISION_ADJUSTMENT)).groupby("team_id").adjustment.max()
+eligible = set(division_adjustments.dropna().index)
+g["division_adjustment"] = g.team_id.map(division_adjustments).fillna(0)
+g["global_rating"] += g["division_adjustment"]
+g["wcr_rating"] = g.global_rating.map(e.elo_to_wcr)
+g = g.sort_values("global_rating", ascending=False).reset_index(drop=True)
 ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
 ranked["rank"] = ranked.index + 1
 rank_map = dict(zip(ranked.team_id, ranked["rank"]))
