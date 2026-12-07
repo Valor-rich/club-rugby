@@ -3830,253 +3830,10 @@
     ]
   },
   {
-    "team_id": "ardmore_marist_prem",
-    "name": "Ardmore Marist",
-    "slug": "ardmore-marist",
-    "rank": 27,
-    "league": "CMRFU McNamara Cup",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1678.9219281612932,
-    "wcr_rating": 73.69076390781284,
-    "played": 16,
-    "won": 14,
-    "drawn": 0,
-    "lost": 2,
-    "form": "WWWWL",
-    "logo": "assets/logos/ardmoremarist.png",
-    "stadium": "Bruce Pulman Park",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2026-03-27",
-        "elo": 1500.0
-      },
-      {
-        "date": "2026-03-27",
-        "elo": 1518.9
-      },
-      {
-        "date": "2026-04-02",
-        "elo": 1534.4
-      },
-      {
-        "date": "2026-04-11",
-        "elo": 1555.7
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1571.3
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1553.5
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1565.3
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1579.2
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1592.2
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1598.2
-      },
-      {
-        "date": "2026-05-30",
-        "elo": 1621.6
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1626.8
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1646.2
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1658.7
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1664.1
-      },
-      {
-        "date": "2026-07-04",
-        "elo": 1677.0
-      },
-      {
-        "date": "2026-07-11",
-        "elo": 1653.4
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-23",
-        "opponent": "Papakura",
-        "score": "68–27",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Karaka",
-        "score": "27–18",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Weymouth",
-        "score": "122–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Patumahoe",
-        "score": "26–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Manurewa",
-        "score": "41–20",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Bombay",
-        "score": "55–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Patumahoe",
-        "score": "33–14",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-11",
-        "opponent": "Pukekohe",
-        "score": "22–24",
-        "result": "L"
-      }
-    ],
-    "replayed_elo_current": 1653.4,
-    "league_rating": 1639.4683833147858,
-    "recent_matches": [
-      {
-        "date": "2026-03-27",
-        "opponent": "Pukekohe",
-        "score": "30–25",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-02",
-        "opponent": "Papakura",
-        "score": "74–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Karaka RFC",
-        "score": "27–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Weymouth",
-        "score": "90–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "Patumahoe",
-        "score": "31–35",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Manurewa",
-        "score": "24–8",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Bombay",
-        "score": "50–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Pukekohe",
-        "score": "37–35",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Papakura",
-        "score": "68–27",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Karaka RFC",
-        "score": "27–18",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Weymouth",
-        "score": "122–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Patumahoe",
-        "score": "26–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Manurewa",
-        "score": "41–20",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Bombay",
-        "score": "55–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Patumahoe",
-        "score": "33–14",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-11",
-        "opponent": "Pukekohe",
-        "score": "22–24",
-        "result": "L"
-      }
-    ]
-  },
-  {
     "team_id": "dartmouth_uni",
     "name": "Dartmouth College Big Green",
     "slug": "dartmouth",
-    "rank": 28,
+    "rank": 27,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Hanover",
     "country": "USA",
@@ -4140,6 +3897,291 @@
       }
     ],
     "history": []
+  },
+  {
+    "team_id": "karaka_prem",
+    "name": "Karaka RFC",
+    "slug": "karaka",
+    "rank": 28,
+    "league": "CMRFU McNamara Cup",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1678.589242294205,
+    "wcr_rating": 73.65361822914024,
+    "played": 15,
+    "won": 11,
+    "drawn": 0,
+    "lost": 4,
+    "form": "WWWWL",
+    "logo": "assets/logos/karaka.png",
+    "stadium": "Karaka Sports Park",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2025-03-29",
+        "elo": 1500.0
+      },
+      {
+        "date": "2025-03-29",
+        "elo": 1513.8
+      },
+      {
+        "date": "2025-04-12",
+        "elo": 1532.0
+      },
+      {
+        "date": "2025-04-18",
+        "elo": 1544.8
+      },
+      {
+        "date": "2025-04-26",
+        "elo": 1562.4
+      },
+      {
+        "date": "2025-05-03",
+        "elo": 1572.0
+      },
+      {
+        "date": "2025-05-10",
+        "elo": 1591.4
+      },
+      {
+        "date": "2025-05-17",
+        "elo": 1581.2
+      },
+      {
+        "date": "2025-05-24",
+        "elo": 1596.5
+      },
+      {
+        "date": "2025-06-07",
+        "elo": 1606.0
+      },
+      {
+        "date": "2025-06-14",
+        "elo": 1613.3
+      },
+      {
+        "date": "2025-06-28",
+        "elo": 1590.7
+      },
+      {
+        "date": "2025-07-05",
+        "elo": 1600.5
+      },
+      {
+        "date": "2025-07-12",
+        "elo": 1627.1
+      },
+      {
+        "date": "2026-03-28",
+        "elo": 1641.2
+      },
+      {
+        "date": "2026-04-02",
+        "elo": 1649.1
+      },
+      {
+        "date": "2026-04-11",
+        "elo": 1627.8
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1634.9
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1614.5
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1619.8
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1632.7
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1638.5
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1657.3
+      },
+      {
+        "date": "2026-05-30",
+        "elo": 1633.8
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1642.6
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1655.7
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1661.6
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1668.9
+      },
+      {
+        "date": "2026-07-04",
+        "elo": 1643.7
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-16",
+        "opponent": "Weymouth",
+        "score": "113–3",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Patumahoe",
+        "score": "48–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Ardmore Marist",
+        "score": "18–27",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Bombay",
+        "score": "22–18",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Pukekohe",
+        "score": "27–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Papakura",
+        "score": "102–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Manurewa",
+        "score": "32–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Pukekohe",
+        "score": "3–18",
+        "result": "L"
+      }
+    ],
+    "replayed_elo_current": 1643.7,
+    "league_rating": 1648.868096070994,
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Weymouth",
+        "score": "118–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-02",
+        "opponent": "Patumahoe",
+        "score": "21–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Ardmore Marist",
+        "score": "21–27",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Bombay",
+        "score": "54–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Pukekohe",
+        "score": "14–31",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Papakura",
+        "score": "113–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Manurewa",
+        "score": "26–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Weymouth",
+        "score": "113–3",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Patumahoe",
+        "score": "48–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Ardmore Marist",
+        "score": "18–27",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Bombay",
+        "score": "22–18",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Pukekohe",
+        "score": "27–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Papakura",
+        "score": "102–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Manurewa",
+        "score": "32–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Pukekohe",
+        "score": "3–18",
+        "result": "L"
+      }
+    ]
   },
   {
     "team_id": "queens_charlotte_uni",
@@ -4266,8 +4308,8 @@
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1675.2382064124647,
-    "wcr_rating": 73.27758826629639,
+    "global_rating": 1674.9742926303575,
+    "wcr_rating": 73.2478292814723,
     "played": 16,
     "won": 11,
     "drawn": 1,
@@ -4453,7 +4495,7 @@
       }
     ],
     "replayed_elo_current": 1621.5,
-    "league_rating": 1636.1510176364345,
+    "league_rating": 1645.4462033645145,
     "recent_matches": [
       {
         "date": "2026-03-27",
@@ -4554,295 +4596,10 @@
     ]
   },
   {
-    "team_id": "karaka_prem",
-    "name": "Karaka RFC",
-    "slug": "karaka",
-    "rank": 31,
-    "league": "CMRFU McNamara Cup",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1669.3309871394993,
-    "wcr_rating": 72.60647665760281,
-    "played": 15,
-    "won": 11,
-    "drawn": 0,
-    "lost": 4,
-    "form": "WWWWL",
-    "logo": "assets/logos/karaka.png",
-    "stadium": "Karaka Sports Park",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2025-03-29",
-        "elo": 1500.0
-      },
-      {
-        "date": "2025-03-29",
-        "elo": 1513.8
-      },
-      {
-        "date": "2025-04-12",
-        "elo": 1532.0
-      },
-      {
-        "date": "2025-04-18",
-        "elo": 1544.8
-      },
-      {
-        "date": "2025-04-26",
-        "elo": 1562.4
-      },
-      {
-        "date": "2025-05-03",
-        "elo": 1572.0
-      },
-      {
-        "date": "2025-05-10",
-        "elo": 1591.4
-      },
-      {
-        "date": "2025-05-17",
-        "elo": 1581.2
-      },
-      {
-        "date": "2025-05-24",
-        "elo": 1596.5
-      },
-      {
-        "date": "2025-06-07",
-        "elo": 1606.0
-      },
-      {
-        "date": "2025-06-14",
-        "elo": 1613.3
-      },
-      {
-        "date": "2025-06-28",
-        "elo": 1590.7
-      },
-      {
-        "date": "2025-07-05",
-        "elo": 1600.5
-      },
-      {
-        "date": "2025-07-12",
-        "elo": 1627.1
-      },
-      {
-        "date": "2026-03-28",
-        "elo": 1641.2
-      },
-      {
-        "date": "2026-04-02",
-        "elo": 1649.1
-      },
-      {
-        "date": "2026-04-11",
-        "elo": 1627.8
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1634.9
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1614.5
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1619.8
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1632.7
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1638.5
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1657.3
-      },
-      {
-        "date": "2026-05-30",
-        "elo": 1633.8
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1642.6
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1655.7
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1661.6
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1668.9
-      },
-      {
-        "date": "2026-07-04",
-        "elo": 1643.7
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-16",
-        "opponent": "Weymouth",
-        "score": "113–3",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Patumahoe",
-        "score": "48–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Ardmore Marist",
-        "score": "18–27",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Bombay",
-        "score": "22–18",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Pukekohe",
-        "score": "27–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Papakura",
-        "score": "102–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Manurewa",
-        "score": "32–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Pukekohe",
-        "score": "3–18",
-        "result": "L"
-      }
-    ],
-    "replayed_elo_current": 1643.7,
-    "league_rating": 1630.8312872640568,
-    "recent_matches": [
-      {
-        "date": "2026-03-28",
-        "opponent": "Weymouth",
-        "score": "118–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-02",
-        "opponent": "Patumahoe",
-        "score": "21–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Ardmore Marist",
-        "score": "21–27",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Bombay",
-        "score": "54–20",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "Pukekohe",
-        "score": "14–31",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Papakura",
-        "score": "113–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Manurewa",
-        "score": "26–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Weymouth",
-        "score": "113–3",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Patumahoe",
-        "score": "48–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Ardmore Marist",
-        "score": "18–27",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Bombay",
-        "score": "22–18",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Pukekohe",
-        "score": "27–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Papakura",
-        "score": "102–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Manurewa",
-        "score": "32–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Pukekohe",
-        "score": "3–18",
-        "result": "L"
-      }
-    ]
-  },
-  {
     "team_id": "louisville_uni",
     "name": "University of Louisville Cardinals",
     "slug": "louisville",
-    "rank": 32,
+    "rank": 31,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Louisville",
     "country": "USA",
@@ -4905,7 +4662,7 @@
     "team_id": "taieri_prem",
     "name": "Taieri Eels",
     "slug": "taieri-eels",
-    "rank": 33,
+    "rank": 32,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -5118,6 +4875,249 @@
         "date": "2026-07-11",
         "opponent": "Kaikorai Demons",
         "score": "15–20",
+        "result": "L"
+      }
+    ]
+  },
+  {
+    "team_id": "ardmore_marist_prem",
+    "name": "Ardmore Marist",
+    "slug": "ardmore-marist",
+    "rank": 33,
+    "league": "CMRFU McNamara Cup",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1655.8117541730396,
+    "wcr_rating": 71.03170881859886,
+    "played": 16,
+    "won": 14,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WWWWL",
+    "logo": "assets/logos/ardmoremarist.png",
+    "stadium": "Bruce Pulman Park",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2026-03-27",
+        "elo": 1500.0
+      },
+      {
+        "date": "2026-03-27",
+        "elo": 1518.9
+      },
+      {
+        "date": "2026-04-02",
+        "elo": 1534.4
+      },
+      {
+        "date": "2026-04-11",
+        "elo": 1555.7
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1571.3
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1553.5
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1565.3
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1579.2
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1592.2
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1598.2
+      },
+      {
+        "date": "2026-05-30",
+        "elo": 1621.6
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1626.8
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1646.2
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1658.7
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1664.1
+      },
+      {
+        "date": "2026-07-04",
+        "elo": 1677.0
+      },
+      {
+        "date": "2026-07-11",
+        "elo": 1653.4
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-23",
+        "opponent": "Papakura",
+        "score": "68–27",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Karaka",
+        "score": "27–18",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Weymouth",
+        "score": "122–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Patumahoe",
+        "score": "26–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Manurewa",
+        "score": "41–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Bombay",
+        "score": "55–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Patumahoe",
+        "score": "33–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-11",
+        "opponent": "Pukekohe",
+        "score": "22–24",
+        "result": "L"
+      }
+    ],
+    "replayed_elo_current": 1653.4,
+    "league_rating": 1627.3070432980537,
+    "recent_matches": [
+      {
+        "date": "2026-03-27",
+        "opponent": "Pukekohe",
+        "score": "30–25",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-02",
+        "opponent": "Papakura",
+        "score": "74–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Karaka RFC",
+        "score": "27–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Weymouth",
+        "score": "90–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Patumahoe",
+        "score": "31–35",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Manurewa",
+        "score": "24–8",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Bombay",
+        "score": "50–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Pukekohe",
+        "score": "37–35",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Papakura",
+        "score": "68–27",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Karaka RFC",
+        "score": "27–18",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Weymouth",
+        "score": "122–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Patumahoe",
+        "score": "26–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Manurewa",
+        "score": "41–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Bombay",
+        "score": "55–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Patumahoe",
+        "score": "33–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-11",
+        "opponent": "Pukekohe",
+        "score": "22–24",
         "result": "L"
       }
     ]
@@ -6037,10 +6037,291 @@
     "history": []
   },
   {
+    "team_id": "patumahoe_prem",
+    "name": "Patumahoe",
+    "slug": "patumahoe",
+    "rank": 42,
+    "league": "CMRFU McNamara Cup",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1635.9228632486765,
+    "wcr_rating": 68.6204652533498,
+    "played": 15,
+    "won": 9,
+    "drawn": 0,
+    "lost": 6,
+    "form": "WLWWL",
+    "logo": "assets/logos/patumahoe.png",
+    "stadium": "Patumahoe Domain",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2025-03-29",
+        "elo": 1500.0
+      },
+      {
+        "date": "2025-03-29",
+        "elo": 1486.2
+      },
+      {
+        "date": "2025-04-05",
+        "elo": 1497.8
+      },
+      {
+        "date": "2025-04-12",
+        "elo": 1518.5
+      },
+      {
+        "date": "2025-04-19",
+        "elo": 1533.0
+      },
+      {
+        "date": "2025-04-26",
+        "elo": 1549.5
+      },
+      {
+        "date": "2025-05-03",
+        "elo": 1565.8
+      },
+      {
+        "date": "2025-05-17",
+        "elo": 1576.0
+      },
+      {
+        "date": "2025-05-24",
+        "elo": 1594.6
+      },
+      {
+        "date": "2025-06-07",
+        "elo": 1606.9
+      },
+      {
+        "date": "2025-06-14",
+        "elo": 1616.5
+      },
+      {
+        "date": "2025-06-28",
+        "elo": 1592.5
+      },
+      {
+        "date": "2025-07-05",
+        "elo": 1583.5
+      },
+      {
+        "date": "2026-03-28",
+        "elo": 1592.0
+      },
+      {
+        "date": "2026-04-02",
+        "elo": 1584.0
+      },
+      {
+        "date": "2026-04-11",
+        "elo": 1594.1
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1585.4
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1603.1
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1611.4
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1594.0
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1603.8
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1585.0
+      },
+      {
+        "date": "2026-05-30",
+        "elo": 1595.2
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1603.0
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1583.7
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1596.1
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1611.1
+      },
+      {
+        "date": "2026-07-04",
+        "elo": 1598.3
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-16",
+        "opponent": "Papakura",
+        "score": "63–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Karaka",
+        "score": "26–48",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Weymouth",
+        "score": "62–8",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Manurewa",
+        "score": "14–11",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Ardmore Marist",
+        "score": "19–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Bombay",
+        "score": "31–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Pukekohe",
+        "score": "18–13",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Ardmore Marist",
+        "score": "14–33",
+        "result": "L"
+      }
+    ],
+    "replayed_elo_current": 1598.3,
+    "league_rating": 1608.4803217326948,
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Papakura",
+        "score": "118–3",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-02",
+        "opponent": "Karaka RFC",
+        "score": "19–21",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Weymouth",
+        "score": "77–11",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Manurewa",
+        "score": "32–33",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Ardmore Marist",
+        "score": "35–31",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Bombay",
+        "score": "31–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Pukekohe",
+        "score": "15–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Papakura",
+        "score": "63–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Karaka RFC",
+        "score": "26–48",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Weymouth",
+        "score": "62–8",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Manurewa",
+        "score": "14–11",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Ardmore Marist",
+        "score": "19–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Bombay",
+        "score": "31–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Pukekohe",
+        "score": "18–13",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Ardmore Marist",
+        "score": "14–33",
+        "result": "L"
+      }
+    ]
+  },
+  {
     "team_id": "gordon_prem",
     "name": "Gordon Highlanders",
     "slug": "gordon",
-    "rank": 42,
+    "rank": 43,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -6395,7 +6676,7 @@
     "team_id": "uc_santa_barbara_uni",
     "name": "UC Santa Barbara Gauchos",
     "slug": "uc-santa-barbara",
-    "rank": 43,
+    "rank": 44,
     "league": "CRAA D1A California",
     "city": "Santa Barbara",
     "country": "USA",
@@ -6422,7 +6703,7 @@
     "team_id": "westbrisbane_prem",
     "name": "Wests Bulldogs",
     "slug": "wests-bulldogs",
-    "rank": 44,
+    "rank": 45,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -6763,7 +7044,7 @@
     "team_id": "arkansas_state_uni",
     "name": "Arkansas State University Red Wolves",
     "slug": "arkansas-state",
-    "rank": 45,
+    "rank": 46,
     "league": "CRAA D1A Midwest",
     "city": "Jonesboro",
     "country": "USA",
@@ -6820,7 +7101,7 @@
     "team_id": "aquinas_uni",
     "name": "Aquinas College Saints",
     "slug": "aquinas",
-    "rank": 46,
+    "rank": 47,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Grand Rapids",
     "country": "USA",
@@ -6889,7 +7170,7 @@
     "team_id": "southern_nazarene_uni",
     "name": "Southern Nazarene University Crimson Storm",
     "slug": "southern-nazarene",
-    "rank": 47,
+    "rank": 48,
     "league": "NCR D1 Independents",
     "city": "Bethany",
     "country": "USA",
@@ -6964,7 +7245,7 @@
     "team_id": "army_uni",
     "name": "Army West Point Black Knights",
     "slug": "army",
-    "rank": 48,
+    "rank": 49,
     "league": "CRAA D1A Rugby East",
     "city": "West Point",
     "country": "USA",
@@ -7016,287 +7297,6 @@
       }
     ],
     "history": []
-  },
-  {
-    "team_id": "patumahoe_prem",
-    "name": "Patumahoe",
-    "slug": "patumahoe",
-    "rank": 49,
-    "league": "CMRFU McNamara Cup",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1617.9948692581681,
-    "wcr_rating": 66.35675045291765,
-    "played": 15,
-    "won": 9,
-    "drawn": 0,
-    "lost": 6,
-    "form": "WLWWL",
-    "logo": "assets/logos/patumahoe.png",
-    "stadium": "Patumahoe Domain",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2025-03-29",
-        "elo": 1500.0
-      },
-      {
-        "date": "2025-03-29",
-        "elo": 1486.2
-      },
-      {
-        "date": "2025-04-05",
-        "elo": 1497.8
-      },
-      {
-        "date": "2025-04-12",
-        "elo": 1518.5
-      },
-      {
-        "date": "2025-04-19",
-        "elo": 1533.0
-      },
-      {
-        "date": "2025-04-26",
-        "elo": 1549.5
-      },
-      {
-        "date": "2025-05-03",
-        "elo": 1565.8
-      },
-      {
-        "date": "2025-05-17",
-        "elo": 1576.0
-      },
-      {
-        "date": "2025-05-24",
-        "elo": 1594.6
-      },
-      {
-        "date": "2025-06-07",
-        "elo": 1606.9
-      },
-      {
-        "date": "2025-06-14",
-        "elo": 1616.5
-      },
-      {
-        "date": "2025-06-28",
-        "elo": 1592.5
-      },
-      {
-        "date": "2025-07-05",
-        "elo": 1583.5
-      },
-      {
-        "date": "2026-03-28",
-        "elo": 1592.0
-      },
-      {
-        "date": "2026-04-02",
-        "elo": 1584.0
-      },
-      {
-        "date": "2026-04-11",
-        "elo": 1594.1
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1585.4
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1603.1
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1611.4
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1594.0
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1603.8
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1585.0
-      },
-      {
-        "date": "2026-05-30",
-        "elo": 1595.2
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1603.0
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1583.7
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1596.1
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1611.1
-      },
-      {
-        "date": "2026-07-04",
-        "elo": 1598.3
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-16",
-        "opponent": "Papakura",
-        "score": "63–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Karaka",
-        "score": "26–48",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Weymouth",
-        "score": "62–8",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Manurewa",
-        "score": "14–11",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Ardmore Marist",
-        "score": "19–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Bombay",
-        "score": "31–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Pukekohe",
-        "score": "18–13",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Ardmore Marist",
-        "score": "14–33",
-        "result": "L"
-      }
-    ],
-    "replayed_elo_current": 1598.3,
-    "league_rating": 1584.6006848648692,
-    "recent_matches": [
-      {
-        "date": "2026-03-28",
-        "opponent": "Papakura",
-        "score": "118–3",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-02",
-        "opponent": "Karaka RFC",
-        "score": "19–21",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Weymouth",
-        "score": "77–11",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Manurewa",
-        "score": "32–33",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "Ardmore Marist",
-        "score": "35–31",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Bombay",
-        "score": "31–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Pukekohe",
-        "score": "15–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Papakura",
-        "score": "63–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Karaka RFC",
-        "score": "26–48",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Weymouth",
-        "score": "62–8",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Manurewa",
-        "score": "14–11",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Ardmore Marist",
-        "score": "19–26",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Bombay",
-        "score": "31–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Pukekohe",
-        "score": "18–13",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Ardmore Marist",
-        "score": "14–33",
-        "result": "L"
-      }
-    ]
   },
   {
     "team_id": "university of canterbury_prem",
@@ -15182,15 +15182,78 @@
     ]
   },
   {
+    "team_id": "siena_uni",
+    "name": "Siena University Saints",
+    "slug": "siena",
+    "rank": 95,
+    "league": "NCR Liberty Rugby Conference D1",
+    "city": "Loudonville",
+    "country": "USA",
+    "global_rating": 1495.2252740755418,
+    "league_rating": 1500.5685019452642,
+    "wcr_rating": 49.312904959157166,
+    "played": 7,
+    "won": 3,
+    "drawn": 0,
+    "lost": 4,
+    "form": "WLWLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "St. Bonaventure University Bonnies",
+        "score": "12–13",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Syracuse University Orange",
+        "score": "52–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "American International College Yellow Jackets",
+        "score": "61–25",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Brown University Bears",
+        "score": "8–21",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Fordham University Rams",
+        "score": "41–23",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Dartmouth College Big Green",
+        "score": "17–31",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Fairfield University Stags",
+        "score": "28–33",
+        "result": "L"
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "manurewa_prem",
     "name": "Manurewa",
     "slug": "manurewa",
-    "rank": 95,
+    "rank": 96,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1498.3991764899265,
-    "wcr_rating": 49.7696246083181,
+    "global_rating": 1495.1732925864576,
+    "wcr_rating": 49.30542564963432,
     "played": 14,
     "won": 7,
     "drawn": 1,
@@ -15356,7 +15419,7 @@
       }
     ],
     "replayed_elo_current": 1466.3,
-    "league_rating": 1476.8991065374082,
+    "league_rating": 1475.247504107082,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -15443,69 +15506,6 @@
         "result": "L"
       }
     ]
-  },
-  {
-    "team_id": "siena_uni",
-    "name": "Siena University Saints",
-    "slug": "siena",
-    "rank": 96,
-    "league": "NCR Liberty Rugby Conference D1",
-    "city": "Loudonville",
-    "country": "USA",
-    "global_rating": 1495.2252740755418,
-    "league_rating": 1500.5685019452642,
-    "wcr_rating": 49.312904959157166,
-    "played": 7,
-    "won": 3,
-    "drawn": 0,
-    "lost": 4,
-    "form": "WLWLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-09-05",
-        "opponent": "St. Bonaventure University Bonnies",
-        "score": "12–13",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-12",
-        "opponent": "Syracuse University Orange",
-        "score": "52–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "American International College Yellow Jackets",
-        "score": "61–25",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Brown University Bears",
-        "score": "8–21",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Fordham University Rams",
-        "score": "41–23",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "Dartmouth College Big Green",
-        "score": "17–31",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Fairfield University Stags",
-        "score": "28–33",
-        "result": "L"
-      }
-    ],
-    "history": []
   },
   {
     "team_id": "cal_poly_uni",
@@ -18715,39 +18715,6 @@
     "history": []
   },
   {
-    "team_id": "chuckanut_bay_prem",
-    "name": "Chuckanut Bay Geoducks",
-    "slug": "chuckanut-bay-geoducks",
-    "rank": null,
-    "league": "PNW Rugby Premiership",
-    "city": "Ferndale",
-    "country": "USA",
-    "global_rating": 1427.5723781289207,
-    "league_rating": 1470.4814138963197,
-    "wcr_rating": 39.72523478650187,
-    "played": 2,
-    "won": 0,
-    "drawn": 0,
-    "lost": 2,
-    "form": "LL",
-    "logo": "assets/logos/Chuckanut Bay Geoducks.png",
-    "recent_matches": [
-      {
-        "date": "2025-09-21",
-        "opponent": "Seattle Orcas",
-        "score": "12–47",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Boise United",
-        "score": "0–28",
-        "result": "L"
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "bombay_prem",
     "name": "Bombay",
     "slug": "bombay",
@@ -18755,8 +18722,8 @@
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1425.7495722252775,
-    "wcr_rating": 39.47426226548751,
+    "global_rating": 1428.615739737816,
+    "wcr_rating": 39.86913430268573,
     "played": 14,
     "won": 4,
     "drawn": 0,
@@ -18926,7 +18893,7 @@
       }
     ],
     "replayed_elo_current": 1405.2,
-    "league_rating": 1411.474701501929,
+    "league_rating": 1412.2444678735194,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -19013,6 +18980,39 @@
         "result": "L"
       }
     ]
+  },
+  {
+    "team_id": "chuckanut_bay_prem",
+    "name": "Chuckanut Bay Geoducks",
+    "slug": "chuckanut-bay-geoducks",
+    "rank": null,
+    "league": "PNW Rugby Premiership",
+    "city": "Ferndale",
+    "country": "USA",
+    "global_rating": 1427.5723781289207,
+    "league_rating": 1470.4814138963197,
+    "wcr_rating": 39.72523478650187,
+    "played": 2,
+    "won": 0,
+    "drawn": 0,
+    "lost": 2,
+    "form": "LL",
+    "logo": "assets/logos/Chuckanut Bay Geoducks.png",
+    "recent_matches": [
+      {
+        "date": "2025-09-21",
+        "opponent": "Seattle Orcas",
+        "score": "12–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Boise United",
+        "score": "0–28",
+        "result": "L"
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "indianapolis_impalas_prem",
@@ -21937,253 +21937,10 @@
     "history": []
   },
   {
-    "team_id": "papakura_prem",
-    "name": "Papakura",
-    "slug": "papakura",
-    "rank": 142,
-    "league": "CMRFU McNamara Cup",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1357.7746401784007,
-    "wcr_rating": 30.603650130649328,
-    "played": 14,
-    "won": 2,
-    "drawn": 0,
-    "lost": 12,
-    "form": "LLLLW",
-    "logo": "assets/logos/papakura.png",
-    "stadium": "Massey Park",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2025-03-29",
-        "elo": 1500.0
-      },
-      {
-        "date": "2025-03-29",
-        "elo": 1484.6
-      },
-      {
-        "date": "2025-04-05",
-        "elo": 1464.8
-      },
-      {
-        "date": "2025-04-18",
-        "elo": 1453.7
-      },
-      {
-        "date": "2025-04-26",
-        "elo": 1437.2
-      },
-      {
-        "date": "2025-05-03",
-        "elo": 1427.6
-      },
-      {
-        "date": "2026-03-28",
-        "elo": 1419.2
-      },
-      {
-        "date": "2026-04-02",
-        "elo": 1403.7
-      },
-      {
-        "date": "2026-04-11",
-        "elo": 1389.1
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1375.5
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1359.4
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1354.1
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1372.6
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1362.8
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1356.8
-      },
-      {
-        "date": "2026-05-30",
-        "elo": 1338.2
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1332.8
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1324.0
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1318.0
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1339.4
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-09",
-        "opponent": "Weymouth",
-        "score": "42–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Patumahoe",
-        "score": "17–63",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Ardmore Marist",
-        "score": "27–68",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Bombay",
-        "score": "7–48",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Pukekohe",
-        "score": "3–76",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Manurewa",
-        "score": "12–73",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Karaka",
-        "score": "0–102",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Weymouth",
-        "score": "44–24",
-        "result": "W"
-      }
-    ],
-    "replayed_elo_current": 1339.4,
-    "league_rating": 1350.260059914982,
-    "recent_matches": [
-      {
-        "date": "2026-03-28",
-        "opponent": "Patumahoe",
-        "score": "3–118",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-02",
-        "opponent": "Ardmore Marist",
-        "score": "5–74",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Bombay",
-        "score": "0–68",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Pukekohe",
-        "score": "5–55",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "Manurewa",
-        "score": "17–62",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Karaka RFC",
-        "score": "10–113",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Weymouth",
-        "score": "42–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Patumahoe",
-        "score": "17–63",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Ardmore Marist",
-        "score": "27–68",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-30",
-        "opponent": "Bombay",
-        "score": "7–48",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Pukekohe",
-        "score": "3–76",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Manurewa",
-        "score": "12–73",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Karaka RFC",
-        "score": "0–102",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Weymouth",
-        "score": "44–24",
-        "result": "W"
-      }
-    ]
-  },
-  {
     "team_id": "ucla_uni",
     "name": "UCLA Bruins",
     "slug": "ucla",
-    "rank": 143,
+    "rank": 142,
     "league": "NCR D1 Independents",
     "city": "Los Angeles",
     "country": "USA",
@@ -22264,7 +22021,7 @@
     "team_id": "westharbour_prem",
     "name": "West Harbour",
     "slug": "west-harbour",
-    "rank": 144,
+    "rank": 143,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -22599,7 +22356,7 @@
     "team_id": "iowa_central_uni",
     "name": "Iowa Central Community College Tritons",
     "slug": "iowa-central",
-    "rank": 145,
+    "rank": 144,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Dodge",
     "country": "USA",
@@ -22743,7 +22500,7 @@
     "team_id": "manukau_prem",
     "name": "Manukau Rovers",
     "slug": "manukau",
-    "rank": 146,
+    "rank": 145,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -22936,7 +22693,7 @@
     "team_id": "western_michigan_uni",
     "name": "Western Michigan University Broncos",
     "slug": "western-michigan",
-    "rank": 147,
+    "rank": 146,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Kalamazoo",
     "country": "USA",
@@ -22999,7 +22756,7 @@
     "team_id": "stanford_uni",
     "name": "Stanford University Cardinal",
     "slug": "stanford",
-    "rank": 148,
+    "rank": 147,
     "league": "CRAA D1AA California Rugby Competition",
     "city": "Stanford",
     "country": "USA",
@@ -23026,7 +22783,7 @@
     "team_id": "pittsburgh_forge_prem",
     "name": "Pittsburgh Forge",
     "slug": "pittsburgh-forge",
-    "rank": 149,
+    "rank": 148,
     "league": "MWRU Men's D1",
     "city": "Pittsburgh",
     "country": "USA",
@@ -23090,6 +22847,249 @@
       }
     ],
     "history": []
+  },
+  {
+    "team_id": "papakura_prem",
+    "name": "Papakura",
+    "slug": "papakura",
+    "rank": 149,
+    "league": "CMRFU McNamara Cup",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1344.6584370131595,
+    "wcr_rating": 29.024016472964185,
+    "played": 14,
+    "won": 2,
+    "drawn": 0,
+    "lost": 12,
+    "form": "LLLLW",
+    "logo": "assets/logos/papakura.png",
+    "stadium": "Massey Park",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2025-03-29",
+        "elo": 1500.0
+      },
+      {
+        "date": "2025-03-29",
+        "elo": 1484.6
+      },
+      {
+        "date": "2025-04-05",
+        "elo": 1464.8
+      },
+      {
+        "date": "2025-04-18",
+        "elo": 1453.7
+      },
+      {
+        "date": "2025-04-26",
+        "elo": 1437.2
+      },
+      {
+        "date": "2025-05-03",
+        "elo": 1427.6
+      },
+      {
+        "date": "2026-03-28",
+        "elo": 1419.2
+      },
+      {
+        "date": "2026-04-02",
+        "elo": 1403.7
+      },
+      {
+        "date": "2026-04-11",
+        "elo": 1389.1
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1375.5
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1359.4
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1354.1
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1372.6
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1362.8
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1356.8
+      },
+      {
+        "date": "2026-05-30",
+        "elo": 1338.2
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1332.8
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1324.0
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1318.0
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1339.4
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-09",
+        "opponent": "Weymouth",
+        "score": "42–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Patumahoe",
+        "score": "17–63",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Ardmore Marist",
+        "score": "27–68",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Bombay",
+        "score": "7–48",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Pukekohe",
+        "score": "3–76",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Manurewa",
+        "score": "12–73",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Karaka",
+        "score": "0–102",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Weymouth",
+        "score": "44–24",
+        "result": "W"
+      }
+    ],
+    "replayed_elo_current": 1339.4,
+    "league_rating": 1332.7709181523824,
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Patumahoe",
+        "score": "3–118",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-02",
+        "opponent": "Ardmore Marist",
+        "score": "5–74",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Bombay",
+        "score": "0–68",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Pukekohe",
+        "score": "5–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Manurewa",
+        "score": "17–62",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Karaka RFC",
+        "score": "10–113",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Weymouth",
+        "score": "42–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Patumahoe",
+        "score": "17–63",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Ardmore Marist",
+        "score": "27–68",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Bombay",
+        "score": "7–48",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Pukekohe",
+        "score": "3–76",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Manurewa",
+        "score": "12–73",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Karaka RFC",
+        "score": "0–102",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Weymouth",
+        "score": "44–24",
+        "result": "W"
+      }
+    ]
   },
   {
     "team_id": "gps_prem",
@@ -23973,8 +23973,8 @@
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1316.5906201349696,
-    "wcr_rating": 25.811495454119022,
+    "global_rating": 1326.2543783162869,
+    "wcr_rating": 26.89099260601681,
     "played": 14,
     "won": 0,
     "drawn": 0,
@@ -24100,7 +24100,7 @@
       }
     ],
     "replayed_elo_current": 1312.0,
-    "league_rating": 1313.171901822677,
+    "league_rating": 1315.3497311150445,
     "recent_matches": [
       {
         "date": "2026-03-28",
