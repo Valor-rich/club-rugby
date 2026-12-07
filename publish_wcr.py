@@ -77,6 +77,20 @@ g = g.sort_values("global_rating", ascending=False).reset_index(drop=True)
 ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
 ranked["rank"] = ranked.index + 1
 rank_map = dict(zip(ranked.team_id, ranked["rank"]))
+# Reconstruct season-end global ranks using only results and memberships available by that season.
+rank_history = {}
+for year in sorted(m.season.astype(int).unique()):
+    past = m.season.astype(int).le(year)
+    historical = e.build_global_table(e.compute_league_elos_by_season(rating_matches.loc[past]), str(root))
+    historical = apply_collegiate_strength(historical, m.loc[past], college.loc[past], e.load_league_strengths(m.league_id.unique(), str(root)))
+    hm = members.loc[members.season.astype(int).le(year)].copy()
+    hm = hm.loc[hm.season.eq(hm.groupby("team_id").season.transform("max"))]
+    adjustments = hm.assign(adjustment=hm.division.str.upper().map(DIVISION_ADJUSTMENT)).groupby("team_id").adjustment.max().dropna()
+    historical = historical.loc[historical.team_id.isin(adjustments.index)].copy()
+    historical["global_rating"] += historical.team_id.map(adjustments)
+    historical = historical.sort_values("global_rating", ascending=False).drop_duplicates("team_id")
+    for position, tid in enumerate(historical.team_id, 1):
+        rank_history.setdefault(tid, []).append({"year": int(year), "rank": position})
 m["date_utc"] = m.date_utc.map(lambda x:e.parse_local_date(x).isoformat())
 for col in ("season","home_score","away_score"):
     m[col] = pd.to_numeric(m[col]).astype(int)
@@ -96,6 +110,7 @@ for r in g.to_dict("records"):
         opp = f["away_team_id"] if home else f["home_team_id"]
         recent.append(dict(date=f["date_utc"],opponent=names.get(opp,opp),score=f"{a}–{b}",result="W" if a>b else "L" if a<b else "D"))
     t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(rank_map[tid]) if tid in rank_map else None,league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"],recent_matches=recent)
+    t["rank_history"] = rank_history.get(tid, [])
     t.setdefault("history", [])
     teams.append(t)
 assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
