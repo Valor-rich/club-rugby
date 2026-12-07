@@ -34,14 +34,14 @@ CRAA D1A California,uc_santa_cruz_uni,1450.347620753299,Santa Cruz,USA,UC Santa 
 CRAA D1A California,santa_clara_uni,1436.3366585064423,Santa Clara,USA,Santa Clara University Broncos,assets/logos/,,,,,,,,,4,1,0,3,LLWL,University,CRAA,Santa Clara University,40.93929018262091
 CRAA D1A California,uc_davis_uni,1406.6943409436683,Davis,USA,UC Davis Aggies,assets/logos/,,,,,,,,,2,0,0,2,LL,University,CRAA,"University of California, Davis",36.88599978202353
 CRAA D1A Independent,california_uni,1736.053097765926,Berkeley,USA,California Golden Bears,assets/logos/UC Berkeley Golden Bears.png,,,,,,,,,14,14,0,0,WWWWW,University,CRAA,"University of California, Berkeley",79.55696161562376
-CRAA D1A Independent,arizona_uni,1613.7621720916761,Tucson,USA,University of Arizona Wildcats,assets/logos/,,,,,,,,,16,12,0,4,WLWWW,University,CRAA,University of Arizona,65.81065487666186
+CRAA D1A Independent,arizona_uni,1613.761987524372,Tucson,USA,University of Arizona Wildcats,assets/logos/,,,,,,,,,16,12,0,4,WLWWW,University,CRAA,University of Arizona,65.81063097117826
 CRAA D1A Independent,grand_canyon_uni,1567.7927317465578,Phoenix,USA,Grand Canyon University Lopes,assets/logos/,,,,,,,,,15,9,1,5,LWWWD,University,CRAA,Grand Canyon University,59.63419977453118
 CRAA D1A Independent,western_washington_uni,1483.33354193084,Bellingham,USA,Western Washington University Vikings,assets/logos/,,,,,,,,,2,0,0,2,LL,University,CRAA,Western Washington University,47.60334192648576
 CRAA D1A Independent,st_thomas_fl_uni,1383.5992069449558,Miami Gardens,USA,St. Thomas University Bobcats,assets/logos/,,,,,,,,,15,2,0,13,WLLLL,University,CRAA,St. Thomas University,33.848411634117454
-CRAA D1A Midwest,lindenwood_uni,1617.0426621449435,St. Charles,USA,Lindenwood University Lions,assets/logos/Lindenwood University Lions.png,,,,,,,,,11,9,0,2,LWWWL,University,CRAA,Lindenwood University,66.23427230018453
+CRAA D1A Midwest,lindenwood_uni,1617.0388539145529,St. Charles,USA,Lindenwood University Lions,assets/logos/Lindenwood University Lions.png,,,,,,,,,11,9,0,2,LWWWL,University,CRAA,Lindenwood University,66.233782025645
 CRAA D1A Midwest,davenport_uni,1584.0032038142595,Grand Rapids,USA,Davenport University Panthers,assets/logos/,,,,,,,,,9,6,0,3,WWWWW,University,CRAA,Davenport University,61.85884733949159
 CRAA D1A Midwest,arkansas_state_uni,1541.889028983538,Jonesboro,USA,Arkansas State University Red Wolves,assets/logos/,,,,,,,,,6,4,0,2,WWLLW,University,CRAA,Arkansas State University,55.9992750265175
-CRAA D1A Midwest,mckendree_uni,1496.8627755216903,Lebanon,USA,McKendree University Bearcats,assets/logos/,,,,,,,,,4,2,0,2,WWLL,University,CRAA,McKendree University,49.54852937528981
+CRAA D1A Midwest,mckendree_uni,1527.8853942166577,Lebanon,USA,McKendree University Bearcats,assets/logos/,,,,,,,,,4,3,0,1,WWLW,University,CRAA,McKendree University,54.00443595794031
 CRAA D1A Rocky Mountain,utah_uni,1509.8194037732737,Salt Lake City,USA,University of Utah Utes,assets/logos/,,,,,,,,,6,4,0,2,LWWWL,University,CRAA,University of Utah,51.41274966300573
 CRAA D1A Rocky Mountain,colorado_state_uni,1509.6670177980943,Fort Collins,USA,Colorado State University Rams,assets/logos/,,,,,,,,,4,2,0,2,WWLL,University,CRAA,Colorado State University,51.39083679595607
 CRAA D1A Rocky Mountain,byu_uni,1494.3121294956707,Provo,USA,Brigham Young University Cougars,assets/logos/,,,,,,,,,9,4,0,5,LLLWL,University,CRAA,Brigham Young University,49.181522754055344
@@ -83,29 +83,29 @@ MWRU Men's D1,cincinnati_wolfhounds_prem,1457.7579373021285,Cincinnati,USA,Cinci
 MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,8,2,0,6,WLLLW,Traditional,,,41.76984161323216
 MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,Traditional,,,38.50800104451939
 MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,Traditional,,,33.28237012691446
-NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1634.9267109982347,St. Bonaventure,USA,St. Bonaventure University Bonnies,assets/logos/St Bonaventure University Bonnies.png,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,68.49685788701655
-NCR Atlantic Rugby Conference D1,walsh_uni,1590.9750790865212,North Canton,USA,Walsh University Cavaliers,assets/logos/,,,,,,,,,11,9,0,2,WWLWW,University,NCR,Walsh University,62.801129296293006
-NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1561.2415631502715,Charlotte,USA,Queens University of Charlotte Royals,assets/logos/,,,,,,,,,16,10,0,6,WWLWL,University,NCR,Queens University of Charlotte,58.723212022769296
-NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1544.0757971120304,Belmont,USA,Belmont Abbey College Crusaders,assets/logos/,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,56.309207503699
-NCR Atlantic Rugby Conference D1,kutztown_uni,1486.6949554218836,Kutztown,USA,Kutztown University Golden Bears,assets/logos/,,,,,,,,,11,5,1,5,WLWLL,University,NCR,Kutztown University,48.08618561742924
-NCR Atlantic Rugby Conference D1,wheeling_uni,1451.3201251670396,Wheeling,USA,Wheeling University Cardinals,assets/logos/,,,,,,,,,8,2,0,6,LLLWL,University,NCR,Wheeling University,43.03988884520573
-NCR Big Rivers Rugby Conference D1,marian_uni,1594.4886733622677,Indianapolis,USA,Marian University Knights,assets/logos/Marist University Knights Crest.png,,,,,,,,,12,8,0,4,WWWWL,University,NCR,Marian University,63.272395997345605
-NCR Big Rivers Rugby Conference D1,aquinas_uni,1553.286304830297,Grand Rapids,USA,Aquinas College Saints,assets/logos/,,,,,,,,,8,6,0,2,WWWWL,University,NCR,Aquinas College,57.60894866618092
-NCR Big Rivers Rugby Conference D1,indiana_tech_uni,1534.442396049005,Fort Wayne,USA,Indiana Tech Warriors,assets/logos/,,,,,,,,,10,6,1,3,LWWLW,University,NCR,Indiana Institute of Technology,54.94048580092564
+NCR Atlantic Rugby Conference D1,st_bonaventure_uni,1634.9238122975732,St. Bonaventure,USA,St. Bonaventure University Bonnies,assets/logos/St Bonaventure University Bonnies.png,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,68.4964978186823
+NCR Atlantic Rugby Conference D1,walsh_uni,1590.9130156471588,North Canton,USA,Walsh University Cavaliers,assets/logos/,,,,,,,,,11,9,0,2,WWLWW,University,NCR,Walsh University,62.79278271546608
+NCR Atlantic Rugby Conference D1,queens_charlotte_uni,1561.2383065820695,Charlotte,USA,Queens University of Charlotte Royals,assets/logos/,,,,,,,,,16,10,0,6,WWLWL,University,NCR,Queens University of Charlotte,58.722757629089
+NCR Atlantic Rugby Conference D1,belmont_abbey_uni,1544.0757878822376,Belmont,USA,Belmont Abbey College Crusaders,assets/logos/,,,,,,,,,8,5,0,3,WLWLW,University,NCR,Belmont Abbey College,56.309206196574394
+NCR Atlantic Rugby Conference D1,kutztown_uni,1486.6339181582189,Kutztown,USA,Kutztown University Golden Bears,assets/logos/,,,,,,,,,11,5,1,5,WLWLL,University,NCR,Kutztown University,48.07741457732492
+NCR Atlantic Rugby Conference D1,wheeling_uni,1451.3199502763393,Wheeling,USA,Wheeling University Cardinals,assets/logos/,,,,,,,,,8,2,0,6,LLLWL,University,NCR,Wheeling University,43.039864164114775
+NCR Big Rivers Rugby Conference D1,marian_uni,1594.4304936868018,Indianapolis,USA,Marian University Knights,assets/logos/Marist University Knights Crest.png,,,,,,,,,12,8,0,4,WWWWL,University,NCR,Marian University,63.2646128873082
+NCR Big Rivers Rugby Conference D1,aquinas_uni,1553.27719822627,Grand Rapids,USA,Aquinas College Saints,assets/logos/,,,,,,,,,8,6,0,2,WWWWL,University,NCR,Aquinas College,57.6076684656004
+NCR Big Rivers Rugby Conference D1,indiana_tech_uni,1534.3794543797503,Fort Wayne,USA,Indiana Tech Warriors,assets/logos/,,,,,,,,,10,6,1,3,LWWLW,University,NCR,Indiana Institute of Technology,54.93151604297647
 NCR Big Rivers Rugby Conference D1,drury_uni,1479.1236517363986,Springfield,USA,Drury University Panthers,assets/logos/,,,,,,,,,3,1,0,2,WLL,University,NCR,Drury University,46.99926244226525
 NCR Big Rivers Rugby Conference D1,thomas_more_uni,1455.057656407407,Crestview Hills,USA,Thomas More University Saints,assets/logos/,,,,,,,,,6,1,1,4,DLLLW,University,NCR,Thomas More University,43.56811092259599
-NCR Big Rivers Rugby Conference D1,iowa_central_uni,1443.580549256845,Fort Dodge,USA,Iowa Central Community College Tritons,assets/logos/,,,,,,,,,11,3,0,8,WLLLL,University,NCR,Iowa Central Community College,41.95121296798196
-NCR Big Rivers Rugby Conference D1,rio_grande_uni,1434.859031374021,Rio Grande,USA,University of Rio Grande RedStorm,assets/logos/,,,,,,,,,9,2,0,7,WLLLL,University,NCR,University of Rio Grande,40.7337852129082
-NCR Big Ten Men's Rugby,purdue_uni,1518.432453966961,West Lafayette,USA,Purdue University Boilermakers,assets/logos/,,,,,,,,,7,4,1,2,LWWWW,University,NCR,Purdue University,52.65015744100504
-NCR Big Ten Men's Rugby,ohio_state_uni,1517.6866080286743,Columbus,USA,Ohio State University Buckeyes,assets/logos/,,,,,,,,,13,7,0,6,LWWWW,University,NCR,Ohio State University,52.54311110897017
-NCR Big Ten Men's Rugby,michigan_uni,1471.0809413999425,Ann Arbor,USA,University of Michigan Wolverines,assets/logos/,,,,,,,,,9,4,0,5,WLLLW,University,NCR,University of Michigan,45.84779757727274
+NCR Big Rivers Rugby Conference D1,iowa_central_uni,1443.575149146026,Fort Dodge,USA,Iowa Central Community College Tritons,assets/logos/,,,,,,,,,11,3,0,8,WLLLL,University,NCR,Iowa Central Community College,41.95045596959376
+NCR Big Rivers Rugby Conference D1,rio_grande_uni,1434.8555862661747,Rio Grande,USA,University of Rio Grande RedStorm,assets/logos/,,,,,,,,,9,2,0,7,WLLLL,University,NCR,University of Rio Grande,40.73330645089928
+NCR Big Ten Men's Rugby,ohio_state_uni,1517.6145500121295,Columbus,USA,Ohio State University Buckeyes,assets/logos/,,,,,,,,,13,7,0,6,LWWWW,University,NCR,Ohio State University,52.53276784462656
+NCR Big Ten Men's Rugby,purdue_uni,1517.2801567822776,West Lafayette,USA,Purdue University Boilermakers,assets/logos/,,,,,,,,,7,4,1,2,LWWWW,University,NCR,Purdue University,52.4847659471135
+NCR Big Ten Men's Rugby,michigan_uni,1471.0114790878679,Ann Arbor,USA,University of Michigan Wolverines,assets/logos/,,,,,,,,,9,4,0,5,WLLLW,University,NCR,University of Michigan,45.837870250479845
 NCR Big Ten Men's Rugby,notre_dame_uni,1463.3063634043322,Notre Dame,USA,University of Notre Dame Fighting Irish,assets/logos/,,,,,,,,,9,3,1,5,LLWLL,University,NCR,University of Notre Dame,44.738907524614056
-NCR Big Ten Men's Rugby,wisconsin_uni,1451.913325161187,Madison,USA,University of Wisconsin–Madison Badgers,assets/logos/,,,,,,,,,8,3,0,5,LWLLW,University,NCR,University of Wisconsin–Madison,43.1236228018533
-NCR Big Ten Men's Rugby,indiana_uni,1448.429816510777,Bloomington,USA,Indiana University Hoosiers,assets/logos/,,,,,,,,,12,4,0,8,LLWLL,University,NCR,Indiana University,42.63248112672097
-NCR Big Ten Men's Rugby,illinois_uni,1435.6969023282243,Urbana-Champaign,USA,University of Illinois Urbana-Champaign Fighting Illini,assets/logos/,,,,,,,,,9,2,1,6,WLWLL,University,NCR,University of Illinois Urbana-Champaign,40.85027506418147
-NCR Big Ten Men's Rugby,michigan_state_uni,1409.8607585145087,East Lansing,USA,Michigan State University Spartans,assets/logos/,,,,,,,,,11,2,1,8,WLWLL,University,NCR,Michigan State University,37.311341960067324
+NCR Big Ten Men's Rugby,wisconsin_uni,1450.4855574120324,Madison,USA,University of Wisconsin–Madison Badgers,assets/logos/,,,,,,,,,8,3,0,5,LWLLW,University,NCR,University of Wisconsin–Madison,42.92215177089434
+NCR Big Ten Men's Rugby,indiana_uni,1447.1944943749486,Bloomington,USA,Indiana University Hoosiers,assets/logos/,,,,,,,,,12,4,0,8,LLWLL,University,NCR,Indiana University,42.45865570342495
+NCR Big Ten Men's Rugby,illinois_uni,1410.3226526922713,Urbana-Champaign,USA,University of Illinois Urbana-Champaign Fighting Illini,assets/logos/,,,,,,,,,9,1,1,7,LLWLL,University,NCR,University of Illinois Urbana-Champaign,37.3735539820842
+NCR Big Ten Men's Rugby,michigan_state_uni,1408.5772809618716,East Lansing,USA,Michigan State University Spartans,assets/logos/,,,,,,,,,11,2,1,8,WLWLL,University,NCR,Michigan State University,37.13869263131632
 NCR D1 Independents,wingate_uni,1609.9790149865098,Wingate,USA,Wingate University Bulldogs,assets/logos/Wingate University Bulldogs.png,,,,,,,,,9,8,0,1,WWWWW,University,NCR,Wingate University,65.31898026778846
-NCR D1 Independents,southern_nazarene_uni,1539.3665604094535,Bethany,USA,Southern Nazarene University Crimson Storm,assets/logos/,,,SNU Rugby Pitch,,,,,,9,6,0,3,WWWWL,University,NCR,Southern Nazarene University,55.64118308265251
+NCR D1 Independents,southern_nazarene_uni,1539.3634462699374,Bethany,USA,Southern Nazarene University Crimson Storm,assets/logos/,,,SNU Rugby Pitch,,,,,,9,6,0,3,WWWWL,University,NCR,Southern Nazarene University,55.640740626220996
 NCR D1 Independents,ucla_uni,1444.4891482581063,Los Angeles,USA,UCLA Bruins,assets/logos/,,,,,,,,,10,3,0,7,WLWLL,University,NCR,"University of California, Los Angeles",42.07863587247772
 NCR Great Plains Rugby Conference D1AA,oklahoma_uni,1584.3384570125393,Norman,USA,University of Oklahoma Sooners,assets/logos/,,,,,,,,,7,6,0,1,WWWWW,University,NCR,University of Oklahoma,61.90436969725819
 NCR Great Plains Rugby Conference D1AA,missouri_uni,1561.6155902802511,Columbia,USA,University of Missouri Tigers,assets/logos/,,,,,,,,,6,5,0,1,LWWWW,University,NCR,University of Missouri,58.77539066467312
@@ -114,7 +114,7 @@ NCR Great Plains Rugby Conference D1AA,arkansas_uni,1474.5248386542057,Fayettevi
 NCR Great Plains Rugby Conference D1AA,kansas_uni,1461.375586971194,Lawrence,USA,University of Kansas Jayhawks,assets/logos/,,,,,,,,,6,2,0,4,WWLLL,University,NCR,University of Kansas,44.464286246434185
 NCR Great Plains Rugby Conference D1AA,oklahoma_state_uni,1436.9158640797434,Stillwater,USA,Oklahoma State University Cowboys,assets/logos/,,,,,,,,,6,1,0,5,LLLLW,University,NCR,Oklahoma State University,41.0199316121468
 NCR Great Plains Rugby Conference D1AA,nebraska_uni,1388.0004912206289,Lincoln,USA,University of Nebraska–Lincoln Cornhuskers,assets/logos/,,,,,,,,,7,0,0,7,LLLLL,University,NCR,University of Nebraska–Lincoln,34.41801323547202
-NCR Liberty Rugby Conference D1,brown_uni,1614.283428345488,Providence,USA,Brown University Bears,assets/logos/Brown University Bears.png,,,,,,,,,10,9,0,1,WWWWL,University,NCR,Brown University,65.878136832084
+NCR Liberty Rugby Conference D1,brown_uni,1614.2831391880136,Providence,USA,Brown University Bears,assets/logos/Brown University Bears.png,,,,,,,,,10,9,0,1,WWWWL,University,NCR,Brown University,65.87809941548757
 NCR Liberty Rugby Conference D1,dartmouth_uni,1575.0217702549705,Hanover,USA,Dartmouth College Big Green,assets/logos/,,,,,,,,,8,7,0,1,WWWWL,University,NCR,Dartmouth College,60.631773755335956
 NCR Liberty Rugby Conference D1,fairfield_uni,1523.0650202494016,Fairfield,USA,Fairfield University Stags,assets/logos/,,,,,,,,,7,4,0,3,LWLWW,University,NCR,Fairfield University,53.314455552279234
 NCR Liberty Rugby Conference D1,siena_uni,1500.7799945008296,Loudonville,USA,Siena University Saints,assets/logos/,,,,,,,,,7,3,0,4,WLWLL,University,NCR,Siena University,50.1122500433075
@@ -201,4 +201,4 @@ USA Collegiate Rugby,north_carolina_uni,1483.5161211420552,Chapel Hill,USA,UNC C
 USA Collegiate Rugby,charlotte_uni,1481.8464277213186,Charlotte,USA,UNC Charlotte 49ers,assets/logos/,,,,,,,,,1,0,0,1,L,University,,University of North Carolina at Charlotte,47.3898658036694
 USA Collegiate Rugby,virginia_tech_uni,1471.0289861718322,Blacksburg,USA,Virginia Tech Hokies,assets/logos/,,,,,,,,,2,0,0,2,LL,University,,Virginia Polytechnic Institute and State University,45.84037227463113
 USA Collegiate Rugby,lander_uni,1470.6233069941418,Greenwood,USA,Lander University Bearcats,assets/logos/,,,,,,,,,2,0,0,2,LL,University,,Lander University,45.78240006701707
-USA Collegiate Rugby,trine_uni,1453.8514672332328,Angola,USA,Trine University Thunder,assets/logos/,,,,,,,,,3,0,0,3,LLL,University,,Trine University,43.39747565832653
+USA Collegiate Rugby,trine_uni,1453.7193924796234,Angola,USA,Trine University Thunder,assets/logos/,,,,,,,,,3,0,0,3,LLL,University,,Trine University,43.378800944563636
