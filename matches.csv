@@ -289,3 +289,39 @@ GPRC-2026-0019,30/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,arkan
 GPRC-2026-0020,31/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,oklahoma_state_uni,Oklahoma State,nebraska_uni,Oklahoma State university field,Stillwater,USA,41,5,FALSE,FALSE,NONE,CONFERENCE
 GPRC-2026-0021,31/10/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,kansas_uni,Kansas,kansas_state_uni,Kansas university field,Lawrence,USA,20,27,FALSE,FALSE,NONE,CONFERENCE
 GPRC-2026-0022,05/09/2026,2026,NCR Great Plains Rugby Conference D1AA,D1AA,nebraska_uni,Nebraska,northern_iowa_uni,Nebraska university field,Lincoln,USA,0,61,FALSE,FALSE,NONE,NON_CONFERENCE
+CRAA-CAL-2025-0001,03/11/2024,2025,CRAA D1A California,D1A,san_diego_state_uni,San Diego State,saint_marys_uni,Saint Mary's,SDSU,San Diego,USA,0,115,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0002,10/11/2024,2025,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz,saint_marys_uni,Saint Mary's,UC Santa Cruz,Santa Cruz,USA,15,109,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0003,17/11/2024,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,sacramento_state_uni,Sacramento State,Cal Poly San Luis Obispo,San Luis Obispo,USA,81,0,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0004,17/11/2024,2025,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's,cal_state_long_beach_uni,Cal State Long Beach,"Pat Vincent Field, Saint Marys College",Moraga,USA,87,10,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0005,24/11/2024,2025,CRAA D1A California,D1A,sacramento_state_uni,Sacramento State,uc_davis_uni,UC Davis,Sacramento State University,Sacramento,USA,37,14,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0006,24/11/2024,2025,CRAA D1A California,D1A,uc_santa_barbara_uni,UC Santa Barbara,saint_marys_uni,Saint Mary's,Harder Stadium UC Santa Barbara,Santa Barbara,USA,0,81,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0007,08/12/2024,2025,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's,sacramento_state_uni,Sacramento State,"Pat Vincent Field, Saint Marys College",Moraga,USA,76,0,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0008,15/12/2024,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,cal_state_long_beach_uni,Cal State Long Beach,Cal Poly San Luis Obispo,San Luis Obispo,USA,38,12,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0009,19/01/2025,2025,CRAA D1A California,D1A,uc_davis_uni,UC Davis,uc_santa_cruz_uni,UC Santa Cruz,UC Davis,Davis,USA,24,34,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0010,26/01/2025,2025,CRAA D1A California,D1A,sacramento_state_uni,Sacramento State,santa_clara_uni,Santa Clara,Sacramento State University,Sacramento,USA,36,14,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0011,26/01/2025,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,san_diego_state_uni,San Diego State,Cal Poly San Luis Obispo,San Luis Obispo,USA,123,0,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0012,26/01/2025,2025,CRAA D1A California,D1A,uc_davis_uni,UC Davis,saint_marys_uni,Saint Mary's,UC Davis,Davis,USA,18,76,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0013,02/02/2025,2025,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz,sacramento_state_uni,Sacramento State,UC Santa Cruz,Santa Cruz,USA,17,0,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0014,02/02/2025,2025,CRAA D1A California,D1A,uc_davis_uni,UC Davis,san_diego_state_uni,San Diego State,UC Davis,Davis,USA,10,5,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0015,02/02/2025,2025,CRAA D1A California,D1A,santa_clara_uni,Santa Clara,cal_poly_uni,Cal Poly,Santa Clara University,Santa Clara,USA,10,112,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0016,02/02/2025,2025,CRAA D1A California,D1A,uc_santa_barbara_uni,UC Santa Barbara,cal_state_long_beach_uni,Cal State Long Beach,Harder Stadium UC Santa Barbara,Santa Barbara,USA,51,13,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0017,09/02/2025,2025,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz,cal_poly_uni,Cal Poly,UC Santa Cruz,Santa Cruz,USA,0,104,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0018,09/02/2025,2025,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's,santa_clara_uni,Santa Clara,"Pat Vincent Field, Saint Marys College",Moraga,USA,111,0,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0019,09/02/2025,2025,CRAA D1A California,D1A,cal_state_long_beach_uni,Cal State Long Beach,sacramento_state_uni,Sacramento State,California State Long Beach University,Long Beach,USA,36,27,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0020,09/02/2025,2025,CRAA D1A California,D1A,san_diego_state_uni,San Diego State,uc_santa_barbara_uni,UC Santa Barbara,SDSU,San Diego,USA,12,24,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0021,15/02/2025,2025,CRAA D1A California,D1A,uc_davis_uni,UC Davis,uc_santa_barbara_uni,UC Santa Barbara,UC Davis,Davis,USA,0,47,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0022,16/02/2025,2025,CRAA D1A California,D1A,santa_clara_uni,Santa Clara,uc_santa_cruz_uni,UC Santa Cruz,Santa Clara University,Santa Clara,USA,31,26,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0023,17/02/2025,2025,CRAA D1A California,D1A,sacramento_state_uni,Sacramento State,uc_santa_barbara_uni,UC Santa Barbara,Sacramento State University,Sacramento,USA,17,57,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0024,22/02/2025,2025,CRAA D1A California,D1A,uc_santa_barbara_uni,UC Santa Barbara,santa_clara_uni,Santa Clara,Harder Stadium UC Santa Barbara,Santa Barbara,USA,54,12,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0025,23/02/2025,2025,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz,cal_state_long_beach_uni,Cal State Long Beach,,Santa Cruz,USA,21,47,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0026,23/02/2025,2025,CRAA D1A California,D1A,sacramento_state_uni,Sacramento State,san_diego_state_uni,San Diego State,Sacramento State University,Sacramento,USA,43,45,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0027,23/02/2025,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,uc_davis_uni,UC Davis,Cal Poly San Luis Obispo,San Luis Obispo,USA,69,7,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0028,02/03/2025,2025,CRAA D1A California,D1A,santa_clara_uni,Santa Clara,san_diego_state_uni,San Diego State,Santa Clara University,Santa Clara,USA,14,52,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0029,02/03/2025,2025,CRAA D1A California,D1A,cal_state_long_beach_uni,Cal State Long Beach,uc_davis_uni,UC Davis,California State Long Beach University,Long Beach,USA,85,17,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0030,02/03/2025,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,saint_marys_uni,Saint Mary's,Cal Poly San Luis Obispo,San Luis Obispo,USA,38,43,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0031,02/03/2025,2025,CRAA D1A California,D1A,uc_santa_barbara_uni,UC Santa Barbara,uc_santa_cruz_uni,UC Santa Cruz,Harder Stadium UC Santa Barbara,Santa Barbara,USA,48,22,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0032,09/03/2025,2025,CRAA D1A California,D1A,santa_clara_uni,Santa Clara,uc_davis_uni,UC Davis,Santa Clara University,Santa Clara,USA,41,34,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0033,09/03/2025,2025,CRAA D1A California,D1A,san_diego_state_uni,San Diego State,uc_santa_cruz_uni,UC Santa Cruz,SDSU,San Diego,USA,33,26,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0034,09/03/2025,2025,CRAA D1A California,D1A,cal_poly_uni,Cal Poly,uc_santa_barbara_uni,UC Santa Barbara,Cal Poly San Luis Obispo,San Luis Obispo,USA,73,13,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0035,16/03/2025,2025,CRAA D1A California,D1A,cal_state_long_beach_uni,Cal State Long Beach,santa_clara_uni,Santa Clara,California State Long Beach University,Long Beach,USA,68,12,FALSE,FALSE,NONE,CONFERENCE
+CRAA-CAL-2025-0036,23/03/2025,2025,CRAA D1A California,D1A,san_diego_state_uni,San Diego State,cal_state_long_beach_uni,Cal State Long Beach,SDSU,San Diego,USA,14,47,FALSE,FALSE,NONE,CONFERENCE
