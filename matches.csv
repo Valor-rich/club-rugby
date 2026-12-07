@@ -1552,3 +1552,47 @@ NCRFU-2024-0008,17/03/2024,2024,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic C
 NCRFU-2024-0009,24/03/2024,2024,NCRFU Men's D1/D2,D1,santa_rosa_prem,Santa Rosa,east_palo_alto_prem,East Palo Alto,,Santa Rosa,USA,20,0,FALSE,FALSE,AWAY,CONFERENCE
 NCRFU-2024-0010,24/03/2024,2024,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,olympic_club_prem,Olympic Club,,Hayward,USA,35,5,FALSE,FALSE,NONE,CONFERENCE
 NCRFU-2024-0011,14/04/2024,2024,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,santa_rosa_prem,Santa Rosa,,Hayward,USA,88,7,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0001,06/04/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,manurewa_prem,Manurewa,Karaka Sports Park,Auckland,New Zealand,44,27,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0002,06/04/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,ardmore_marist_prem,Ardmore Marist,Colin Lawrie Field,Auckland,New Zealand,86,0,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0003,06/04/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,papakura_prem,Papakura,Patumahoe Domain,Auckland,New Zealand,32,20,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0004,14/04/2024,2024,CMRFU McNamara Cup,D1,manurewa_prem,Manurewa,pukekohe_prem,Pukekohe,Mountfort Park,Auckland,New Zealand,28,34,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0005,14/04/2024,2024,CMRFU McNamara Cup,D1,papakura_prem,Papakura,bombay_prem,Bombay,Massey Park,Auckland,New Zealand,10,10,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0006,14/04/2024,2024,CMRFU McNamara Cup,D1,ardmore_marist_prem,Ardmore Marist,patumahoe_prem,Patumahoe,Bruce Pulman Park,Auckland,New Zealand,5,125,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0007,20/04/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,karaka_prem,Karaka RFC,Colin Lawrie Field,Auckland,New Zealand,28,32,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0008,20/04/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,manurewa_prem,Manurewa,Patumahoe Domain,Auckland,New Zealand,41,14,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0009,20/04/2024,2024,CMRFU McNamara Cup,D1,bombay_prem,Bombay,ardmore_marist_prem,Ardmore Marist,Bombay RFC,Auckland,New Zealand,77,6,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0010,27/04/2024,2024,CMRFU McNamara Cup,D1,manurewa_prem,Manurewa,bombay_prem,Bombay,Mountfort Park,Auckland,New Zealand,22,22,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0011,27/04/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,patumahoe_prem,Patumahoe,Karaka Sports Park,Auckland,New Zealand,30,22,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0012,27/04/2024,2024,CMRFU McNamara Cup,D1,ardmore_marist_prem,Ardmore Marist,papakura_prem,Papakura,Bruce Pulman Park,Auckland,New Zealand,3,41,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0013,04/05/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,pukekohe_prem,Pukekohe,Patumahoe Domain,Auckland,New Zealand,39,22,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0014,04/05/2024,2024,CMRFU McNamara Cup,D1,bombay_prem,Bombay,karaka_prem,Karaka RFC,Bombay RFC,Auckland,New Zealand,26,37,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0015,04/05/2024,2024,CMRFU McNamara Cup,D1,papakura_prem,Papakura,manurewa_prem,Manurewa,Massey Park,Auckland,New Zealand,0,31,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0016,11/05/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,papakura_prem,Papakura,Karaka Sports Park,Auckland,New Zealand,39,17,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0017,11/05/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,bombay_prem,Bombay,Colin Lawrie Field,Auckland,New Zealand,30,17,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0018,11/05/2024,2024,CMRFU McNamara Cup,D1,manurewa_prem,Manurewa,ardmore_marist_prem,Ardmore Marist,Mountfort Park,Auckland,New Zealand,97,17,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0019,18/05/2024,2024,CMRFU McNamara Cup,D1,bombay_prem,Bombay,patumahoe_prem,Patumahoe,Bombay RFC,Auckland,New Zealand,12,44,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0020,18/05/2024,2024,CMRFU McNamara Cup,D1,papakura_prem,Papakura,pukekohe_prem,Pukekohe,Massey Park,Auckland,New Zealand,15,43,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0021,18/05/2024,2024,CMRFU McNamara Cup,D1,ardmore_marist_prem,Ardmore Marist,karaka_prem,Karaka RFC,Bruce Pulman Park,Auckland,New Zealand,7,134,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0022,25/05/2024,2024,CMRFU McNamara Cup,D1,manurewa_prem,Manurewa,karaka_prem,Karaka RFC,Mountfort Park,Auckland,New Zealand,28,50,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0023,25/05/2024,2024,CMRFU McNamara Cup,D1,ardmore_marist_prem,Ardmore Marist,pukekohe_prem,Pukekohe,Bruce Pulman Park,Auckland,New Zealand,3,60,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0024,25/05/2024,2024,CMRFU McNamara Cup,D1,papakura_prem,Papakura,patumahoe_prem,Patumahoe,Massey Park,Auckland,New Zealand,17,41,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0025,01/06/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,manurewa_prem,Manurewa,Colin Lawrie Field,Auckland,New Zealand,30,20,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0026,01/06/2024,2024,CMRFU McNamara Cup,D1,bombay_prem,Bombay,papakura_prem,Papakura,Bombay RFC,Auckland,New Zealand,39,21,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0027,01/06/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,ardmore_marist_prem,Ardmore Marist,Patumahoe Domain,Auckland,New Zealand,104,0,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0028,08/06/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,pukekohe_prem,Pukekohe,Karaka Sports Park,Auckland,New Zealand,15,3,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0029,08/06/2024,2024,CMRFU McNamara Cup,D1,manurewa_prem,Manurewa,patumahoe_prem,Patumahoe,Mountfort Park,Auckland,New Zealand,19,34,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0030,08/06/2024,2024,CMRFU McNamara Cup,D1,ardmore_marist_prem,Ardmore Marist,bombay_prem,Bombay,Bruce Pulman Park,Auckland,New Zealand,10,73,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0031,15/06/2024,2024,CMRFU McNamara Cup,D1,bombay_prem,Bombay,manurewa_prem,Manurewa,Bombay RFC,Auckland,New Zealand,20,19,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0032,15/06/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,karaka_prem,Karaka RFC,Patumahoe Domain,Auckland,New Zealand,28,29,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0033,15/06/2024,2024,CMRFU McNamara Cup,D1,papakura_prem,Papakura,ardmore_marist_prem,Ardmore Marist,Massey Park,Auckland,New Zealand,89,0,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0034,22/06/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,patumahoe_prem,Patumahoe,Colin Lawrie Field,Auckland,New Zealand,18,18,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0035,22/06/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,bombay_prem,Bombay,Karaka Sports Park,Auckland,New Zealand,27,12,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0036,22/06/2024,2024,CMRFU McNamara Cup,D1,manurewa_prem,Manurewa,papakura_prem,Papakura,Mountfort Park,Auckland,New Zealand,48,17,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0037,29/06/2024,2024,CMRFU McNamara Cup,D1,ardmore_marist_prem,Ardmore Marist,manurewa_prem,Manurewa,Bruce Pulman Park,Auckland,New Zealand,10,60,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0038,29/06/2024,2024,CMRFU McNamara Cup,D1,papakura_prem,Papakura,karaka_prem,Karaka RFC,Massey Park,Auckland,New Zealand,10,35,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0039,29/06/2024,2024,CMRFU McNamara Cup,D1,bombay_prem,Bombay,pukekohe_prem,Pukekohe,Bombay RFC,Auckland,New Zealand,12,10,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0040,06/07/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,bombay_prem,Bombay,Patumahoe Domain,Auckland,New Zealand,19,15,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0041,06/07/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,papakura_prem,Papakura,Colin Lawrie Field,Auckland,New Zealand,55,14,FALSE,FALSE,NONE,CONFERENCE
+CMRFU-2024-0042,13/07/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,bombay_prem,Bombay,Karaka Sports Park,Auckland,New Zealand,27,12,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+CMRFU-2024-0043,13/07/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,pukekohe_prem,Pukekohe,Patumahoe Domain,Auckland,New Zealand,25,22,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+CMRFU-2024-0044,20/07/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,patumahoe_prem,Patumahoe,Navigation Homes Stadium,Pukekohe,New Zealand,8,17,TRUE,TRUE,NONE,CONFERENCE_FINAL

@@ -1,0 +1,2 @@
+match_id,date_utc,season,competition_id,home_team_id,away_team_id,forfeit,home_score,away_score,match_type
+CMRFU-2024-F001,06/07/2024,2024,cmrfu-mcnamara-cup,karaka_prem,ardmore_marist_prem,AWAY,0,0,CONFERENCE
