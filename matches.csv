@@ -1596,3 +1596,15 @@ CMRFU-2024-0041,06/07/2024,2024,CMRFU McNamara Cup,D1,pukekohe_prem,Pukekohe,pap
 CMRFU-2024-0042,13/07/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,bombay_prem,Bombay,Karaka Sports Park,Auckland,New Zealand,27,12,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
 CMRFU-2024-0043,13/07/2024,2024,CMRFU McNamara Cup,D1,patumahoe_prem,Patumahoe,pukekohe_prem,Pukekohe,Patumahoe Domain,Auckland,New Zealand,25,22,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
 CMRFU-2024-0044,20/07/2024,2024,CMRFU McNamara Cup,D1,karaka_prem,Karaka RFC,patumahoe_prem,Patumahoe,Navigation Homes Stadium,Pukekohe,New Zealand,8,17,TRUE,TRUE,NONE,CONFERENCE_FINAL
+AR-CUP-2026-0001,28/03/2026,2026,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University,eden_prem,Eden,Colin Maiden Park 10,Auckland,New Zealand,26,15,FALSE,FALSE,NONE,AR_CUP_QUARTER_FINAL
+AR-CUP-2026-0002,28/03/2026,2026,ARU Gallaher Shield,D1,marist_prem,Marist,grammar_tec_prem,Grammar TEC,Mount Wellington War Memorial Park 1,Auckland,New Zealand,31,45,FALSE,FALSE,NONE,AR_CUP_QUARTER_FINAL
+AR-CUP-2026-0003,28/03/2026,2026,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,waitemata_prem,Waitemata,Lloyd Elsmore Park 8,Auckland,New Zealand,64,7,FALSE,FALSE,NONE,AR_CUP_QUARTER_FINAL
+AR-CUP-2026-0004,28/03/2026,2026,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,ponsonby_prem,Ponsonby,College Rifles Park 1,Auckland,New Zealand,32,31,FALSE,FALSE,NONE,AR_CUP_QUARTER_FINAL
+AR-CUP-2026-0005,02/04/2026,2026,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,marist_prem,Marist,Western Springs Stadium 1,Auckland,New Zealand,42,14,FALSE,FALSE,NONE,AR_CUP_PLATE_SEMI_FINAL
+AR-CUP-2026-0006,03/04/2026,2026,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,college_rifles_prem,College Rifles,Orakei Domain 1,Auckland,New Zealand,19,55,FALSE,FALSE,NONE,AR_CUP_SEMI_FINAL
+AR-CUP-2026-0007,04/04/2026,2026,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University,pakuranga_united_prem,Pakuranga United,Colin Maiden Park 10,Auckland,New Zealand,38,22,FALSE,FALSE,NONE,AR_CUP_SEMI_FINAL
+AR-CUP-2026-0008,04/04/2026,2026,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,eden_prem,Eden,Waitemata Park 1,Auckland,New Zealand,19,55,FALSE,FALSE,NONE,AR_CUP_PLATE_SEMI_FINAL
+AR-CUP-2026-0009,11/04/2026,2026,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,pakuranga_united_prem,Pakuranga United,Orakei Domain 1,Auckland,New Zealand,33,26,FALSE,FALSE,NONE,AR_CUP_THIRD_PLACE
+AR-CUP-2026-0010,11/04/2026,2026,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,auckland_university_prem,Auckland University,College Rifles Park 1,Auckland,New Zealand,20,54,FALSE,TRUE,NONE,AR_CUP_FINAL
+AR-CUP-2026-0011,11/04/2026,2026,ARU Gallaher Shield,D1,eden_prem,Eden,ponsonby_prem,Ponsonby,Gribblehirst Park 1,Auckland,New Zealand,21,36,FALSE,FALSE,NONE,AR_CUP_PLATE_FINAL
+AR-CUP-2026-0012,11/04/2026,2026,ARU Gallaher Shield,D1,marist_prem,Marist,waitemata_prem,Waitemata,Mount Wellington War Memorial Park 1,Auckland,New Zealand,19,7,FALSE,FALSE,NONE,AR_CUP_SEVENTH_PLACE
