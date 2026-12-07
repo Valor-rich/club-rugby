@@ -520,3 +520,14 @@ NCR-NAT-2026-0003,21/11/2026,2026,NCR XVs National Championship,D1,indiana_uni,I
 NCR-NAT-2026-0004,21/11/2026,2026,NCR XVs National Championship,D1,marian_uni,Marian,southern_nazarene_uni,Southern Nazarene,,,USA,38,24,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
 NCR-NAT-2026-0005,05/12/2026,2026,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure,brown_uni,Brown,,,USA,21,18,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
 NCR-NAT-2026-0006,05/12/2026,2026,NCR XVs National Championship,D1,walsh_uni,Walsh,marian_uni,Marian,,,USA,23,5,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+NCRFU-2024-0001,04/02/2024,2024,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,east_palo_alto_prem,East Palo Alto,,Hayward,USA,92,5,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0002,04/02/2024,2024,NCRFU Men's D1/D2,D1,santa_rosa_prem,Santa Rosa,olympic_club_prem,Olympic Club,,Santa Rosa,USA,7,48,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0003,25/02/2024,2024,NCRFU Men's D1/D2,D1,east_palo_alto_prem,East Palo Alto,santa_rosa_prem,Santa Rosa,,East Palo Alto,USA,43,38,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0004,25/02/2024,2024,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,life_west_prem,Life West Gladiators,,San Francisco,USA,7,19,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0005,10/03/2024,2024,NCRFU Men's D1/D2,D1,santa_rosa_prem,Santa Rosa,life_west_prem,Life West Gladiators,,Santa Rosa,USA,0,83,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0006,10/03/2024,2024,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,east_palo_alto_prem,East Palo Alto,,San Francisco,USA,20,0,FALSE,FALSE,AWAY,CONFERENCE
+NCRFU-2024-0007,17/03/2024,2024,NCRFU Men's D1/D2,D1,east_palo_alto_prem,East Palo Alto,life_west_prem,Life West Gladiators,,East Palo Alto,USA,7,98,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0008,17/03/2024,2024,NCRFU Men's D1/D2,D1,olympic_club_prem,Olympic Club,santa_rosa_prem,Santa Rosa,,San Francisco,USA,66,7,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0009,24/03/2024,2024,NCRFU Men's D1/D2,D1,santa_rosa_prem,Santa Rosa,east_palo_alto_prem,East Palo Alto,,Santa Rosa,USA,20,0,FALSE,FALSE,AWAY,CONFERENCE
+NCRFU-2024-0010,24/03/2024,2024,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,olympic_club_prem,Olympic Club,,Hayward,USA,35,5,FALSE,FALSE,NONE,CONFERENCE
+NCRFU-2024-0011,14/04/2024,2024,NCRFU Men's D1/D2,D1,life_west_prem,Life West Gladiators,santa_rosa_prem,Santa Rosa,,Hayward,USA,88,7,FALSE,FALSE,NONE,CONFERENCE
