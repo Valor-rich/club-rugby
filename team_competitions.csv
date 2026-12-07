@@ -189,7 +189,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,kutztown_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
 2026,belmont_abbey_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
 2026,wheeling_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
-2026,clemson_uni,usa-collegiate-pending,,,,
 2026,wingate_uni,usa-collegiate-pending,,,,
 2026,brown_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
 2026,dartmouth_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
@@ -211,7 +210,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,bowling_green_uni,usa-collegiate-pending,,,,
 2026,ucla_uni,usa-collegiate-pending,,,,
 2026,trine_uni,usa-collegiate-pending,,,,
-2026,kentucky_uni,usa-collegiate-pending,,,,
 2026,iowa_uni,usa-collegiate-pending,,,,
 2026,louisville_uni,usa-collegiate-pending,,,,
 2026,marian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
@@ -280,3 +278,18 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2025,uc_davis_uni,craa-d1a-california,D1A,,CRAA,California
 2025,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
 2025,uc_santa_cruz_uni,craa-d1a-california,D1A,,CRAA,California
+2026,kentucky_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,south_carolina_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,tennessee_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,clemson_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,louisiana_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,alabama_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,auburn_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
+2026,georgia_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
+2026,kennesaw_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
+2026,lander_uni,usa-collegiate-pending,,,,
+2026,memphis_uni,usa-collegiate-pending,,,,
+2026,tennessee_tech_uni,usa-collegiate-pending,,,,
+2026,florida_uni,usa-collegiate-pending,,,,
+2026,virginia_tech_uni,usa-collegiate-pending,,,,
+2026,coastal_carolina_uni,usa-collegiate-pending,,,,

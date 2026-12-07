@@ -106,7 +106,7 @@ belmont_abbey_uni,Belmont Abbey,NCR Atlantic Rugby Conference D1,,Belmont,North 
 wheeling_uni,Wheeling,NCR Atlantic Rugby Conference D1,,Wheeling,West Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,Wheeling University
 rio_grande_uni,Rio Grande,NCR Big Rivers Rugby Conference D1,,Rio Grande,Ohio,USA,,,,,,,,,,,,,,,,,University,NCR,University of Rio Grande
 army_uni,Army,CRAA D1A Rugby East,,West Point,New York,USA,,,,,,,,,,,,,,,,,University,CRAA,United States Military Academy
-clemson_uni,Clemson,USA Collegiate Rugby,,Clemson,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Clemson University
+clemson_uni,Clemson,SEC Rugby Conference,,Clemson,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,Clemson University
 fairfield_uni,Fairfield,NCR Liberty Rugby Conference D1,,Fairfield,Connecticut,USA,,,,,,,,,,,,,,,,,University,NCR,Fairfield University
 navy_uni,Navy,CRAA D1A Rugby East,,Annapolis,Maryland,USA,,,,,,,,,,,,,,,,,University,CRAA,United States Naval Academy
 southern_virginia_uni,Southern Virginia,CRAA D1A Rugby East,,Buena Vista,Virginia,USA,,,,,,,,,,,,,,,,,University,CRAA,Southern Virginia University
@@ -138,7 +138,7 @@ grand_valley_state_dev_uni,Grand Valley State (Dev),USA Collegiate Rugby,,Allend
 bowling_green_uni,Bowling Green,USA Collegiate Rugby,,Bowling Green,Ohio,USA,,,,,,,,,,,,,,,,,University,,Bowling Green State University
 ucla_uni,UCLA,USA Collegiate Rugby,,Los Angeles,California,USA,,,,,,,,,,,,,,,,,University,,"University of California, Los Angeles"
 trine_uni,Trine,USA Collegiate Rugby,,Angola,Indiana,USA,,,,,,,,,,,,,,,,,University,,Trine University
-kentucky_uni,Kentucky,USA Collegiate Rugby,,Lexington,Kentucky,USA,,,,,,,,,,,,,,,,,University,,University of Kentucky
+kentucky_uni,Kentucky,SEC Rugby Conference,,Lexington,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,University of Kentucky
 arkansas_state_uni,Arkansas State,CRAA D1A Midwest,,Jonesboro,Arkansas,USA,,,,,,,,,,,,,,,,,University,CRAA,Arkansas State University
 iowa_uni,Iowa,USA Collegiate Rugby,,Iowa City,Iowa,USA,,,,,,,,,,,,,,,,,University,,University of Iowa
 louisville_uni,Louisville,USA Collegiate Rugby,,Louisville,Kentucky,USA,,,,,,,,,,,,,,,,,University,,University of Louisville
@@ -182,3 +182,16 @@ kansas_uni,Kansas,NCR Great Plains Rugby Conference D1AA,,Lawrence,Kansas,USA,,,
 oklahoma_state_uni,Oklahoma State,NCR Great Plains Rugby Conference D1AA,,Stillwater,Oklahoma,USA,,,,,,,,,,,,,,,,,University,NCR,
 nebraska_uni,Nebraska,NCR Great Plains Rugby Conference D1AA,,Lincoln,Nebraska,USA,,,,,,,,,,,,,,,,,University,NCR,
 northern_iowa_uni,Northern Iowa,USA Collegiate Rugby,,Cedar Falls,Iowa,USA,,,,,,,,,,,,,,,,,University,,
+south_carolina_uni,South Carolina,SEC Rugby Conference,,Columbia,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,
+tennessee_uni,Tennessee,SEC Rugby Conference,,Knoxville,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,
+louisiana_uni,Louisiana,SEC Rugby Conference,,Baton Rouge,Louisiana,USA,,,,,,,,,,,,,,,,,University,NCR,
+alabama_uni,Alabama,SEC Rugby Conference,,Tuscaloosa,Alabama,USA,,,,,,,,,,,,,,,,,University,NCR,
+auburn_uni,Auburn,SEC Rugby Conference,,Auburn,Alabama,USA,,,,,,,,,,,,,,,,,University,NCR,
+georgia_uni,Georgia,SEC Rugby Conference,,Athens,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,
+kennesaw_uni,Kennesaw,SEC Rugby Conference,,Kennesaw,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,
+lander_uni,Lander,USA Collegiate Rugby,,Greenwood,South Carolina,USA,,,,,,,,,,,,,,,,,University,,
+memphis_uni,Memphis,USA Collegiate Rugby,,Memphis,Tennessee,USA,,,,,,,,,,,,,,,,,University,,
+tennessee_tech_uni,Tennessee Tech,USA Collegiate Rugby,,Cookeville,Tennessee,USA,,,,,,,,,,,,,,,,,University,,
+florida_uni,Florida,USA Collegiate Rugby,,Gainesville,Florida,USA,,,,,,,,,,,,,,,,,University,,
+virginia_tech_uni,Virginia Tech,USA Collegiate Rugby,,Blacksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,,
+coastal_carolina_uni,Coastal Carolina,USA Collegiate Rugby,,Conway,South Carolina,USA,,,,,,,,,,,,,,,,,University,,
