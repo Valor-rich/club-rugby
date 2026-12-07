@@ -15,7 +15,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-20",
@@ -114,7 +114,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-19",
@@ -195,7 +195,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-10",
@@ -258,7 +258,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-19",
@@ -698,7 +698,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -1156,7 +1156,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -1504,7 +1504,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -1579,7 +1579,7 @@
     "drawn": 1,
     "lost": 1,
     "form": "WWDWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -1660,7 +1660,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -2546,7 +2546,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -2621,7 +2621,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/Marist University Knights Crest.png",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -2714,7 +2714,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -2777,7 +2777,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -2810,7 +2810,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-17",
@@ -3737,7 +3737,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-18",
@@ -3806,7 +3806,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-22",
@@ -3845,7 +3845,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -3914,7 +3914,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "WWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -4252,7 +4252,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -4963,7 +4963,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-20",
@@ -5323,7 +5323,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "LWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -5750,7 +5750,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -5819,7 +5819,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "W",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-17",
@@ -6775,7 +6775,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-11",
@@ -6832,7 +6832,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-11",
@@ -6901,7 +6901,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -6976,7 +6976,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-31",
@@ -7587,7 +7587,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -8750,7 +8750,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -9084,7 +9084,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -9228,7 +9228,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-18",
@@ -9285,7 +9285,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -9354,7 +9354,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "W",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -9724,7 +9724,7 @@
     "drawn": 1,
     "lost": 3,
     "form": "LWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -10022,7 +10022,7 @@
     "drawn": 1,
     "lost": 1,
     "form": "LDW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-18",
@@ -10061,7 +10061,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -10130,7 +10130,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -10187,7 +10187,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -10575,7 +10575,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WLWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-01",
@@ -11238,7 +11238,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -12208,7 +12208,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "LW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-21",
@@ -12241,7 +12241,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -12310,7 +12310,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -12373,7 +12373,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-01",
@@ -12418,7 +12418,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "W",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -12445,7 +12445,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "W",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -12541,7 +12541,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "W",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -12568,7 +12568,7 @@
     "drawn": 1,
     "lost": 2,
     "form": "LWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-11",
@@ -12884,7 +12884,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-20",
@@ -12983,7 +12983,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-02-01",
@@ -13899,7 +13899,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-02-07",
@@ -13956,7 +13956,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -14258,7 +14258,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -14749,7 +14749,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-15",
@@ -14824,7 +14824,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -15164,7 +15164,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-18",
@@ -15197,7 +15197,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -15260,7 +15260,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-01",
@@ -15305,7 +15305,7 @@
     "drawn": 1,
     "lost": 5,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -15392,7 +15392,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-04",
@@ -17328,7 +17328,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -17630,7 +17630,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-10-17",
@@ -17657,7 +17657,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -17720,7 +17720,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -17747,7 +17747,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -17774,7 +17774,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -18014,7 +18014,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -18041,7 +18041,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-10-31",
@@ -18068,7 +18068,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-10-23",
@@ -18095,7 +18095,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-10-02",
@@ -18122,7 +18122,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -18161,7 +18161,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -18730,7 +18730,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -18799,7 +18799,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -18868,7 +18868,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-21",
@@ -18970,7 +18970,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-10-17",
@@ -19003,7 +19003,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WLLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-04",
@@ -19078,7 +19078,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -19111,7 +19111,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -19213,7 +19213,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -20113,7 +20113,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-17",
@@ -20146,7 +20146,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-15",
@@ -20478,7 +20478,7 @@
     "drawn": 1,
     "lost": 5,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -20553,7 +20553,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -20875,7 +20875,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-19",
@@ -20968,7 +20968,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -21031,7 +21031,7 @@
     "drawn": 1,
     "lost": 0,
     "form": "D",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-03-08",
@@ -21208,7 +21208,7 @@
     "drawn": 1,
     "lost": 4,
     "form": "DLLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -21265,7 +21265,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -21304,7 +21304,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-31",
@@ -21343,7 +21343,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-26",
@@ -21382,7 +21382,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-01",
@@ -21508,7 +21508,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-04",
@@ -21559,7 +21559,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-13",
@@ -21628,7 +21628,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -21697,7 +21697,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-08",
@@ -21730,7 +21730,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -21781,7 +21781,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-26",
@@ -21895,7 +21895,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -21952,7 +21952,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-04",
@@ -22033,7 +22033,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "WLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -22455,7 +22455,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-17",
@@ -22482,7 +22482,7 @@
     "drawn": 1,
     "lost": 5,
     "form": "LWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-04",
@@ -23050,7 +23050,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-01",
@@ -23402,7 +23402,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -23459,7 +23459,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -23504,7 +23504,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -23561,7 +23561,7 @@
     "drawn": 1,
     "lost": 6,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-20",
@@ -23636,7 +23636,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -23669,7 +23669,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "WLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-22",
@@ -24708,7 +24708,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-03-20",
@@ -24735,7 +24735,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-04",
@@ -25055,7 +25055,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -25112,7 +25112,7 @@
     "drawn": 1,
     "lost": 8,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-13",
@@ -25268,7 +25268,7 @@
     "drawn": 1,
     "lost": 3,
     "form": "DLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -25648,7 +25648,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -25705,7 +25705,7 @@
     "drawn": 0,
     "lost": 11,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-11",
@@ -26276,7 +26276,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
