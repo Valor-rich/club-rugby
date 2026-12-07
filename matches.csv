@@ -1608,3 +1608,117 @@ AR-CUP-2026-0009,11/04/2026,2026,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar
 AR-CUP-2026-0010,11/04/2026,2026,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,auckland_university_prem,Auckland University,College Rifles Park 1,Auckland,New Zealand,20,54,FALSE,TRUE,NONE,AR_CUP_FINAL
 AR-CUP-2026-0011,11/04/2026,2026,ARU Gallaher Shield,D1,eden_prem,Eden,ponsonby_prem,Ponsonby,Gribblehirst Park 1,Auckland,New Zealand,21,36,FALSE,FALSE,NONE,AR_CUP_PLATE_FINAL
 AR-CUP-2026-0012,11/04/2026,2026,ARU Gallaher Shield,D1,marist_prem,Marist,waitemata_prem,Waitemata,Mount Wellington War Memorial Park 1,Auckland,New Zealand,19,7,FALSE,FALSE,NONE,AR_CUP_SEVENTH_PLACE
+SYD-D1-2024-0001,06/04/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,manly_prem,Manly Marlins,T G Millner Field,Sydney,Australia,17,32,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0002,06/04/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,northern_suburbs_prem,Northern Suburbs,Sydney University Football Ground,Sydney,Australia,35,29,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0003,06/04/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,gordon_prem,Gordon Highlanders,Eric Tweedale Stadium,Sydney,Australia,22,19,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0004,06/04/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,eastern_suburbs_prem,Eastern Suburbs,Concord Oval,Sydney,Australia,15,31,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0005,06/04/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,randwick_prem,Randwick,Newcastle No. 2 Sportsground,Newcastle,Australia,17,64,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0006,07/04/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,warringah_prem,Warringah Rats,Forshaw Rugby Park,Sydney,Australia,25,36,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0007,13/04/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,gordon_prem,Gordon Highlanders,Woollahra Oval,Sydney,Australia,40,36,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0008,13/04/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,eastwood_prem,Eastwood,,Cowra,Australia,38,27,TRUE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0009,13/04/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,manly_prem,Manly Marlins,Sydney University Football Ground,Sydney,Australia,29,31,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0010,13/04/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,randwick_prem,Randwick,Pittwater Rugby Park,Sydney,Australia,26,13,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0011,13/04/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,westharbour_prem,West Harbour,Eric Tweedale Stadium,Sydney,Australia,52,36,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0012,13/04/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,southern_districts_prem,Southern Districts,Newcastle No. 2 Sportsground,Newcastle,Australia,23,21,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0013,20/04/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,southern_districts_prem,Southern Districts,North Sydney Oval,Sydney,Australia,32,0,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0014,20/04/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,sydney_university_prem,Sydney University,Coogee Oval,Sydney,Australia,27,8,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0015,20/04/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,warringah_prem,Warringah Rats,T G Millner Field,Sydney,Australia,20,17,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0016,20/04/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,westharbour_prem,West Harbour,Manly Oval,Sydney,Australia,29,14,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0017,20/04/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,wildfires_prem,Hunter Wildfires,Chatswood Oval,Sydney,Australia,29,9,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0018,20/04/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,two_blues_prem,Two Blues,Woollahra Oval,Sydney,Australia,35,13,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0019,25/04/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,warringah_prem,Warringah Rats,Manly Oval,Sydney,Australia,19,30,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0020,27/04/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,sydney_university_prem,Sydney University,Chatswood Oval,Sydney,Australia,31,27,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0021,27/04/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,eastwood_prem,Eastwood,Newcastle No. 2 Sportsground,Newcastle,Australia,38,19,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0022,27/04/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,two_blues_prem,Two Blues,Forshaw Rugby Park,Sydney,Australia,26,31,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0023,27/04/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,eastern_suburbs_prem,Eastern Suburbs,Coogee Oval,Sydney,Australia,29,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0024,27/04/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,northern_suburbs_prem,Northern Suburbs,Concord Oval,Sydney,Australia,22,34,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0025,04/05/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,warringah_prem,Warringah Rats,Sydney University Football Ground,Sydney,Australia,26,29,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0026,04/05/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,southern_districts_prem,Southern Districts,Concord Oval,Sydney,Australia,21,24,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0027,04/05/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,randwick_prem,Randwick,North Sydney Oval,Sydney,Australia,20,19,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0028,04/05/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,gordon_prem,Gordon Highlanders,Manly Oval,Sydney,Australia,14,34,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0029,04/05/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,eastwood_prem,Eastwood,Woollahra Oval,Sydney,Australia,36,39,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0030,04/05/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,two_blues_prem,Two Blues,Newcastle No. 2 Sportsground,Newcastle,Australia,17,15,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0031,11/05/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,westharbour_prem,West Harbour,T G Millner Field,Sydney,Australia,18,22,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0032,11/05/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,randwick_prem,Randwick,Chatswood Oval,Sydney,Australia,19,13,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0033,11/05/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,manly_prem,Manly Marlins,Forshaw Rugby Park,Sydney,Australia,16,30,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0034,11/05/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,wildfires_prem,Hunter Wildfires,Sydney University Football Ground,Sydney,Australia,38,34,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0035,11/05/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,eastern_suburbs_prem,Eastern Suburbs,Pittwater Rugby Park,Sydney,Australia,27,22,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0036,11/05/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,northern_suburbs_prem,Northern Suburbs,Eric Tweedale Stadium,Sydney,Australia,29,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0037,18/05/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,two_blues_prem,Two Blues,Manly Oval,Sydney,Australia,42,26,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0038,18/05/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,westharbour_prem,West Harbour,Coogee Oval,Sydney,Australia,47,17,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0039,18/05/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,sydney_university_prem,Sydney University,Forshaw Rugby Park,Sydney,Australia,22,17,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0040,18/05/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,northern_suburbs_prem,Northern Suburbs,Woollahra Oval,Sydney,Australia,37,24,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0041,18/05/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,gordon_prem,Gordon Highlanders,T G Millner Field,Sydney,Australia,18,19,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0042,18/05/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,warringah_prem,Warringah Rats,Newcastle No. 2 Sportsground,Newcastle,Australia,5,36,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0043,25/05/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,warringah_prem,Warringah Rats,North Sydney Oval,Sydney,Australia,28,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0044,25/05/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,eastwood_prem,Eastwood,Eric Tweedale Stadium,Sydney,Australia,24,26,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0045,25/05/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,sydney_university_prem,Sydney University,Concord Oval,Sydney,Australia,33,52,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0046,25/05/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,randwick_prem,Randwick,Manly Oval,Sydney,Australia,31,21,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0047,25/05/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,eastern_suburbs_prem,Eastern Suburbs,Newcastle No. 2 Sportsground,Newcastle,Australia,28,41,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0048,25/05/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,southern_districts_prem,Southern Districts,Chatswood Oval,Sydney,Australia,40,33,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0049,31/05/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,manly_prem,Manly Marlins,North Sydney Oval,Sydney,Australia,23,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0050,01/06/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,two_blues_prem,Two Blues,Coogee Oval,Sydney,Australia,35,18,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0051,01/06/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,eastern_suburbs_prem,Eastern Suburbs,Sydney University Football Ground,Sydney,Australia,18,20,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0052,01/06/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,gordon_prem,Gordon Highlanders,Pittwater Rugby Park,Sydney,Australia,18,13,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0053,01/06/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,wildfires_prem,Hunter Wildfires,Concord Oval,Sydney,Australia,17,35,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0054,02/06/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,eastwood_prem,Eastwood,Forshaw Rugby Park,Sydney,Australia,14,29,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0055,15/06/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,southern_districts_prem,Southern Districts,Coogee Oval,Sydney,Australia,47,3,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0056,15/06/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,warringah_prem,Warringah Rats,Eric Tweedale Stadium,Sydney,Australia,30,38,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0057,15/06/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,northern_suburbs_prem,Northern Suburbs,Newcastle No. 2 Sportsground,Newcastle,Australia,10,34,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0058,15/06/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,westharbour_prem,West Harbour,Chatswood Oval,Sydney,Australia,29,23,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0059,15/06/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,sydney_university_prem,Sydney University,T G Millner Field,Sydney,Australia,20,17,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0060,15/06/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,manly_prem,Manly Marlins,Woollahra Oval,Sydney,Australia,18,16,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0061,22/06/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,randwick_prem,Randwick,T G Millner Field,Sydney,Australia,7,22,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0062,22/06/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,gordon_prem,Gordon Highlanders,North Sydney Oval,Sydney,Australia,5,11,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0063,22/06/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,two_blues_prem,Two Blues,Sydney University Football Ground,Sydney,Australia,25,30,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0064,22/06/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,westharbour_prem,West Harbour,Pittwater Rugby Park,Sydney,Australia,24,12,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0065,22/06/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,wildfires_prem,Hunter Wildfires,Manly Oval,Sydney,Australia,24,3,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0066,23/06/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,eastern_suburbs_prem,Eastern Suburbs,Forshaw Rugby Park,Sydney,Australia,31,40,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0067,29/06/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,eastwood_prem,Eastwood,Concord Oval,Sydney,Australia,31,19,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0068,29/06/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,sydney_university_prem,Sydney University,Pittwater Rugby Park,Sydney,Australia,50,14,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0069,29/06/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,northern_suburbs_prem,Northern Suburbs,Forshaw Rugby Park,Sydney,Australia,38,44,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0070,29/06/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,manly_prem,Manly Marlins,Chatswood Oval,Sydney,Australia,57,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0071,29/06/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,randwick_prem,Randwick,Woollahra Oval,Sydney,Australia,37,50,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0072,29/06/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,wildfires_prem,Hunter Wildfires,Eric Tweedale Stadium,Sydney,Australia,62,26,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0073,06/07/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,wildfires_prem,Hunter Wildfires,T G Millner Field,Sydney,Australia,28,29,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0074,06/07/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,manly_prem,Manly Marlins,Pittwater Rugby Park,Sydney,Australia,17,20,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0075,06/07/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,westharbour_prem,West Harbour,North Sydney Oval,Sydney,Australia,46,34,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0076,06/07/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,gordon_prem,Gordon Highlanders,Coogee Oval,Sydney,Australia,15,11,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0077,06/07/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,southern_districts_prem,Southern Districts,Sydney University Football Ground,Sydney,Australia,56,0,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0078,06/07/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,eastern_suburbs_prem,Eastern Suburbs,Eric Tweedale Stadium,Sydney,Australia,28,47,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0079,13/07/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,two_blues_prem,Two Blues,North Sydney Oval,Sydney,Australia,60,15,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0080,13/07/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,randwick_prem,Randwick,Concord Oval,Sydney,Australia,28,29,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0081,13/07/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,southern_districts_prem,Southern Districts,Manly Oval,Sydney,Australia,35,42,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0082,13/07/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,eastern_suburbs_prem,Eastern Suburbs,Chatswood Oval,Sydney,Australia,19,21,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0083,13/07/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,sydney_university_prem,Sydney University,Newcastle No. 2 Sportsground,Newcastle,Australia,29,43,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0084,13/07/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,eastwood_prem,Eastwood,Pittwater Rugby Park,Sydney,Australia,49,22,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0085,20/07/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,wildfires_prem,Hunter Wildfires,Woollahra Oval,Sydney,Australia,45,15,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0086,20/07/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,westharbour_prem,West Harbour,Sydney University Football Ground,Sydney,Australia,48,0,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0087,20/07/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,gordon_prem,Gordon Highlanders,Forshaw Rugby Park,Sydney,Australia,7,43,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0088,20/07/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,northern_suburbs_prem,Northern Suburbs,T G Millner Field,Sydney,Australia,24,25,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0089,20/07/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,manly_prem,Manly Marlins,Eric Tweedale Stadium,Sydney,Australia,24,31,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0090,21/07/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,warringah_prem,Warringah Rats,Coogee Oval,Sydney,Australia,41,15,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0091,27/07/2024,2024,SRU Shute Shield,D1,southern_districts_prem,Southern Districts,randwick_prem,Randwick,Forshaw Rugby Park,Sydney,Australia,16,70,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0092,27/07/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,gordon_prem,Gordon Highlanders,Concord Oval,Sydney,Australia,15,22,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0093,27/07/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,two_blues_prem,Two Blues,Pittwater Rugby Park,Sydney,Australia,38,35,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0094,27/07/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,wildfires_prem,Hunter Wildfires,North Sydney Oval,Sydney,Australia,42,7,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0095,27/07/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,sydney_university_prem,Sydney University,Manly Oval,Sydney,Australia,31,21,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0096,27/07/2024,2024,SRU Shute Shield,D1,eastwood_prem,Eastwood,eastern_suburbs_prem,Eastern Suburbs,T G Millner Field,Sydney,Australia,20,27,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0097,03/08/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,sydney_university_prem,Sydney University,Woollahra Oval,Sydney,Australia,42,19,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0098,03/08/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,northern_suburbs_prem,Northern Suburbs,Chatswood Oval,Sydney,Australia,27,25,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0099,03/08/2024,2024,SRU Shute Shield,D1,two_blues_prem,Two Blues,southern_districts_prem,Southern Districts,Eric Tweedale Stadium,Sydney,Australia,55,21,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0100,03/08/2024,2024,SRU Shute Shield,D1,westharbour_prem,West Harbour,warringah_prem,Warringah Rats,Concord Oval,Sydney,Australia,40,28,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0101,03/08/2024,2024,SRU Shute Shield,D1,wildfires_prem,Hunter Wildfires,manly_prem,Manly Marlins,Newcastle No. 2 Sportsground,Newcastle,Australia,22,31,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0102,03/08/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,eastwood_prem,Eastwood,Coogee Oval,Sydney,Australia,35,41,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0103,10/08/2024,2024,SRU Shute Shield,D1,manly_prem,Manly Marlins,northern_suburbs_prem,Northern Suburbs,Manly Oval,Sydney,Australia,10,31,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0104,10/08/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,westharbour_prem,West Harbour,Woollahra Oval,Sydney,Australia,48,17,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0105,10/08/2024,2024,SRU Shute Shield,D1,gordon_prem,Gordon Highlanders,two_blues_prem,Two Blues,Chatswood Oval,Sydney,Australia,52,34,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0106,10/08/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,wildfires_prem,Hunter Wildfires,Coogee Oval,Sydney,Australia,54,26,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0107,10/08/2024,2024,SRU Shute Shield,D1,sydney_university_prem,Sydney University,eastwood_prem,Eastwood,Sydney University Football Ground,Sydney,Australia,38,17,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0108,10/08/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,southern_districts_prem,Southern Districts,Pittwater Rugby Park,Sydney,Australia,55,24,FALSE,FALSE,NONE,CONFERENCE
+SYD-D1-2024-0109,17/08/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,manly_prem,Manly Marlins,Woollahra Oval,Sydney,Australia,45,17,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+SYD-D1-2024-0110,17/08/2024,2024,SRU Shute Shield,D1,randwick_prem,Randwick,gordon_prem,Gordon Highlanders,Coogee Oval,Sydney,Australia,36,29,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+SYD-D1-2024-0111,18/08/2024,2024,SRU Shute Shield,D1,warringah_prem,Warringah Rats,northern_suburbs_prem,Northern Suburbs,Pittwater Rugby Park,Sydney,Australia,16,30,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+SYD-D1-2024-0112,24/08/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,warringah_prem,Warringah Rats,North Sydney Oval,Sydney,Australia,38,34,TRUE,FALSE,NONE,CONFERENCE_PLAYOFF
+SYD-D1-2024-0113,24/08/2024,2024,SRU Shute Shield,D1,northern_suburbs_prem,Northern Suburbs,randwick_prem,Randwick,North Sydney Oval,Sydney,Australia,34,17,FALSE,FALSE,NONE,CONFERENCE_PLAYOFF
+SYD-D1-2024-0114,31/08/2024,2024,SRU Shute Shield,D1,eastern_suburbs_prem,Eastern Suburbs,northern_suburbs_prem,Northern Suburbs,Leichhardt Oval,Sydney,Australia,36,35,TRUE,TRUE,NONE,CONFERENCE_FINAL
