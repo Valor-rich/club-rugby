@@ -1,7 +1,7 @@
 const esc=s=>XVN.escape(s);
 XVN.load('').then(data=>{
  const host=document.getElementById('competitionGrid');if(!host)return;
- const competitions=data.competitions.slice().sort((a,b)=>String(a.city||'').localeCompare(String(b.city||'')));
+ const competitions=data.competitions.slice().sort((a,b)=>String(a.competition_name||'').localeCompare(String(b.competition_name||''),'en',{sensitivity:'base'}) || String(a.competition_id||'').localeCompare(String(b.competition_id||'')));
  const heroCount=document.getElementById('heroCompetitionCount');
  if(heroCount)heroCount.textContent=competitions.length+' competitions';
  const clubCount=new Set(data.teamCompetitions.filter(m=>Number(m.season)===data.currentSeason).map(m=>m.team_id)).size;
