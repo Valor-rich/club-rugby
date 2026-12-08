@@ -2263,3 +2263,338 @@ ARP-2024-0019,21/09/2024,2024,American Rugby Premiership,D1,charlotte_prem,Charl
 ARP-2024-0020,14/09/2024,2024,American Rugby Premiership,D1,nyac_prem,New York Athletic Club,miami_tridents_prem,Miami Tridents RFC,Travers Island,Pelham Manor,USA,33,20,FALSE,FALSE,NONE,CONFERENCE
 ARP-2024-0021,14/09/2024,2024,American Rugby Premiership,D1,old_blue_prem,Old Blue RFC,life_university_prem,Life University Running Eagles (Men's Club),Baker Athletic Complex,New York,USA,19,21,FALSE,FALSE,NONE,CONFERENCE
 ARP-2024-0022,14/09/2024,2024,American Rugby Premiership,D1,mystic_river_prem,Mystic River Rugby Club,charlotte_prem,Charlotte Rugby Club,Mystic River Rugby - Pine Banks Park,Malden,USA,22,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0001,04/09/2021,2021,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,queens_charlotte_uni,Queens University of Charlotte Royals,,,USA,48,28,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0002,05/09/2021,2021,USA Collegiate Rugby,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,45,27,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0003,11/09/2021,2021,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,air_force_uni,Air Force Falcons,,,USA,65,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0004,11/09/2021,2021,USA Collegiate Rugby,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,syracuse_uni,Syracuse University Orange,,,USA,86,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0005,12/09/2021,2021,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,walsh_uni,Walsh University Cavaliers,,,USA,40,6,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0006,18/09/2021,2021,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,21,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0007,25/09/2021,2021,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,queens_charlotte_uni,Queens University of Charlotte Royals,,,USA,34,21,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0008,25/09/2021,2021,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,army_uni,Army West Point Black Knights,,,USA,0,29,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0009,02/10/2021,2021,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,southern_virginia_uni,Southern Virginia University Knights,,,USA,59,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0010,02/10/2021,2021,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,penn_state_uni,Penn State University Nittany Lions,,,USA,43,29,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0011,09/10/2021,2021,USA Collegiate Rugby,D1A,dartmouth_uni,Dartmouth College Big Green,army_uni,Army West Point Black Knights,,,USA,21,10,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0012,16/10/2021,2021,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,walsh_uni,Walsh University Cavaliers,,,USA,76,0,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0013,16/10/2021,2021,CRAA D1A Rugby East,D1A,kutztown_uni,Kutztown University Golden Bears,army_uni,Army West Point Black Knights,,,USA,8,43,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0014,16/10/2021,2021,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,15,19,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0015,23/10/2021,2021,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,army_uni,Army West Point Black Knights,,,USA,17,24,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0016,23/10/2021,2021,CRAA D1A Rugby East,D1,walsh_uni,Walsh University Cavaliers,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,11,39,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0017,30/10/2021,2021,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,kutztown_uni,Kutztown University Golden Bears,,,USA,37,15,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0018,06/11/2021,2021,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,navy_uni,Navy Midshipmen,,,USA,22,37,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0019,06/11/2021,2021,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,air_force_uni,Air Force Falcons,,,USA,72,23,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0020,06/11/2021,2021,CRAA D1A Rugby East,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,kutztown_uni,Kutztown University Golden Bears,,,USA,17,12,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0021,12/11/2021,2021,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,army_uni,Army West Point Black Knights,,,USA,17,26,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0022,13/11/2021,2021,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,dartmouth_uni,Dartmouth College Big Green,,,USA,43,11,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0023,20/11/2021,2021,CRAA D1A Mid-South,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,15,40,FALSE,FALSE,NONE,CONFERENCE
+RH-2021-0024,20/11/2021,2021,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,mary_washington_uni,University of Mary Washington Eagles,,,USA,39,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2021-0025,22/11/2021,2021,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,life_uni,Life University Running Eagles,,,USA,31,29,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2021-0026,04/12/2021,2021,NCR XVs National Championship,D1,kutztown_uni,Kutztown University Golden Bears,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,15,31,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2021-0027,11/12/2021,2021,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,penn_state_uni,Penn State University Nittany Lions,,,USA,19,18,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2022-0001,22/01/2022,2022,CRAA D1A California,D1A,cal_poly_uni,Cal Poly Mustangs,saint_marys_uni,Saint Mary's California Gaels,,,USA,5,73,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0002,29/01/2022,2022,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,uc_santa_barbara_uni,UC Santa Barbara Gauchos,,,USA,66,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0003,11/02/2022,2022,CRAA D1A California,D1A,santa_clara_uni,Santa Clara University Broncos,saint_marys_uni,Saint Mary's California Gaels,,,USA,18,71,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0004,12/02/2022,2022,CRAA D1A Mid-South,D1A,life_uni,Life University Running Eagles,lindenwood_uni,Lindenwood University Lions,,,USA,16,27,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0005,12/02/2022,2022,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,byu_uni,Brigham Young University Cougars,,,USA,39,28,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0006,19/02/2022,2022,CRAA D1A PAC,D1A,arizona_uni,University of Arizona Wildcats,california_uni,California Golden Bears,,,USA,10,94,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0007,19/02/2022,2022,CRAA D1A Mid-South,D1A,arkansas_state_uni,Arkansas State University Red Wolves,lindenwood_uni,Lindenwood University Lions,,,USA,0,25,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0008,19/02/2022,2022,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,ucla_uni,UCLA Bruins,,,USA,41,31,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0009,21/02/2022,2022,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon University Lopes,california_uni,California Golden Bears,,,USA,0,84,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0010,26/02/2022,2022,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,byu_uni,Brigham Young University Cougars,,,USA,24,21,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0011,26/02/2022,2022,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon University Lopes,saint_marys_uni,Saint Mary's California Gaels,,,USA,5,60,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0012,05/03/2022,2022,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,64,15,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0013,05/03/2022,2022,CRAA D1A PAC,D1A,ucla_uni,UCLA Bruins,california_uni,California Golden Bears,,,USA,21,54,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0014,05/03/2022,2022,CRAA D1A Mid-South,D1A,lindenwood_uni,Lindenwood University Lions,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,17,5,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0015,05/03/2022,2022,USA Collegiate Rugby,D1A,queens_charlotte_uni,Queens University of Charlotte Royals,army_uni,Army West Point Black Knights,,,USA,12,34,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0016,05/03/2022,2022,USA Collegiate Rugby,D1A,central_washington_uni,Central Washington University Wildcats,saint_marys_uni,Saint Mary's California Gaels,,,USA,27,30,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0017,09/03/2022,2022,USA Collegiate Rugby,D1A,life_uni,Life University Running Eagles,army_uni,Army West Point Black Knights,,,USA,10,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0018,11/03/2022,2022,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,central_washington_uni,Central Washington University Wildcats,,,USA,48,19,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0019,12/03/2022,2022,USA Collegiate Rugby,D1A,byu_uni,Brigham Young University Cougars,saint_marys_uni,Saint Mary's California Gaels,,,USA,29,60,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0020,19/03/2022,2022,CRAA D1A PAC,D1A,utah_uni,University of Utah Utes,california_uni,California Golden Bears,,,USA,0,68,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0021,19/03/2022,2022,CRAA D1A Mid-South,D1A,lindenwood_uni,Lindenwood University Lions,davenport_uni,Davenport University Panthers,,,USA,43,6,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0022,19/03/2022,2022,USA Collegiate Rugby,D1A,arkansas_state_uni,Arkansas State University Red Wolves,army_uni,Army West Point Black Knights,,,USA,12,34,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0023,19/03/2022,2022,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's California Gaels,san_diego_state_uni,San Diego State University Aztecs,,,USA,41,5,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0024,26/03/2022,2022,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,24,40,TRUE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0025,26/03/2022,2022,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,saint_marys_uni,Saint Mary's California Gaels,,,USA,31,24,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0026,26/03/2022,2022,CRAA D1A Mid-South,D1A,lindenwood_uni,Lindenwood University Lions,life_uni,Life University Running Eagles,,,USA,39,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0027,26/03/2022,2022,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,central_washington_uni,Central Washington University Wildcats,,,USA,37,29,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0028,09/04/2022,2022,CRAA D1A National Championship,D1A,life_uni,Life University Running Eagles,navy_uni,Navy Midshipmen,,,USA,26,13,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0029,16/04/2022,2022,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,central_washington_uni,Central Washington University Wildcats,,,USA,43,26,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0030,16/04/2022,2022,CRAA D1A National Championship,D1A,lindenwood_uni,Lindenwood University Lions,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,41,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0031,16/04/2022,2022,CRAA D1A National Championship,D1A,army_uni,Army West Point Black Knights,life_uni,Life University Running Eagles,,,USA,39,18,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0032,16/04/2022,2022,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,byu_uni,Brigham Young University Cougars,,,USA,24,22,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0033,22/04/2022,2022,CRAA D1A National Championship,D1A,army_uni,Army West Point Black Knights,lindenwood_uni,Lindenwood University Lions,,,USA,19,15,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0034,23/04/2022,2022,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,saint_marys_uni,Saint Mary's California Gaels,,,USA,26,35,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0035,01/05/2022,2022,CRAA D1A National Championship,D1A,army_uni,Army West Point Black Knights,saint_marys_uni,Saint Mary's California Gaels,,,USA,20,8,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2022-0036,03/09/2022,2022,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,citadel_uni,The Citadel Bulldogs,,,USA,88,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0037,09/09/2022,2022,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,kutztown_uni,Kutztown University Golden Bears,,,USA,25,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0038,10/09/2022,2022,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,southern_virginia_uni,Southern Virginia University Knights,,,USA,75,0,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0039,10/09/2022,2022,CRAA D1A Rugby East,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,walsh_uni,Walsh University Cavaliers,,,USA,13,10,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0040,16/09/2022,2022,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,queens_charlotte_uni,Queens University of Charlotte Royals,,,USA,28,12,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0041,17/09/2022,2022,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,59,12,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0042,24/09/2022,2022,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,mary_washington_uni,University of Mary Washington Eagles,,,USA,18,3,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0043,24/09/2022,2022,CRAA D1A Rugby East,D1A,walsh_uni,Walsh University Cavaliers,army_uni,Army West Point Black Knights,,,USA,15,45,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0044,24/09/2022,2022,USA Collegiate Rugby,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,virginia_tech_uni,Virginia Tech Hokies,,,USA,73,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0045,01/10/2022,2022,USA Collegiate Rugby,D1A,air_force_uni,Air Force Falcons,navy_uni,Navy Midshipmen,,,USA,0,71,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0046,02/10/2022,2022,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,24,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0047,08/10/2022,2022,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,39,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0048,15/10/2022,2022,CRAA D1A Rugby East,D1A,walsh_uni,Walsh University Cavaliers,navy_uni,Navy Midshipmen,,,USA,21,36,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0049,15/10/2022,2022,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,army_uni,Army West Point Black Knights,,,USA,14,40,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0050,15/10/2022,2022,CRAA D1A Rugby East,D1,kutztown_uni,Kutztown University Golden Bears,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,15,32,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0051,22/10/2022,2022,USA Collegiate Rugby,D1A,virginia_tech_uni,Virginia Tech Hokies,navy_uni,Navy Midshipmen,,,USA,10,50,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0052,22/10/2022,2022,USA Collegiate Rugby,D1A,iowa_central_uni,Iowa Central Community College Tritons,lindenwood_uni,Lindenwood University Lions,,,USA,12,73,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0053,22/10/2022,2022,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,army_uni,Army West Point Black Knights,,,USA,0,34,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0054,22/10/2022,2022,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,penn_state_uni,Penn State University Nittany Lions,,,USA,57,30,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0055,29/10/2022,2022,CRAA D1A Rugby East,D1A,kutztown_uni,Kutztown University Golden Bears,navy_uni,Navy Midshipmen,,,USA,16,46,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0056,29/10/2022,2022,USA Collegiate Rugby,D1A,marian_uni,Marian University Knights,lindenwood_uni,Lindenwood University Lions,,,USA,12,63,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0057,29/10/2022,2022,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,air_force_uni,Air Force Falcons,,,USA,53,8,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0058,29/10/2022,2022,CRAA D1A Rugby East,D1A,mary_washington_uni,University of Mary Washington Eagles,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,14,48,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0059,04/11/2022,2022,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,mckendree_uni,McKendree University Bearcats,,,USA,52,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0060,05/11/2022,2022,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,army_uni,Army West Point Black Knights,,,USA,27,14,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0061,05/11/2022,2022,CRAA D1A Rugby East,D1A,southern_virginia_uni,Southern Virginia University Knights,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,28,44,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0062,11/11/2022,2022,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,army_uni,Army West Point Black Knights,,,USA,36,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0063,12/11/2022,2022,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,navy_uni,Navy Midshipmen,,,USA,8,28,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0064,12/11/2022,2022,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,cal_state_long_beach_uni,Long Beach State Beach,,,USA,55,15,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2022-0065,19/11/2022,2022,CRAA D1A Mid-South,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,0,32,FALSE,FALSE,NONE,CONFERENCE
+RH-2022-0066,19/11/2022,2022,NCR XVs National Championship,D1,indiana_uni,Indiana University Hoosiers,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,24,29,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2022-0067,03/12/2022,2022,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,brown_uni,Brown University Bears,,,USA,9,14,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0001,14/01/2023,2023,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's California Gaels,uc_davis_uni,UC Davis Aggies,,,USA,45,12,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0002,21/01/2023,2023,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,santa_clara_uni,Santa Clara University Broncos,,,USA,79,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0003,21/01/2023,2023,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's California Gaels,cal_poly_uni,Cal Poly Mustangs,,,USA,85,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0004,28/01/2023,2023,USA Collegiate Rugby,D1A,uc_santa_barbara_uni,UC Santa Barbara Gauchos,california_uni,California Golden Bears,,,USA,5,115,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0005,04/02/2023,2023,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,grand_canyon_uni,Grand Canyon University Lopes,,,USA,69,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0006,11/02/2023,2023,CRAA D1A PAC,D1A,california_uni,California Golden Bears,ucla_uni,UCLA Bruins,,,USA,50,13,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0007,11/02/2023,2023,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's California Gaels,santa_clara_uni,Santa Clara University Broncos,,,USA,55,15,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0008,11/02/2023,2023,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,central_washington_uni,Central Washington University Wildcats,,,USA,26,29,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0009,18/02/2023,2023,CRAA D1A PAC,D1A,california_uni,California Golden Bears,utah_uni,University of Utah Utes,,,USA,119,6,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0010,18/02/2023,2023,CRAA D1A Mid-South,D1A,life_uni,Life University Running Eagles,lindenwood_uni,Lindenwood University Lions,,,USA,34,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0011,18/02/2023,2023,USA Collegiate Rugby,D1A,ucla_uni,UCLA Bruins,saint_marys_uni,Saint Mary's California Gaels,,,USA,7,60,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0012,25/02/2023,2023,CRAA D1A PAC,D1A,arizona_uni,University of Arizona Wildcats,california_uni,California Golden Bears,,,USA,17,36,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0013,25/02/2023,2023,CRAA D1A Mid-South,D1A,arkansas_state_uni,Arkansas State University Red Wolves,lindenwood_uni,Lindenwood University Lions,,,USA,14,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0014,25/02/2023,2023,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,grand_canyon_uni,Grand Canyon University Lopes,,,USA,51,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0015,04/03/2023,2023,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,army_uni,Army West Point Black Knights,,,USA,31,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0016,04/03/2023,2023,CRAA D1A Mid-South,D1A,lindenwood_uni,Lindenwood University Lions,davenport_uni,Davenport University Panthers,,,USA,36,10,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0017,04/03/2023,2023,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,byu_uni,Brigham Young University Cougars,,,USA,23,18,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0018,08/03/2023,2023,USA Collegiate Rugby,D1A,central_washington_uni,Central Washington University Wildcats,army_uni,Army West Point Black Knights,,,USA,36,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0019,11/03/2023,2023,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,california_uni,California Golden Bears,,,USA,33,28,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0020,11/03/2023,2023,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz Banana Slugs,saint_marys_uni,Saint Mary's California Gaels,,,USA,0,85,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0021,18/03/2023,2023,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,47,10,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0022,18/03/2023,2023,CRAA D1A Mid-South,D1A,lindenwood_uni,Lindenwood University Lions,life_uni,Life University Running Eagles,,,USA,17,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0023,18/03/2023,2023,CRAA D1A California,D1A,san_diego_state_uni,San Diego State University Aztecs,saint_marys_uni,Saint Mary's California Gaels,,,USA,3,85,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0024,24/03/2023,2023,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,navy_uni,Navy Midshipmen,,,USA,26,34,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0025,25/03/2023,2023,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,saint_marys_uni,Saint Mary's California Gaels,,,USA,34,38,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0026,25/03/2023,2023,CRAA D1A Mid-South,D1A,lindenwood_uni,Lindenwood University Lions,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,41,24,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0027,31/03/2023,2023,USA Collegiate Rugby,D1A,byu_uni,Brigham Young University Cougars,california_uni,California Golden Bears,,,USA,50,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0028,01/04/2023,2023,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,49,22,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0029,08/04/2023,2023,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,cal_poly_uni,Cal Poly Mustangs,,,USA,82,15,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0030,08/04/2023,2023,CRAA D1A National Championship,D1A,army_uni,Army West Point Black Knights,davenport_uni,Davenport University Panthers,,,USA,36,34,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0031,15/04/2023,2023,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,army_uni,Army West Point Black Knights,,,USA,30,6,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0032,15/04/2023,2023,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,california_uni,California Golden Bears,,,USA,28,29,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0033,16/04/2023,2023,CRAA D1A National Championship,D1A,lindenwood_uni,Lindenwood University Lions,life_uni,Life University Running Eagles,,,USA,29,8,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0034,22/04/2023,2023,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,lindenwood_uni,Lindenwood University Lions,,,USA,12,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0035,22/04/2023,2023,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,byu_uni,Brigham Young University Cougars,,,USA,55,31,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0036,06/05/2023,2023,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,california_uni,California Golden Bears,,,USA,28,22,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2023-0037,02/09/2023,2023,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,delaware_uni,University of Delaware Blue Hens,,,USA,117,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0038,16/09/2023,2023,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,indiana_uni,Indiana University Hoosiers,,,USA,69,21,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0039,16/09/2023,2023,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,principia_uni,Principia College Thunder Chickens,,,USA,22,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0040,16/09/2023,2023,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,penn_state_uni,Penn State University Nittany Lions,,,USA,26,6,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0041,16/09/2023,2023,CRAA D1A Rugby East,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,kutztown_uni,Kutztown University Golden Bears,,,USA,44,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0042,22/09/2023,2023,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,queens_charlotte_uni,Queens University of Charlotte Royals,,,USA,71,0,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0043,23/09/2023,2023,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,southern_nazarene_uni,Southern Nazarene University Crimson Storm,,,USA,35,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0044,23/09/2023,2023,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,army_uni,Army West Point Black Knights,,,USA,29,26,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0045,30/09/2023,2023,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,kutztown_uni,Kutztown University Golden Bears,,,USA,55,15,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0046,30/09/2023,2023,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,notre_dame_college_uni,Notre Dame College Falcons,,,USA,9,9,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0047,30/09/2023,2023,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,15,21,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0048,07/10/2023,2023,CRAA D1A Rugby East,D1A,life_uni,Life University Running Eagles,navy_uni,Navy Midshipmen,,,USA,14,20,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0049,14/10/2023,2023,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,15,3,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0050,14/10/2023,2023,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,lindenwood_uni,Lindenwood University Lions,,,USA,0,14,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0051,14/10/2023,2023,CRAA D1A Rugby East,D1A,queens_charlotte_uni,Queens University of Charlotte Royals,army_uni,Army West Point Black Knights,,,USA,7,26,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0052,21/10/2023,2023,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,air_force_uni,Air Force Falcons,,,USA,50,8,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0053,21/10/2023,2023,USA Collegiate Rugby,D1A,iowa_central_uni,Iowa Central Community College Tritons,lindenwood_uni,Lindenwood University Lions,,,USA,22,53,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0054,21/10/2023,2023,CRAA D1A Rugby East,D1A,kutztown_uni,Kutztown University Golden Bears,army_uni,Army West Point Black Knights,,,USA,27,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0055,21/10/2023,2023,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,37,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0056,28/10/2023,2023,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,notre_dame_college_uni,Notre Dame College Falcons,,,USA,50,19,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0057,28/10/2023,2023,CRAA D1A Midwest,D1A,adrian_uni,Adrian College Bulldogs,lindenwood_uni,Lindenwood University Lions,,,USA,7,52,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0058,28/10/2023,2023,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,life_uni,Life University Running Eagles,,,USA,24,39,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0059,28/10/2023,2023,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,mary_washington_uni,University of Mary Washington Eagles,,,USA,12,8,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0060,03/11/2023,2023,USA Collegiate Rugby,D1A,air_force_uni,Air Force Falcons,army_uni,Army West Point Black Knights,,,USA,17,22,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0061,04/11/2023,2023,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,navy_uni,Navy Midshipmen,,,USA,5,53,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0062,04/11/2023,2023,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,20,24,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0063,04/11/2023,2023,CRAA D1A Rugby East,D1,notre_dame_college_uni,Notre Dame College Falcons,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,28,19,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0064,10/11/2023,2023,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,navy_uni,Navy Midshipmen,,,USA,21,23,FALSE,FALSE,NONE,CONFERENCE
+RH-2023-0065,10/11/2023,2023,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,byu_uni,Brigham Young University Cougars,,,USA,21,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0066,11/11/2023,2023,USA Collegiate Rugby,D1A,cal_state_long_beach_uni,Long Beach State Beach,saint_marys_uni,Saint Mary's California Gaels,,,USA,17,65,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0067,18/11/2023,2023,NCR XVs National Championship,D1,wheeling_uni,Wheeling University Cardinals,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,13,26,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0068,18/11/2023,2023,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,uc_santa_barbara_uni,UC Santa Barbara Gauchos,,,USA,88,12,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2023-0069,02/12/2023,2023,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,brown_uni,Brown University Bears,,,USA,15,13,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2023-0070,09/12/2023,2023,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,notre_dame_college_uni,Notre Dame College Falcons,,,USA,10,33,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2024-0001,06/01/2024,2024,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon University Lopes,saint_marys_uni,Saint Mary's California Gaels,,,USA,8,79,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0002,20/01/2024,2024,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,uc_santa_barbara_uni,UC Santa Barbara Gauchos,,,USA,119,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0003,20/01/2024,2024,CRAA D1A California,D1A,uc_davis_uni,UC Davis Aggies,saint_marys_uni,Saint Mary's California Gaels,,,USA,3,90,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0004,27/01/2024,2024,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,arizona_uni,University of Arizona Wildcats,,,USA,48,15,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0005,03/02/2024,2024,CRAA D1A PAC,D1A,ucla_uni,UCLA Bruins,california_uni,California Golden Bears,,,USA,12,66,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0006,10/02/2024,2024,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,byu_uni,Brigham Young University Cougars,,,USA,26,53,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0007,10/02/2024,2024,USA Collegiate Rugby,D1A,mary_washington_uni,University of Mary Washington Eagles,lindenwood_uni,Lindenwood University Lions,,,USA,0,39,TRUE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0008,10/02/2024,2024,USA Collegiate Rugby,D1A,tennessee_uni,University of Tennessee Volunteers,lindenwood_uni,Lindenwood University Lions,,,USA,17,61,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0009,10/02/2024,2024,CRAA D1A California,D1A,santa_clara_uni,Santa Clara University Broncos,saint_marys_uni,Saint Mary's California Gaels,,,USA,3,68,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0010,11/02/2024,2024,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,boston_college_uni,Boston College Eagles,,,USA,64,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0011,17/02/2024,2024,CRAA D1A PAC,D1A,arizona_uni,University of Arizona Wildcats,california_uni,California Golden Bears,,,USA,10,85,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0012,17/02/2024,2024,USA Collegiate Rugby,D1A,arkansas_state_uni,Arkansas State University Red Wolves,lindenwood_uni,Lindenwood University Lions,,,USA,13,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0013,17/02/2024,2024,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,ucla_uni,UCLA Bruins,,,USA,58,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0014,19/02/2024,2024,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon University Lopes,california_uni,California Golden Bears,,,USA,7,74,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0015,23/02/2024,2024,CRAA D1A PAC,D1A,utah_uni,University of Utah Utes,california_uni,California Golden Bears,,,USA,22,69,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0016,24/02/2024,2024,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,32,20,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0017,24/02/2024,2024,USA Collegiate Rugby,D1A,life_uni,Life University Running Eagles,lindenwood_uni,Lindenwood University Lions,,,USA,31,20,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0018,24/02/2024,2024,USA Collegiate Rugby,D1A,central_washington_uni,Central Washington University Wildcats,saint_marys_uni,Saint Mary's California Gaels,,,USA,26,27,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0019,02/03/2024,2024,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,california_uni,California Golden Bears,,,USA,27,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0020,02/03/2024,2024,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,davenport_uni,Davenport University Panthers,,,USA,40,10,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0021,02/03/2024,2024,CRAA D1A California,D1A,cal_poly_uni,Cal Poly Mustangs,saint_marys_uni,Saint Mary's California Gaels,,,USA,34,73,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0022,09/03/2024,2024,CRAA D1A California,D1A,saint_marys_uni,Saint Mary's California Gaels,san_diego_state_uni,San Diego State University Aztecs,,,USA,109,12,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0023,16/03/2024,2024,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,navy_uni,Navy Midshipmen,,,USA,47,24,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0024,16/03/2024,2024,USA Collegiate Rugby,D1A,mary_washington_uni,University of Mary Washington Eagles,army_uni,Army West Point Black Knights,,,USA,17,34,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0025,16/03/2024,2024,USA Collegiate Rugby,D1A,byu_uni,Brigham Young University Cougars,saint_marys_uni,Saint Mary's California Gaels,,,USA,21,38,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0026,19/03/2024,2024,USA Collegiate Rugby,D1A,central_washington_uni,Central Washington University Wildcats,lindenwood_uni,Lindenwood University Lions,,,USA,22,37,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0027,22/03/2024,2024,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,mckendree_uni,McKendree University Bearcats,,,USA,44,12,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0028,23/03/2024,2024,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,37,12,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0029,23/03/2024,2024,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,california_uni,California Golden Bears,,,USA,38,31,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0030,23/03/2024,2024,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,adrian_uni,Adrian College Bulldogs,,,USA,39,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0031,23/03/2024,2024,USA Collegiate Rugby,D1A,arizona_uni,University of Arizona Wildcats,army_uni,Army West Point Black Knights,,,USA,23,17,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0032,29/03/2024,2024,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,marian_uni,Marian University Knights,,,USA,42,19,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0033,06/04/2024,2024,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,mary_washington_uni,University of Mary Washington Eagles,,,USA,41,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0034,06/04/2024,2024,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,cal_poly_uni,Cal Poly Mustangs,,,USA,70,13,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0035,06/04/2024,2024,CRAA D1A National Championship,D1A,lindenwood_uni,Lindenwood University Lions,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,26,0,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0036,06/04/2024,2024,CRAA D1A National Championship,D1A,life_uni,Life University Running Eagles,army_uni,Army West Point Black Knights,,,USA,24,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0037,06/04/2024,2024,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,grand_canyon_uni,Grand Canyon University Lopes,,,USA,78,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0038,13/04/2024,2024,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,57,5,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0039,13/04/2024,2024,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,california_uni,California Golden Bears,,,USA,34,16,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0040,13/04/2024,2024,CRAA D1A National Championship,D1A,life_uni,Life University Running Eagles,lindenwood_uni,Lindenwood University Lions,,,USA,25,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0041,20/04/2024,2024,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,life_uni,Life University Running Eagles,,,USA,27,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0042,20/04/2024,2024,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,byu_uni,Brigham Young University Cougars,,,USA,48,31,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0043,04/05/2024,2024,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,saint_marys_uni,Saint Mary's California Gaels,,,USA,22,26,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2024-0044,31/08/2024,2024,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,36,8,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0045,06/09/2024,2024,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,maryland_uni,University of Maryland Terrapins,,,USA,62,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0046,07/09/2024,2024,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,indiana_uni,Indiana University Hoosiers,,,USA,54,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0047,14/09/2024,2024,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,navy_uni,Navy Midshipmen,,,USA,23,41,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0048,14/09/2024,2024,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,indiana_uni,Indiana University Hoosiers,,,USA,45,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0049,14/09/2024,2024,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,mary_washington_uni,University of Mary Washington Eagles,,,USA,27,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0050,18/09/2024,2024,USA Collegiate Rugby,D1A,principia_uni,Principia College Thunder Chickens,lindenwood_uni,Lindenwood University Lions,,,USA,39,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0051,20/09/2024,2024,CRAA D1A Rugby East,D1A,southern_virginia_uni,Southern Virginia University Knights,army_uni,Army West Point Black Knights,,,USA,7,51,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0052,21/09/2024,2024,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,35,10,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0053,28/09/2024,2024,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,army_uni,Army West Point Black Knights,,,USA,32,5,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0054,28/09/2024,2024,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,penn_state_uni,Penn State University Nittany Lions,,,USA,31,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0055,04/10/2024,2024,USA Collegiate Rugby,D1A,air_force_uni,Air Force Falcons,navy_uni,Navy Midshipmen,,,USA,14,79,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0056,05/10/2024,2024,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,iowa_central_uni,Iowa Central Community College Tritons,,,USA,99,10,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0057,05/10/2024,2024,CRAA D1A Rugby East,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,walsh_uni,Walsh University Cavaliers,,,USA,11,10,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0058,12/10/2024,2024,CRAA D1A Rugby East,D1A,walsh_uni,Walsh University Cavaliers,navy_uni,Navy Midshipmen,,,USA,11,40,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0059,12/10/2024,2024,USA Collegiate Rugby,D1A,southern_nazarene_uni,Southern Nazarene University Crimson Storm,lindenwood_uni,Lindenwood University Lions,,,USA,7,92,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0060,12/10/2024,2024,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,army_uni,Army West Point Black Knights,,,USA,7,24,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0061,18/10/2024,2024,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,25,21,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0062,19/10/2024,2024,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,life_uni,Life University Running Eagles,,,USA,20,23,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0063,26/10/2024,2024,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,lindenwood_uni,Lindenwood University Lions,,,USA,0,72,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0064,26/10/2024,2024,CRAA D1A Rugby East,D1A,walsh_uni,Walsh University Cavaliers,army_uni,Army West Point Black Knights,,,USA,20,45,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0065,26/10/2024,2024,CRAA D1A Rugby East,D1,kutztown_uni,Kutztown University Golden Bears,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,21,27,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0066,01/11/2024,2024,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,air_force_uni,Air Force Falcons,,,USA,43,20,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0067,02/11/2024,2024,CRAA D1A Rugby East,D1A,kutztown_uni,Kutztown University Golden Bears,navy_uni,Navy Midshipmen,,,USA,17,60,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0068,02/11/2024,2024,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,36,7,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0069,02/11/2024,2024,CRAA D1A Rugby East,D1A,st_bonaventure_uni,St. Bonaventure University Bonnies,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,28,36,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0070,08/11/2024,2024,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,12,45,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0071,09/11/2024,2024,CRAA D1A Rugby East,D1A,queens_charlotte_uni,Queens University of Charlotte Royals,navy_uni,Navy Midshipmen,,,USA,14,49,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0072,09/11/2024,2024,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,kutztown_uni,Kutztown University Golden Bears,,,USA,41,14,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0073,09/11/2024,2024,CRAA D1A Rugby East,D1,belmont_abbey_uni,Belmont Abbey College Crusaders,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,14,22,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0074,16/11/2024,2024,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,byu_uni,Brigham Young University Cougars,,,USA,43,28,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0075,16/11/2024,2024,CRAA D1A Midwest,D1A,adrian_uni,Adrian College Bulldogs,lindenwood_uni,Lindenwood University Lions,,,USA,11,69,FALSE,FALSE,NONE,CONFERENCE
+RH-2024-0076,16/11/2024,2024,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,dartmouth_uni,Dartmouth College Big Green,,,USA,41,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0077,23/11/2024,2024,USA Collegiate Rugby,D1A,cal_state_long_beach_uni,Long Beach State Beach,california_uni,California Golden Bears,,,USA,7,104,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2024-0078,23/11/2024,2024,NCR XVs National Championship,D1,thomas_more_uni,Thomas More University Saints,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,24,30,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0079,07/12/2024,2024,NCR XVs National Championship,D1,brown_uni,Brown University Bears,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,11,10,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2024-0080,07/12/2024,2024,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,life_uni,Life University Running Eagles,,,USA,22,24,TRUE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0001,11/01/2025,2025,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,grand_canyon_uni,Grand Canyon University Lopes,,,USA,92,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0002,18/01/2025,2025,USA Collegiate Rugby,D1A,cal_poly_uni,Cal Poly Mustangs,california_uni,California Golden Bears,,,USA,14,57,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0003,18/01/2025,2025,USA Collegiate Rugby,D1A,arizona_uni,University of Arizona Wildcats,saint_marys_uni,Saint Mary's California Gaels,,,USA,10,12,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0004,25/01/2025,2025,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,utah_valley_uni,Utah Valley University Wolverines,,,USA,128,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0005,01/02/2025,2025,CRAA D1A PAC,D1A,california_uni,California Golden Bears,arizona_uni,University of Arizona Wildcats,,,USA,46,0,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0006,08/02/2025,2025,CRAA D1A PAC,D1A,california_uni,California Golden Bears,ucla_uni,UCLA Bruins,,,USA,36,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0007,08/02/2025,2025,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,45,24,TRUE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0008,15/02/2025,2025,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,grand_canyon_uni,Grand Canyon University Lopes,,,USA,86,21,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0009,15/02/2025,2025,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,life_uni,Life University Running Eagles,,,USA,24,28,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0010,15/02/2025,2025,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,byu_uni,Brigham Young University Cougars,,,USA,60,28,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0011,22/02/2025,2025,USA Collegiate Rugby,D1A,navy_uni,Navy Midshipmen,california_uni,California Golden Bears,,,USA,27,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0012,23/02/2025,2025,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,central_washington_uni,Central Washington University Wildcats,,,USA,33,13,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0013,01/03/2025,2025,USA Collegiate Rugby,D1A,penn_state_uni,Penn State University Nittany Lions,navy_uni,Navy Midshipmen,,,USA,26,29,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0014,01/03/2025,2025,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,davenport_uni,Davenport University Panthers,,,USA,44,8,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0015,08/03/2025,2025,USA Collegiate Rugby,D1A,byu_uni,Brigham Young University Cougars,california_uni,California Golden Bears,,,USA,17,48,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0016,08/03/2025,2025,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,arizona_uni,University of Arizona Wildcats,,,USA,24,19,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0017,08/03/2025,2025,USA Collegiate Rugby,D1A,ucla_uni,UCLA Bruins,saint_marys_uni,Saint Mary's California Gaels,,,USA,22,12,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0018,15/03/2025,2025,USA Collegiate Rugby,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,navy_uni,Navy Midshipmen,,,USA,8,27,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0019,15/03/2025,2025,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,army_uni,Army West Point Black Knights,,,USA,24,19,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0020,19/03/2025,2025,USA Collegiate Rugby,D1A,cal_poly_uni,Cal Poly Mustangs,army_uni,Army West Point Black Knights,,,USA,39,31,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0021,21/03/2025,2025,USA Collegiate Rugby,D1A,byu_uni,Brigham Young University Cougars,lindenwood_uni,Lindenwood University Lions,,,USA,21,48,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0022,22/03/2025,2025,USA Collegiate Rugby,D1A,mary_washington_uni,University of Mary Washington Eagles,navy_uni,Navy Midshipmen,,,USA,22,27,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0023,22/03/2025,2025,USA Collegiate Rugby,D1A,california_uni,California Golden Bears,saint_marys_uni,Saint Mary's California Gaels,,,USA,48,45,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0024,26/03/2025,2025,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,mckendree_uni,McKendree University Bearcats,,,USA,54,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0025,05/04/2025,2025,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,45,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0026,05/04/2025,2025,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,colorado_state_uni,Colorado State University Rams,,,USA,76,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0027,05/04/2025,2025,CRAA D1A National Championship,D1A,lindenwood_uni,Lindenwood University Lions,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,24,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0028,05/04/2025,2025,CRAA D1A National Championship,D1A,army_uni,Army West Point Black Knights,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,25,13,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0029,05/04/2025,2025,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,ucla_uni,UCLA Bruins,,,USA,24,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0030,12/04/2025,2025,CRAA D1A National Championship,D1A,navy_uni,Navy Midshipmen,lindenwood_uni,Lindenwood University Lions,,,USA,3,10,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0031,12/04/2025,2025,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,arizona_uni,University of Arizona Wildcats,,,USA,74,45,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0032,12/04/2025,2025,CRAA D1A National Championship,D1A,life_uni,Life University Running Eagles,army_uni,Army West Point Black Knights,,,USA,18,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0033,12/04/2025,2025,CRAA D1A National Championship,D1A,saint_marys_uni,Saint Mary's California Gaels,central_washington_uni,Central Washington University Wildcats,,,USA,53,48,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0034,19/04/2025,2025,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,saint_marys_uni,Saint Mary's California Gaels,,,USA,38,27,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0035,19/04/2025,2025,CRAA D1A National Championship,D1A,life_uni,Life University Running Eagles,lindenwood_uni,Lindenwood University Lions,,,USA,31,7,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0036,03/05/2025,2025,CRAA D1A National Championship,D1A,california_uni,California Golden Bears,life_uni,Life University Running Eagles,,,USA,55,38,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2025-0037,06/09/2025,2025,USA Collegiate Rugby,D1A,marian_uni,Marian University Knights,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,12,57,TRUE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0038,12/09/2025,2026,USA Collegiate Rugby,D1A,army_uni,Army West Point Black Knights,walsh_uni,Walsh University Cavaliers,,,USA,59,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0039,13/09/2025,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,mary_washington_uni,University of Mary Washington Eagles,,,USA,65,3,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0040,13/09/2025,2025,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,belmont_abbey_uni,Belmont Abbey College Crusaders,,,USA,40,11,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0041,20/09/2025,2026,CRAA D1A Rugby East,D1A,life_uni,Life University Running Eagles,army_uni,Army West Point Black Knights,,,USA,35,7,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0042,20/09/2025,2025,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens University of Charlotte Royals,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,29,32,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0043,27/09/2025,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,59,19,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0044,27/09/2025,2026,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,marian_uni,Marian University Knights,,,USA,38,31,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0045,27/09/2025,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,southern_virginia_uni,Southern Virginia University Knights,,,USA,51,25,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0046,27/09/2025,2025,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,kutztown_uni,Kutztown University Golden Bears,,,USA,46,13,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0047,03/10/2025,2025,NCR Atlantic Rugby Conference D1,D1,walsh_uni,Walsh University Cavaliers,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,25,25,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0048,04/10/2025,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,life_uni,Life University Running Eagles,,,USA,29,21,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0049,04/10/2025,2026,CRAA D1A Rugby East,D1A,mary_washington_uni,University of Mary Washington Eagles,army_uni,Army West Point Black Knights,,,USA,7,32,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0050,18/10/2025,2026,USA Collegiate Rugby,D1A,iowa_central_uni,Iowa Central Community College Tritons,lindenwood_uni,Lindenwood University Lions,,,USA,0,74,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0051,25/10/2025,2026,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,navy_uni,Navy Midshipmen,,,USA,7,36,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0052,25/10/2025,2026,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,army_uni,Army West Point Black Knights,,,USA,15,24,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0053,25/10/2025,2025,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,wheeling_uni,Wheeling University Cardinals,,,USA,50,25,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0054,29/10/2025,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,lindenwood_uni,Lindenwood University Lions,,,USA,0,89,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0055,31/10/2025,2026,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,southern_nazarene_uni,Southern Nazarene University Crimson Storm,,,USA,36,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0056,07/11/2025,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,penn_state_uni,Penn State University Nittany Lions,,,USA,55,14,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0057,07/11/2025,2025,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens University of Charlotte Royals,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,26,22,TRUE,TRUE,NONE,CONFERENCE_FINAL
+RH-2025-0058,08/11/2025,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,10,50,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0059,08/11/2025,2026,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,uc_santa_cruz_uni,UC Santa Cruz Banana Slugs,,,USA,95,5,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0060,15/11/2025,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,navy_uni,Navy Midshipmen,,,USA,16,21,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0061,15/11/2025,2026,USA Collegiate Rugby,D1A,cal_state_long_beach_uni,Long Beach State Beach,saint_marys_uni,Saint Mary's California Gaels,,,USA,3,53,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0062,16/11/2025,2025,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,southern_nazarene_uni,Southern Nazarene University Crimson Storm,,,USA,44,17,FALSE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0063,22/11/2025,2026,CRAA D1A Midwest,D1A,arkansas_state_uni,Arkansas State University Red Wolves,lindenwood_uni,Lindenwood University Lions,,,USA,17,33,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0064,22/11/2025,2025,NCR XVs National Championship,D1,brown_uni,Brown University Bears,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,7,51,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0065,23/11/2025,2026,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,uc_santa_barbara_uni,UC Santa Barbara Gauchos,,,USA,118,0,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0066,06/12/2025,2025,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,walsh_uni,Walsh University Cavaliers,,,USA,33,8,TRUE,FALSE,NONE,NATIONAL_PLAYOFF
+RH-2025-0067,06/12/2025,2026,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,santa_clara_uni,Santa Clara University Broncos,,,USA,119,3,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2025-0068,13/12/2025,2025,NCR XVs National Championship,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,queens_charlotte_uni,Queens University of Charlotte Royals,,,USA,55,19,TRUE,TRUE,NONE,NATIONAL_FINAL
+RH-2026-0001,14/02/2026,2026,CRAA D1A Midwest,D1A,arkansas_state_uni,Arkansas State University Red Wolves,lindenwood_uni,Lindenwood University Lions,,,USA,25,45,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0002,21/02/2026,2026,CRAA D1A California,D1A,sacramento_state_uni,Sacramento State University Hornets,saint_marys_uni,Saint Mary's California Gaels,,,USA,6,141,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0003,28/02/2026,2026,CRAA D1A California,D1A,cal_poly_uni,Cal Poly Mustangs,saint_marys_uni,Saint Mary's California Gaels,,,USA,12,57,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0004,07/03/2026,2026,USA Collegiate Rugby,D1A,saint_marys_uni,Saint Mary's California Gaels,ucla_uni,UCLA Bruins,,,USA,91,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2026-0005,20/03/2026,2026,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,mckendree_uni,McKendree University Bearcats,,,USA,57,0,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0006,21/03/2026,2026,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,davenport_uni,Davenport University Panthers,,,USA,70,19,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0007,04/04/2026,2026,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,iowa_state_uni,Iowa State University Cyclones,,,USA,29,31,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2026-0008,19/09/2026,2026,CRAA D1A Rugby East,D1A,mary_washington_uni,University of Mary Washington Eagles,navy_uni,Navy Midshipmen,,,USA,6,55,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0009,26/09/2026,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,army_uni,Army West Point Black Knights,,,USA,26,14,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0010,03/10/2026,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,southern_virginia_uni,Southern Virginia University Knights,,,USA,64,8,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0011,03/10/2026,2026,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,army_uni,Army West Point Black Knights,,,USA,8,43,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0012,09/10/2026,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,66,8,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0013,10/10/2026,2026,CRAA D1A Rugby East,D1A,life_uni,Life University Running Eagles,navy_uni,Navy Midshipmen,,,USA,10,27,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0014,10/10/2026,2026,USA Collegiate Rugby,D1A,ohio_state_uni,Ohio State University Buckeyes,lindenwood_uni,Lindenwood University Lions,,,USA,21,41,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2026-0015,17/10/2026,2026,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,navy_uni,Navy Midshipmen,,,USA,10,62,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0016,17/10/2026,2026,CRAA D1A Rugby East,D1A,southern_virginia_uni,Southern Virginia University Knights,army_uni,Army West Point Black Knights,,,USA,17,49,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0017,30/10/2026,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,17,36,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0018,31/10/2026,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,penn_state_uni,Penn State University Nittany Lions,,,USA,64,0,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0019,31/10/2026,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,mary_washington_uni,University of Mary Washington Eagles,,,USA,64,26,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0020,07/11/2026,2026,USA Collegiate Rugby,D1A,uc_santa_cruz_uni,UC Santa Cruz Banana Slugs,saint_marys_uni,Saint Mary's California Gaels,,,USA,0,96,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2026-0021,14/11/2026,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,lindenwood_uni,Lindenwood University Lions,,,USA,21,45,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0022,14/11/2026,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,life_uni,Life University Running Eagles,,,USA,34,17,FALSE,FALSE,NONE,CONFERENCE
+RH-2026-0023,20/11/2026,2026,CRAA D1A Midwest,D1A,lindenwood_uni,Lindenwood University Lions,arkansas_state_uni,Arkansas State University Red Wolves,,,USA,46,24,FALSE,FALSE,NONE,CONFERENCE

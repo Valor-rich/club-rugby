@@ -505,3 +505,205 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,nyac_prem,american-rugby-premiership,D1,,,
 2026,mystic_river_prem,american-rugby-premiership,D1,,,
 2026,life_university_prem,american-rugby-premiership,D1,,,
+2021,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2021,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2021,walsh_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2021,navy_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2021,st_bonaventure_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2021,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2021,kutztown_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2021,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2021,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2021,st_bonaventure_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2021,mary_washington_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2021,kutztown_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2021,penn_state_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2022,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2022,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2022,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2022,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2022,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2022,arizona_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2022,california_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2022,arkansas_state_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2022,ucla_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2022,utah_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2022,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2022,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2022,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,navy_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,california_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,central_washington_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,arkansas_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,army_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,byu_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2022,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,kutztown_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2022,navy_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,southern_virginia_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,st_bonaventure_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2022,walsh_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2022,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2022,mount_st_marys_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,mary_washington_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,indiana_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2022,st_bonaventure_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2022,brown_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2023,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2023,uc_davis_uni,craa-d1a-california,D1A,,CRAA,California
+2023,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2023,california_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2023,ucla_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2023,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2023,utah_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2023,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2023,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2023,arizona_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2023,arkansas_state_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2023,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2023,uc_santa_cruz_uni,craa-d1a-california,D1A,,CRAA,California
+2023,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2023,california_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,cal_poly_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,army_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,davenport_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,navy_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,byu_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2023,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2023,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2023,st_bonaventure_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2023,kutztown_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2023,navy_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2023,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2023,notre_dame_college_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2023,life_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2023,mckendree_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2023,lindenwood_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2023,mount_st_marys_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2023,adrian_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2023,mary_washington_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2023,davenport_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2023,wheeling_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2023,st_bonaventure_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2023,brown_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2023,notre_dame_college_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2024,uc_davis_uni,craa-d1a-california,D1A,,CRAA,California
+2024,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2024,ucla_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2024,california_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2024,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2024,arizona_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2024,utah_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2024,lindenwood_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2024,davenport_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2024,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2024,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2024,mckendree_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2024,adrian_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2024,navy_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,mary_washington_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,california_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,cal_poly_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,mount_st_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,army_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,grand_canyon_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,arkansas_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,byu_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2024,navy_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,mount_st_marys_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,st_bonaventure_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2024,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,mary_washington_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,southern_virginia_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,walsh_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2024,life_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2024,kutztown_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2024,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2024,belmont_abbey_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
+2024,st_bonaventure_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2024,dartmouth_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2024,thomas_more_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2024,brown_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2025,california_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2025,arizona_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2025,ucla_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2025,lindenwood_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2025,davenport_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2025,mckendree_uni,craa-d1a-midwest,D1A,,CRAA,Midwest
+2025,navy_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,penn_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,california_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,colorado_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,arkansas_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,army_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,mount_st_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,ucla_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,arizona_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,central_washington_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2025,st_bonaventure_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
+2025,belmont_abbey_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
+2025,queens_charlotte_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
+2025,kutztown_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
+2025,walsh_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
+2025,wheeling_uni,ncr-arc-d1,D1,,NCR,Atlantic Rugby Conference
+2025,st_bonaventure_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2025,southern_nazarene_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2025,brown_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2025,walsh_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2025,queens_charlotte_uni,ncr-xvs-nationals-d1,D1,,NCR,National Championship
+2021,mount_st_marys_uni,usa-collegiate-pending,,,,
+2021,air_force_uni,usa-collegiate-pending,,,,
+2021,syracuse_uni,usa-collegiate-pending,,,,
+2021,southern_virginia_uni,usa-collegiate-pending,,,,
+2021,dartmouth_uni,usa-collegiate-pending,,,,
+2021,saint_marys_uni,usa-collegiate-pending,,,,
+2021,life_uni,usa-collegiate-pending,,,,
+2022,uc_santa_barbara_uni,usa-collegiate-pending,,,,
+2022,grand_canyon_uni,usa-collegiate-pending,,,,
+2022,citadel_uni,usa-collegiate-pending,,,,
+2022,virginia_tech_uni,usa-collegiate-pending,,,,
+2022,air_force_uni,usa-collegiate-pending,,,,
+2022,iowa_central_uni,usa-collegiate-pending,,,,
+2022,marian_uni,usa-collegiate-pending,,,,
+2022,mckendree_uni,usa-collegiate-pending,,,,
+2022,cal_state_long_beach_uni,usa-collegiate-pending,,,,
+2023,uc_santa_barbara_uni,usa-collegiate-pending,,,,
+2023,grand_canyon_uni,usa-collegiate-pending,,,,
+2023,central_washington_uni,usa-collegiate-pending,,,,
+2023,delaware_uni,usa-collegiate-pending,,,,
+2023,indiana_uni,usa-collegiate-pending,,,,
+2023,principia_uni,usa-collegiate-pending,,,,
+2023,southern_nazarene_uni,usa-collegiate-pending,,,,
+2023,air_force_uni,usa-collegiate-pending,,,,
+2023,iowa_central_uni,usa-collegiate-pending,,,,
+2023,cal_state_long_beach_uni,usa-collegiate-pending,,,,
+2024,uc_santa_barbara_uni,usa-collegiate-pending,,,,
+2024,tennessee_uni,usa-collegiate-pending,,,,
+2024,boston_college_uni,usa-collegiate-pending,,,,
+2024,central_washington_uni,usa-collegiate-pending,,,,
+2024,marian_uni,usa-collegiate-pending,,,,
+2024,maryland_uni,usa-collegiate-pending,,,,
+2024,indiana_uni,usa-collegiate-pending,,,,
+2024,principia_uni,usa-collegiate-pending,,,,
+2024,air_force_uni,usa-collegiate-pending,,,,
+2024,iowa_central_uni,usa-collegiate-pending,,,,
+2024,southern_nazarene_uni,usa-collegiate-pending,,,,
+2024,cal_state_long_beach_uni,usa-collegiate-pending,,,,
+2025,grand_canyon_uni,usa-collegiate-pending,,,,
+2025,utah_valley_uni,usa-collegiate-pending,,,,
+2025,byu_uni,usa-collegiate-pending,,,,
+2025,mary_washington_uni,usa-collegiate-pending,,,,
+2025,marian_uni,usa-collegiate-pending,,,,
