@@ -2728,3 +2728,9 @@ CAL-HIST-2023-0022,04/02/2023,2023,CRAA D1A California,D1A,uc_santa_barbara_uni,
 CAL-HIST-2023-0023,04/02/2023,2023,CRAA D1A California,D1A,santa_clara_uni,Santa Clara University Broncos,cal_poly_uni,Cal Poly Mustangs,Santa Clara University,Santa Clara,USA,26,52,FALSE,FALSE,NONE,CONFERENCE
 CAL-HIST-2023-0024,28/01/2023,2023,CRAA D1A California,D1A,uc_santa_cruz_uni,UC Santa Cruz Banana Slugs,uc_davis_uni,UC Davis Aggies,UC Santa Cruz,Santa Cruz,USA,22,20,FALSE,FALSE,NONE,CONFERENCE
 CAL-HIST-2022-0001,19/11/2022,2022,CRAA D1A California,D1A,cal_state_long_beach_uni,Long Beach State Beach,cal_poly_uni,Cal Poly Mustangs,California State Long beach University,Long Beach,USA,20,48,FALSE,FALSE,NONE,CONFERENCE
+RX-D1A-2023-0001,25/03/2023,2023,USA Collegiate Rugby,D1A,ucla_uni,UCLA Bruins,cal_poly_uni,Cal Poly Mustangs,UCLA,Los Angeles,USA,36,27,FALSE,FALSE,NONE,NON_CONFERENCE
+RX-D1A-2023-0002,11/03/2023,2023,CRAA D1A PAC,D1A,utah_uni,University of Utah Utes,ucla_uni,UCLA Bruins,Regional Athletic Complex,Salt Lake City,USA,17,56,FALSE,FALSE,NONE,CONFERENCE
+RX-D1A-2023-0003,04/03/2023,2023,CRAA D1A PAC,D1A,ucla_uni,UCLA Bruins,arizona_uni,University of Arizona Wildcats,UCLA,Los Angeles,USA,27,32,FALSE,FALSE,NONE,CONFERENCE
+RX-D1A-2023-0004,04/02/2023,2023,CRAA D1A PAC,D1A,arizona_uni,University of Arizona Wildcats,utah_uni,University of Utah Utes,University of Arizona,Tucson,USA,95,5,FALSE,FALSE,NONE,CONFERENCE
+RX-D1A-2023-0005,04/02/2023,2023,USA Collegiate Rugby,D1A,ucla_uni,UCLA Bruins,central_washington_uni,Central Washington University Wildcats,UCLA,Los Angeles,USA,21,52,FALSE,FALSE,NONE,NON_CONFERENCE
+RX-D1A-2023-0006,21/01/2023,2023,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon University Lopes,ucla_uni,UCLA Bruins,Grand Canyon University Stadium,Phoenix,USA,24,14,FALSE,FALSE,NONE,NON_CONFERENCE
