@@ -214,7 +214,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,thomas_more_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,drury_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,adrian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
-2026,texas_am_uni,usa-collegiate-pending,,,,
 2026,southern_nazarene_uni,ncr-d1-independents,D1,,NCR,Independent
 2026,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
 2026,byu_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
@@ -673,7 +672,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2023,air_force_uni,usa-collegiate-pending,,,,
 2023,iowa_central_uni,usa-collegiate-pending,,,,
 2024,tennessee_uni,usa-collegiate-pending,,,,
-2024,boston_college_uni,usa-collegiate-pending,,,,
 2024,central_washington_uni,usa-collegiate-pending,,,,
 2024,marian_uni,usa-collegiate-pending,,,,
 2024,maryland_uni,usa-collegiate-pending,,,,
@@ -827,3 +825,44 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,roanoke_uni,ncr-southern-rugby-conference,D3,,NCR,DIII
 2026,unc_wilmington_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
 2026,nc_state_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
+2026,texas_state_uni,ncr-lonestar,D1AA,,NCR,Tier 1
+2026,baylor_uni,ncr-lonestar,D1AA,,NCR,Tier 1
+2026,rice_uni,ncr-lonestar,D1AA,,NCR,Tier 1
+2026,sam_houston_state_uni,ncr-lonestar,D1AA,,NCR,Tier 1
+2026,texas_am_uni,ncr-lonestar,D1AA,,NCR,Tier 1
+2026,texas_uni,ncr-lonestar,D1AA,,NCR,Tier 1
+2026,texas_tech_uni,ncr-lonestar,D1AA,,NCR,Tier 2
+2026,north_texas_uni,ncr-lonestar,D1AA,,NCR,Tier 2
+2026,texas_am_corpus_christi_uni,ncr-lonestar,D3,,NCR,Tier 2
+2026,university_of_dallas_uni,ncr-lonestar,D3,,NCR,Tier 2
+2026,angelo_state_uni,ncr-lonestar,D2,,NCR,Tier 2
+2026,utsa_uni,ncr-lonestar,D1AA,,NCR,Tier 2
+2026,houston_uni,ncr-lonestar,D1AA,,NCR,Tier 3
+2026,ut_dallas_uni,ncr-lonestar,D1AA,,NCR,Tier 3
+2026,st_edwards_uni,ncr-lonestar,D3,,NCR,Tier 3
+2026,tcu_uni,ncr-lonestar,D2,,NCR,Tier 3
+2026,letourneau_uni,ncr-lonestar,D3,,NCR,Tier 3
+2026,smu_uni,ncr-lonestar,D2,,NCR,Tier 3
+2026,rit_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,cornell_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,suny_oswego_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,albany_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,nazareth_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,binghamton_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,stony_brook_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,marist_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,rpi_uni,ncr-liberty-d1,D2,,NCR,Division II
+2026,boston_college_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,northeastern_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,iona_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,buffalo_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,harvard_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,uconn_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,yale_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,umass_amherst_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,columbia_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,babson_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,princeton_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,rhode_island_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,niagara_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2024,boston_college_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
