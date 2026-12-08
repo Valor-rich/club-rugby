@@ -149,3 +149,8 @@
 .competition-feature-card .competition-title-row{display:block;text-align:center;min-height:80px;margin:0 0 18px}
 .competition-feature-card .competition-title-row h3{margin:0 0 8px}
 @media(max-width:560px){.competition-feature-card .competition-logo-area{height:140px}.competition-feature-card .competition-logo{width:132px;height:132px}}
+
+/* Larger directory logos; country remains in the card header. */
+.competition-feature-card .competition-logo-area{height:224px;margin:0 0 14px}
+.competition-feature-card .competition-logo{width:216px;height:216px;max-width:100%;padding:0;object-fit:contain}
+@media(max-width:560px){.competition-feature-card .competition-logo-area{height:204px}.competition-feature-card .competition-logo{width:196px;height:196px}}
