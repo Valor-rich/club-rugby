@@ -189,12 +189,12 @@ alabama_uni,University of Alabama Crimson Tide,SEC Rugby Conference,assets/logos
 auburn_uni,Auburn University Tigers,SEC Rugby Conference,assets/logos/,Auburn,Alabama,USA,,,,,,,,,,,,,,,,,University,NCR,Auburn University,Tigers
 georgia_uni,University of Georgia Bulldogs,SEC Rugby Conference,assets/logos/,Athens,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,University of Georgia,Bulldogs
 kennesaw_uni,Kennesaw State University Owls,SEC Rugby Conference,assets/logos/,Kennesaw,Georgia,USA,,,,,,,,,,,,,,,,,University,NCR,Kennesaw State University,Owls
-lander_uni,Lander University Bearcats,USA Collegiate Rugby,assets/logos/,Greenwood,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Lander University,Bearcats
+lander_uni,Lander University Bearcats,NCR Southern Rugby Conference,assets/logos/,Greenwood,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,Lander University,Bearcats
 memphis_uni,University of Memphis Tigers,SEC Rugby Conference,assets/logos/,Memphis,Tennessee,USA,,,,,,,,,,,,,,,,,University,,University of Memphis,Tigers
 tennessee_tech_uni,Tennessee Tech University Golden Eagles,SEC Rugby Conference,assets/logos/,Cookeville,Tennessee,USA,,,,,,,,,,,,,,,,,University,,Tennessee Technological University,Golden Eagles
 florida_uni,University of Florida Gators,CRAA D1AA Florida,assets/logos/,Gainesville,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Florida,Gators
-virginia_tech_uni,Virginia Tech Hokies,CRAA D1A Rugby East,assets/logos/,Blacksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,CRAA,Virginia Polytechnic Institute and State University,Hokies
-coastal_carolina_uni,Coastal Carolina University Chanticleers,USA Collegiate Rugby,assets/logos/,Conway,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Coastal Carolina University,Chanticleers
+virginia_tech_uni,Virginia Tech Hokies,NCR Southern Rugby Conference,assets/logos/,Blacksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,Virginia Polytechnic Institute and State University,Hokies
+coastal_carolina_uni,Coastal Carolina University Chanticleers,NCR Southern Rugby Conference,assets/logos/,Conway,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,Coastal Carolina University,Chanticleers
 cincinnati_uni,University of Cincinnati Bearcats,NCR Mid-American Conference Men's Rugby D1AA,assets/logos/,Cincinnati,Ohio,USA,,,,,,,,,,,,,,,,,University,NCR,University of Cincinnati,Bearcats
 american_river_uni,American River College Beavers,CRAA D1AA Northern California,assets/logos/,Sacramento,California,USA,American River College,,,,,,,,,,,,,,,,University,CRAA,American River College,Beavers
 san_jose_state_uni,San Jose State University Spartans,CRAA D1AA Northern California,assets/logos/,San Jose,California,USA,San Jose State University,,,,,,,,,,,,,,,,University,CRAA,San Jose State University,Spartans
@@ -206,11 +206,11 @@ claremont_uni,Claremont Colleges Lions,CRAA D1AA Southwest,assets/logos/,Claremo
 nevada_reno_uni,University of Nevada Wolf Pack,CRAA D1AA Northern California,assets/logos/,Reno,Nevada,USA,"University of Nevada, Reno",,,,,,,,,,,,,,,,University,CRAA,"University of Nevada, Reno",Wolf Pack
 stanford_uni,Stanford University Cardinal,CRAA D1AA Northern California,assets/logos/,Stanford,California,USA,Steuber Rugby Stadium,,,,,,,,,,,,,,,,University,CRAA,Stanford University,Cardinal
 fresno_state_uni,Fresno State Bulldogs,CRAA D1AA Northern California,assets/logos/,Fresno,California,USA,Kinesiology Field,,,,,,,,,,,,,,,,University,CRAA,"California State University, Fresno",Bulldogs
-east_carolina_uni,East Carolina University Pirates,USA Collegiate Rugby,assets/logos/,Greenville,North Carolina,USA,,,,,,,,,,,,,,,,,University,,East Carolina University,Pirates
-charlotte_uni,UNC Charlotte 49ers,USA Collegiate Rugby,assets/logos/,Charlotte,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina at Charlotte,49ers
-vmi_uni,Virginia Military Institute Keydets,USA Collegiate Rugby,assets/logos/,Lexington,Virginia,USA,,,,,,,,,,,,,,,,,University,,Virginia Military Institute,Keydets
-north_carolina_uni,UNC Chapel Hill Tar Heels,USA Collegiate Rugby,assets/logos/,Chapel Hill,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina at Chapel Hill,Tar Heels
-unc_wilmington_uni,UNC Wilmington Seahawks,USA Collegiate Rugby,assets/logos/,Wilmington,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina Wilmington,Seahawks
+east_carolina_uni,East Carolina University Pirates,NCR Southern Rugby Conference,assets/logos/,Greenville,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,East Carolina University,Pirates
+charlotte_uni,UNC Charlotte 49ers,NCR Southern Rugby Conference,assets/logos/,Charlotte,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,University of North Carolina at Charlotte,49ers
+vmi_uni,Virginia Military Institute Keydets,NCR Southern Rugby Conference,assets/logos/,Lexington,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,Virginia Military Institute,Keydets
+north_carolina_uni,UNC Chapel Hill Tar Heels,NCR Southern Rugby Conference,assets/logos/,Chapel Hill,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,University of North Carolina at Chapel Hill,Tar Heels
+unc_wilmington_uni,UNC Wilmington Seahawks,NCR Southern Rugby Conference,assets/logos/,Wilmington,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,University of North Carolina Wilmington,Seahawks
 puketapapa_roskill_prem,Puketapapa Roskill,ARU Gallaher Shield,assets/logos/,Auckland,,New Zealand,Fearon Park,,,,,,21a Fearon Avenue,Mount Roskill,1041,,,User supplied venue,,Auckland Rugby Union,,Blues,Traditional,,,
 waitakere_city_prem,Waitakere City,ARU Gallaher Shield,assets/logos/,Auckland,,New Zealand,Trust Stadium,,,,,,Central Park,Henderson,,,,User supplied venue,,Auckland Rugby Union,,Blues,Traditional,,,
 east_tamaki_prem,East Tamaki,ARU Gallaher Shield,assets/logos/,Auckland,,New Zealand,East Tamaki Reserve,,,,,,,East Tamaki,,,,User supplied venue,,Auckland Rugby Union,,Blues,Traditional,,,
@@ -256,7 +256,7 @@ miami_tridents_prem,Miami Tridents RFC,American Rugby Premiership,,Miami,Florida
 old_blue_prem,Old Blue RFC,American Rugby Premiership,,New York,New York,USA,Baker Athletic Complex,https://www.oldbluerugby.com/,,,,,,,,,,,,,,,Traditional,,,
 charlotte_prem,Charlotte Rugby Club,American Rugby Premiership,,Charlotte,North Carolina,USA,Skillbeck Athletic Grounds,,,,,,,,,,,,,,,,Traditional,,,
 central_washington_uni,Central Washington University Wildcats,CRAA D1AA Northwest,,Ellensburg,Washington,USA,,,,,,,,,,,,,,,,,University,CRAA,Central Washington University,Wildcats
-citadel_uni,The Citadel Bulldogs,USA Collegiate Rugby,,Charleston,South Carolina,USA,,,,,,,,,,,,,,,,,University,,The Citadel,Bulldogs
+citadel_uni,The Citadel Bulldogs,NCR Southern Rugby Conference,,Charleston,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,The Citadel,Bulldogs
 delaware_uni,University of Delaware Blue Hens,USA Collegiate Rugby,,Newark,Delaware,USA,,,,,,,,,,,,,,,,,University,,University of Delaware,Blue Hens
 principia_uni,Principia College Thunder Chickens,CRAA D1AA Heart of America,,Elsah,Illinois,USA,,,,,,,,,,,,,,,,,University,CRAA,Principia College,Thunder Chickens
 notre_dame_college_uni,Notre Dame College Falcons,CRAA D1A Rugby East,,South Euclid,Ohio,USA,,,,,,,,,,,,,,,,,University,CRAA,Notre Dame College,Falcons
@@ -280,3 +280,25 @@ oregon_uni,University of Oregon Ducks,CRAA D1AA Northwest,,Eugene,Oregon,USA,,,,
 washington_uni,University of Washington Huskies,CRAA D1AA Northwest,,Seattle,Washington,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Washington,Huskies
 uhsp_uni,University of Health Sciences and Pharmacy Eutectics,CRAA D1AA Heart of America,,St. Louis,Missouri,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Health Sciences and Pharmacy in St. Louis,Eutectics
 florida_state_reserves_uni,Florida State University Seminoles (D2),Florida Collegiate Conference D2,,Tallahassee,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida State University,Seminoles
+hampden_sydney_uni,Hampden-Sydney College Tigers,NCR Southern Rugby Conference,,Hampden-Sydney,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+virginia_commonwealth_uni,Virginia Commonwealth University Rams,NCR Southern Rugby Conference,,Richmond,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+emory_henry_uni,Emory & Henry University Wasps,NCR Southern Rugby Conference,,Emory,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+duke_uni,Duke University Blue Devils,NCR Southern Rugby Conference,,Durham,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+washington_lee_uni,Washington and Lee University Generals,NCR Southern Rugby Conference,,Lexington,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+elon_uni,Elon University Phoenix,NCR Southern Rugby Conference,,Elon,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+richmond_uni,University of Richmond Spiders,NCR Southern Rugby Conference,,Richmond,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+wake_forest_uni,Wake Forest University Demon Deacons,NCR Southern Rugby Conference,,Winston-Salem,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+western_carolina_uni,Western Carolina University Catamounts,NCR Southern Rugby Conference,,Cullowhee,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+christendom_uni,Christendom College Crusaders,NCR Southern Rugby Conference,,Front Royal,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+christopher_newport_uni,Christopher Newport University Captains,NCR Southern Rugby Conference,,Newport News,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+william_mary_uni,William & Mary Tribe,NCR Southern Rugby Conference,,Williamsburg,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+college_of_charleston_uni,College of Charleston Cougars,NCR Southern Rugby Conference,,Charleston,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+furman_uni,Furman University Paladins,NCR Southern Rugby Conference,,Greenville,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+unc_greensboro_uni,UNC Greensboro Spartans,NCR Southern Rugby Conference,,Greensboro,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+radford_uni,Radford University Highlanders,NCR Southern Rugby Conference,,Radford,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+james_madison_uni,James Madison University Dukes,USA Collegiate Rugby,,Harrisonburg,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+virginia_uni,University of Virginia Cavaliers,NCR Southern Rugby Conference,,Charlottesville,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+appalachian_state_uni,Appalachian State University Mountaineers,NCR Southern Rugby Conference,,Boone,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+roanoke_uni,Roanoke College Maroons,NCR Southern Rugby Conference,,Salem,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+nc_state_uni,North Carolina State University Wolfpack,NCR Southern Rugby Conference,,Raleigh,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
+tennessee_third_uni,University of Tennessee Third XV,USA Collegiate Rugby,,Knoxville,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,,

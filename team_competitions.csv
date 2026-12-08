@@ -280,9 +280,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,auburn_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,georgia_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,kennesaw_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
-2026,lander_uni,usa-collegiate-pending,,,,
-2026,virginia_tech_uni,usa-collegiate-pending,,,,
-2026,coastal_carolina_uni,usa-collegiate-pending,,,,
 2026,louisville_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
 2026,bowling_green_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
 2026,western_michigan_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
@@ -298,11 +295,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2025,nevada_reno_uni,craa-california-d1aa,D1AA,,CRAA,California
 2025,stanford_uni,craa-california-d1aa,D1AA,,CRAA,California
 2025,fresno_state_uni,craa-california-d1aa,D1AA,,CRAA,California
-2026,east_carolina_uni,usa-collegiate-pending,,,,
-2026,charlotte_uni,usa-collegiate-pending,,,,
-2026,vmi_uni,usa-collegiate-pending,,,,
-2026,north_carolina_uni,usa-collegiate-pending,,,,
-2026,unc_wilmington_uni,usa-collegiate-pending,,,,
 2026,wingate_uni,ncr-d1-independents,D1,,NCR,Independent
 2026,ucla_uni,ncr-d1-independents,D1,,NCR,Independent
 2026,brown_uni,ncr-scholars-cup-d1,D1,,NCR,Scholars Cup
@@ -805,3 +797,34 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,san_jose_state_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
 2026,american_river_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
 2026,western_washington_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
+2026,hampden_sydney_uni,ncr-southern-rugby-conference,D3,,NCR,DIII West
+2026,virginia_commonwealth_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
+2026,emory_henry_uni,ncr-southern-rugby-conference,D3,,NCR,DIII East
+2026,duke_uni,ncr-southern-rugby-conference,D3,,NCR,DIII West
+2026,north_carolina_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
+2026,washington_lee_uni,ncr-southern-rugby-conference,D3,,NCR,DIII East
+2026,elon_uni,ncr-southern-rugby-conference,D3,,NCR,DIII West
+2026,richmond_uni,ncr-southern-rugby-conference,D3,,NCR,DIII North
+2026,wake_forest_uni,ncr-southern-rugby-conference,D3,,NCR,DIII West
+2026,western_carolina_uni,ncr-southern-rugby-conference,D2,,NCR,DIII South
+2026,citadel_uni,ncr-southern-rugby-conference,D3,,NCR,DIII South
+2026,christendom_uni,ncr-southern-rugby-conference,D3,,NCR,DIII North
+2026,christopher_newport_uni,ncr-southern-rugby-conference,D3,,NCR,DIII North
+2026,william_mary_uni,ncr-southern-rugby-conference,D3,,NCR,DIII North
+2026,vmi_uni,ncr-southern-rugby-conference,D3,,NCR,DIII East
+2026,coastal_carolina_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
+2026,college_of_charleston_uni,ncr-southern-rugby-conference,D3,,NCR,DIII South
+2026,lander_uni,ncr-southern-rugby-conference,D1,,NCR,Hybrid
+2026,furman_uni,ncr-southern-rugby-conference,D3,,NCR,DIII South
+2026,unc_greensboro_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
+2026,radford_uni,ncr-southern-rugby-conference,D3,,NCR,DIII East
+2026,james_madison_uni,usa-collegiate-pending,,,,
+2026,virginia_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
+2026,east_carolina_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
+2026,virginia_tech_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
+2026,appalachian_state_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
+2026,charlotte_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
+2026,roanoke_uni,ncr-southern-rugby-conference,D3,,NCR,DIII
+2026,unc_wilmington_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
+2026,nc_state_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
+2026,tennessee_third_uni,usa-collegiate-pending,,,,
