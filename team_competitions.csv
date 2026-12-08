@@ -206,7 +206,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,illinois_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,grand_valley_state_dev_uni,usa-collegiate-pending,,,,
 2026,trine_uni,usa-collegiate-pending,,,,
-2026,iowa_uni,usa-collegiate-pending,,,,
 2026,marian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,aquinas_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,indiana_tech_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
@@ -215,7 +214,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,thomas_more_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,drury_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,adrian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
-2026,iowa_state_uni,usa-collegiate-pending,,,,
 2026,texas_am_uni,usa-collegiate-pending,,,,
 2026,southern_nazarene_uni,ncr-d1-independents,D1,,NCR,Independent
 2026,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
@@ -283,7 +281,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,georgia_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,kennesaw_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,lander_uni,usa-collegiate-pending,,,,
-2026,florida_uni,usa-collegiate-pending,,,,
 2026,virginia_tech_uni,usa-collegiate-pending,,,,
 2026,coastal_carolina_uni,usa-collegiate-pending,,,,
 2026,louisville_uni,ncr-mac-d1aa,D1AA,,NCR,Mid-American Conference
@@ -432,9 +429,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2025,mahurangi_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2025,kumeu_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2026,loyola_new_orleans_uni,usa-collegiate-pending,D1AA,,CRAA,
-2026,usc_uni,usa-collegiate-pending,D1AA,,CRAA,
-2026,millennia_atlantic_uni,usa-collegiate-pending,D1AA,,CRAA,
-2026,florida_state_uni,usa-collegiate-pending,D1AA,,CRAA,
 2026,uc_san_diego_uni,usa-collegiate-pending,,,,
 2025,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,East
 2025,notre_dame_uni,ncr-big-ten-d1,D1,,NCR,East
@@ -674,13 +668,10 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2022,uc_santa_barbara_uni,usa-collegiate-pending,,,,
 2022,grand_canyon_uni,usa-collegiate-pending,,,,
 2022,citadel_uni,usa-collegiate-pending,,,,
-2022,virginia_tech_uni,usa-collegiate-pending,,,,
 2022,air_force_uni,usa-collegiate-pending,,,,
 2022,iowa_central_uni,usa-collegiate-pending,,,,
 2022,marian_uni,usa-collegiate-pending,,,,
 2022,mckendree_uni,usa-collegiate-pending,,,,
-2022,cal_state_long_beach_uni,usa-collegiate-pending,,,,
-2023,uc_santa_barbara_uni,usa-collegiate-pending,,,,
 2023,grand_canyon_uni,usa-collegiate-pending,,,,
 2023,central_washington_uni,usa-collegiate-pending,,,,
 2023,delaware_uni,usa-collegiate-pending,,,,
@@ -689,8 +680,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2023,southern_nazarene_uni,usa-collegiate-pending,,,,
 2023,air_force_uni,usa-collegiate-pending,,,,
 2023,iowa_central_uni,usa-collegiate-pending,,,,
-2023,cal_state_long_beach_uni,usa-collegiate-pending,,,,
-2024,uc_santa_barbara_uni,usa-collegiate-pending,,,,
 2024,tennessee_uni,usa-collegiate-pending,,,,
 2024,boston_college_uni,usa-collegiate-pending,,,,
 2024,central_washington_uni,usa-collegiate-pending,,,,
@@ -701,10 +690,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2024,air_force_uni,usa-collegiate-pending,,,,
 2024,iowa_central_uni,usa-collegiate-pending,,,,
 2024,southern_nazarene_uni,usa-collegiate-pending,,,,
-2024,cal_state_long_beach_uni,usa-collegiate-pending,,,,
 2025,grand_canyon_uni,usa-collegiate-pending,,,,
-2025,utah_valley_uni,usa-collegiate-pending,,,,
-2025,byu_uni,usa-collegiate-pending,,,,
 2025,mary_washington_uni,usa-collegiate-pending,,,,
 2025,marian_uni,usa-collegiate-pending,,,,
 2025,byu_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
@@ -815,3 +801,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2023,stanford_uni,craa-california-d1aa,D1AA,,CRAA,California
 2023,chico_state_uni,craa-california-d1aa,D1AA,,CRAA,California
 2023,san_jose_state_uni,craa-california-d1aa,D1AA,,CRAA,California
+2026,arizona_state_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
+2026,san_jose_state_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
+2026,american_river_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
+2026,western_washington_uni,craa-d1aa-national-championship,D1AA,,CRAA,National Championship
