@@ -724,3 +724,94 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2023,cal_state_long_beach_uni,craa-d1a-california,D1A,,CRAA,California
 2023,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
 2022,cal_state_long_beach_uni,craa-d1a-california,D1A,,CRAA,California
+2022,virginia_tech_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2022,notre_dame_college_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2026,san_francisco_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,american_river_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,cal_poly_humboldt_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,san_jose_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,fresno_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,chico_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,iowa_state_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,principia_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,iowa_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,minnesota_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,wayne_state_college_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,north_florida_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,st_thomas_fl_reserves_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,millennia_atlantic_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2026,florida_state_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2026,embry_riddle_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,ave_maria_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,south_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2026,florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2026,usc_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2026,loyola_marymount_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2026,arizona_state_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2026,claremont_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2026,central_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2026,florida_atlantic_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2026,eckerd_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,miami_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,florida_international_uni,craa-florida-d2,D2,,CRAA,Florida
+2026,nevada_reno_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,stanford_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2026,oregon_state_uni,craa-d1aa-northwest,D1AA,,CRAA,Northwest
+2026,oregon_uni,craa-d1aa-northwest,D1AA,,CRAA,Northwest
+2026,western_washington_uni,craa-d1aa-northwest,D1AA,,CRAA,Northwest
+2026,washington_uni,craa-d1aa-northwest,D1AA,,CRAA,Northwest
+2026,central_washington_uni,craa-d1aa-northwest,D1AA,,CRAA,Northwest
+2026,kansas_state_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,nebraska_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,kansas_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,arkansas_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,oklahoma_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,missouri_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,oklahoma_state_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2026,uhsp_uni,craa-d1aa-heart-of-america,D1AA,,CRAA,Heart of America
+2025,st_thomas_fl_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2025,florida_state_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2025,central_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2025,north_florida_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,ave_maria_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,embry_riddle_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,florida_state_reserves_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,eckerd_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,florida_international_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,miami_uni,craa-florida-d2,D2,,CRAA,Florida
+2025,florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2025,florida_atlantic_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2025,south_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2025,millennia_atlantic_uni,craa-florida-d2,D2,,CRAA,Florida
+2024,central_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,north_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,eckerd_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,florida_atlantic_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,south_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,san_diego_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2024,claremont_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2024,st_thomas_fl_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,florida_state_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,san_jose_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,american_river_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,florida_international_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2024,arizona_state_uni,craa-d1aa-southwest,D1AA,,CRAA,Southwest
+2024,chico_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,stanford_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,nevada_reno_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,san_francisco_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,miami_uni,craa-florida-d2,D2,,CRAA,Florida
+2024,millennia_atlantic_uni,craa-florida-d2,D2,,CRAA,Florida
+2024,fresno_state_uni,craa-d1aa-northern-california,D1AA,,CRAA,Northern California
+2024,ave_maria_uni,craa-florida-d2,D2,,CRAA,Florida
+2023,florida_state_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,south_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,florida_international_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,north_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,florida_atlantic_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,central_florida_uni,craa-d1aa-florida,D1AA,,CRAA,Florida
+2023,stanford_uni,craa-california-d1aa,D1AA,,CRAA,California
+2023,chico_state_uni,craa-california-d1aa,D1AA,,CRAA,California
+2023,san_jose_state_uni,craa-california-d1aa,D1AA,,CRAA,California

@@ -140,13 +140,13 @@ ucla_uni,UCLA Bruins,NCR D1 Independents,assets/logos/,Los Angeles,California,US
 trine_uni,Trine University Thunder,USA Collegiate Rugby,assets/logos/,Angola,Indiana,USA,,,,,,,,,,,,,,,,,University,,Trine University,Thunder
 kentucky_uni,University of Kentucky Wildcats,SEC Rugby Conference,assets/logos/,Lexington,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,University of Kentucky,Wildcats
 arkansas_state_uni,Arkansas State University Red Wolves,CRAA D1A Midwest,assets/logos/,Jonesboro,Arkansas,USA,,,,,,,,,,,,,,,,,University,CRAA,Arkansas State University,Red Wolves
-iowa_uni,University of Iowa Hawkeyes,USA Collegiate Rugby,assets/logos/,Iowa City,Iowa,USA,,,,,,,,,,,,,,,,,University,,University of Iowa,Hawkeyes
+iowa_uni,University of Iowa Hawkeyes,CRAA D1AA Heart of America,assets/logos/,Iowa City,Iowa,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Iowa,Hawkeyes
 louisville_uni,University of Louisville Cardinals,NCR Mid-American Conference Men's Rugby D1AA,assets/logos/,Louisville,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,University of Louisville,Cardinals
 mckendree_uni,McKendree University Bearcats,CRAA D1A Midwest,assets/logos/,Lebanon,Illinois,USA,,,,,,,,,,,,,,,,,University,CRAA,McKendree University,Bearcats
 iowa_central_uni,Iowa Central Community College Tritons,NCR Big Rivers Rugby Conference D1,assets/logos/,Fort Dodge,Iowa,USA,,,,,,,,,,,,,,,,,University,NCR,Iowa Central Community College,Tritons
 drury_uni,Drury University Panthers,NCR Big Rivers Rugby Conference D1,assets/logos/,Springfield,Missouri,USA,,,,,,,,,,,,,,,,,University,NCR,Drury University,Panthers
 adrian_uni,Adrian College Bulldogs,NCR Big Rivers Rugby Conference D1,assets/logos/,Adrian,Michigan,USA,,,,,,,,,,,,,,,,,University,NCR,Adrian College,Bulldogs
-iowa_state_uni,Iowa State University Cyclones,USA Collegiate Rugby,assets/logos/,Ames,Iowa,USA,,,,,,,,,,,,,,,,,University,,Iowa State University,Cyclones
+iowa_state_uni,Iowa State University Cyclones,CRAA D1AA Heart of America,assets/logos/,Ames,Iowa,USA,,,,,,,,,,,,,,,,,University,CRAA,Iowa State University,Cyclones
 arkansas_uni,University of Arkansas Razorbacks,NCR Great Plains Rugby Conference D1AA,assets/logos/,Fayetteville,Arkansas,USA,,,,,,,,,,,,,,,,,University,NCR,University of Arkansas,Razorbacks
 lindenwood_uni,Lindenwood University Lions,CRAA D1A Midwest,assets/logos/Lindenwood University Lions.png,St. Charles,Missouri,USA,,,,,,,,,,,,,,,,,University,CRAA,Lindenwood University,Lions
 davenport_uni,Davenport University Panthers,CRAA D1A Midwest,assets/logos/Davenport University Panthers rugby.png,Grand Rapids,Michigan,USA,,,,,,,,,,,,,,,,,University,CRAA,Davenport University,Panthers
@@ -192,20 +192,20 @@ kennesaw_uni,Kennesaw State University Owls,SEC Rugby Conference,assets/logos/,K
 lander_uni,Lander University Bearcats,USA Collegiate Rugby,assets/logos/,Greenwood,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Lander University,Bearcats
 memphis_uni,University of Memphis Tigers,SEC Rugby Conference,assets/logos/,Memphis,Tennessee,USA,,,,,,,,,,,,,,,,,University,,University of Memphis,Tigers
 tennessee_tech_uni,Tennessee Tech University Golden Eagles,SEC Rugby Conference,assets/logos/,Cookeville,Tennessee,USA,,,,,,,,,,,,,,,,,University,,Tennessee Technological University,Golden Eagles
-florida_uni,University of Florida Gators,USA Collegiate Rugby,assets/logos/,Gainesville,Florida,USA,,,,,,,,,,,,,,,,,University,,University of Florida,Gators
-virginia_tech_uni,Virginia Tech Hokies,USA Collegiate Rugby,assets/logos/,Blacksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,,Virginia Polytechnic Institute and State University,Hokies
+florida_uni,University of Florida Gators,CRAA D1AA Florida,assets/logos/,Gainesville,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Florida,Gators
+virginia_tech_uni,Virginia Tech Hokies,CRAA D1A Rugby East,assets/logos/,Blacksburg,Virginia,USA,,,,,,,,,,,,,,,,,University,CRAA,Virginia Polytechnic Institute and State University,Hokies
 coastal_carolina_uni,Coastal Carolina University Chanticleers,USA Collegiate Rugby,assets/logos/,Conway,South Carolina,USA,,,,,,,,,,,,,,,,,University,,Coastal Carolina University,Chanticleers
 cincinnati_uni,University of Cincinnati Bearcats,NCR Mid-American Conference Men's Rugby D1AA,assets/logos/,Cincinnati,Ohio,USA,,,,,,,,,,,,,,,,,University,NCR,University of Cincinnati,Bearcats
-american_river_uni,American River College Beavers,CRAA D1AA California Rugby Competition,assets/logos/,Sacramento,California,USA,American River College,,,,,,,,,,,,,,,,University,CRAA,American River College,Beavers
-san_jose_state_uni,San Jose State University Spartans,CRAA D1AA California Rugby Competition,assets/logos/,San Jose,California,USA,San Jose State University,,,,,,,,,,,,,,,,University,CRAA,San Jose State University,Spartans
-chico_state_uni,Chico State Wildcats,CRAA D1AA California Rugby Competition,assets/logos/,Chico,California,USA,Chico State Rugby Field,,,,,,,,,,,,,,,,University,CRAA,"California State University, Chico",Wildcats
-san_francisco_state_uni,San Francisco State University Gators,CRAA D1AA California Rugby Competition,assets/logos/,San Francisco,California,USA,San Francisco State University,,,,,,,,,,,,,,,,University,CRAA,San Francisco State University,Gators
+american_river_uni,American River College Beavers,CRAA D1AA Northern California,assets/logos/,Sacramento,California,USA,American River College,,,,,,,,,,,,,,,,University,CRAA,American River College,Beavers
+san_jose_state_uni,San Jose State University Spartans,CRAA D1AA Northern California,assets/logos/,San Jose,California,USA,San Jose State University,,,,,,,,,,,,,,,,University,CRAA,San Jose State University,Spartans
+chico_state_uni,Chico State Wildcats,CRAA D1AA Northern California,assets/logos/,Chico,California,USA,Chico State Rugby Field,,,,,,,,,,,,,,,,University,CRAA,"California State University, Chico",Wildcats
+san_francisco_state_uni,San Francisco State University Gators,CRAA D1AA Northern California,assets/logos/,San Francisco,California,USA,San Francisco State University,,,,,,,,,,,,,,,,University,CRAA,San Francisco State University,Gators
 cal_maritime_uni,Cal Maritime Keelhaulers,CRAA D1AA California Rugby Competition,assets/logos/,Vallejo,California,USA,Bodnar Field,,,,,,,,,,,,,,,,University,CRAA,California State University Maritime Academy,Keelhaulers
-arizona_state_uni,Arizona State University Sun Devils,CRAA D1AA California Rugby Competition,assets/logos/,Tempe,Arizona,USA,Arizona State University,,,,,,,,,,,,,,,,University,CRAA,Arizona State University,Sun Devils
-claremont_uni,Claremont Colleges Lions,CRAA D1AA California Rugby Competition,assets/logos/,Claremont,California,USA,Parents Field,,,,,,,,,,,,,,,,University,CRAA,Claremont Colleges,Lions
-nevada_reno_uni,University of Nevada Wolf Pack,CRAA D1AA California Rugby Competition,assets/logos/,Reno,Nevada,USA,"University of Nevada, Reno",,,,,,,,,,,,,,,,University,CRAA,"University of Nevada, Reno",Wolf Pack
-stanford_uni,Stanford University Cardinal,CRAA D1AA California Rugby Competition,assets/logos/,Stanford,California,USA,Steuber Rugby Stadium,,,,,,,,,,,,,,,,University,CRAA,Stanford University,Cardinal
-fresno_state_uni,Fresno State Bulldogs,CRAA D1AA California Rugby Competition,assets/logos/,Fresno,California,USA,Kinesiology Field,,,,,,,,,,,,,,,,University,CRAA,"California State University, Fresno",Bulldogs
+arizona_state_uni,Arizona State University Sun Devils,CRAA D1AA Southwest,assets/logos/,Tempe,Arizona,USA,Arizona State University,,,,,,,,,,,,,,,,University,CRAA,Arizona State University,Sun Devils
+claremont_uni,Claremont Colleges Lions,CRAA D1AA Southwest,assets/logos/,Claremont,California,USA,Parents Field,,,,,,,,,,,,,,,,University,CRAA,Claremont Colleges,Lions
+nevada_reno_uni,University of Nevada Wolf Pack,CRAA D1AA Northern California,assets/logos/,Reno,Nevada,USA,"University of Nevada, Reno",,,,,,,,,,,,,,,,University,CRAA,"University of Nevada, Reno",Wolf Pack
+stanford_uni,Stanford University Cardinal,CRAA D1AA Northern California,assets/logos/,Stanford,California,USA,Steuber Rugby Stadium,,,,,,,,,,,,,,,,University,CRAA,Stanford University,Cardinal
+fresno_state_uni,Fresno State Bulldogs,CRAA D1AA Northern California,assets/logos/,Fresno,California,USA,Kinesiology Field,,,,,,,,,,,,,,,,University,CRAA,"California State University, Fresno",Bulldogs
 east_carolina_uni,East Carolina University Pirates,USA Collegiate Rugby,assets/logos/,Greenville,North Carolina,USA,,,,,,,,,,,,,,,,,University,,East Carolina University,Pirates
 charlotte_uni,UNC Charlotte 49ers,USA Collegiate Rugby,assets/logos/,Charlotte,North Carolina,USA,,,,,,,,,,,,,,,,,University,,University of North Carolina at Charlotte,49ers
 vmi_uni,Virginia Military Institute Keydets,USA Collegiate Rugby,assets/logos/,Lexington,Virginia,USA,,,,,,,,,,,,,,,,,University,,Virginia Military Institute,Keydets
@@ -241,9 +241,9 @@ helensville_prem,Helensville,NHRFU Kennards Hire Premier 1,assets/logos/Helensvi
 mahurangi_prem,Mahurangi,NHRFU Kennards Hire Premier 1,assets/logos/Mahurangi rugby.png,North Shore,,New Zealand,Warkworth Showgrounds 1,,,,,,,Warkworth,,,,,,,,,,,,
 kumeu_prem,Kumeu,NHRFU Kennards Hire Premier 1,assets/logos/Kumeu rugby.png,North Shore,,New Zealand,Riverhead WM Park 1,,,,,,,Riverhead,,,,,,,,,,,,
 loyola_new_orleans_uni,Loyola University New Orleans Wolf Pack,USA Collegiate Rugby,,New Orleans,Louisiana,USA,,https://loyolawolfpack.com/,,,,,,,,,,,,,,,University,CRAA,Loyola University New Orleans,Wolf Pack
-usc_uni,University of Southern California Trojans,USA Collegiate Rugby,,Los Angeles,California,USA,,https://www.uscrugby.com/,,,,,,,,,,,,,,,University,CRAA,University of Southern California,Trojans
-millennia_atlantic_uni,Millennia Atlantic University Macaws,USA Collegiate Rugby,,Doral,Florida,USA,,https://mauathletics.com/sports/mens-rugby/schedule/,,,,,,,,,,,,,,,University,CRAA,Millennia Atlantic University,Macaws
-florida_state_uni,Florida State University Seminoles,USA Collegiate Rugby,,Tallahassee,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida State University,Seminoles
+usc_uni,University of Southern California Trojans,CRAA D1AA Southwest,,Los Angeles,California,USA,,https://www.uscrugby.com/,,,,,,,,,,,,,,,University,CRAA,University of Southern California,Trojans
+millennia_atlantic_uni,Millennia Atlantic University Macaws,CRAA D1AA Florida,,Doral,Florida,USA,,https://mauathletics.com/sports/mens-rugby/schedule/,,,,,,,,,,,,,,,University,CRAA,Millennia Atlantic University,Macaws
+florida_state_uni,Florida State University Seminoles,CRAA D1AA Florida,,Tallahassee,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida State University,Seminoles
 uc_san_diego_uni,UC San Diego Tritons,USA Collegiate Rugby,,San Diego,California,USA,,,,,,,,,,,,,,,,,University,,University of California San Diego,Tritons
 maryland_uni,University of Maryland Terrapins,USA Collegiate Rugby,,College Park,Maryland,USA,,,,,,,,,,,,,,,,,University,,University of Maryland,Terrapins
 northwestern_uni,Northwestern University Wildcats,USA Collegiate Rugby,,Evanston,Illinois,USA,,,,,,,,,,,,,,,,,University,,Northwestern University,Wildcats
@@ -255,9 +255,28 @@ atlanta_premier_prem,Atlanta Premier Rugby,American Rugby Premiership,,Atlanta,G
 miami_tridents_prem,Miami Tridents RFC,American Rugby Premiership,,Miami,Florida,USA,Athalie Range Park,,,,,,,,,,,,,,,,Traditional,,,
 old_blue_prem,Old Blue RFC,American Rugby Premiership,,New York,New York,USA,Baker Athletic Complex,https://www.oldbluerugby.com/,,,,,,,,,,,,,,,Traditional,,,
 charlotte_prem,Charlotte Rugby Club,American Rugby Premiership,,Charlotte,North Carolina,USA,Skillbeck Athletic Grounds,,,,,,,,,,,,,,,,Traditional,,,
-central_washington_uni,Central Washington University Wildcats,USA Collegiate Rugby,,Ellensburg,Washington,USA,,,,,,,,,,,,,,,,,University,,Central Washington University,Wildcats
+central_washington_uni,Central Washington University Wildcats,CRAA D1AA Northwest,,Ellensburg,Washington,USA,,,,,,,,,,,,,,,,,University,CRAA,Central Washington University,Wildcats
 citadel_uni,The Citadel Bulldogs,USA Collegiate Rugby,,Charleston,South Carolina,USA,,,,,,,,,,,,,,,,,University,,The Citadel,Bulldogs
 delaware_uni,University of Delaware Blue Hens,USA Collegiate Rugby,,Newark,Delaware,USA,,,,,,,,,,,,,,,,,University,,University of Delaware,Blue Hens
-principia_uni,Principia College Thunder Chickens,USA Collegiate Rugby,,Elsah,Illinois,USA,,,,,,,,,,,,,,,,,University,,Principia College,Thunder Chickens
-notre_dame_college_uni,Notre Dame College Falcons,USA Collegiate Rugby,,South Euclid,Ohio,USA,,,,,,,,,,,,,,,,,University,,Notre Dame College,Falcons
+principia_uni,Principia College Thunder Chickens,CRAA D1AA Heart of America,,Elsah,Illinois,USA,,,,,,,,,,,,,,,,,University,CRAA,Principia College,Thunder Chickens
+notre_dame_college_uni,Notre Dame College Falcons,CRAA D1A Rugby East,,South Euclid,Ohio,USA,,,,,,,,,,,,,,,,,University,CRAA,Notre Dame College,Falcons
 boston_college_uni,Boston College Eagles,USA Collegiate Rugby,,Chestnut Hill,Massachusetts,USA,,,,,,,,,,,,,,,,,University,,Boston College,Eagles
+cal_poly_humboldt_uni,Cal Poly Humboldt Lumberjacks,CRAA D1AA Northern California,,Arcata,California,USA,,,,,,,,,,,,,,,,,University,CRAA,"California State Polytechnic University, Humboldt",Lumberjacks
+minnesota_uni,University of Minnesota Golden Gophers,CRAA D1AA Heart of America,,Minneapolis,Minnesota,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Minnesota,Golden Gophers
+wayne_state_college_uni,Wayne State College Wildcats,CRAA D1AA Heart of America,,Wayne,Nebraska,USA,,,,,,,,,,,,,,,,,University,CRAA,Wayne State College,Wildcats
+north_florida_uni,University of North Florida Ospreys,Florida Collegiate Conference D2,,Jacksonville,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,University of North Florida,Ospreys
+st_thomas_fl_reserves_uni,St. Thomas University Bobcats (D2),Florida Collegiate Conference D2,,Miami Gardens,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,St. Thomas University,Bobcats
+embry_riddle_uni,Embry-Riddle Aeronautical University Eagles,Florida Collegiate Conference D2,,Daytona Beach,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Embry-Riddle Aeronautical University,Eagles
+ave_maria_uni,Ave Maria University Gyrenes,Florida Collegiate Conference D2,,Ave Maria,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Ave Maria University,Gyrenes
+south_florida_uni,University of South Florida Bulls,CRAA D1AA Florida,,Tampa,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,University of South Florida,Bulls
+loyola_marymount_uni,Loyola Marymount University Lions,CRAA D1AA Southwest,,Los Angeles,California,USA,,,,,,,,,,,,,,,,,University,CRAA,Loyola Marymount University,Lions
+central_florida_uni,University of Central Florida Knights,CRAA D1AA Florida,,Orlando,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Central Florida,Knights
+florida_atlantic_uni,Florida Atlantic University Owls,CRAA D1AA Florida,,Boca Raton,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida Atlantic University,Owls
+eckerd_uni,Eckerd College Tritons,Florida Collegiate Conference D2,,St. Petersburg,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Eckerd College,Tritons
+miami_uni,University of Miami Hurricanes,Florida Collegiate Conference D2,,Coral Gables,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Miami,Hurricanes
+florida_international_uni,Florida International University Panthers,Florida Collegiate Conference D2,,Miami,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida International University,Panthers
+oregon_state_uni,Oregon State University Beavers,CRAA D1AA Northwest,,Corvallis,Oregon,USA,,,,,,,,,,,,,,,,,University,CRAA,Oregon State University,Beavers
+oregon_uni,University of Oregon Ducks,CRAA D1AA Northwest,,Eugene,Oregon,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Oregon,Ducks
+washington_uni,University of Washington Huskies,CRAA D1AA Northwest,,Seattle,Washington,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Washington,Huskies
+uhsp_uni,University of Health Sciences and Pharmacy Eutectics,CRAA D1AA Heart of America,,St. Louis,Missouri,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Health Sciences and Pharmacy in St. Louis,Eutectics
+florida_state_reserves_uni,Florida State University Seminoles (D2),Florida Collegiate Conference D2,,Tallahassee,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida State University,Seminoles
