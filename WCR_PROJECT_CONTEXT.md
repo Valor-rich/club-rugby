@@ -66,3 +66,9 @@ WCR rating = 100 / (1 + 10 ^ ((1500 - global_elo) / 400))
 - Applied display scale to the homepage, global rankings, club directory, club profiles, live competition pages and legacy static competition tables.
 - Added `wcr_rating` to the published team dataset and rankings CSV exports.
 - Created this shared reference for project continuity.
+
+## Results import source precedence — 9 December 2026
+- User-supplied Rugby Xplorer completed match scores take precedence over conflicting existing scores (including RugbyHawk). Update the existing match record in `matches.csv` in place; retain its stable match ID and do not create duplicates.
+- The user will identify other sources and specify their conflict-handling rule. Do not assume a different source has overwrite authority; preserve existing results unless instructed otherwise.
+- Continue excluding tour matches, sevens, women's fixtures and unconfirmed 0–0 placeholders. Preserve explicit forfeits and existing metadata unless a separate correction is requested.
+- As of this update, `matches.csv` is the source for the automated WCR publisher; generated rankings and JSON are rebuilt by the Publish WCR data workflow. This supersedes older publication notes above.
