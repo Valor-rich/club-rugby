@@ -142,3 +142,10 @@
 
 /* Competition identity */
 .competition-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin:10px 0 18px}.competition-title-row>div{min-width:0;flex:1}.competition-card-main .competition-title-row h3{min-height:0;margin:0 0 8px;overflow-wrap:anywhere}.competition-card-union{font-size:12px;line-height:1.4;color:var(--muted);font-weight:650}.competition-logo{width:64px;height:64px;flex:none;object-fit:contain;background:#fff;border-radius:8px;padding:4px}.competition-title-row{min-height:80px}
+
+/* Competition directory: prominent centered identity, consistent card alignment. */
+.competition-feature-card .competition-logo-area{display:flex;align-items:center;justify-content:center;height:156px;margin:12px 0 16px}
+.competition-feature-card .competition-logo{display:block;width:148px;height:148px;max-width:100%;object-fit:contain;padding:4px;background:transparent;border-radius:0}
+.competition-feature-card .competition-title-row{display:block;text-align:center;min-height:80px;margin:0 0 18px}
+.competition-feature-card .competition-title-row h3{margin:0 0 8px}
+@media(max-width:560px){.competition-feature-card .competition-logo-area{height:140px}.competition-feature-card .competition-logo{width:132px;height:132px}}
