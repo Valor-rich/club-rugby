@@ -7,9 +7,9 @@
     "league": "CRAA D1A Independent",
     "city": "Berkeley",
     "country": "USA",
-    "global_rating": 2181.124097954622,
-    "league_rating": 1862.6993670948593,
-    "wcr_rating": 98.05614190848233,
+    "global_rating": 2180.9385633922484,
+    "league_rating": 1863.0050583204854,
+    "wcr_rating": 98.05410513469224,
     "played": 14,
     "won": 14,
     "drawn": 0,
@@ -134,9 +134,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "Annapolis",
     "country": "USA",
-    "global_rating": 2041.2095383014712,
-    "league_rating": 1786.6234918191576,
-    "wcr_rating": 95.75256659757535,
+    "global_rating": 2040.8031620407996,
+    "league_rating": 1786.711586261417,
+    "wcr_rating": 95.74304245476895,
     "played": 22,
     "won": 20,
     "drawn": 0,
@@ -313,9 +313,9 @@
     "league": "CRAA D1A Midwest",
     "city": "St. Charles",
     "country": "USA",
-    "global_rating": 1994.1045541587696,
-    "league_rating": 1761.011054433172,
-    "wcr_rating": 94.50230053043553,
+    "global_rating": 1994.2871706367239,
+    "league_rating": 1761.3870326064387,
+    "wcr_rating": 94.50775956535759,
     "played": 25,
     "won": 22,
     "drawn": 0,
@@ -510,9 +510,9 @@
     "league": "CRAA D1A California",
     "city": "Moraga",
     "country": "USA",
-    "global_rating": 1970.3035668280102,
-    "league_rating": 1748.0697211787765,
-    "wcr_rating": 93.74551463700695,
+    "global_rating": 1970.6202154761324,
+    "league_rating": 1748.502107278117,
+    "wcr_rating": 93.75619360125538,
     "played": 19,
     "won": 16,
     "drawn": 0,
@@ -667,9 +667,9 @@
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "St. Bonaventure",
     "country": "USA",
-    "global_rating": 1861.0196658571788,
-    "league_rating": 1688.6486827928554,
-    "wcr_rating": 88.87658377602258,
+    "global_rating": 1860.7196347155377,
+    "league_rating": 1688.669282690805,
+    "wcr_rating": 88.85949782458599,
     "played": 14,
     "won": 11,
     "drawn": 0,
@@ -1143,9 +1143,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "West Point",
     "country": "USA",
-    "global_rating": 1820.528533537773,
-    "league_rating": 1666.632401286918,
-    "wcr_rating": 86.35520037544441,
+    "global_rating": 1820.674868607117,
+    "league_rating": 1666.8678376973116,
+    "wcr_rating": 86.3651230047566,
     "played": 20,
     "won": 15,
     "drawn": 0,
@@ -1294,7 +1294,7 @@
       },
       {
         "year": 2025,
-        "rank": 27
+        "rank": 26
       },
       {
         "year": 2026,
@@ -1681,7 +1681,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 48
+        "rank": 47
       },
       {
         "year": 2024,
@@ -1689,7 +1689,7 @@
       },
       {
         "year": 2025,
-        "rank": 14
+        "rank": 13
       },
       {
         "year": 2026,
@@ -2057,7 +2057,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 14
+        "rank": 13
       },
       {
         "year": 2025,
@@ -2548,7 +2548,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 9
+        "rank": 8
       },
       {
         "year": 2024,
@@ -2556,7 +2556,7 @@
       },
       {
         "year": 2025,
-        "rank": 55
+        "rank": 56
       },
       {
         "year": 2026,
@@ -2572,9 +2572,9 @@
     "league": "CRAA D1A Independent",
     "city": "Tucson",
     "country": "USA",
-    "global_rating": 1751.8546820390732,
-    "league_rating": 1629.2923033423685,
-    "wcr_rating": 80.99664345500243,
+    "global_rating": 1758.640031313853,
+    "league_rating": 1633.0944079994663,
+    "wcr_rating": 81.59058566851338,
     "played": 16,
     "won": 12,
     "drawn": 0,
@@ -2687,15 +2687,15 @@
       },
       {
         "year": 2023,
-        "rank": 42
+        "rank": 30
       },
       {
         "year": 2024,
-        "rank": 53
+        "rank": 44
       },
       {
         "year": 2025,
-        "rank": 98
+        "rank": 85
       },
       {
         "year": 2026,
@@ -2711,9 +2711,9 @@
     "league": "CRAA D1A California",
     "city": "San Diego",
     "country": "USA",
-    "global_rating": 1747.7010052659966,
-    "league_rating": 1627.033820759087,
-    "wcr_rating": 80.62588110407385,
+    "global_rating": 1747.2994646164098,
+    "league_rating": 1626.9202992437815,
+    "wcr_rating": 80.58974935356476,
     "played": 12,
     "won": 7,
     "drawn": 2,
@@ -3412,9 +3412,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Providence",
     "country": "USA",
-    "global_rating": 1739.869326810942,
-    "league_rating": 1622.775494857743,
-    "wcr_rating": 79.91192668838274,
+    "global_rating": 1739.662891360214,
+    "league_rating": 1622.7627438885331,
+    "wcr_rating": 79.89284379552394,
     "played": 10,
     "won": 9,
     "drawn": 0,
@@ -3699,9 +3699,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "Marietta",
     "country": "USA",
-    "global_rating": 1711.7030400445487,
-    "league_rating": 1607.4606132304718,
-    "wcr_rating": 77.18277646487768,
+    "global_rating": 1711.753545998799,
+    "league_rating": 1607.568147519712,
+    "wcr_rating": 77.18789619594531,
     "played": 15,
     "won": 9,
     "drawn": 0,
@@ -3812,7 +3812,7 @@
       },
       {
         "year": 2024,
-        "rank": 13
+        "rank": 12
       },
       {
         "year": 2025,
@@ -3832,9 +3832,9 @@
     "league": "CRAA D1A Rocky Mountain",
     "city": "Provo",
     "country": "USA",
-    "global_rating": 1710.563032632766,
-    "league_rating": 1606.840755926935,
-    "wcr_rating": 77.06699996626297,
+    "global_rating": 1709.4216661674534,
+    "league_rating": 1606.298609579676,
+    "wcr_rating": 76.9506726825459,
     "played": 14,
     "won": 9,
     "drawn": 0,
@@ -3935,7 +3935,7 @@
       },
       {
         "year": 2023,
-        "rank": 37
+        "rank": 38
       },
       {
         "year": 2024,
@@ -3952,16 +3952,97 @@
     ]
   },
   {
+    "team_id": "wingate_uni",
+    "name": "Wingate University Bulldogs",
+    "slug": "wingate",
+    "rank": 23,
+    "league": "NCR D1 Independents",
+    "city": "Wingate",
+    "country": "USA",
+    "global_rating": 1696.3374795647949,
+    "league_rating": 1615.5080322119331,
+    "wcr_rating": 75.5877538119659,
+    "played": 9,
+    "won": 8,
+    "drawn": 0,
+    "lost": 1,
+    "form": "WWWWW",
+    "logo": "assets/logos/Wingate University Bulldogs.png",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "University of South Carolina Gamecocks",
+        "score": "19–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Virginia Tech Hokies",
+        "score": "33–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "East Carolina University Pirates",
+        "score": "74–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Belmont Abbey College Crusaders",
+        "score": "26–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-02",
+        "opponent": "UNC Charlotte 49ers",
+        "score": "28–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Virginia Military Institute Keydets",
+        "score": "58–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-23",
+        "opponent": "UNC Chapel Hill Tar Heels",
+        "score": "74–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "UNC Wilmington Seahawks",
+        "score": "31–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Lander University Bearcats",
+        "score": "47–24",
+        "result": "W"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2026,
+        "rank": 23
+      }
+    ]
+  },
+  {
     "team_id": "cal_poly_uni",
     "name": "Cal Poly Mustangs",
     "slug": "cal-poly",
-    "rank": 23,
+    "rank": 24,
     "league": "CRAA D1A California",
     "city": "San Luis Obispo",
     "country": "USA",
-    "global_rating": 1698.1382320552334,
-    "league_rating": 1600.0850074086602,
-    "wcr_rating": 75.77852580571867,
+    "global_rating": 1695.486985646604,
+    "league_rating": 1598.7121956634433,
+    "wcr_rating": 75.49729942828672,
     "played": 16,
     "won": 10,
     "drawn": 0,
@@ -4074,97 +4155,16 @@
       },
       {
         "year": 2023,
-        "rank": 8
+        "rank": 10
       },
       {
         "year": 2024,
-        "rank": 11
+        "rank": 14
       },
       {
         "year": 2025,
-        "rank": 13
+        "rank": 14
       },
-      {
-        "year": 2026,
-        "rank": 23
-      }
-    ]
-  },
-  {
-    "team_id": "wingate_uni",
-    "name": "Wingate University Bulldogs",
-    "slug": "wingate",
-    "rank": 24,
-    "league": "NCR D1 Independents",
-    "city": "Wingate",
-    "country": "USA",
-    "global_rating": 1696.5069215704284,
-    "league_rating": 1615.509941673137,
-    "wcr_rating": 75.60574780507294,
-    "played": 9,
-    "won": 8,
-    "drawn": 0,
-    "lost": 1,
-    "form": "WWWWW",
-    "logo": "assets/logos/Wingate University Bulldogs.png",
-    "recent_matches": [
-      {
-        "date": "2026-08-29",
-        "opponent": "University of South Carolina Gamecocks",
-        "score": "19–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Virginia Tech Hokies",
-        "score": "33–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "East Carolina University Pirates",
-        "score": "74–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Belmont Abbey College Crusaders",
-        "score": "26–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-02",
-        "opponent": "UNC Charlotte 49ers",
-        "score": "28–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "Virginia Military Institute Keydets",
-        "score": "58–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-23",
-        "opponent": "UNC Chapel Hill Tar Heels",
-        "score": "74–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "UNC Wilmington Seahawks",
-        "score": "31–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Lander University Bearcats",
-        "score": "47–24",
-        "result": "W"
-      }
-    ],
-    "history": [],
-    "rank_history": [
       {
         "year": 2026,
         "rank": 24
@@ -4982,9 +4982,9 @@
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Indianapolis",
     "country": "USA",
-    "global_rating": 1680.0756217793519,
-    "league_rating": 1590.2638073140592,
-    "wcr_rating": 73.81931717851327,
+    "global_rating": 1680.0046741473275,
+    "league_rating": 1590.283209922592,
+    "wcr_rating": 73.81142336541686,
     "played": 13,
     "won": 8,
     "drawn": 0,
@@ -5675,7 +5675,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 25
+        "rank": 26
       },
       {
         "year": 2025,
@@ -5997,9 +5997,9 @@
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "North Canton",
     "country": "USA",
-    "global_rating": 1662.170961036481,
-    "league_rating": 1580.528489267781,
-    "wcr_rating": 71.77911183719932,
+    "global_rating": 1662.146386088589,
+    "league_rating": 1580.5606787998875,
+    "wcr_rating": 71.77624613906502,
     "played": 12,
     "won": 9,
     "drawn": 0,
@@ -6596,7 +6596,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 63
+        "rank": 62
       },
       {
         "year": 2026,
@@ -6772,9 +6772,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Hanover",
     "country": "USA",
-    "global_rating": 1642.4532169110498,
-    "league_rating": 1586.1192699371102,
-    "wcr_rating": 69.42419937952752,
+    "global_rating": 1642.325727380041,
+    "league_rating": 1586.102585291106,
+    "wcr_rating": 69.40861889952932,
     "played": 8,
     "won": 7,
     "drawn": 0,
@@ -7028,10 +7028,131 @@
     ]
   },
   {
+    "team_id": "grand_canyon_uni",
+    "name": "Grand Canyon University Lopes",
+    "slug": "grand-canyon",
+    "rank": 41,
+    "league": "CRAA D1A Independent",
+    "city": "Phoenix",
+    "country": "USA",
+    "global_rating": 1637.5913394095994,
+    "league_rating": 1567.1922526231622,
+    "wcr_rating": 68.82690652603662,
+    "played": 15,
+    "won": 9,
+    "drawn": 1,
+    "lost": 5,
+    "form": "LWWWD",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2025-11-01",
+        "opponent": "University of Colorado Boulder Buffaloes",
+        "score": "31–7",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-08",
+        "opponent": "Colorado State University Rams",
+        "score": "26–54",
+        "result": "L"
+      },
+      {
+        "date": "2025-11-22",
+        "opponent": "University of San Diego Toreros",
+        "score": "26–23",
+        "result": "W"
+      },
+      {
+        "date": "2026-01-10",
+        "opponent": "Saint Mary's California Gaels",
+        "score": "0–53",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-17",
+        "opponent": "Arizona State University Sun Devils",
+        "score": "94–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-01-24",
+        "opponent": "Brigham Young University Cougars",
+        "score": "26–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-07",
+        "opponent": "UCLA Bruins",
+        "score": "31–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-16",
+        "opponent": "California Golden Bears",
+        "score": "14–76",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-21",
+        "opponent": "University of Utah Utes",
+        "score": "55–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-07",
+        "opponent": "Utah Valley University Wolverines",
+        "score": "71–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "University of Arizona Wildcats",
+        "score": "35–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-19",
+        "opponent": "University of Colorado Boulder Buffaloes",
+        "score": "53–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-25",
+        "opponent": "Long Beach State Beach",
+        "score": "26–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-08",
+        "opponent": "Arizona State University Sun Devils",
+        "score": "50–8",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "San Diego State University Aztecs",
+        "score": "22–22",
+        "result": "D"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2024,
+        "rank": 59
+      },
+      {
+        "year": 2026,
+        "rank": 41
+      }
+    ]
+  },
+  {
     "team_id": "patumahoe_prem",
     "name": "Patumahoe",
     "slug": "patumahoe",
-    "rank": 41,
+    "rank": 42,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -7318,7 +7439,7 @@
       },
       {
         "year": 2026,
-        "rank": 41
+        "rank": 42
       }
     ]
   },
@@ -7326,7 +7447,7 @@
     "team_id": "gordon_prem",
     "name": "Gordon Highlanders",
     "slug": "gordon",
-    "rank": 42,
+    "rank": 43,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -7687,11 +7808,11 @@
       },
       {
         "year": 2025,
-        "rank": 41
+        "rank": 40
       },
       {
         "year": 2026,
-        "rank": 42
+        "rank": 43
       }
     ]
   },
@@ -7699,13 +7820,13 @@
     "team_id": "queens_charlotte_uni",
     "name": "Queens University of Charlotte Royals",
     "slug": "queens",
-    "rank": 43,
+    "rank": 44,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Charlotte",
     "country": "USA",
-    "global_rating": 1635.0082635489584,
-    "league_rating": 1565.7592901841754,
-    "wcr_rating": 68.50698720140143,
+    "global_rating": 1635.017815901869,
+    "league_rating": 1565.791157382867,
+    "wcr_rating": 68.50817354561117,
     "played": 16,
     "won": 10,
     "drawn": 0,
@@ -7822,7 +7943,7 @@
       },
       {
         "year": 2023,
-        "rank": 52
+        "rank": 51
       },
       {
         "year": 2024,
@@ -7830,128 +7951,7 @@
       },
       {
         "year": 2025,
-        "rank": 71
-      },
-      {
-        "year": 2026,
-        "rank": 43
-      }
-    ]
-  },
-  {
-    "team_id": "grand_canyon_uni",
-    "name": "Grand Canyon University Lopes",
-    "slug": "grand-canyon",
-    "rank": 44,
-    "league": "CRAA D1A Independent",
-    "city": "Phoenix",
-    "country": "USA",
-    "global_rating": 1634.2206754225806,
-    "league_rating": 1565.3310541505598,
-    "wcr_rating": 68.4090905715453,
-    "played": 15,
-    "won": 9,
-    "drawn": 1,
-    "lost": 5,
-    "form": "LWWWD",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2025-11-01",
-        "opponent": "University of Colorado Boulder Buffaloes",
-        "score": "31–7",
-        "result": "W"
-      },
-      {
-        "date": "2025-11-08",
-        "opponent": "Colorado State University Rams",
-        "score": "26–54",
-        "result": "L"
-      },
-      {
-        "date": "2025-11-22",
-        "opponent": "University of San Diego Toreros",
-        "score": "26–23",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-10",
-        "opponent": "Saint Mary's California Gaels",
-        "score": "0–53",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-17",
-        "opponent": "Arizona State University Sun Devils",
-        "score": "94–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-24",
-        "opponent": "Brigham Young University Cougars",
-        "score": "26–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-07",
-        "opponent": "UCLA Bruins",
-        "score": "31–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-16",
-        "opponent": "California Golden Bears",
-        "score": "14–76",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-21",
-        "opponent": "University of Utah Utes",
-        "score": "55–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-07",
-        "opponent": "Utah Valley University Wolverines",
-        "score": "71–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "University of Arizona Wildcats",
-        "score": "35–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-19",
-        "opponent": "University of Colorado Boulder Buffaloes",
-        "score": "53–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Long Beach State Beach",
-        "score": "26–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Arizona State University Sun Devils",
-        "score": "50–8",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "San Diego State University Aztecs",
-        "score": "22–22",
-        "result": "D"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2024,
-        "rank": 63
+        "rank": 70
       },
       {
         "year": 2026,
@@ -8852,7 +8852,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 50
+        "rank": 48
       },
       {
         "year": 2024,
@@ -9659,7 +9659,7 @@
       },
       {
         "year": 2025,
-        "rank": 64
+        "rank": 63
       },
       {
         "year": 2026,
@@ -9675,9 +9675,9 @@
     "league": "CRAA D1A California",
     "city": "Long Beach",
     "country": "USA",
-    "global_rating": 1604.6124498683425,
-    "league_rating": 1565.5440740388822,
-    "wcr_rating": 64.61589371669085,
+    "global_rating": 1603.8399370263808,
+    "league_rating": 1565.149888522826,
+    "wcr_rating": 64.51415397252721,
     "played": 12,
     "won": 7,
     "drawn": 0,
@@ -9766,7 +9766,7 @@
       },
       {
         "year": 2023,
-        "rank": 30
+        "rank": 31
       },
       {
         "year": 2024,
@@ -9774,7 +9774,7 @@
       },
       {
         "year": 2025,
-        "rank": 40
+        "rank": 42
       },
       {
         "year": 2026,
@@ -10545,7 +10545,7 @@
       },
       {
         "year": 2024,
-        "rank": 46
+        "rank": 47
       },
       {
         "year": 2025,
@@ -10565,9 +10565,9 @@
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Grand Rapids",
     "country": "USA",
-    "global_rating": 1591.7623054779237,
-    "league_rating": 1558.5570529286867,
-    "wcr_rating": 62.90693277500702,
+    "global_rating": 1591.6994003735051,
+    "league_rating": 1558.5402546617481,
+    "wcr_rating": 62.89848284453644,
     "played": 8,
     "won": 6,
     "drawn": 0,
@@ -10985,7 +10985,7 @@
       },
       {
         "year": 2025,
-        "rank": 26
+        "rank": 27
       },
       {
         "year": 2026,
@@ -11082,9 +11082,9 @@
     "league": "CRAA D1A Rocky Mountain",
     "city": "Fort Collins",
     "country": "USA",
-    "global_rating": 1584.899617833122,
-    "league_rating": 1538.513669062525,
-    "wcr_rating": 61.98052009156472,
+    "global_rating": 1585.6396811160598,
+    "league_rating": 1538.9083760850697,
+    "wcr_rating": 62.080857685953355,
     "played": 4,
     "won": 2,
     "drawn": 0,
@@ -11130,10 +11130,119 @@
     ]
   },
   {
+    "team_id": "arkansas_state_uni",
+    "name": "Arkansas State University Red Wolves",
+    "slug": "arkansas-state",
+    "rank": 59,
+    "league": "CRAA D1A Midwest",
+    "city": "Jonesboro",
+    "country": "USA",
+    "global_rating": 1581.0515823327223,
+    "league_rating": 1536.4104920175532,
+    "wcr_rating": 61.45716986182573,
+    "played": 11,
+    "won": 6,
+    "drawn": 0,
+    "lost": 5,
+    "form": "LWWWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2025-10-11",
+        "opponent": "St. Thomas University Bobcats",
+        "score": "45–14",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-22",
+        "opponent": "Lindenwood University Lions",
+        "score": "17–33",
+        "result": "L"
+      },
+      {
+        "date": "2025-12-07",
+        "opponent": "Mount St. Mary's University Mountaineers",
+        "score": "33–27",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-14",
+        "opponent": "Lindenwood University Lions",
+        "score": "25–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-14",
+        "opponent": "Penn State University Nittany Lions",
+        "score": "32–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-21",
+        "opponent": "Life University Running Eagles",
+        "score": "14–31",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-10",
+        "opponent": "Army West Point Black Knights",
+        "score": "17–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Indiana University Hoosiers",
+        "score": "38–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Loyola University New Orleans Wolf Pack",
+        "score": "48–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Loyola University New Orleans Wolf Pack",
+        "score": "41–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-20",
+        "opponent": "Lindenwood University Lions",
+        "score": "24–46",
+        "result": "L"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2022,
+        "rank": 27
+      },
+      {
+        "year": 2023,
+        "rank": 58
+      },
+      {
+        "year": 2024,
+        "rank": 54
+      },
+      {
+        "year": 2025,
+        "rank": 86
+      },
+      {
+        "year": 2026,
+        "rank": 59
+      }
+    ]
+  },
+  {
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 59,
+    "rank": 60,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -11492,115 +11601,6 @@
       },
       {
         "year": 2026,
-        "rank": 59
-      }
-    ]
-  },
-  {
-    "team_id": "arkansas_state_uni",
-    "name": "Arkansas State University Red Wolves",
-    "slug": "arkansas-state",
-    "rank": 60,
-    "league": "CRAA D1A Midwest",
-    "city": "Jonesboro",
-    "country": "USA",
-    "global_rating": 1580.9052221926395,
-    "league_rating": 1536.3417925594615,
-    "wcr_rating": 61.43721096331063,
-    "played": 11,
-    "won": 6,
-    "drawn": 0,
-    "lost": 5,
-    "form": "LWWWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2025-10-11",
-        "opponent": "St. Thomas University Bobcats",
-        "score": "45–14",
-        "result": "W"
-      },
-      {
-        "date": "2025-11-22",
-        "opponent": "Lindenwood University Lions",
-        "score": "17–33",
-        "result": "L"
-      },
-      {
-        "date": "2025-12-07",
-        "opponent": "Mount St. Mary's University Mountaineers",
-        "score": "33–27",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-14",
-        "opponent": "Lindenwood University Lions",
-        "score": "25–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-14",
-        "opponent": "Penn State University Nittany Lions",
-        "score": "32–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-21",
-        "opponent": "Life University Running Eagles",
-        "score": "14–31",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-10",
-        "opponent": "Army West Point Black Knights",
-        "score": "17–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Indiana University Hoosiers",
-        "score": "38–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Loyola University New Orleans Wolf Pack",
-        "score": "48–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Loyola University New Orleans Wolf Pack",
-        "score": "41–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-20",
-        "opponent": "Lindenwood University Lions",
-        "score": "24–46",
-        "result": "L"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2022,
-        "rank": 27
-      },
-      {
-        "year": 2023,
-        "rank": 58
-      },
-      {
-        "year": 2024,
-        "rank": 54
-      },
-      {
-        "year": 2025,
-        "rank": 85
-      },
-      {
-        "year": 2026,
         "rank": 60
       }
     ]
@@ -11613,9 +11613,9 @@
     "league": "SEC Rugby Conference",
     "city": "Memphis",
     "country": "USA",
-    "global_rating": 1576.172299457497,
-    "league_rating": 1658.826472611394,
-    "wcr_rating": 60.78975014419553,
+    "global_rating": 1575.900749809633,
+    "league_rating": 1658.8244110627645,
+    "wcr_rating": 60.75248454780606,
     "played": 8,
     "won": 8,
     "drawn": 0,
@@ -11915,9 +11915,9 @@
     "league": "NCR D1 Independents",
     "city": "Bethany",
     "country": "USA",
-    "global_rating": 1569.5973761806429,
-    "league_rating": 1530.1933667989254,
-    "wcr_rating": 59.884014459506,
+    "global_rating": 1569.623219447374,
+    "league_rating": 1530.18858466177,
+    "wcr_rating": 59.88758821711796,
     "played": 10,
     "won": 6,
     "drawn": 0,
@@ -12331,7 +12331,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 42
+        "rank": 41
       },
       {
         "year": 2026,
@@ -12347,9 +12347,9 @@
     "league": "CRAA D1A Midwest",
     "city": "Grand Rapids",
     "country": "USA",
-    "global_rating": 1567.3634143159727,
-    "league_rating": 1545.2906208611203,
-    "wcr_rating": 59.57469574511467,
+    "global_rating": 1566.597591408746,
+    "league_rating": 1544.8741564280692,
+    "wcr_rating": 59.468481729482804,
     "played": 12,
     "won": 6,
     "drawn": 0,
@@ -12442,7 +12442,7 @@
       },
       {
         "year": 2023,
-        "rank": 45
+        "rank": 44
       },
       {
         "year": 2024,
@@ -12795,9 +12795,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Ames",
     "country": "USA",
-    "global_rating": 1562.6075744887144,
-    "league_rating": 1542.7047235933403,
-    "wcr_rating": 58.91368162037032,
+    "global_rating": 1562.6195711420667,
+    "league_rating": 1542.708415472255,
+    "wcr_rating": 58.915353197899705,
     "played": 2,
     "won": 2,
     "drawn": 0,
@@ -12822,113 +12822,10 @@
     "rank_history": []
   },
   {
-    "team_id": "utah_uni",
-    "name": "University of Utah Utes",
-    "slug": "utah",
-    "rank": 67,
-    "league": "CRAA D1A Rocky Mountain",
-    "city": "Salt Lake City",
-    "country": "USA",
-    "global_rating": 1557.8319672867726,
-    "league_rating": 1540.108078192309,
-    "wcr_rating": 58.24666634223699,
-    "played": 10,
-    "won": 7,
-    "drawn": 0,
-    "lost": 3,
-    "form": "LWLWW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-02-07",
-        "opponent": "Utah Valley University Wolverines",
-        "score": "38–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-21",
-        "opponent": "Grand Canyon University Lopes",
-        "score": "5–55",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-20",
-        "opponent": "UC Davis Aggies",
-        "score": "44–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-21",
-        "opponent": "Sacramento State University Hornets",
-        "score": "38–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-01",
-        "opponent": "Santa Clara University Broncos",
-        "score": "42–28",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-03",
-        "opponent": "Davenport University Panthers",
-        "score": "17–37",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-03",
-        "opponent": "University of Wyoming Cowboys",
-        "score": "78–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Brigham Young University Cougars",
-        "score": "10–61",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Utah State University Aggies",
-        "score": "47–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-14",
-        "opponent": "Utah Valley University Wolverines",
-        "score": "48–12",
-        "result": "W"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2022,
-        "rank": 15
-      },
-      {
-        "year": 2023,
-        "rank": 39
-      },
-      {
-        "year": 2024,
-        "rank": 57
-      },
-      {
-        "year": 2025,
-        "rank": 61
-      },
-      {
-        "year": 2026,
-        "rank": 67
-      }
-    ]
-  },
-  {
     "team_id": "northcote_prem",
     "name": "Northcote",
     "slug": "northcote",
-    "rank": 68,
+    "rank": 67,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -13028,7 +12925,7 @@
       },
       {
         "year": 2026,
-        "rank": 68
+        "rank": 67
       }
     ],
     "history": []
@@ -13037,7 +12934,7 @@
     "team_id": "new_brighton_prem",
     "name": "New Brighton",
     "slug": "new-brighton",
-    "rank": 69,
+    "rank": 68,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -13304,11 +13201,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 73
+        "rank": 74
       },
       {
         "year": 2026,
-        "rank": 69
+        "rank": 68
       }
     ]
   },
@@ -13316,7 +13213,7 @@
     "team_id": "eastbrisbane_prem",
     "name": "Easts Tigers",
     "slug": "easts-tigers",
-    "rank": 70,
+    "rank": 69,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -13643,7 +13540,7 @@
       },
       {
         "year": 2026,
-        "rank": 70
+        "rank": 69
       }
     ]
   },
@@ -13651,13 +13548,13 @@
     "team_id": "oklahoma_uni",
     "name": "University of Oklahoma Sooners",
     "slug": "oklahoma",
-    "rank": 71,
+    "rank": 70,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Norman",
     "country": "USA",
-    "global_rating": 1548.6698089797246,
-    "league_rating": 1589.4994233966845,
-    "wcr_rating": 56.958690626096484,
+    "global_rating": 1548.5623477654267,
+    "league_rating": 1589.497968745442,
+    "wcr_rating": 56.943524607150444,
     "played": 7,
     "won": 6,
     "drawn": 0,
@@ -13712,6 +13609,109 @@
     "rank_history": [
       {
         "year": 2026,
+        "rank": 70
+      }
+    ]
+  },
+  {
+    "team_id": "utah_uni",
+    "name": "University of Utah Utes",
+    "slug": "utah",
+    "rank": 71,
+    "league": "CRAA D1A Rocky Mountain",
+    "city": "Salt Lake City",
+    "country": "USA",
+    "global_rating": 1547.3326141433256,
+    "league_rating": 1534.3857859624807,
+    "wcr_rating": 56.769880011903666,
+    "played": 10,
+    "won": 7,
+    "drawn": 0,
+    "lost": 3,
+    "form": "LWLWW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-02-07",
+        "opponent": "Utah Valley University Wolverines",
+        "score": "38–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-21",
+        "opponent": "Grand Canyon University Lopes",
+        "score": "5–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-20",
+        "opponent": "UC Davis Aggies",
+        "score": "44–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-21",
+        "opponent": "Sacramento State University Hornets",
+        "score": "38–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-01",
+        "opponent": "Santa Clara University Broncos",
+        "score": "42–28",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-03",
+        "opponent": "Davenport University Panthers",
+        "score": "17–37",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-03",
+        "opponent": "University of Wyoming Cowboys",
+        "score": "78–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Brigham Young University Cougars",
+        "score": "10–61",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Utah State University Aggies",
+        "score": "47–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-14",
+        "opponent": "Utah Valley University Wolverines",
+        "score": "48–12",
+        "result": "W"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2022,
+        "rank": 15
+      },
+      {
+        "year": 2023,
+        "rank": 52
+      },
+      {
+        "year": 2024,
+        "rank": 69
+      },
+      {
+        "year": 2025,
+        "rank": 68
+      },
+      {
+        "year": 2026,
         "rank": 71
       }
     ]
@@ -13724,9 +13724,9 @@
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Belmont",
     "country": "USA",
-    "global_rating": 1546.988670053948,
-    "league_rating": 1534.212241976931,
-    "wcr_rating": 56.72128339475439,
+    "global_rating": 1547.0245054993097,
+    "league_rating": 1534.218043350716,
+    "wcr_rating": 56.72634726889499,
     "played": 8,
     "won": 5,
     "drawn": 0,
@@ -13787,11 +13787,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 51
+        "rank": 52
       },
       {
         "year": 2025,
-        "rank": 93
+        "rank": 94
       },
       {
         "year": 2026,
@@ -14167,15 +14167,15 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 31
+        "rank": 32
       },
       {
         "year": 2024,
-        "rank": 47
+        "rank": 48
       },
       {
         "year": 2025,
-        "rank": 76
+        "rank": 77
       },
       {
         "year": 2026,
@@ -14337,9 +14337,9 @@
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Wayne",
     "country": "USA",
-    "global_rating": 1537.215480031051,
-    "league_rating": 1528.898256162511,
-    "wcr_rating": 55.33534851887553,
+    "global_rating": 1537.2516234866996,
+    "league_rating": 1528.8974241954197,
+    "wcr_rating": 55.34049069735907,
     "played": 10,
     "won": 6,
     "drawn": 1,
@@ -14501,9 +14501,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Cedar Falls",
     "country": "USA",
-    "global_rating": 1535.1461697638667,
-    "league_rating": 1527.7731081422958,
-    "wcr_rating": 55.04075792861843,
+    "global_rating": 1535.182699723828,
+    "league_rating": 1527.7710465936664,
+    "wcr_rating": 55.045961525867256,
     "played": 1,
     "won": 1,
     "drawn": 0,
@@ -14529,9 +14529,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Fairfield",
     "country": "USA",
-    "global_rating": 1534.7232068915923,
-    "league_rating": 1527.543130141456,
-    "wcr_rating": 54.980499969155964,
+    "global_rating": 1534.7625031315006,
+    "league_rating": 1527.5422802957369,
+    "wcr_rating": 54.9860989779759,
     "played": 7,
     "won": 4,
     "drawn": 0,
@@ -14857,9 +14857,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "Notre Dame",
     "country": "USA",
-    "global_rating": 1528.2125358637031,
-    "league_rating": 1524.0030768524582,
-    "wcr_rating": 54.05120990708957,
+    "global_rating": 1528.2351049279719,
+    "league_rating": 1523.988589596194,
+    "wcr_rating": 54.05443651700641,
     "played": 9,
     "won": 3,
     "drawn": 1,
@@ -14938,7 +14938,7 @@
       },
       {
         "year": 2025,
-        "rank": 18
+        "rank": 17
       },
       {
         "year": 2026,
@@ -15255,7 +15255,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 96
+        "rank": 97
       },
       {
         "year": 2026,
@@ -15271,9 +15271,9 @@
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Louisville",
     "country": "USA",
-    "global_rating": 1526.7166264060738,
-    "league_rating": 1577.5627987629225,
-    "wcr_rating": 53.837271206694446,
+    "global_rating": 1526.6363785242927,
+    "league_rating": 1577.5608828589773,
+    "wcr_rating": 53.82579042449887,
     "played": 7,
     "won": 6,
     "drawn": 0,
@@ -15340,9 +15340,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "Columbus",
     "country": "USA",
-    "global_rating": 1525.1495031967459,
-    "league_rating": 1522.3376112160404,
-    "wcr_rating": 53.61299625646464,
+    "global_rating": 1525.2547025997783,
+    "league_rating": 1522.3659786102623,
+    "wcr_rating": 53.62805628718886,
     "played": 14,
     "won": 7,
     "drawn": 0,
@@ -15455,7 +15455,7 @@
       },
       {
         "year": 2025,
-        "rank": 56
+        "rank": 54
       },
       {
         "year": 2026,
@@ -15684,7 +15684,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 65
+        "rank": 64
       },
       {
         "year": 2026,
@@ -16322,9 +16322,9 @@
     "league": "CRAA D1AA California Rugby Competition",
     "city": "Sacramento",
     "country": "USA",
-    "global_rating": 1513.1991287017793,
-    "league_rating": 1570.2129170069366,
-    "wcr_rating": 51.898594016992526,
+    "global_rating": 1512.9873759839381,
+    "league_rating": 1570.129999699517,
+    "wcr_rating": 51.86816358966708,
     "played": 4,
     "won": 3,
     "drawn": 0,
@@ -16361,7 +16361,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 62
+        "rank": 61
       },
       {
         "year": 2026,
@@ -16728,11 +16728,11 @@
       },
       {
         "year": 2024,
-        "rank": 50
+        "rank": 51
       },
       {
         "year": 2025,
-        "rank": 67
+        "rank": 66
       },
       {
         "year": 2026,
@@ -16748,9 +16748,9 @@
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Columbia",
     "country": "USA",
-    "global_rating": 1508.6343184992409,
-    "league_rating": 1567.7308884568954,
-    "wcr_rating": 51.24232257410994,
+    "global_rating": 1508.5770031791149,
+    "league_rating": 1567.7288744227499,
+    "wcr_rating": 51.23407929486868,
     "played": 6,
     "won": 5,
     "drawn": 0,
@@ -16908,9 +16908,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Allendale",
     "country": "USA",
-    "global_rating": 1503.4187537332853,
-    "league_rating": 1510.521930346744,
-    "wcr_rating": 50.49198233281978,
+    "global_rating": 1503.496514016885,
+    "league_rating": 1510.5202370153763,
+    "wcr_rating": 50.50317182889714,
     "played": 2,
     "won": 1,
     "drawn": 0,
@@ -17040,7 +17040,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 74
+        "rank": 75
       },
       {
         "year": 2026,
@@ -17358,7 +17358,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 91
+        "rank": 92
       },
       {
         "year": 2026,
@@ -17374,9 +17374,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Iowa City",
     "country": "USA",
-    "global_rating": 1498.9548603086675,
-    "league_rating": 1508.0947733713936,
-    "wcr_rating": 49.84959276159266,
+    "global_rating": 1499.038265035265,
+    "league_rating": 1508.0930466635355,
+    "wcr_rating": 49.86159556642547,
     "played": 2,
     "won": 1,
     "drawn": 0,
@@ -17408,9 +17408,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Loudonville",
     "country": "USA",
-    "global_rating": 1498.5993762551964,
-    "league_rating": 1507.9014856922456,
-    "wcr_rating": 49.79843513218172,
+    "global_rating": 1498.6835588648055,
+    "league_rating": 1507.8999351082527,
+    "wcr_rating": 49.81054979826857,
     "played": 7,
     "won": 3,
     "drawn": 0,
@@ -17734,7 +17734,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 44
+        "rank": 45
       },
       {
         "year": 2025,
@@ -18346,7 +18346,7 @@
       },
       {
         "year": 2024,
-        "rank": 12
+        "rank": 11
       },
       {
         "year": 2025,
@@ -18677,9 +18677,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "University Park",
     "country": "USA",
-    "global_rating": 1483.8659562781684,
-    "league_rating": 1483.578541123329,
-    "wcr_rating": 47.67979202334283,
+    "global_rating": 1484.096975082999,
+    "league_rating": 1483.625802725134,
+    "wcr_rating": 47.71296772987152,
     "played": 14,
     "won": 6,
     "drawn": 0,
@@ -18808,9 +18808,9 @@
     "league": "NCR D1 Independents",
     "city": "Los Angeles",
     "country": "USA",
-    "global_rating": 1483.316143609122,
-    "league_rating": 1499.591519213599,
-    "wcr_rating": 47.60084386546573,
+    "global_rating": 1482.8660282292249,
+    "league_rating": 1499.2884470763127,
+    "wcr_rating": 47.53622024946906,
     "played": 17,
     "won": 8,
     "drawn": 0,
@@ -18933,11 +18933,11 @@
       },
       {
         "year": 2024,
-        "rank": 67
+        "rank": 68
       },
       {
         "year": 2025,
-        "rank": 70
+        "rank": 71
       },
       {
         "year": 2026,
@@ -18953,9 +18953,9 @@
     "league": "SEC Rugby Conference",
     "city": "Columbia",
     "country": "USA",
-    "global_rating": 1480.8959751042867,
-    "league_rating": 1552.6486928819647,
-    "wcr_rating": 47.253477239405335,
+    "global_rating": 1480.8741809133585,
+    "league_rating": 1552.646714767823,
+    "wcr_rating": 47.25035027772866,
     "played": 7,
     "won": 5,
     "drawn": 0,
@@ -19022,9 +19022,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Gainesville",
     "country": "USA",
-    "global_rating": 1478.8122338923251,
-    "league_rating": 1497.142604142019,
-    "wcr_rating": 46.95460964510895,
+    "global_rating": 1478.920769891186,
+    "league_rating": 1497.1405425933897,
+    "wcr_rating": 46.970171581585795,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -19309,7 +19309,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 54
+        "rank": 55
       },
       {
         "year": 2026,
@@ -19638,9 +19638,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Lexington",
     "country": "USA",
-    "global_rating": 1473.1296379045066,
-    "league_rating": 1494.052800874345,
-    "wcr_rating": 46.140735506730124,
+    "global_rating": 1473.245453904395,
+    "league_rating": 1494.0507483123663,
+    "wcr_rating": 46.15730389822595,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -19877,9 +19877,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Greenville",
     "country": "USA",
-    "global_rating": 1471.7031116538228,
-    "league_rating": 1493.2771544127218,
-    "wcr_rating": 45.93673072585863,
+    "global_rating": 1471.8207345329897,
+    "league_rating": 1493.2750928640924,
+    "wcr_rating": 45.95354669196096,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -19905,9 +19905,9 @@
     "league": "CRAA D1A Independent",
     "city": "Bellingham",
     "country": "USA",
-    "global_rating": 1469.9253496514225,
-    "league_rating": 1492.3105302050642,
-    "wcr_rating": 45.68268764804986,
+    "global_rating": 1470.4166996713132,
+    "league_rating": 1492.5106986178403,
+    "wcr_rating": 45.7528799267297,
     "played": 2,
     "won": 0,
     "drawn": 0,
@@ -20229,9 +20229,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Conway",
     "country": "USA",
-    "global_rating": 1467.4887839267876,
-    "league_rating": 1490.9856940291302,
-    "wcr_rating": 45.33486830834118,
+    "global_rating": 1467.6117935598102,
+    "league_rating": 1490.9836324805008,
+    "wcr_rating": 45.352417289427684,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -20257,9 +20257,9 @@
     "league": "SEC Rugby Conference",
     "city": "Lexington",
     "country": "USA",
-    "global_rating": 1467.0697323489442,
-    "league_rating": 1545.1309368886318,
-    "wcr_rating": 45.275093684239295,
+    "global_rating": 1467.0679118438038,
+    "league_rating": 1545.1302114907076,
+    "wcr_rating": 45.27483403217704,
     "played": 8,
     "won": 5,
     "drawn": 0,
@@ -20332,9 +20332,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Wilmington",
     "country": "USA",
-    "global_rating": 1466.7450085956661,
-    "league_rating": 1490.581280367937,
-    "wcr_rating": 45.22878359073576,
+    "global_rating": 1466.8689848955196,
+    "league_rating": 1490.579227515533,
+    "wcr_rating": 45.24646335343507,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -20360,9 +20360,9 @@
     "league": "USA Collegiate Rugby",
     "city": "College Station",
     "country": "USA",
-    "global_rating": 1466.247095551162,
-    "league_rating": 1490.3105496393714,
-    "wcr_rating": 45.15779038113,
+    "global_rating": 1466.3732625442008,
+    "league_rating": 1490.3093429681976,
+    "wcr_rating": 45.17577761295315,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -20388,9 +20388,9 @@
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Bowling Green",
     "country": "USA",
-    "global_rating": 1465.438562110963,
-    "league_rating": 1544.2440191590852,
-    "wcr_rating": 45.042550537132975,
+    "global_rating": 1465.4366230766932,
+    "league_rating": 1544.2420941215519,
+    "wcr_rating": 45.04227423102501,
     "played": 6,
     "won": 4,
     "drawn": 0,
@@ -20451,9 +20451,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Chapel Hill",
     "country": "USA",
-    "global_rating": 1465.0800264086474,
-    "league_rating": 1489.6759780355,
-    "wcr_rating": 44.99146557661942,
+    "global_rating": 1465.2061318488018,
+    "league_rating": 1489.6739257057502,
+    "wcr_rating": 45.009432160347764,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -20479,9 +20479,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Charlotte",
     "country": "USA",
-    "global_rating": 1462.0014805105359,
-    "league_rating": 1488.0020773752983,
-    "wcr_rating": 44.55327313197079,
+    "global_rating": 1462.131522700028,
+    "league_rating": 1488.0000259993067,
+    "wcr_rating": 44.57176637969601,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -20507,9 +20507,9 @@
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Kutztown",
     "country": "USA",
-    "global_rating": 1461.7515938215447,
-    "league_rating": 1471.5542780000173,
-    "wcr_rating": 44.51774108323786,
+    "global_rating": 1461.9664031198745,
+    "league_rating": 1471.57732562772,
+    "wcr_rating": 44.54828504831726,
     "played": 11,
     "won": 5,
     "drawn": 1,
@@ -20596,7 +20596,7 @@
       },
       {
         "year": 2023,
-        "rank": 47
+        "rank": 46
       },
       {
         "year": 2024,
@@ -20620,9 +20620,9 @@
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Springfield",
     "country": "USA",
-    "global_rating": 1456.6452767186354,
-    "league_rating": 1485.0897436436694,
-    "wcr_rating": 43.7929376803934,
+    "global_rating": 1456.7816443102502,
+    "league_rating": 1485.0874086769622,
+    "wcr_rating": 43.81226105501565,
     "played": 3,
     "won": 1,
     "drawn": 0,
@@ -20665,9 +20665,9 @@
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Manhattan",
     "country": "USA",
-    "global_rating": 1456.4725356058777,
-    "league_rating": 1539.368913124299,
-    "wcr_rating": 43.768462858705405,
+    "global_rating": 1456.4819000757238,
+    "league_rating": 1539.3669026818259,
+    "wcr_rating": 43.769789585810045,
     "played": 6,
     "won": 4,
     "drawn": 0,
@@ -20728,9 +20728,9 @@
     "league": "CRAA D1AA California Rugby Competition",
     "city": "Fresno",
     "country": "USA",
-    "global_rating": 1455.9211456219573,
-    "league_rating": 1539.0691053291062,
-    "wcr_rating": 43.69035952632567,
+    "global_rating": 1455.9036123341373,
+    "league_rating": 1539.052067320958,
+    "wcr_rating": 43.68787648089086,
     "played": 1,
     "won": 1,
     "drawn": 0,
@@ -20749,7 +20749,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 92
+        "rank": 93
       },
       {
         "year": 2026,
@@ -20972,13 +20972,41 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 86
+        "rank": 87
       },
       {
         "year": 2026,
         "rank": 113
       }
     ]
+  },
+  {
+    "team_id": "uc_san_diego_uni",
+    "name": "UC San Diego Tritons",
+    "slug": "uc-san-diego-tritons",
+    "rank": null,
+    "league": "USA Collegiate Rugby",
+    "city": "San Diego",
+    "country": "USA",
+    "global_rating": 1454.9098593794915,
+    "league_rating": 1484.068358744267,
+    "wcr_rating": 43.547194330569994,
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "form": "L",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2025-10-26",
+        "opponent": "San Diego State University Aztecs",
+        "score": "0–31",
+        "result": "L"
+      }
+    ],
+    "rank_history": [],
+    "history": []
   },
   {
     "team_id": "auburn_uni",
@@ -20988,9 +21016,9 @@
     "league": "SEC Rugby Conference",
     "city": "Auburn",
     "country": "USA",
-    "global_rating": 1454.8085751073465,
-    "league_rating": 1538.4641663155055,
-    "wcr_rating": 43.53286166167884,
+    "global_rating": 1454.8199794323432,
+    "league_rating": 1538.4621084974344,
+    "wcr_rating": 43.53447542604667,
     "played": 6,
     "won": 4,
     "drawn": 0,
@@ -21044,34 +21072,6 @@
     ]
   },
   {
-    "team_id": "uc_san_diego_uni",
-    "name": "UC San Diego Tritons",
-    "slug": "uc-san-diego-tritons",
-    "rank": null,
-    "league": "USA Collegiate Rugby",
-    "city": "San Diego",
-    "country": "USA",
-    "global_rating": 1454.8079692182232,
-    "league_rating": 1484.0907427063048,
-    "wcr_rating": 43.53277592596831,
-    "played": 1,
-    "won": 0,
-    "drawn": 0,
-    "lost": 1,
-    "form": "L",
-    "logo": "",
-    "recent_matches": [
-      {
-        "date": "2025-10-26",
-        "opponent": "San Diego State University Aztecs",
-        "score": "0–31",
-        "result": "L"
-      }
-    ],
-    "rank_history": [],
-    "history": []
-  },
-  {
     "team_id": "purdue_uni",
     "name": "Purdue University Boilermakers",
     "slug": "purdue",
@@ -21079,9 +21079,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "West Lafayette",
     "country": "USA",
-    "global_rating": 1453.7244018613146,
-    "league_rating": 1483.5015736069533,
-    "wcr_rating": 43.37950921196924,
+    "global_rating": 1453.8713619394864,
+    "league_rating": 1483.502972877039,
+    "wcr_rating": 43.40028883352754,
     "played": 7,
     "won": 4,
     "drawn": 1,
@@ -21144,11 +21144,11 @@
       },
       {
         "year": 2023,
-        "rank": 51
+        "rank": 50
       },
       {
         "year": 2024,
-        "rank": 69
+        "rank": 67
       },
       {
         "year": 2025,
@@ -21168,9 +21168,9 @@
     "league": "CRAA D1A Midwest",
     "city": "Lebanon",
     "country": "USA",
-    "global_rating": 1453.3622571987257,
-    "league_rating": 1483.3046643485375,
-    "wcr_rating": 43.32831322057819,
+    "global_rating": 1453.595230389974,
+    "league_rating": 1483.3526394534058,
+    "wcr_rating": 43.36124675655743,
     "played": 7,
     "won": 3,
     "drawn": 0,
@@ -21225,11 +21225,11 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 38
+        "rank": 39
       },
       {
         "year": 2024,
-        "rank": 59
+        "rank": 58
       },
       {
         "year": 2025,
@@ -21249,9 +21249,9 @@
     "league": "CRAA D1A California",
     "city": "San Diego",
     "country": "USA",
-    "global_rating": 1450.923835294811,
-    "league_rating": 1481.9788189104956,
-    "wcr_rating": 42.98397214924764,
+    "global_rating": 1450.6194424902303,
+    "league_rating": 1481.7325406861185,
+    "wcr_rating": 42.94103431995526,
     "played": 13,
     "won": 6,
     "drawn": 2,
@@ -21350,7 +21350,7 @@
       },
       {
         "year": 2024,
-        "rank": 76
+        "rank": 77
       },
       {
         "year": 2025,
@@ -21370,9 +21370,9 @@
     "league": "CRAA D1A California",
     "city": "Santa Barbara",
     "country": "USA",
-    "global_rating": 1446.8579045911565,
-    "league_rating": 1479.7680465801702,
-    "wcr_rating": 42.411325400805715,
+    "global_rating": 1446.1427908593664,
+    "league_rating": 1479.2953314383215,
+    "wcr_rating": 42.310814426672444,
     "played": 15,
     "won": 6,
     "drawn": 1,
@@ -21479,7 +21479,7 @@
       },
       {
         "year": 2024,
-        "rank": 45
+        "rank": 46
       },
       {
         "year": 2025,
@@ -21614,9 +21614,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Blacksburg",
     "country": "USA",
-    "global_rating": 1442.1890062480252,
-    "league_rating": 1477.2294220874262,
-    "wcr_rating": 41.75626991352547,
+    "global_rating": 1442.3443540578057,
+    "league_rating": 1477.2273605387968,
+    "wcr_rating": 41.77802013567969,
     "played": 2,
     "won": 0,
     "drawn": 0,
@@ -21648,9 +21648,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Greenwood",
     "country": "USA",
-    "global_rating": 1441.377636536207,
-    "league_rating": 1476.7882552699643,
-    "wcr_rating": 41.64272246209577,
+    "global_rating": 1441.5340362513507,
+    "league_rating": 1476.7862017856942,
+    "wcr_rating": 41.664603022529484,
     "played": 2,
     "won": 0,
     "drawn": 0,
@@ -21682,9 +21682,9 @@
     "league": "SEC Rugby Conference",
     "city": "Knoxville",
     "country": "USA",
-    "global_rating": 1439.02172551381,
-    "league_rating": 1529.8803677197666,
-    "wcr_rating": 41.31352981659036,
+    "global_rating": 1439.0534610121938,
+    "league_rating": 1529.8783928841347,
+    "wcr_rating": 41.317959148267036,
     "played": 8,
     "won": 5,
     "drawn": 0,
@@ -22018,7 +22018,7 @@
       },
       {
         "year": 2024,
-        "rank": 48
+        "rank": 49
       },
       {
         "year": 2025,
@@ -22038,9 +22038,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Bronx",
     "country": "USA",
-    "global_rating": 1437.262134708134,
-    "league_rating": 1474.5505295854782,
-    "wcr_rating": 41.06816515442096,
+    "global_rating": 1437.4241351165633,
+    "league_rating": 1474.5486613471717,
+    "wcr_rating": 41.09073679955803,
     "played": 6,
     "won": 2,
     "drawn": 0,
@@ -22374,9 +22374,9 @@
     "league": "SEC Rugby Conference",
     "city": "Athens",
     "country": "USA",
-    "global_rating": 1433.9303726418577,
-    "league_rating": 1527.1120416282474,
-    "wcr_rating": 40.604794722311006,
+    "global_rating": 1433.9684730171432,
+    "league_rating": 1527.1099889991797,
+    "wcr_rating": 40.61008431954885,
     "played": 6,
     "won": 4,
     "drawn": 0,
@@ -22437,9 +22437,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "Madison",
     "country": "USA",
-    "global_rating": 1430.0845148619376,
-    "league_rating": 1470.6478355874463,
-    "wcr_rating": 40.072002905001156,
+    "global_rating": 1430.2632864409186,
+    "league_rating": 1470.650103216351,
+    "wcr_rating": 40.096718400496115,
     "played": 8,
     "won": 3,
     "drawn": 0,
@@ -22525,87 +22525,16 @@
     ]
   },
   {
-    "team_id": "nyac_prem",
-    "name": "New York Athletic Club",
-    "slug": "new-york-athletic-club",
-    "rank": 126,
-    "league": "American Rugby Premiership",
-    "city": "New York",
-    "country": "USA",
-    "global_rating": 1429.202511005334,
-    "league_rating": 1508.1923544259232,
-    "wcr_rating": 39.95013840693972,
-    "played": 6,
-    "won": 4,
-    "drawn": 0,
-    "lost": 2,
-    "form": "WWLWL",
-    "logo": "",
-    "recent_matches": [
-      {
-        "date": "2026-09-12",
-        "opponent": "Mystic River Rugby Club",
-        "score": "47–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "Mystic River Rugby Club",
-        "score": "31–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-03",
-        "opponent": "White Plains RFC",
-        "score": "34–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-11",
-        "opponent": "Life University Running Eagles (Men's Club)",
-        "score": "21–43",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "Life University Running Eagles (Men's Club)",
-        "score": "26–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "White Plains RFC",
-        "score": "24–31",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2024,
-        "rank": 82
-      },
-      {
-        "year": 2025,
-        "rank": 132
-      },
-      {
-        "year": 2026,
-        "rank": 126
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "indiana_uni",
     "name": "Indiana University Hoosiers",
     "slug": "indiana",
-    "rank": 127,
+    "rank": 126,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Bloomington",
     "country": "USA",
-    "global_rating": 1429.0689197155848,
-    "league_rating": 1453.7836968315876,
-    "wcr_rating": 39.931691202761456,
+    "global_rating": 1429.3098054133497,
+    "league_rating": 1453.7981977225697,
+    "wcr_rating": 39.964956421892815,
     "played": 12,
     "won": 4,
     "drawn": 0,
@@ -22698,13 +22627,84 @@
       },
       {
         "year": 2025,
-        "rank": 68
+        "rank": 67
+      },
+      {
+        "year": 2026,
+        "rank": 126
+      }
+    ]
+  },
+  {
+    "team_id": "nyac_prem",
+    "name": "New York Athletic Club",
+    "slug": "new-york-athletic-club",
+    "rank": 127,
+    "league": "American Rugby Premiership",
+    "city": "New York",
+    "country": "USA",
+    "global_rating": 1429.202511005334,
+    "league_rating": 1508.1923544259232,
+    "wcr_rating": 39.95013840693972,
+    "played": 6,
+    "won": 4,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WWLWL",
+    "logo": "",
+    "recent_matches": [
+      {
+        "date": "2026-09-12",
+        "opponent": "Mystic River Rugby Club",
+        "score": "47–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Mystic River Rugby Club",
+        "score": "31–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-03",
+        "opponent": "White Plains RFC",
+        "score": "34–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-11",
+        "opponent": "Life University Running Eagles (Men's Club)",
+        "score": "21–43",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Life University Running Eagles (Men's Club)",
+        "score": "26–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "White Plains RFC",
+        "score": "24–31",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2024,
+        "rank": 82
+      },
+      {
+        "year": 2025,
+        "rank": 132
       },
       {
         "year": 2026,
         "rank": 127
       }
-    ]
+    ],
+    "history": []
   },
   {
     "team_id": "bombay_prem",
@@ -22995,9 +22995,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "Emmitsburg",
     "country": "USA",
-    "global_rating": 1423.7919056184817,
-    "league_rating": 1450.9144209872827,
-    "wcr_rating": 39.205338544605816,
+    "global_rating": 1424.0880856454596,
+    "league_rating": 1450.9553533922303,
+    "wcr_rating": 39.24598305999031,
     "played": 14,
     "won": 5,
     "drawn": 0,
@@ -23098,7 +23098,7 @@
       },
       {
         "year": 2023,
-        "rank": 34
+        "rank": 35
       },
       {
         "year": 2024,
@@ -23106,7 +23106,7 @@
       },
       {
         "year": 2025,
-        "rank": 87
+        "rank": 88
       },
       {
         "year": 2026,
@@ -23197,9 +23197,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "Ann Arbor",
     "country": "USA",
-    "global_rating": 1419.4645474402007,
-    "league_rating": 1464.8734307005573,
-    "wcr_rating": 38.61323105380282,
+    "global_rating": 1419.6327761284676,
+    "league_rating": 1464.8625682061033,
+    "wcr_rating": 38.63618802202913,
     "played": 9,
     "won": 4,
     "drawn": 0,
@@ -23298,9 +23298,9 @@
     "league": "SEC Rugby Conference",
     "city": "Atlanta",
     "country": "USA",
-    "global_rating": 1419.0067548180236,
-    "league_rating": 1573.3707030240787,
-    "wcr_rating": 38.5507850207785,
+    "global_rating": 1418.936094175089,
+    "league_rating": 1573.3686414754493,
+    "wcr_rating": 38.54114977900777,
     "played": 7,
     "won": 6,
     "drawn": 0,
@@ -24047,10 +24047,77 @@
     ]
   },
   {
+    "team_id": "thomas_more_uni",
+    "name": "Thomas More University Saints",
+    "slug": "thomas-more",
+    "rank": 136,
+    "league": "NCR Big Rivers Rugby Conference D1",
+    "city": "Crestview Hills",
+    "country": "USA",
+    "global_rating": 1407.1281410744461,
+    "league_rating": 1458.0547094073818,
+    "wcr_rating": 36.94415312175958,
+    "played": 6,
+    "won": 1,
+    "drawn": 1,
+    "lost": 4,
+    "form": "DLLLW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-09-05",
+        "opponent": "Walsh University Cavaliers",
+        "score": "3–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Kutztown University Golden Bears",
+        "score": "0–0",
+        "result": "D"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Indiana Tech Warriors",
+        "score": "7–22",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Marian University Knights",
+        "score": "0–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-03",
+        "opponent": "University of Rio Grande RedStorm",
+        "score": "29–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-23",
+        "opponent": "University of Kentucky Wildcats",
+        "score": "37–28",
+        "result": "W"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2024,
+        "rank": 42
+      },
+      {
+        "year": 2026,
+        "rank": 136
+      }
+    ]
+  },
+  {
     "team_id": "belfast_prem",
     "name": "Belfast Cobras",
     "slug": "belfast",
-    "rank": 136,
+    "rank": 137,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -24317,74 +24384,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 66
-      },
-      {
-        "year": 2026,
-        "rank": 136
-      }
-    ]
-  },
-  {
-    "team_id": "thomas_more_uni",
-    "name": "Thomas More University Saints",
-    "slug": "thomas-more",
-    "rank": 137,
-    "league": "NCR Big Rivers Rugby Conference D1",
-    "city": "Crestview Hills",
-    "country": "USA",
-    "global_rating": 1406.922107259241,
-    "league_rating": 1458.0537178899317,
-    "wcr_rating": 36.91652839531291,
-    "played": 6,
-    "won": 1,
-    "drawn": 1,
-    "lost": 4,
-    "form": "DLLLW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-09-05",
-        "opponent": "Walsh University Cavaliers",
-        "score": "3–55",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-12",
-        "opponent": "Kutztown University Golden Bears",
-        "score": "0–0",
-        "result": "D"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "Indiana Tech Warriors",
-        "score": "7–22",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Marian University Knights",
-        "score": "0–20",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-03",
-        "opponent": "University of Rio Grande RedStorm",
-        "score": "29–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-23",
-        "opponent": "University of Kentucky Wildcats",
-        "score": "37–28",
-        "result": "W"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2024,
-        "rank": 42
+        "rank": 65
       },
       {
         "year": 2026,
@@ -24400,9 +24400,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Angola",
     "country": "USA",
-    "global_rating": 1403.4827485851226,
-    "league_rating": 1456.1836321592596,
-    "wcr_rating": 36.45666171769409,
+    "global_rating": 1403.6884140356917,
+    "league_rating": 1456.182029726222,
+    "wcr_rating": 36.484092206953655,
     "played": 3,
     "won": 0,
     "drawn": 0,
@@ -24440,9 +24440,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Doral",
     "country": "USA",
-    "global_rating": 1401.102512094358,
-    "league_rating": 1509.2625180992393,
-    "wcr_rating": 36.13984303193323,
+    "global_rating": 1401.196509795653,
+    "league_rating": 1509.2680530126472,
+    "wcr_rating": 36.15233186139669,
     "played": 2,
     "won": 1,
     "drawn": 0,
@@ -24479,9 +24479,9 @@
     "league": "CRAA D1A Rocky Mountain",
     "city": "Colorado Springs",
     "country": "USA",
-    "global_rating": 1400.848331802322,
-    "league_rating": 1454.7512182411556,
-    "wcr_rating": 36.10608122575363,
+    "global_rating": 1400.3651164406615,
+    "league_rating": 1454.3727373578038,
+    "wcr_rating": 36.041935426850195,
     "played": 8,
     "won": 3,
     "drawn": 0,
@@ -24833,9 +24833,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Springfield",
     "country": "USA",
-    "global_rating": 1394.2699984015057,
-    "league_rating": 1451.1743748264093,
-    "wcr_rating": 35.23715910062939,
+    "global_rating": 1394.4856325578864,
+    "league_rating": 1451.1717885967746,
+    "wcr_rating": 35.26549125281735,
     "played": 6,
     "won": 1,
     "drawn": 0,
@@ -24896,9 +24896,9 @@
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Wheeling",
     "country": "USA",
-    "global_rating": 1393.607206896602,
-    "league_rating": 1450.813994577307,
-    "wcr_rating": 35.15014005124976,
+    "global_rating": 1393.8377681465274,
+    "league_rating": 1450.8190738302744,
+    "wcr_rating": 35.180399684306245,
     "played": 8,
     "won": 2,
     "drawn": 0,
@@ -24959,7 +24959,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 32
+        "rank": 33
       },
       {
         "year": 2025,
@@ -24979,9 +24979,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "Buena Vista",
     "country": "USA",
-    "global_rating": 1392.7175839241118,
-    "league_rating": 1450.33027904073,
-    "wcr_rating": 35.033494898445134,
+    "global_rating": 1393.0000882434292,
+    "league_rating": 1450.3630184176868,
+    "wcr_rating": 35.07051685594141,
     "played": 9,
     "won": 2,
     "drawn": 0,
@@ -25052,7 +25052,7 @@
       },
       {
         "year": 2024,
-        "rank": 49
+        "rank": 50
       },
       {
         "year": 2026,
@@ -25332,7 +25332,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 122
+        "rank": 121
       },
       {
         "year": 2026,
@@ -25349,9 +25349,9 @@
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Dodge",
     "country": "USA",
-    "global_rating": 1381.8775864975557,
-    "league_rating": 1444.4362370321217,
-    "wcr_rating": 33.62686073642914,
+    "global_rating": 1382.1370522254474,
+    "league_rating": 1444.4488901751306,
+    "wcr_rating": 33.66020495329341,
     "played": 12,
     "won": 3,
     "drawn": 0,
@@ -25736,7 +25736,7 @@
       },
       {
         "year": 2024,
-        "rank": 64
+        "rank": 63
       },
       {
         "year": 2026,
@@ -25752,9 +25752,9 @@
     "league": "CRAA D1A Rocky Mountain",
     "city": "Laramie",
     "country": "USA",
-    "global_rating": 1375.4920746718958,
-    "league_rating": 1440.9642366740125,
-    "wcr_rating": 32.81145163614798,
+    "global_rating": 1375.076471975349,
+    "league_rating": 1440.6049208651864,
+    "wcr_rating": 32.758731563941296,
     "played": 4,
     "won": 1,
     "drawn": 0,
@@ -25790,7 +25790,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 94
+        "rank": 96
       },
       {
         "year": 2026,
@@ -25807,9 +25807,9 @@
     "league": "CRAA D1A Rocky Mountain",
     "city": "Boulder",
     "country": "USA",
-    "global_rating": 1374.5475065284766,
-    "league_rating": 1440.4506457479051,
-    "wcr_rating": 32.69169408099003,
+    "global_rating": 1375.008736978374,
+    "league_rating": 1440.5680441156335,
+    "wcr_rating": 32.750143355286085,
     "played": 7,
     "won": 2,
     "drawn": 0,
@@ -25864,7 +25864,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 88
+        "rank": 90
       },
       {
         "year": 2026,
@@ -25943,7 +25943,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 90
+        "rank": 91
       },
       {
         "year": 2026,
@@ -25959,9 +25959,9 @@
     "league": "SEC Rugby Conference",
     "city": "Clemson",
     "country": "USA",
-    "global_rating": 1371.6973479422234,
-    "league_rating": 1493.2740205043863,
-    "wcr_rating": 32.331704810349464,
+    "global_rating": 1371.8153649986307,
+    "league_rating": 1493.272169545533,
+    "wcr_rating": 32.34656986229616,
     "played": 7,
     "won": 3,
     "drawn": 0,
@@ -26115,9 +26115,9 @@
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Rio Grande",
     "country": "USA",
-    "global_rating": 1364.7673516379723,
-    "league_rating": 1435.1328729194624,
-    "wcr_rating": 31.465151948097073,
+    "global_rating": 1365.0320685062006,
+    "league_rating": 1435.1364781445523,
+    "wcr_rating": 31.498022061058744,
     "played": 9,
     "won": 2,
     "drawn": 0,
@@ -26196,9 +26196,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Tallahassee",
     "country": "USA",
-    "global_rating": 1361.4978805485844,
-    "league_rating": 1487.7282544937536,
-    "wcr_rating": 31.060716355194913,
+    "global_rating": 1361.6305866722937,
+    "league_rating": 1487.7273029866578,
+    "wcr_rating": 31.077076521442073,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -26283,7 +26283,7 @@
       },
       {
         "year": 2025,
-        "rank": 17
+        "rank": 18
       },
       {
         "year": 2026,
@@ -26343,9 +26343,9 @@
     "league": "CRAA D1A Rugby East",
     "city": "Fredericksburg",
     "country": "USA",
-    "global_rating": 1354.7927687782267,
-    "league_rating": 1413.3974553376531,
-    "wcr_rating": 30.24032093142821,
+    "global_rating": 1355.2132206337099,
+    "league_rating": 1413.458029099651,
+    "wcr_rating": 30.29140322374878,
     "played": 11,
     "won": 2,
     "drawn": 0,
@@ -26432,11 +26432,11 @@
       },
       {
         "year": 2023,
-        "rank": 44
+        "rank": 42
       },
       {
         "year": 2024,
-        "rank": 66
+        "rank": 64
       },
       {
         "year": 2026,
@@ -26445,137 +26445,10 @@
     ]
   },
   {
-    "team_id": "santa_clara_uni",
-    "name": "Santa Clara University Broncos",
-    "slug": "santa-clara",
-    "rank": 160,
-    "league": "CRAA D1A California",
-    "city": "Santa Clara",
-    "country": "USA",
-    "global_rating": 1351.235909067716,
-    "league_rating": 1427.7754089083755,
-    "wcr_rating": 29.810146416899123,
-    "played": 14,
-    "won": 5,
-    "drawn": 0,
-    "lost": 9,
-    "form": "LWLLL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2025-11-01",
-        "opponent": "Colorado State University Rams",
-        "score": "26–86",
-        "result": "L"
-      },
-      {
-        "date": "2025-11-15",
-        "opponent": "San Jose State University Spartans",
-        "score": "21–69",
-        "result": "L"
-      },
-      {
-        "date": "2025-12-06",
-        "opponent": "Saint Mary's California Gaels",
-        "score": "3–119",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-24",
-        "opponent": "Sacramento State University Hornets",
-        "score": "71–31",
-        "result": "W"
-      },
-      {
-        "date": "2026-01-31",
-        "opponent": "Cal Poly Mustangs",
-        "score": "21–74",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-14",
-        "opponent": "UC Santa Cruz Banana Slugs",
-        "score": "52–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-21",
-        "opponent": "UC Santa Barbara Gauchos",
-        "score": "55–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-28",
-        "opponent": "San Diego State University Aztecs",
-        "score": "10–62",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-07",
-        "opponent": "UC Davis Aggies",
-        "score": "39–28",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-14",
-        "opponent": "Long Beach State Beach",
-        "score": "33–62",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-10",
-        "opponent": "UC Santa Cruz Banana Slugs",
-        "score": "41–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-01",
-        "opponent": "University of Utah Utes",
-        "score": "28–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Long Beach State Beach",
-        "score": "20–84",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Saint Mary's California Gaels",
-        "score": "0–93",
-        "result": "L"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2022,
-        "rank": 16
-      },
-      {
-        "year": 2023,
-        "rank": 33
-      },
-      {
-        "year": 2024,
-        "rank": 79
-      },
-      {
-        "year": 2025,
-        "rank": 141
-      },
-      {
-        "year": 2026,
-        "rank": 160
-      }
-    ]
-  },
-  {
     "team_id": "westharbour_prem",
     "name": "West Harbour",
     "slug": "west-harbour",
-    "rank": 161,
+    "rank": 160,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -26908,7 +26781,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 46
+        "rank": 45
       },
       {
         "year": 2024,
@@ -26917,6 +26790,133 @@
       {
         "year": 2025,
         "rank": 151
+      },
+      {
+        "year": 2026,
+        "rank": 160
+      }
+    ]
+  },
+  {
+    "team_id": "santa_clara_uni",
+    "name": "Santa Clara University Broncos",
+    "slug": "santa-clara",
+    "rank": 161,
+    "league": "CRAA D1A California",
+    "city": "Santa Clara",
+    "country": "USA",
+    "global_rating": 1350.1012312648193,
+    "league_rating": 1427.0077297846929,
+    "wcr_rating": 29.67365893767678,
+    "played": 14,
+    "won": 5,
+    "drawn": 0,
+    "lost": 9,
+    "form": "LWLLL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2025-11-01",
+        "opponent": "Colorado State University Rams",
+        "score": "26–86",
+        "result": "L"
+      },
+      {
+        "date": "2025-11-15",
+        "opponent": "San Jose State University Spartans",
+        "score": "21–69",
+        "result": "L"
+      },
+      {
+        "date": "2025-12-06",
+        "opponent": "Saint Mary's California Gaels",
+        "score": "3–119",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-24",
+        "opponent": "Sacramento State University Hornets",
+        "score": "71–31",
+        "result": "W"
+      },
+      {
+        "date": "2026-01-31",
+        "opponent": "Cal Poly Mustangs",
+        "score": "21–74",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-14",
+        "opponent": "UC Santa Cruz Banana Slugs",
+        "score": "52–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-21",
+        "opponent": "UC Santa Barbara Gauchos",
+        "score": "55–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-28",
+        "opponent": "San Diego State University Aztecs",
+        "score": "10–62",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-07",
+        "opponent": "UC Davis Aggies",
+        "score": "39–28",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-14",
+        "opponent": "Long Beach State Beach",
+        "score": "33–62",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-10",
+        "opponent": "UC Santa Cruz Banana Slugs",
+        "score": "41–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-01",
+        "opponent": "University of Utah Utes",
+        "score": "28–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "Long Beach State Beach",
+        "score": "20–84",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Saint Mary's California Gaels",
+        "score": "0–93",
+        "result": "L"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2022,
+        "rank": 16
+      },
+      {
+        "year": 2023,
+        "rank": 34
+      },
+      {
+        "year": 2024,
+        "rank": 79
+      },
+      {
+        "year": 2025,
+        "rank": 141
       },
       {
         "year": 2026,
@@ -26932,9 +26932,9 @@
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Fayetteville",
     "country": "USA",
-    "global_rating": 1347.651130984174,
-    "league_rating": 1480.1993483138153,
-    "wcr_rating": 29.380179117669222,
+    "global_rating": 1347.799990251353,
+    "league_rating": 1480.1975552467918,
+    "wcr_rating": 29.397961475343056,
     "played": 8,
     "won": 3,
     "drawn": 0,
@@ -27640,7 +27640,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 117
+        "rank": 116
       },
       {
         "year": 2026,
@@ -27656,9 +27656,9 @@
     "league": "SEC Rugby Conference",
     "city": "Oxford",
     "country": "USA",
-    "global_rating": 1336.3572754306447,
-    "league_rating": 1528.4316237669734,
-    "wcr_rating": 28.049587400320547,
+    "global_rating": 1336.3922573552982,
+    "league_rating": 1528.429562218344,
+    "wcr_rating": 28.053651631086634,
     "played": 3,
     "won": 2,
     "drawn": 0,
@@ -27701,9 +27701,9 @@
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Syracuse",
     "country": "USA",
-    "global_rating": 1333.7850793527784,
-    "league_rating": 1418.2868528342815,
-    "wcr_rating": 27.751734114067382,
+    "global_rating": 1334.0770273142007,
+    "league_rating": 1418.2837232553984,
+    "wcr_rating": 27.78544273687354,
     "played": 6,
     "won": 0,
     "drawn": 0,
@@ -27764,9 +27764,9 @@
     "league": "CRAA D1A California",
     "city": "Santa Cruz",
     "country": "USA",
-    "global_rating": 1330.6333812730436,
-    "league_rating": 1416.5731770694792,
-    "wcr_rating": 27.38944396404227,
+    "global_rating": 1330.1974701087702,
+    "league_rating": 1416.1715882317026,
+    "wcr_rating": 27.33956813761689,
     "played": 18,
     "won": 6,
     "drawn": 1,
@@ -27911,9 +27911,9 @@
     "league": "SEC Rugby Conference",
     "city": "Cookeville",
     "country": "USA",
-    "global_rating": 1329.4453001379989,
-    "league_rating": 1524.673368932197,
-    "wcr_rating": 27.253640132033958,
+    "global_rating": 1329.489116949725,
+    "league_rating": 1524.6713073835676,
+    "wcr_rating": 27.258641135664213,
     "played": 7,
     "won": 4,
     "drawn": 0,
@@ -27980,9 +27980,9 @@
     "league": "CRAA D1A Rocky Mountain",
     "city": "Logan",
     "country": "USA",
-    "global_rating": 1328.3588637371122,
-    "league_rating": 1415.3364515077874,
-    "wcr_rating": 27.129824065521536,
+    "global_rating": 1327.1066842528462,
+    "league_rating": 1414.4888814918966,
+    "wcr_rating": 26.987557826712298,
     "played": 4,
     "won": 0,
     "drawn": 0,
@@ -28018,7 +28018,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 116
+        "rank": 118
       },
       {
         "year": 2026,
@@ -28035,9 +28035,9 @@
     "league": "USA Collegiate Rugby",
     "city": "New Orleans",
     "country": "USA",
-    "global_rating": 1326.4629377738404,
-    "league_rating": 1468.678672066949,
-    "wcr_rating": 26.91460194138597,
+    "global_rating": 1326.6581399179208,
+    "league_rating": 1468.6873647300824,
+    "wcr_rating": 26.936711062851156,
     "played": 3,
     "won": 0,
     "drawn": 0,
@@ -28309,9 +28309,9 @@
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Lawrence",
     "country": "USA",
-    "global_rating": 1324.269304165057,
-    "league_rating": 1467.4859255991325,
-    "wcr_rating": 26.66693477714301,
+    "global_rating": 1324.447649197225,
+    "league_rating": 1467.4839142785204,
+    "wcr_rating": 26.68701616196146,
     "played": 6,
     "won": 2,
     "drawn": 0,
@@ -28621,11 +28621,11 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 35
+        "rank": 36
       },
       {
         "year": 2024,
-        "rank": 52
+        "rank": 53
       },
       {
         "year": 2025,
@@ -28666,7 +28666,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 118
+        "rank": 117
       },
       {
         "year": 2026,
@@ -28999,9 +28999,9 @@
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Cincinnati",
     "country": "USA",
-    "global_rating": 1309.9764346054117,
-    "league_rating": 1459.7144501740804,
-    "wcr_rating": 25.089144090856855,
+    "global_rating": 1310.1729958343287,
+    "league_rating": 1459.71241002626,
+    "wcr_rating": 25.11041600368839,
     "played": 3,
     "won": 0,
     "drawn": 0,
@@ -29044,9 +29044,9 @@
     "league": "USA Collegiate Rugby",
     "city": "Los Angeles",
     "country": "USA",
-    "global_rating": 1307.635409588085,
-    "league_rating": 1458.4415624369003,
-    "wcr_rating": 24.836720276535715,
+    "global_rating": 1307.7163242396448,
+    "league_rating": 1458.3749321023392,
+    "wcr_rating": 24.84541656086863,
     "played": 3,
     "won": 0,
     "drawn": 0,
@@ -29089,9 +29089,9 @@
     "league": "SEC Rugby Conference",
     "city": "Kennesaw",
     "country": "USA",
-    "global_rating": 1307.0824001727995,
-    "league_rating": 1458.1408741067662,
-    "wcr_rating": 24.777340292622853,
+    "global_rating": 1307.2826212477544,
+    "league_rating": 1458.1388125581368,
+    "wcr_rating": 24.7988282473136,
     "played": 3,
     "won": 0,
     "drawn": 0,
@@ -29341,9 +29341,9 @@
     "league": "CRAA D1AA California Rugby Competition",
     "city": "Tempe",
     "country": "USA",
-    "global_rating": 1300.3238515440792,
-    "league_rating": 1454.4660420964458,
-    "wcr_rating": 24.059352057580032,
+    "global_rating": 1301.5614879997534,
+    "league_rating": 1455.0240741309217,
+    "wcr_rating": 24.189761352187986,
     "played": 4,
     "won": 1,
     "drawn": 0,
@@ -29396,9 +29396,9 @@
     "league": "SEC Rugby Conference",
     "city": "Baton Rouge",
     "country": "USA",
-    "global_rating": 1300.2442138876006,
-    "league_rating": 1454.422740638495,
-    "wcr_rating": 24.050977136109754,
+    "global_rating": 1300.4533264610784,
+    "league_rating": 1454.420761259424,
+    "wcr_rating": 24.07297225864328,
     "played": 5,
     "won": 1,
     "drawn": 0,
@@ -29453,9 +29453,9 @@
     "league": "CRAA D1AA California Rugby Competition",
     "city": "San Jose",
     "country": "USA",
-    "global_rating": 1298.3373502787285,
-    "league_rating": 1453.3859198927776,
-    "wcr_rating": 23.851041309215002,
+    "global_rating": 1298.3727446623316,
+    "league_rating": 1453.2880367101775,
+    "wcr_rating": 23.854742014510546,
     "played": 8,
     "won": 1,
     "drawn": 1,
@@ -29516,7 +29516,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 75
+        "rank": 76
       },
       {
         "year": 2026,
@@ -29532,9 +29532,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "East Lansing",
     "country": "USA",
-    "global_rating": 1292.8659168940303,
-    "league_rating": 1396.0378380976097,
-    "wcr_rating": 23.283718346875148,
+    "global_rating": 1293.2178679103213,
+    "league_rating": 1396.0389007032513,
+    "wcr_rating": 23.31992703487119,
     "played": 11,
     "won": 2,
     "drawn": 1,
@@ -29625,7 +29625,7 @@
       },
       {
         "year": 2024,
-        "rank": 26
+        "rank": 25
       },
       {
         "year": 2025,
@@ -29645,9 +29645,9 @@
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Kalamazoo",
     "country": "USA",
-    "global_rating": 1285.8726471494706,
-    "league_rating": 1446.6084751224776,
-    "wcr_rating": 22.572387040087474,
+    "global_rating": 1286.100247120178,
+    "league_rating": 1446.6065598007199,
+    "wcr_rating": 22.595293463650943,
     "played": 7,
     "won": 1,
     "drawn": 1,
@@ -29707,125 +29707,16 @@
     ]
   },
   {
-    "team_id": "kumeu_prem",
-    "name": "Kumeu",
-    "slug": "kumeu",
-    "rank": 186,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1283.4554854296034,
-    "league_rating": 1317.9611624008407,
-    "wcr_rating": 22.330131613563577,
-    "played": 13,
-    "won": 0,
-    "drawn": 0,
-    "lost": 13,
-    "form": "LLLLL",
-    "logo": "assets/logos/Kumeu rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "North Shore",
-        "score": "3–59",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "East Coast Bays",
-        "score": "0–64",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Mahurangi",
-        "score": "22–29",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-17",
-        "opponent": "Helensville",
-        "score": "0–22",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-25",
-        "opponent": "Silverdale",
-        "score": "20–41",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Northcote",
-        "score": "5–80",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Massey",
-        "score": "0–10",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Takapuna",
-        "score": "0–106",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Takapuna",
-        "score": "7–83",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Mahurangi",
-        "score": "12–68",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "East Coast Bays",
-        "score": "12–83",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-21",
-        "opponent": "Silverdale",
-        "score": "10–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Helensville",
-        "score": "0–10",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 147
-      },
-      {
-        "year": 2026,
-        "rank": 186
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "st_thomas_fl_uni",
     "name": "St. Thomas University Bobcats",
     "slug": "st-thomas-fl",
-    "rank": 187,
+    "rank": 186,
     "league": "CRAA D1A Independent",
     "city": "Miami Gardens",
     "country": "USA",
-    "global_rating": 1283.1781466850546,
-    "league_rating": 1390.7702976790517,
-    "wcr_rating": 22.302454665634567,
+    "global_rating": 1283.888799427685,
+    "league_rating": 1390.9599055403364,
+    "wcr_rating": 22.373423039424303,
     "played": 15,
     "won": 2,
     "drawn": 0,
@@ -29928,9 +29819,118 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 187
+        "rank": 186
       }
     ]
+  },
+  {
+    "team_id": "kumeu_prem",
+    "name": "Kumeu",
+    "slug": "kumeu",
+    "rank": 187,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1283.4554854296034,
+    "league_rating": 1317.9611624008407,
+    "wcr_rating": 22.330131613563577,
+    "played": 13,
+    "won": 0,
+    "drawn": 0,
+    "lost": 13,
+    "form": "LLLLL",
+    "logo": "assets/logos/Kumeu rugby.png",
+    "recent_matches": [
+      {
+        "date": "2025-03-29",
+        "opponent": "North Shore",
+        "score": "3–59",
+        "result": "L"
+      },
+      {
+        "date": "2025-04-05",
+        "opponent": "East Coast Bays",
+        "score": "0–64",
+        "result": "L"
+      },
+      {
+        "date": "2025-04-12",
+        "opponent": "Mahurangi",
+        "score": "22–29",
+        "result": "L"
+      },
+      {
+        "date": "2025-04-17",
+        "opponent": "Helensville",
+        "score": "0–22",
+        "result": "L"
+      },
+      {
+        "date": "2025-04-25",
+        "opponent": "Silverdale",
+        "score": "20–41",
+        "result": "L"
+      },
+      {
+        "date": "2025-05-03",
+        "opponent": "Northcote",
+        "score": "5–80",
+        "result": "L"
+      },
+      {
+        "date": "2025-05-10",
+        "opponent": "Massey",
+        "score": "0–10",
+        "result": "L"
+      },
+      {
+        "date": "2025-05-17",
+        "opponent": "Takapuna",
+        "score": "0–106",
+        "result": "L"
+      },
+      {
+        "date": "2025-05-31",
+        "opponent": "Takapuna",
+        "score": "7–83",
+        "result": "L"
+      },
+      {
+        "date": "2025-06-07",
+        "opponent": "Mahurangi",
+        "score": "12–68",
+        "result": "L"
+      },
+      {
+        "date": "2025-06-14",
+        "opponent": "East Coast Bays",
+        "score": "12–83",
+        "result": "L"
+      },
+      {
+        "date": "2025-06-21",
+        "opponent": "Silverdale",
+        "score": "10–31",
+        "result": "L"
+      },
+      {
+        "date": "2025-07-05",
+        "opponent": "Helensville",
+        "score": "0–10",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 147
+      },
+      {
+        "year": 2026,
+        "rank": 187
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "western_districts_prem",
@@ -30243,9 +30243,9 @@
     "league": "SEC Rugby Conference",
     "city": "New Orleans",
     "country": "USA",
-    "global_rating": 1282.9214093881103,
-    "league_rating": 1553.74998417243,
-    "wcr_rating": 22.276855441189007,
+    "global_rating": 1282.8968730350293,
+    "league_rating": 1553.7479226238006,
+    "wcr_rating": 22.274410024038456,
     "played": 3,
     "won": 3,
     "drawn": 0,
@@ -30288,9 +30288,9 @@
     "league": "NCR Big Ten Men's Rugby",
     "city": "Urbana-Champaign",
     "country": "USA",
-    "global_rating": 1281.0688377815516,
-    "league_rating": 1389.6234011626448,
-    "wcr_rating": 22.092757571296726,
+    "global_rating": 1281.4417473181213,
+    "league_rating": 1389.6276647221875,
+    "wcr_rating": 22.12972736522283,
     "played": 9,
     "won": 1,
     "drawn": 1,
@@ -30381,9 +30381,9 @@
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Stillwater",
     "country": "USA",
-    "global_rating": 1279.3004058867502,
-    "league_rating": 1443.034944191715,
-    "wcr_rating": 21.918040233396283,
+    "global_rating": 1279.536221231118,
+    "league_rating": 1443.0329280065234,
+    "wcr_rating": 21.94128074595548,
     "played": 6,
     "won": 1,
     "drawn": 0,
@@ -30437,89 +30437,10 @@
     ]
   },
   {
-    "team_id": "utah_valley_uni",
-    "name": "Utah Valley University Wolverines",
-    "slug": "utah-valley",
-    "rank": 192,
-    "league": "CRAA D1A Rocky Mountain",
-    "city": "Orem",
-    "country": "USA",
-    "global_rating": 1274.6834066024426,
-    "league_rating": 1386.1514446545607,
-    "wcr_rating": 21.466586517533575,
-    "played": 8,
-    "won": 1,
-    "drawn": 0,
-    "lost": 7,
-    "form": "LLLWL",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2025-11-01",
-        "opponent": "University of Arizona Wildcats",
-        "score": "7–111",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-07",
-        "opponent": "University of Utah Utes",
-        "score": "0–38",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-07",
-        "opponent": "Grand Canyon University Lopes",
-        "score": "0–71",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "University of Colorado Boulder Buffaloes",
-        "score": "19–63",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Air Force Falcons",
-        "score": "5–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Brigham Young University Cougars",
-        "score": "0–64",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Utah State University Aggies",
-        "score": "41–38",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-14",
-        "opponent": "University of Utah Utes",
-        "score": "12–48",
-        "result": "L"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 121
-      },
-      {
-        "year": 2026,
-        "rank": 192
-      }
-    ]
-  },
-  {
     "team_id": "kansas_city_blues_prem",
     "name": "Kansas City Blues",
     "slug": "kansas-city-blues",
-    "rank": 193,
+    "rank": 192,
     "league": "MWRU Men's D1",
     "city": "Kansas City",
     "country": "USA",
@@ -30584,6 +30505,85 @@
     ],
     "history": [],
     "rank_history": [
+      {
+        "year": 2026,
+        "rank": 192
+      }
+    ]
+  },
+  {
+    "team_id": "utah_valley_uni",
+    "name": "Utah Valley University Wolverines",
+    "slug": "utah-valley",
+    "rank": 193,
+    "league": "CRAA D1A Rocky Mountain",
+    "city": "Orem",
+    "country": "USA",
+    "global_rating": 1273.7409053134,
+    "league_rating": 1385.435119736035,
+    "wcr_rating": 21.375263079544442,
+    "played": 8,
+    "won": 1,
+    "drawn": 0,
+    "lost": 7,
+    "form": "LLLWL",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2025-11-01",
+        "opponent": "University of Arizona Wildcats",
+        "score": "7–111",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-07",
+        "opponent": "University of Utah Utes",
+        "score": "0–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-07",
+        "opponent": "Grand Canyon University Lopes",
+        "score": "0–71",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "University of Colorado Boulder Buffaloes",
+        "score": "19–63",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Air Force Falcons",
+        "score": "5–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Brigham Young University Cougars",
+        "score": "0–64",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Utah State University Aggies",
+        "score": "41–38",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-14",
+        "opponent": "University of Utah Utes",
+        "score": "12–48",
+        "result": "L"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 123
+      },
       {
         "year": 2026,
         "rank": 193
@@ -30951,9 +30951,9 @@
     "league": "CRAA D1A California",
     "city": "Sacramento",
     "country": "USA",
-    "global_rating": 1265.221435528133,
-    "league_rating": 1381.0066782121266,
-    "wcr_rating": 20.56262191412291,
+    "global_rating": 1264.1850476309362,
+    "league_rating": 1380.2326544484158,
+    "wcr_rating": 20.46534313953569,
     "played": 16,
     "won": 4,
     "drawn": 0,
@@ -31086,9 +31086,9 @@
     "league": "CRAA D1AA California Rugby Competition",
     "city": "Stanford",
     "country": "USA",
-    "global_rating": 1258.6693645246803,
-    "league_rating": 1431.817208643967,
-    "wcr_rating": 19.953377653332108,
+    "global_rating": 1258.8454183980978,
+    "league_rating": 1431.7682998497755,
+    "wcr_rating": 19.96956937180296,
     "played": 2,
     "won": 0,
     "drawn": 0,
@@ -31129,9 +31129,9 @@
     "league": "SEC Rugby Conference",
     "city": "Nashville",
     "country": "USA",
-    "global_rating": 1252.2121083287416,
-    "league_rating": 1537.0523869889198,
-    "wcr_rating": 19.36630734203857,
+    "global_rating": 1252.2268246054023,
+    "league_rating": 1537.0503254402904,
+    "wcr_rating": 19.367630245888034,
     "played": 6,
     "won": 4,
     "drawn": 0,
@@ -31192,9 +31192,9 @@
     "league": "SEC Rugby Conference",
     "city": "Florence",
     "country": "USA",
-    "global_rating": 1244.815355310725,
-    "league_rating": 1505.843996420751,
-    "wcr_rating": 18.71006038756062,
+    "global_rating": 1244.903436119201,
+    "league_rating": 1505.8419348721216,
+    "wcr_rating": 18.71777329069321,
     "played": 6,
     "won": 3,
     "drawn": 0,
@@ -31472,9 +31472,9 @@
     "league": "CRAA D1AA California Rugby Competition",
     "city": "Reno",
     "country": "USA",
-    "global_rating": 1234.31806791996,
-    "league_rating": 1418.5766552098225,
-    "wcr_rating": 17.808322574016213,
+    "global_rating": 1234.5715573701152,
+    "league_rating": 1418.5529586851287,
+    "wcr_rating": 17.829690896116276,
     "played": 1,
     "won": 0,
     "drawn": 0,
@@ -31827,9 +31827,9 @@
     "league": "SEC Rugby Conference",
     "city": "Tuscaloosa",
     "country": "USA",
-    "global_rating": 1224.3383778928403,
-    "league_rating": 1413.1503889536486,
-    "wcr_rating": 16.98295358606143,
+    "global_rating": 1224.6444951074461,
+    "league_rating": 1413.1483996653408,
+    "wcr_rating": 17.00781218165888,
     "played": 6,
     "won": 0,
     "drawn": 0,
@@ -32036,11 +32036,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 68
+        "rank": 66
       },
       {
         "year": 2025,
-        "rank": 123
+        "rank": 122
       },
       {
         "year": 2026,
@@ -32056,9 +32056,9 @@
     "league": "SEC Rugby Conference",
     "city": "Murfreesboro",
     "country": "USA",
-    "global_rating": 1215.477859218602,
-    "league_rating": 1489.89229204389,
-    "wcr_rating": 16.275903857287542,
+    "global_rating": 1215.6034392156603,
+    "league_rating": 1489.8902304952605,
+    "wcr_rating": 16.285757064594314,
     "played": 5,
     "won": 2,
     "drawn": 0,
@@ -32170,7 +32170,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 97
+        "rank": 98
       },
       {
         "year": 2026,
@@ -32186,9 +32186,9 @@
     "league": "SEC Rugby Conference",
     "city": "Richmond",
     "country": "USA",
-    "global_rating": 1190.0699180593567,
-    "league_rating": 1476.077208271087,
-    "wcr_rating": 14.379748612923096,
+    "global_rating": 1190.2279744877378,
+    "league_rating": 1476.0751467224577,
+    "wcr_rating": 14.390954245978275,
     "played": 4,
     "won": 1,
     "drawn": 0,
@@ -32274,9 +32274,9 @@
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Lincoln",
     "country": "USA",
-    "global_rating": 1189.3198301106163,
-    "league_rating": 1394.1097209915658,
-    "wcr_rating": 14.326669022984278,
+    "global_rating": 1189.6706688757765,
+    "league_rating": 1394.1077103843163,
+    "wcr_rating": 14.351475609418188,
     "played": 7,
     "won": 0,
     "drawn": 0,
@@ -32343,9 +32343,9 @@
     "league": "SEC Rugby Conference",
     "city": "Starkville",
     "country": "USA",
-    "global_rating": 1188.9271343889868,
-    "league_rating": 1475.4558414298542,
-    "wcr_rating": 14.298945240373822,
+    "global_rating": 1189.0866515234975,
+    "league_rating": 1475.4537798812248,
+    "wcr_rating": 14.310201538137365,
     "played": 4,
     "won": 1,
     "drawn": 0,
@@ -32394,9 +32394,9 @@
     "league": "SEC Rugby Conference",
     "city": "Ruston",
     "country": "USA",
-    "global_rating": 1186.3108508072107,
-    "league_rating": 1474.033287094219,
-    "wcr_rating": 14.115378637226689,
+    "global_rating": 1186.4737120754914,
+    "league_rating": 1474.0312255455897,
+    "wcr_rating": 14.126747775427877,
     "played": 2,
     "won": 0,
     "drawn": 0,
@@ -32433,9 +32433,9 @@
     "league": "CRAA D1A California",
     "city": "Davis",
     "country": "USA",
-    "global_rating": 1165.564789197937,
-    "league_rating": 1326.820276057803,
-    "wcr_rating": 12.72868382124992,
+    "global_rating": 1164.6967369873146,
+    "league_rating": 1326.0685490539686,
+    "wcr_rating": 12.673278996759448,
     "played": 12,
     "won": 1,
     "drawn": 0,
@@ -32524,7 +32524,7 @@
       },
       {
         "year": 2024,
-        "rank": 58
+        "rank": 57
       },
       {
         "year": 2025,
@@ -32587,9 +32587,9 @@
     "league": "SEC Rugby Conference",
     "city": "Dahlonega",
     "country": "USA",
-    "global_rating": 1158.7208018123413,
-    "league_rating": 1540.591365025899,
-    "wcr_rating": 12.297429139331118,
+    "global_rating": 1158.7271986767523,
+    "league_rating": 1540.5893034772696,
+    "wcr_rating": 12.297826290207462,
     "played": 2,
     "won": 2,
     "drawn": 0,
@@ -32626,9 +32626,9 @@
     "league": "SEC Rugby Conference",
     "city": "Bowling Green",
     "country": "USA",
-    "global_rating": 1157.3939384038695,
-    "league_rating": 1458.310267082517,
-    "wcr_rating": 12.215288589463887,
+    "global_rating": 1157.5937612706462,
+    "league_rating": 1458.3082055338875,
+    "wcr_rating": 12.22762850677563,
     "played": 3,
     "won": 0,
     "drawn": 0,
@@ -32777,9 +32777,9 @@
     "league": "SEC Rugby Conference",
     "city": "Hammond",
     "country": "USA",
-    "global_rating": 1132.9424013756256,
-    "league_rating": 1445.0152098284952,
-    "wcr_rating": 10.78441808395361,
+    "global_rating": 1133.1734781979296,
+    "league_rating": 1445.0131482798658,
+    "wcr_rating": 10.797222979875624,
     "played": 4,
     "won": 0,
     "drawn": 0,
@@ -32828,9 +32828,9 @@
     "league": "SEC Rugby Conference",
     "city": "Sewanee",
     "country": "USA",
-    "global_rating": 1126.7353098096942,
-    "league_rating": 1441.640222086224,
-    "wcr_rating": 10.445423634639019,
+    "global_rating": 1126.9743205366658,
+    "league_rating": 1441.6381605375946,
+    "wcr_rating": 10.458300889090792,
     "played": 4,
     "won": 0,
     "drawn": 0,
@@ -32879,9 +32879,9 @@
     "league": "SEC Rugby Conference",
     "city": "Knoxville",
     "country": "USA",
-    "global_rating": 1083.2907317805846,
-    "league_rating": 1499.5777020161383,
-    "wcr_rating": 8.326643345422893,
+    "global_rating": 1083.39354336328,
+    "league_rating": 1499.575640467509,
+    "wcr_rating": 8.331162091646931,
     "played": 3,
     "won": 1,
     "drawn": 0,
@@ -32924,9 +32924,9 @@
     "league": "SEC Rugby Conference",
     "city": "Milledgeville",
     "country": "USA",
-    "global_rating": 1014.231395345477,
-    "league_rating": 1462.0280039841105,
-    "wcr_rating": 5.752396386451538,
+    "global_rating": 1014.4224785745398,
+    "league_rating": 1462.025942435481,
+    "wcr_rating": 5.758362737080911,
     "played": 3,
     "won": 0,
     "drawn": 0,
