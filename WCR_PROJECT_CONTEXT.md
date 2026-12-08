@@ -72,3 +72,8 @@ WCR rating = 100 / (1 + 10 ^ ((1500 - global_elo) / 400))
 - The user will identify other sources and specify their conflict-handling rule. Do not assume a different source has overwrite authority; preserve existing results unless instructed otherwise.
 - Continue excluding tour matches, sevens, women's fixtures and unconfirmed 0–0 placeholders. Preserve explicit forfeits and existing metadata unless a separate correction is requested.
 - As of this update, `matches.csv` is the source for the automated WCR publisher; generated rankings and JSON are rebuilt by the Publish WCR data workflow. This supersedes older publication notes above.
+
+### Independent verification — 9 December 2026
+- For every submitted collegiate XVs result, seek independent official university/club athletics schedules or match reports and the relevant governing body's publications (CRAA or NCR). Check completed score, date, opposition, first-XV status, conference and playoff classification where available. Record evidence and unresolved discrepancies in the import audit.
+- Rugby Xplorer remains the default submitted source. Incomplete or demonstrably erroneous entries do not replace independently substantiated completed results. If independent official sources agree on a different score, use that corroborated score and explain the exception. If evidence conflicts without decisive corroboration, retain Rugby Xplorer precedence and flag the conflict. Other source rules remain user-directed. Goff Rugby Report explicitly approved for Arizona–BYU, 11 February 2023 (18–38).
+- Where official evidence is unavailable, disclose the gap rather than claiming independent confirmation. Hold malformed or ambiguous entries rather than guessing.

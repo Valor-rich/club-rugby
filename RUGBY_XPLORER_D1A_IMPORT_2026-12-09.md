@@ -28,3 +28,6 @@ Three PAC conference fixtures and three 2023 D1A crossovers (non-conference). Da
 - RX-D1A-2023-0004: 04/02/2023, University of Arizona Wildcats 95–5 University of Utah Utes; CONFERENCE
 - RX-D1A-2023-0005: 04/02/2023, UCLA Bruins 21–52 Central Washington University Wildcats; NON_CONFERENCE
 - RX-D1A-2023-0006: 21/01/2023, Grand Canyon University Lopes 24–14 UCLA Bruins; NON_CONFERENCE
+
+## User-approved follow-up, 9 December 2026
+Added RX-D1A-2023-0007, Arizona 18–38 BYU, 11 February 2023, D1A non-conference/crossover, Tucson. Goff Rugby Report (user approved): https://www.goffrugbyreport.com/news/byu-over-arizona-intense-encounter ; independent university confirmation: https://wildcatsports.com/news/2023/3/15/mens-rugby-2-wildcats-set-for-final-regular-season-road-test-at-7-byu.aspx . Venue inferred from Arizona home ground. Prior six imported scores remain unchanged; Arizona's 32–27 win over UCLA confirmed at https://www.arizonarugby.org/ucla-recap-2023 . Full official re-verification of the earlier batch is not established by this follow-up.

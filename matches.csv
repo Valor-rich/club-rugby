@@ -2560,7 +2560,7 @@ RH-2025-0050,18/10/2025,2026,USA Collegiate Rugby,D1A,iowa_central_uni,Iowa Cent
 RH-2025-0051,25/10/2025,2026,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,navy_uni,Navy Midshipmen,,,USA,7,36,FALSE,FALSE,NONE,CONFERENCE
 RH-2025-0052,25/10/2025,2026,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,army_uni,Army West Point Black Knights,,,USA,15,24,FALSE,FALSE,NONE,CONFERENCE
 RH-2025-0053,25/10/2025,2025,NCR Atlantic Rugby Conference D1,D1,st_bonaventure_uni,St. Bonaventure University Bonnies,wheeling_uni,Wheeling University Cardinals,,,USA,50,25,FALSE,FALSE,NONE,CONFERENCE
-RH-2025-0054,29/10/2025,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,lindenwood_uni,Lindenwood University Lions,,,USA,0,89,FALSE,FALSE,NONE,CONFERENCE
+RH-2025-0054,29/10/2025,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,lindenwood_uni,Lindenwood University Lions,,,USA,0,87,FALSE,FALSE,NONE,CONFERENCE
 RH-2025-0055,31/10/2025,2026,USA Collegiate Rugby,D1A,lindenwood_uni,Lindenwood University Lions,southern_nazarene_uni,Southern Nazarene University Crimson Storm,,,USA,36,5,FALSE,FALSE,NONE,NON_CONFERENCE
 RH-2025-0056,07/11/2025,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,penn_state_uni,Penn State University Nittany Lions,,,USA,55,14,FALSE,FALSE,NONE,CONFERENCE
 RH-2025-0057,07/11/2025,2025,NCR Atlantic Rugby Conference D1,D1,queens_charlotte_uni,Queens University of Charlotte Royals,st_bonaventure_uni,St. Bonaventure University Bonnies,,,USA,26,22,TRUE,TRUE,NONE,CONFERENCE_FINAL
@@ -2588,7 +2588,7 @@ RH-2026-0010,03/10/2026,2026,CRAA D1A Rugby East,D1A,navy_uni,Navy Midshipmen,so
 RH-2026-0011,03/10/2026,2026,CRAA D1A Rugby East,D1A,penn_state_uni,Penn State University Nittany Lions,army_uni,Army West Point Black Knights,,,USA,8,43,FALSE,FALSE,NONE,CONFERENCE
 RH-2026-0012,09/10/2026,2026,CRAA D1A Rugby East,D1A,army_uni,Army West Point Black Knights,mount_st_marys_uni,Mount St. Mary's University Mountaineers,,,USA,66,8,FALSE,FALSE,NONE,CONFERENCE
 RH-2026-0013,10/10/2026,2026,CRAA D1A Rugby East,D1A,life_uni,Life University Running Eagles,navy_uni,Navy Midshipmen,,,USA,10,27,FALSE,FALSE,NONE,CONFERENCE
-RH-2026-0014,10/10/2026,2026,USA Collegiate Rugby,D1A,ohio_state_uni,Ohio State University Buckeyes,lindenwood_uni,Lindenwood University Lions,,,USA,21,41,FALSE,FALSE,NONE,NON_CONFERENCE
+RH-2026-0014,10/10/2026,2026,CRAA D1A Midwest,D1A,ohio_state_uni,Ohio State University Buckeyes,lindenwood_uni,Lindenwood University Lions,,,USA,21,41,FALSE,FALSE,NONE,CONFERENCE
 RH-2026-0015,17/10/2026,2026,CRAA D1A Rugby East,D1A,mount_st_marys_uni,Mount St. Mary's University Mountaineers,navy_uni,Navy Midshipmen,,,USA,10,62,FALSE,FALSE,NONE,CONFERENCE
 RH-2026-0016,17/10/2026,2026,CRAA D1A Rugby East,D1A,southern_virginia_uni,Southern Virginia University Knights,army_uni,Army West Point Black Knights,,,USA,17,49,FALSE,FALSE,NONE,CONFERENCE
 RH-2026-0017,30/10/2026,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,lindenwood_uni,Lindenwood University Lions,,,USA,17,36,FALSE,FALSE,NONE,CONFERENCE
@@ -2734,3 +2734,16 @@ RX-D1A-2023-0003,04/03/2023,2023,CRAA D1A PAC,D1A,ucla_uni,UCLA Bruins,arizona_u
 RX-D1A-2023-0004,04/02/2023,2023,CRAA D1A PAC,D1A,arizona_uni,University of Arizona Wildcats,utah_uni,University of Utah Utes,University of Arizona,Tucson,USA,95,5,FALSE,FALSE,NONE,CONFERENCE
 RX-D1A-2023-0005,04/02/2023,2023,USA Collegiate Rugby,D1A,ucla_uni,UCLA Bruins,central_washington_uni,Central Washington University Wildcats,UCLA,Los Angeles,USA,21,52,FALSE,FALSE,NONE,NON_CONFERENCE
 RX-D1A-2023-0006,21/01/2023,2023,USA Collegiate Rugby,D1A,grand_canyon_uni,Grand Canyon University Lopes,ucla_uni,UCLA Bruins,Grand Canyon University Stadium,Phoenix,USA,24,14,FALSE,FALSE,NONE,NON_CONFERENCE
+RX-MW-2026-0001,21/11/2026,2026,CRAA D1A Midwest,D1A,ohio_state_uni,Ohio State University Buckeyes,mckendree_uni,McKendree University Bearcats,Lincoln Tower Park,Columbus,USA,44,15,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0002,14/11/2026,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,ohio_state_uni,Ohio State University Buckeyes,Farmers Insurance Athletic Complex,Caledonia,USA,17,19,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0003,06/11/2026,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,arkansas_state_uni,Arkansas State University Red Wolves,Farmers Insurance Athletic Complex,Caledonia,USA,30,35,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0004,31/10/2026,2026,CRAA D1A Midwest,D1A,arkansas_state_uni,Arkansas State University Red Wolves,ohio_state_uni,Ohio State University Buckeyes,Curt Huckaby Field,Jonesboro,USA,44,42,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0005,23/10/2026,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,arkansas_state_uni,Arkansas State University Red Wolves,Leemon Field,Lebanon,USA,12,36,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0006,09/10/2026,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,mckendree_uni,McKendree University Bearcats,DU Turf Field,Grand Rapids,USA,37,10,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0007,07/03/2026,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,arkansas_state_uni,Arkansas State University Red Wolves,Leemon Field,Lebanon,USA,7,66,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0008,28/02/2026,2026,CRAA D1A Midwest,D1A,arkansas_state_uni,Arkansas State University Red Wolves,davenport_uni,Davenport University Panthers,Curt Huckaby Field,Jonesboro,USA,51,29,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0009,21/02/2026,2026,CRAA D1A Midwest,D1A,mckendree_uni,McKendree University Bearcats,davenport_uni,Davenport University Panthers,Leemon Field,Lebanon,USA,28,51,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0010,15/11/2025,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,mckendree_uni,McKendree University Bearcats,DU Turf Field,Grand Rapids,USA,56,5,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0011,08/11/2025,2026,CRAA D1A Midwest,D1A,arkansas_state_uni,Arkansas State University Red Wolves,mckendree_uni,McKendree University Bearcats,Curt Huckaby Field,Jonesboro,USA,64,26,FALSE,FALSE,NONE,CONFERENCE
+RX-MW-2026-0012,31/10/2025,2026,CRAA D1A Midwest,D1A,davenport_uni,Davenport University Panthers,arkansas_state_uni,Arkansas State University Red Wolves,Farmers Insurance Athletic Complex,Caledonia,USA,26,41,FALSE,FALSE,NONE,CONFERENCE
+RX-D1A-2023-0007,11/02/2023,2023,USA Collegiate Rugby,D1A,arizona_uni,University of Arizona Wildcats,byu_uni,Brigham Young University Cougars,William David Sitton Field,Tucson,USA,18,38,FALSE,FALSE,NONE,NON_CONFERENCE
