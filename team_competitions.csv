@@ -431,3 +431,16 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2025,helensville_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2025,mahurangi_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2025,kumeu_prem,nhrfu-kennards-hire-premier-1,D1,,,
+2026,loyola_new_orleans_uni,usa-collegiate-pending,D1AA,,CRAA,
+2026,usc_uni,usa-collegiate-pending,D1AA,,CRAA,
+2026,millennia_atlantic_uni,usa-collegiate-pending,D1AA,,CRAA,
+2026,florida_state_uni,usa-collegiate-pending,D1AA,,CRAA,
+2026,uc_san_diego_uni,usa-collegiate-pending,,,,
+2025,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,East
+2025,notre_dame_uni,ncr-big-ten-d1,D1,,NCR,East
+2025,michigan_uni,ncr-big-ten-d1,D1,,NCR,East
+2025,michigan_state_uni,ncr-big-ten-d1,D1,,NCR,East
+2025,indiana_uni,ncr-big-ten-d1,D1,,NCR,West
+2025,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,West
+2025,purdue_uni,ncr-big-ten-d1,D1,,NCR,West
+2025,illinois_uni,ncr-big-ten-d1,D1,,NCR,West
