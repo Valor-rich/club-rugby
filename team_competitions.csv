@@ -205,7 +205,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,purdue_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,illinois_uni,ncr-big-ten-d1,D1,,NCR,West
 2026,grand_valley_state_dev_uni,usa-collegiate-pending,,,,
-2026,trine_uni,usa-collegiate-pending,,,,
 2026,marian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,aquinas_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
 2026,indiana_tech_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
@@ -260,7 +259,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,kansas_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
 2026,oklahoma_state_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
 2026,nebraska_uni,ncr-gprc-d1aa,D1AA,,NCR,Great Plains Rugby Conference
-2026,northern_iowa_uni,usa-collegiate-pending,,,,
 2025,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
 2025,cal_state_long_beach_uni,craa-d1a-california,D1A,,CRAA,California
 2025,sacramento_state_uni,craa-d1a-california,D1A,,CRAA,California
@@ -419,8 +417,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2025,helensville_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2025,mahurangi_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2025,kumeu_prem,nhrfu-kennards-hire-premier-1,D1,,,
-2026,loyola_new_orleans_uni,usa-collegiate-pending,D1AA,,CRAA,
-2026,uc_san_diego_uni,usa-collegiate-pending,,,,
 2025,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,East
 2025,notre_dame_uni,ncr-big-ten-d1,D1,,NCR,East
 2025,michigan_uni,ncr-big-ten-d1,D1,,NCR,East
@@ -816,7 +812,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,furman_uni,ncr-southern-rugby-conference,D3,,NCR,DIII South
 2026,unc_greensboro_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
 2026,radford_uni,ncr-southern-rugby-conference,D3,,NCR,DIII East
-2026,james_madison_uni,usa-collegiate-pending,,,,
 2026,virginia_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
 2026,east_carolina_uni,ncr-southern-rugby-conference,D2,,NCR,Hybrid
 2026,virginia_tech_uni,ncr-southern-rugby-conference,D1AA,,NCR,Hybrid
@@ -866,3 +861,8 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,rhode_island_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
 2026,niagara_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
 2024,boston_college_uni,ncr-liberty-d1,D1AA,,NCR,Division I-AA
+2026,james_madison_uni,ncr-marc-d1aa,D1AA,,NCR,Mid-Atlantic Rugby Conference
+2026,northern_iowa_uni,ncr-great-midwest-d2,D2,,NCR,Great Midwest Collegiate Rugby Conference
+2026,loyola_new_orleans_uni,craa-d1aa-independent,D1AA,,CRAA,Independent
+2026,trine_uni,craa-d1aa-independent,D1AA,,CRAA,Independent
+2026,uc_san_diego_uni,craa-d1aa-southwest,D1AA,,CRAA,Gold Coast / Southwest

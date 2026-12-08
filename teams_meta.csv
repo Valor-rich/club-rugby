@@ -137,7 +137,7 @@ penn_state_uni,Penn State University Nittany Lions,CRAA D1A Rugby East,assets/lo
 grand_valley_state_dev_uni,Grand Valley State University Lakers (Dev),USA Collegiate Rugby,assets/logos/,Allendale,Michigan,USA,,,,,,,,,,,,,,,,,University,,Grand Valley State University,Lakers
 bowling_green_uni,Bowling Green State University Falcons,NCR Mid-American Conference Men's Rugby D1AA,assets/logos/,Bowling Green,Ohio,USA,,,,,,,,,,,,,,,,,University,NCR,Bowling Green State University,Falcons
 ucla_uni,UCLA Bruins,NCR D1 Independents,assets/logos/,Los Angeles,California,USA,,,,,,,,,,,,,,,,,University,NCR,"University of California, Los Angeles",Bruins
-trine_uni,Trine University Thunder,USA Collegiate Rugby,assets/logos/,Angola,Indiana,USA,,,,,,,,,,,,,,,,,University,,Trine University,Thunder
+trine_uni,Trine University Thunder,CRAA D1AA Independent,assets/logos/,Angola,Indiana,USA,,,,,,,,,,,,,,,,,University,CRAA,Trine University,Thunder
 kentucky_uni,University of Kentucky Wildcats,SEC Rugby Conference,assets/logos/,Lexington,Kentucky,USA,,,,,,,,,,,,,,,,,University,NCR,University of Kentucky,Wildcats
 arkansas_state_uni,Arkansas State University Red Wolves,CRAA D1A Midwest,assets/logos/,Jonesboro,Arkansas,USA,,,,,,,,,,,,,,,,,University,CRAA,Arkansas State University,Red Wolves
 iowa_uni,University of Iowa Hawkeyes,CRAA D1AA Heart of America,assets/logos/,Iowa City,Iowa,USA,,,,,,,,,,,,,,,,,University,CRAA,University of Iowa,Hawkeyes
@@ -181,7 +181,7 @@ kansas_state_uni,Kansas State University Wildcats,NCR Great Plains Rugby Confere
 kansas_uni,University of Kansas Jayhawks,NCR Great Plains Rugby Conference D1AA,assets/logos/,Lawrence,Kansas,USA,,,,,,,,,,,,,,,,,University,NCR,University of Kansas,Jayhawks
 oklahoma_state_uni,Oklahoma State University Cowboys,NCR Great Plains Rugby Conference D1AA,assets/logos/,Stillwater,Oklahoma,USA,,,,,,,,,,,,,,,,,University,NCR,Oklahoma State University,Cowboys
 nebraska_uni,University of Nebraska–Lincoln Cornhuskers,NCR Great Plains Rugby Conference D1AA,assets/logos/,Lincoln,Nebraska,USA,,,,,,,,,,,,,,,,,University,NCR,University of Nebraska–Lincoln,Cornhuskers
-northern_iowa_uni,University of Northern Iowa Panthers,USA Collegiate Rugby,assets/logos/,Cedar Falls,Iowa,USA,,,,,,,,,,,,,,,,,University,,University of Northern Iowa,Panthers
+northern_iowa_uni,University of Northern Iowa Panthers,NCR Great Midwest Collegiate Rugby Conference D2,assets/logos/,Cedar Falls,Iowa,USA,,,,,,,,,,,,,,,,,University,NCR,University of Northern Iowa,Panthers
 south_carolina_uni,University of South Carolina Gamecocks,SEC Rugby Conference,assets/logos/,Columbia,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,University of South Carolina,Gamecocks
 tennessee_uni,University of Tennessee Volunteers,SEC Rugby Conference,assets/logos/,Knoxville,Tennessee,USA,,,,,,,,,,,,,,,,,University,NCR,"University of Tennessee, Knoxville",Volunteers
 louisiana_uni,University of Louisiana at Lafayette Ragin' Cajuns,SEC Rugby Conference,assets/logos/,Baton Rouge,Louisiana,USA,,,,,,,,,,,,,,,,,University,NCR,University of Louisiana at Lafayette,Ragin' Cajuns
@@ -240,11 +240,11 @@ silverdale_prem,Silverdale,NHRFU Kennards Hire Premier 1,assets/logos/Silverdale
 helensville_prem,Helensville,NHRFU Kennards Hire Premier 1,assets/logos/Helensville rugby.png,North Shore,,New Zealand,Helensville RFC- Rugby Park 1,,,,,,,Helensville,,,,,,,,,,,,
 mahurangi_prem,Mahurangi,NHRFU Kennards Hire Premier 1,assets/logos/Mahurangi rugby.png,North Shore,,New Zealand,Warkworth Showgrounds 1,,,,,,,Warkworth,,,,,,,,,,,,
 kumeu_prem,Kumeu,NHRFU Kennards Hire Premier 1,assets/logos/Kumeu rugby.png,North Shore,,New Zealand,Riverhead WM Park 1,,,,,,,Riverhead,,,,,,,,,,,,
-loyola_new_orleans_uni,Loyola University New Orleans Wolf Pack,USA Collegiate Rugby,,New Orleans,Louisiana,USA,,https://loyolawolfpack.com/,,,,,,,,,,,,,,,University,CRAA,Loyola University New Orleans,Wolf Pack
+loyola_new_orleans_uni,Loyola University New Orleans Wolf Pack,CRAA D1AA Independent,,New Orleans,Louisiana,USA,,https://loyolawolfpack.com/,,,,,,,,,,,,,,,University,CRAA,Loyola University New Orleans,Wolf Pack
 usc_uni,University of Southern California Trojans,CRAA D1AA Southwest,,Los Angeles,California,USA,,https://www.uscrugby.com/,,,,,,,,,,,,,,,University,CRAA,University of Southern California,Trojans
 millennia_atlantic_uni,Millennia Atlantic University Macaws,CRAA D1AA Florida,,Doral,Florida,USA,,https://mauathletics.com/sports/mens-rugby/schedule/,,,,,,,,,,,,,,,University,CRAA,Millennia Atlantic University,Macaws
 florida_state_uni,Florida State University Seminoles,CRAA D1AA Florida,,Tallahassee,Florida,USA,,,,,,,,,,,,,,,,,University,CRAA,Florida State University,Seminoles
-uc_san_diego_uni,UC San Diego Tritons,USA Collegiate Rugby,,San Diego,California,USA,,,,,,,,,,,,,,,,,University,,University of California San Diego,Tritons
+uc_san_diego_uni,UC San Diego Tritons,CRAA D1AA Southwest,,San Diego,California,USA,,,,,,,,,,,,,,,,,University,CRAA,University of California San Diego,Tritons
 maryland_uni,University of Maryland Terrapins,USA Collegiate Rugby,,College Park,Maryland,USA,,,,,,,,,,,,,,,,,University,,University of Maryland,Terrapins
 northwestern_uni,Northwestern University Wildcats,USA Collegiate Rugby,,Evanston,Illinois,USA,,,,,,,,,,,,,,,,,University,,Northwestern University,Wildcats
 white_plains_prem,White Plains RFC,American Rugby Premiership,,White Plains,New York,USA,,https://www.whiteplainsrugby.club/,,,,,,,,,,,,,,,Traditional,,,
@@ -296,7 +296,7 @@ college_of_charleston_uni,College of Charleston Cougars,NCR Southern Rugby Confe
 furman_uni,Furman University Paladins,NCR Southern Rugby Conference,,Greenville,South Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
 unc_greensboro_uni,UNC Greensboro Spartans,NCR Southern Rugby Conference,,Greensboro,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
 radford_uni,Radford University Highlanders,NCR Southern Rugby Conference,,Radford,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
-james_madison_uni,James Madison University Dukes,USA Collegiate Rugby,,Harrisonburg,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
+james_madison_uni,James Madison University Dukes,NCR Mid-Atlantic Rugby Conference D1AA,,Harrisonburg,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
 virginia_uni,University of Virginia Cavaliers,NCR Southern Rugby Conference,,Charlottesville,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
 appalachian_state_uni,Appalachian State University Mountaineers,NCR Southern Rugby Conference,,Boone,North Carolina,USA,,,,,,,,,,,,,,,,,University,NCR,,
 roanoke_uni,Roanoke College Maroons,NCR Southern Rugby Conference,,Salem,Virginia,USA,,,,,,,,,,,,,,,,,University,NCR,,
