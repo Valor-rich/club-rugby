@@ -155,9 +155,11 @@
 .competition-feature-card .competition-logo{width:216px;height:216px;max-width:100%;padding:0;object-fit:contain}
 @media(max-width:560px){.competition-feature-card .competition-logo-area{height:204px}.competition-feature-card .competition-logo{width:196px;height:196px}}
 
-/* Homepage competition cards: compact, consistent slots for metadata-driven logos. */
-#homeCompetitionGrid .home-competition-card{display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center;gap:14px;min-width:0}
-#homeCompetitionGrid .home-competition-copy{min-width:0;overflow-wrap:anywhere}
-#homeCompetitionGrid .home-competition-logo{position:relative;display:grid;place-items:center;flex:none;width:48px;height:48px;border:1px solid var(--line);border-radius:10px;background:#f3faf9;color:var(--muted);font-size:12px;font-weight:800;overflow:hidden}
-#homeCompetitionGrid .home-competition-logo img{position:absolute;inset:0;width:100%;height:100%;padding:4px;object-fit:contain;background:#fff}
-@media(max-width:540px){#homeCompetitionGrid .home-competition-card{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px}#homeCompetitionGrid .home-competition-logo{grid-row:1;width:40px;height:40px;justify-self:start}}
+/* Homepage competition cards: full-width logo and two centered text rows. */
+#homeCompetitionGrid .home-competition-card{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;padding:0;overflow:hidden;text-align:center}
+#homeCompetitionGrid .home-competition-logo{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:16/10;flex:none;overflow:hidden;background:#f3faf9;color:var(--muted);font-size:clamp(32px,5vw,60px);font-weight:850}
+#homeCompetitionGrid .home-competition-logo img{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;object-fit:contain;background:#fff}
+#homeCompetitionGrid .home-competition-copy{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:6px;flex:1;min-width:0;padding:14px 12px 18px;overflow-wrap:anywhere}
+#homeCompetitionGrid .home-competition-meta{font-size:11px;line-height:1.4;letter-spacing:.08em}
+#homeCompetitionGrid .home-competition-copy h3{font-size:18px;line-height:1.25;margin:0;text-align:center}
+@media(max-width:540px){#homeCompetitionGrid .home-competition-copy{padding:10px 8px 13px;gap:5px}#homeCompetitionGrid .home-competition-meta{font-size:10px;letter-spacing:.04em}#homeCompetitionGrid .home-competition-copy h3{font-size:14px;line-height:1.25}}
