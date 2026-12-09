@@ -875,3 +875,57 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,kumeu_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2026,mahurangi_prem,nhrfu-kennards-hire-premier-1,D1,,,
 2026,helensville_prem,nhrfu-kennards-hire-premier-1,D1,,,
+2023,harvard_uni,ncr-liberty-d1,D1AA,,NCR,Liberty Rugby Conference
+2023,dartmouth_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2023,marian_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
+2023,nc_state_uni,ncr-southern-rugby-conference,D1AA,,NCR,Southern Rugby Conference
+2023,north_carolina_uni,ncr-southern-rugby-conference,D1AA,,NCR,Southern Rugby Conference
+2023,iup_uni,ncr-allegheny-d2,D2,,NCR,Allegheny Rugby Union Men's Collegiate Conference
+2023,miami_ohio_uni,ncr-great-lakes,D2,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2023,fairfield_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2023,brown_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2023,denver_uni,ncr-high-peaks,D3,,NCR,High Peaks Collegiate Rugby Conference
+2023,colorado_school_of_mines_uni,ncr-high-peaks,D3,,NCR,High Peaks Collegiate Rugby Conference
+2024,saint_louis_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2024,washington_st_louis_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2024,kentucky_uni,ncr-sec-d1aa,D1AA,,NCR,Southeastern Collegiate Rugby Conference
+2024,tennessee_uni,ncr-sec-d1aa,D1AA,,NCR,Southeastern Collegiate Rugby Conference
+2024,uw_eau_claire_uni,ncr-great-midwest-d3,D3,,NCR,Great Midwest Collegiate Rugby Conference
+2024,uw_stout_uni,ncr-great-midwest-d3,D3,,NCR,Great Midwest Collegiate Rugby Conference
+2024,wheeling_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
+2024,iowa_central_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
+2024,principia_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
+2024,thomas_more_uni,ncr-big-rivers-d1,D1,,NCR,Big Rivers Rugby Conference
+2025,providence_uni,ncr-north-atlantic,D3,,NCR,North Atlantic Collegiate Rugby Men
+2025,holy_cross_uni,ncr-north-atlantic,D3,,NCR,North Atlantic Collegiate Rugby Men
+2025,norwich_uni,ncr-north-atlantic,D2,,NCR,North Atlantic Collegiate Rugby Men
+2025,vermont_uni,ncr-north-atlantic,D2,,NCR,North Atlantic Collegiate Rugby Men
+2026,coast_guard_uni,ncr-north-atlantic,D2,,NCR,North Atlantic Collegiate Rugby Men
+2026,norwich_uni,ncr-north-atlantic,D2,,NCR,North Atlantic Collegiate Rugby Men
+2026,montana_uni,usa-collegiate-pending,D3,,,
+2026,montana_state_uni,usa-collegiate-pending,D2,,,
+2026,grand_valley_state_uni,ncr-great-lakes,D2,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2026,miami_ohio_uni,ncr-great-lakes,D2,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2026,central_michigan_uni,ncr-great-lakes,D2/D3,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2026,calvin_uni,ncr-great-lakes,D3,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2026,saginaw_valley_state_uni,ncr-great-lakes,D2/D3,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2026,ferris_state_uni,ncr-great-lakes,D2/D3,,NCR,Great Lakes Men's Collegiate Rugby Conference
+2026,uw_stout_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 1
+2026,uw_eau_claire_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 1
+2026,uw_la_crosse_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 1
+2026,uw_platteville_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 1
+2026,northern_michigan_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 2
+2026,uw_stevens_point_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 2
+2026,milwaukee_school_of_engineering_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 2
+2026,michigan_tech_uni,ncr-great-midwest-d3,D3,,NCR,Division III group 2
+2026,marquette_uni,ncr-great-midwest-d2,D2,,NCR,North
+2026,uw_milwaukee_uni,ncr-great-midwest-d2,D2,,NCR,North
+2026,illinois_state_uni,ncr-great-midwest-d2,D2,,NCR,North
+2026,uw_whitewater_uni,ncr-great-midwest-d2,D2,,NCR,North
+2026,northern_illinois_uni,ncr-great-midwest-d2,D2,,NCR,North
+2026,chicago_uni,ncr-great-midwest-d2,D2,,NCR,South
+2026,loyola_chicago_uni,ncr-great-midwest-d2,D2,,NCR,South
+2026,benedictine_uni,ncr-great-midwest-d2,D2,,NCR,South
+2026,depaul_uni,ncr-great-midwest-d2,D2,,NCR,South
+2026,illinois_chicago_uni,ncr-great-midwest-d2,D2,,NCR,South
+2026,northwestern_uni,ncr-great-midwest-d2,D2,,NCR,South

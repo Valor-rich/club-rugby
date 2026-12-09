@@ -1,0 +1,102 @@
+# NCR Friday Night Rugby and Great Lakes / Great Midwest import
+9 December 2026. User supplied NCR Friday Night Rugby archive 2023–2026 and Exposure conference schedules 2026 (2026–27 academic year). 64 new played fixtures, 7 existing score matches, 4 administrative results, 6 held. Women's fixtures and one repeated (Apply Credit) placeholder excluded. No existing scores overwritten. No new broadcast-series competition: Friday Night Rugby is a showcase, not a league.
+ 
+Sources: https://ncr.rugby/friday-night-rugby/ ; https://ncr.rugby/clubs/ ; https://rugby.exposureevents.com/274180/great-midwest-collegiate-rugby-conference/schedule ; supplied Great Lakes Exposure schedule. Independent checks were sampled, not exhaustive. Exposure schedule web page does not expose individual scores to the reader; supplied tables used for those rows. 
+- https://ncr.rugby/news/2023/dartmouth-starts-strong-on-friday-night-rugby-week-1/ confirms Dartmouth 43–7.
+- https://muknights.com/news/2023/6/20/mens-rugby-marian-rugby-announces-2023-fall-15s-schedule.aspx and https://goffrugbyreport.com/news/who-shook-things-across-college-divisions confirm Marian at Notre Dame, 41–34.
+- https://ncr.rugby/news/2023/southern-rugby-conference-showdown-between-unc-and-nc-state/ specifies Hooker Fields, Chapel Hill, and D1AA; archive says Raleigh. Used UNC home/Chapel Hill based on contemporary preview; confirm actual venue. RugbyHawk confirms score.
+- https://minesathletics.com/sports/cmrug/opponent-history/university-of-denver/184 confirms Mines 45–24 away; NCR calls this Small College rivalry. High Peaks historical classification inferred; review if needed.
+- https://ncr.rugby/news/2024/dii-st-louis-derby-opens-friday-night-rugby/ verifies Gateway D2; https://ncr.rugby/news/2024/bluegolds-blue-devils-battle-for-top-seed-in-great-midwest/ verifies D3 Stout/Eau Claire.
+- https://abbeyathletics.com/news/2024/1/19/mens-rugby-crusader-rugby-set-to-move-to-new-conference-in-2024-25.aspx confirms Rugby East for Belmont Abbey; Goff verifies Walsh 25–10.
+- https://wucardinals.com/sports/mens-rugby/schedule/2024-2025 and https://wucardinals.com/news/2024/11/2/mens-rugby-advances-to-brrc-championships-with-win-over-iowa-central-cc.aspx confirm 52–23 (Goff reported 54–23; university recap intro also typo 52–13); NCR confirms Big Rivers semifinals, both neutral in Chicago.
+- https://queensathletics.com/sports/mrug/opponent-history/wheeling-university/55 confirms 36–36 draw; https://norwichathletics.com/news/2025/10/31/mens-rugby-10-norwich-falls-to-4-vermont-in-friday-night-rugby-showdown.aspx confirms Vermont match. NCR previews Coast Guard/Norwich and Oklahoma/Arkansas as conference matches.
+- https://ncr.rugby/news/2026/can-anyone-ground-the-seahawks-in-mens-dii/ gives GVSU 45–10 Miami conference final; Exposure supplied 45–17 matches 320–41 aggregate points and https://ruckmob.com/competitions/ncr-d2 also reports 45–17. Retained supplied result, flagged discrepancy. Goff verifies 61–0 regular match. GVSU main ID used, not development ID.
+- Great Lakes table gives combined DII/DIII; GVSU/Miami D2, Calvin D3, other participants provisionally D2/D3 pending individual classification. Home/away columns used over conflicting field codes; exact venue/city left blank. Final flagged conference final per existing WCR convention. 
+- Great Midwest 2026 DII north/south and DIII groups retained; existing D2 competition reused, D3 added. MSOE inferred from MSOE field and official conference roster listing Milwaukee School of Engineering (distinct from UW–Milwaukee D2). Source lists 'Milwuakee'. https://rugbyfancentral.com/college-rugby/conferences/great-midwest-collegiate-rugby-conference/ ; Goff confirms Chicago–Loyola 69–10 and UNI–Marquette 24–0, https://goffrugbyreport.com/news/are-we-seeing-contenders-d2-already ; https://goffrugbyreport.com/news/marquette-takes-key-win-over-uw-milwaukee-gmw-d2 confirms Chicago Northwestern forfeit. Other 28–0 Michigan Tech/Northwestern records held as possible forfeits; no invented scores. 
+- FNR home team inferred from venue when clear; Miami–IUP Pittsburgh treated neutral (both institutions elsewhere), confirmation pending. Montana–Montana State treated nonconference with pending affiliations and known D3/D2, since conference status unconfirmed. Existing same-date team-pair matches retained even when WCR academic season differs from calendar year; no changes to those records. No new logos guessed; new metadata locations are campus cities. Individual first XV status not independently confirmed for every fixture. Existing D2/D3 global division adjustments unchanged.
+ 
+## Existing matches
+- NCR-FNR | 12/09/2025 | ND | 38 | TAM | 12 | LSC-2026-0004 | 2026
+- NCR-FNR | 10/10/2025 | SH | 41 | TXS | 19 | LSC-2026-0010 | 2026
+- NCR-FNR | 07/11/2025 | QUE | 26 | SBU | 22 | RH-2025-0057 | 2025
+- NCR-FNR | 18/09/2026 | WIS | 7 | LOU | 45 | B10-2026-0014 | 2026
+- NCR-FNR | 02/10/2026 | BA | 12 | QUE | 26 | ARC-2026-0023 | 2026
+- NCR-FNR | 16/10/2026 | ND | 21 | UCLA | 33 | B10-2026-0031 | 2026
+- NCR-FNR | 30/10/2026 | ARK | 15 | OK | 20 | GPRC-2026-0019 | 2026
+## Held
+- NCR-GMW | 19/09/2026 | NM | 28 | MT | 0 | Possible administrative 28–0 result; not rated pending confirmation
+- NCR-GMW | 26/09/2026 | SP | 28 | MT | 0 | Possible administrative 28–0 result; not rated pending confirmation
+- NCR-GMW | 26/09/2026 | UIC | 28 | NW | 0 | Possible administrative 28–0 result; not rated pending confirmation
+- NCR-GMW | 03/10/2026 | NW | 0 | BEN | 28 | Possible administrative 28–0 result; not rated pending confirmation
+- NCR-GMW | 08/10/2026 | NW | 0 | DEP | 28 | Possible administrative 28–0 result; not rated pending confirmation
+- NCR-GMW | 11/10/2026 | LOY | 28 | NW | 0 | Possible administrative 28–0 result; not rated pending confirmation
+## Administrative
+- NCR-GL-F-001 | 26/09/2026 | 2026 | ncr-great-lakes | saginaw_valley_state_uni | miami_ohio_uni | HOME | 0 | 0 | CONFERENCE
+- NCR-GL-F-002 | 24/10/2026 | 2026 | ncr-great-lakes | ferris_state_uni | saginaw_valley_state_uni | HOME | 0 | 0 | CONFERENCE
+- NCR-GL-F-003 | 31/10/2026 | 2026 | ncr-great-lakes | grand_valley_state_uni | saginaw_valley_state_uni | AWAY | 0 | 0 | CONFERENCE
+- NCR-GMW-F-004 | 15/10/2026 | 2026 | ncr-great-midwest-d2 | northwestern_uni | chicago_uni | HOME | 0 | 28 | CONFERENCE
+## Added
+- NCR-FNR | NCR-FNR-2023-0001 | 08/09/2023 | HAR | 7 | DART | 43 | LIB | CONFERENCE
+- NCR-FNR | NCR-FNR-2023-0002 | 15/09/2023 | ND | 34 | MARI | 41 | P | NON_CONFERENCE
+- NCR-FNR | NCR-FNR-2023-0003 | 22/09/2023 | UNC | 7 | NCS | 39 | SRC | CONFERENCE
+- NCR-FNR | NCR-FNR-2023-0004 | 29/09/2023 | IUP | 54 | MIA | 17 | P | NON_CONFERENCE
+- NCR-FNR | NCR-FNR-2023-0005 | 06/10/2023 | FAIR | 11 | BRN | 24 | LIB | CONFERENCE
+- NCR-FNR | NCR-FNR-2023-0006 | 20/10/2023 | DEN | 24 | CSM | 45 | HP | CONFERENCE
+- NCR-FNR | NCR-FNR-2024-0001 | 13/09/2024 | SLU | 67 | WASH | 10 | GW | CONFERENCE
+- NCR-FNR | NCR-FNR-2024-0002 | 20/09/2024 | WIS | 57 | PUR | 0 | BT | CONFERENCE
+- NCR-FNR | NCR-FNR-2024-0003 | 27/09/2024 | WAL | 25 | BA | 10 | RE | CONFERENCE
+- NCR-FNR | NCR-FNR-2024-0004 | 04/10/2024 | KEN | 37 | TEN | 23 | SEC | CONFERENCE
+- NCR-FNR | NCR-FNR-2024-0005 | 18/10/2024 | EC | 20 | ST | 14 | G3 | CONFERENCE
+- NCR-FNR | NCR-FNR-2024-0006 | 01/11/2024 | WHE | 52 | ICC | 23 | BR | CONFERENCE_PLAYOFF
+- NCR-FNR | NCR-FNR-2024-0007 | 01/11/2024 | PRI | 25 | TM | 34 | BR | CONFERENCE_PLAYOFF
+- NCR-FNR | NCR-FNR-2025-0001 | 03/10/2025 | WHE | 36 | QUE | 36 | ARC | CONFERENCE
+- NCR-FNR | NCR-FNR-2025-0002 | 24/10/2025 | PRO | 21 | HC | 41 | NA | CONFERENCE
+- NCR-FNR | NCR-FNR-2025-0003 | 31/10/2025 | NOR | 12 | VT | 40 | NA | CONFERENCE
+- NCR-FNR | NCR-FNR-2026-0001 | 11/09/2026 | MSU | 12 | MON | 55 | P | NON_CONFERENCE
+- NCR-FNR | NCR-FNR-2026-0002 | 09/10/2026 | CG | 17 | NOR | 28 | NA | CONFERENCE
+- NCR-GL | NCR-GL-2026-0001 | 26/09/2026 | CAL | 12 | CM | 41 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0002 | 26/09/2026 | FER | 0 | GVS | 71 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0003 | 03/10/2026 | CAL | 26 | MIA | 94 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0004 | 03/10/2026 | CM | 83 | FER | 0 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0005 | 10/10/2026 | FER | 5 | MIA | 61 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0006 | 10/10/2026 | CAL | 63 | SV | 7 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0007 | 10/10/2026 | CM | 10 | GVS | 69 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0008 | 17/10/2026 | CAL | 109 | FER | 28 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0009 | 17/10/2026 | CM | 48 | SV | 8 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0010 | 17/10/2026 | GVS | 61 | MIA | 0 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0011 | 24/10/2026 | CAL | 14 | GVS | 74 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0012 | 25/10/2026 | CM | 14 | MIA | 53 | GL | CONFERENCE
+- NCR-GL | NCR-GL-2026-0013 | 07/11/2026 | GVS | 45 | MIA | 17 | GL | CONFERENCE_FINAL
+- NCR-GMW | NCR-GMW-2026-0001 | 19/09/2026 | LC | 15 | PL | 0 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0002 | 26/09/2026 | PL | 10 | ST | 43 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0003 | 03/10/2026 | EC | 24 | PL | 21 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0004 | 03/10/2026 | ST | 31 | LC | 0 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0005 | 10/10/2026 | LC | 26 | EC | 31 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0006 | 17/10/2026 | EC | 0 | ST | 36 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0007 | 03/10/2026 | SP | 116 | MSOE | 24 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0008 | 10/10/2026 | MSOE | 7 | NM | 111 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0009 | 17/10/2026 | NM | 43 | SP | 27 | G3 | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0010 | 18/09/2026 | MARQ | 30 | WW | 19 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0011 | 19/09/2026 | IS | 15 | NI | 48 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0012 | 19/09/2026 | NIU | 0 | UWM | 86 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0013 | 26/09/2026 | NIU | 0 | NI | 76 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0014 | 26/09/2026 | UWM | 52 | WW | 14 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0015 | 26/09/2026 | MARQ | 38 | IS | 5 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0016 | 03/10/2026 | MARQ | 0 | NI | 24 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0017 | 03/10/2026 | UWM | 34 | IS | 12 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0018 | 03/10/2026 | WW | 90 | NIU | 10 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0019 | 10/10/2026 | IS | 108 | NIU | 14 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0020 | 10/10/2026 | NI | 53 | WW | 5 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0021 | 10/10/2026 | UWM | 24 | MARQ | 27 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0022 | 17/10/2026 | NIU | 26 | MARQ | 77 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0023 | 17/10/2026 | NI | 87 | UWM | 0 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0024 | 19/09/2026 | BEN | 10 | UIC | 7 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0025 | 19/09/2026 | DEP | 7 | LOY | 45 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0026 | 26/09/2026 | BEN | 20 | LOY | 26 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0027 | 26/09/2026 | DEP | 7 | CHI | 69 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0028 | 03/10/2026 | LOY | 10 | CHI | 69 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0029 | 03/10/2026 | UIC | 19 | DEP | 36 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0030 | 10/10/2026 | LOY | 62 | UIC | 14 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0031 | 11/10/2026 | BEN | 14 | CHI | 53 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0032 | 17/10/2026 | UIC | 22 | CHI | 77 | GM | CONFERENCE
+- NCR-GMW | NCR-GMW-2026-0033 | 17/10/2026 | DEP | 31 | BEN | 34 | GM | CONFERENCE

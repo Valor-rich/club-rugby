@@ -1,0 +1,5 @@
+match_id,date_utc,season,competition_id,home_team_id,away_team_id,forfeit,home_score,away_score,match_type
+NCR-GL-F-001,26/09/2026,2026,ncr-great-lakes,saginaw_valley_state_uni,miami_ohio_uni,HOME,0,0,CONFERENCE
+NCR-GL-F-002,24/10/2026,2026,ncr-great-lakes,ferris_state_uni,saginaw_valley_state_uni,HOME,0,0,CONFERENCE
+NCR-GL-F-003,31/10/2026,2026,ncr-great-lakes,grand_valley_state_uni,saginaw_valley_state_uni,AWAY,0,0,CONFERENCE
+NCR-GMW-F-004,15/10/2026,2026,ncr-great-midwest-d2,northwestern_uni,chicago_uni,HOME,0,28,CONFERENCE
