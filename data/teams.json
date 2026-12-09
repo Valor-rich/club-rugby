@@ -2251,131 +2251,10 @@
     ]
   },
   {
-    "team_id": "north_shore_prem",
-    "name": "North Shore",
-    "slug": "north-shore",
-    "rank": 12,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1777.275995745193,
-    "league_rating": 1687.0299723512028,
-    "wcr_rating": 83.14766549772459,
-    "played": 15,
-    "won": 13,
-    "drawn": 0,
-    "lost": 2,
-    "form": "WLWWW",
-    "logo": "assets/logos/northshore_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "Kumeu",
-        "score": "59–3",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Takapuna",
-        "score": "48–17",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-18",
-        "opponent": "East Coast Bays",
-        "score": "23–5",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-25",
-        "opponent": "Mahurangi",
-        "score": "97–12",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Helensville",
-        "score": "65–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Silverdale",
-        "score": "85–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Northcote",
-        "score": "41–10",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "Massey",
-        "score": "31–24",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Takapuna",
-        "score": "20–22",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "Mahurangi",
-        "score": "29–15",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-20",
-        "opponent": "East Coast Bays",
-        "score": "47–12",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "Silverdale",
-        "score": "15–16",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Mahurangi",
-        "score": "50–3",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-12",
-        "opponent": "East Coast Bays",
-        "score": "60–5",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-19",
-        "opponent": "Takapuna",
-        "score": "33–15",
-        "result": "W"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 9
-      },
-      {
-        "year": 2026,
-        "rank": 12
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "arizona_uni",
     "name": "University of Arizona Wildcats",
     "slug": "arizona",
-    "rank": 13,
+    "rank": 12,
     "league": "CRAA D1A Independent",
     "city": "Tucson",
     "country": "USA",
@@ -2506,7 +2385,7 @@
       },
       {
         "year": 2026,
-        "rank": 13
+        "rank": 12
       }
     ]
   },
@@ -2514,7 +2393,7 @@
     "team_id": "san_diego_uni",
     "name": "University of San Diego Toreros",
     "slug": "san-diego",
-    "rank": 14,
+    "rank": 13,
     "league": "CRAA D1A California",
     "city": "San Diego",
     "country": "USA",
@@ -2613,7 +2492,7 @@
       },
       {
         "year": 2026,
-        "rank": 14
+        "rank": 13
       }
     ]
   },
@@ -2621,7 +2500,7 @@
     "team_id": "seattle_orcas_prem",
     "name": "Seattle Orcas",
     "slug": "seattle-orcas",
-    "rank": 15,
+    "rank": 14,
     "league": "PNW Rugby Premiership",
     "city": "Seattle",
     "country": "USA",
@@ -2704,7 +2583,7 @@
       },
       {
         "year": 2026,
-        "rank": 15
+        "rank": 14
       }
     ]
   },
@@ -2712,7 +2591,7 @@
     "team_id": "auckland_university_prem",
     "name": "Auckland University Vipers",
     "slug": "auckland-university",
-    "rank": 16,
+    "rank": 15,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -2987,7 +2866,7 @@
       },
       {
         "year": 2026,
-        "rank": 16
+        "rank": 15
       }
     ]
   },
@@ -2995,7 +2874,7 @@
     "team_id": "tuggeranong_prem",
     "name": "Tuggeranong Vikings",
     "slug": "tuggeranong-vikings",
-    "rank": 17,
+    "rank": 16,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -3322,7 +3201,7 @@
       },
       {
         "year": 2026,
-        "rank": 17
+        "rank": 16
       }
     ]
   },
@@ -3330,7 +3209,7 @@
     "team_id": "brown_uni",
     "name": "Brown University Bears",
     "slug": "brown",
-    "rank": 18,
+    "rank": 17,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Providence",
     "country": "USA",
@@ -3425,7 +3304,7 @@
       },
       {
         "year": 2026,
-        "rank": 18
+        "rank": 17
       }
     ]
   },
@@ -3433,7 +3312,7 @@
     "team_id": "ponsonby_prem",
     "name": "Ponsonby",
     "slug": "ponsonby",
-    "rank": 19,
+    "rank": 18,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -3688,15 +3567,239 @@
       },
       {
         "year": 2026,
-        "rank": 19
+        "rank": 18
       }
     ]
+  },
+  {
+    "team_id": "north_shore_prem",
+    "name": "North Shore",
+    "slug": "north-shore",
+    "rank": 19,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1738.4177181413015,
+    "league_rating": 1712.158973386273,
+    "wcr_rating": 79.77745233245759,
+    "played": 13,
+    "won": 12,
+    "drawn": 0,
+    "lost": 1,
+    "form": "WWWWL",
+    "logo": "assets/logos/northshore_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-04-03",
+        "opponent": "Mahurangi",
+        "score": "10–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Takapuna",
+        "score": "41–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Massey",
+        "score": "38–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Kumeu",
+        "score": "71–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "East Coast Bays",
+        "score": "55–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Northcote",
+        "score": "57–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Silverdale",
+        "score": "10–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Helensville",
+        "score": "76–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Takapuna",
+        "score": "39–31",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Northcote",
+        "score": "78–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Mahurangi",
+        "score": "10–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Silverdale",
+        "score": "59–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Takapuna",
+        "score": "33–38",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 9
+      },
+      {
+        "year": 2026,
+        "rank": 19
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "massey_prem",
+    "name": "Massey",
+    "slug": "massey",
+    "rank": 20,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1732.0196380356836,
+    "league_rating": 1705.7824800289784,
+    "wcr_rating": 79.17674761510676,
+    "played": 14,
+    "won": 12,
+    "drawn": 0,
+    "lost": 2,
+    "form": "WWWWW",
+    "logo": "assets/logos/massey_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Northcote",
+        "score": "60–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-03",
+        "opponent": "Silverdale",
+        "score": "62–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "East Coast Bays",
+        "score": "24–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "North Shore",
+        "score": "21–38",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Mahurangi",
+        "score": "55–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Helensville",
+        "score": "55–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Takapuna",
+        "score": "31–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Kumeu",
+        "score": "40–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Helensville",
+        "score": "57–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Takapuna",
+        "score": "45–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Northcote",
+        "score": "26–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Northcote",
+        "score": "45–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "East Coast Bays",
+        "score": "26–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-11",
+        "opponent": "Takapuna",
+        "score": "18–16",
+        "result": "W"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 26
+      },
+      {
+        "year": 2026,
+        "rank": 20
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "arkansas_state_uni",
     "name": "Arkansas State Red Wolves",
     "slug": "arkansas-state",
-    "rank": 20,
+    "rank": 21,
     "league": "CRAA D1A Midwest",
     "city": "Jonesboro",
     "country": "USA",
@@ -3839,7 +3942,7 @@
       },
       {
         "year": 2026,
-        "rank": 20
+        "rank": 21
       }
     ]
   },
@@ -3847,7 +3950,7 @@
     "team_id": "american_river_uni",
     "name": "American River College Beavers",
     "slug": "american-river",
-    "rank": 21,
+    "rank": 22,
     "league": "CRAA D1AA Northern California",
     "city": "Sacramento",
     "country": "USA",
@@ -3964,7 +4067,7 @@
       },
       {
         "year": 2026,
-        "rank": 21
+        "rank": 22
       }
     ]
   },
@@ -3972,7 +4075,7 @@
     "team_id": "chicago_lions_prem",
     "name": "Chicago Lions",
     "slug": "chicago-lions",
-    "rank": 22,
+    "rank": 23,
     "league": "MWRU Men's D1",
     "city": "Chicago",
     "country": "USA",
@@ -4045,7 +4148,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 22
+        "rank": 23
       }
     ]
   },
@@ -4053,7 +4156,7 @@
     "team_id": "millennia_atlantic_uni",
     "name": "Millennia Atlantic University Macaws",
     "slug": "millennia-atlantic-university-macaws",
-    "rank": 23,
+    "rank": 24,
     "league": "CRAA D1AA Florida",
     "city": "Doral",
     "country": "USA",
@@ -4145,7 +4248,7 @@
       },
       {
         "year": 2026,
-        "rank": 23
+        "rank": 24
       }
     ],
     "history": []
@@ -4154,7 +4257,7 @@
     "team_id": "ombac_prem",
     "name": "Old Mission Beach",
     "slug": "old-mission-beach",
-    "rank": 24,
+    "rank": 25,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -4249,7 +4352,7 @@
       },
       {
         "year": 2026,
-        "rank": 24
+        "rank": 25
       }
     ]
   },
@@ -4257,7 +4360,7 @@
     "team_id": "western_washington_uni",
     "name": "Western Washington University Vikings",
     "slug": "western-washington",
-    "rank": 25,
+    "rank": 26,
     "league": "CRAA D1A Independent",
     "city": "Bellingham",
     "country": "USA",
@@ -4342,7 +4445,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 25
+        "rank": 26
       }
     ]
   },
@@ -4350,7 +4453,7 @@
     "team_id": "byu_uni",
     "name": "Brigham Young University Cougars",
     "slug": "byu",
-    "rank": 26,
+    "rank": 27,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Provo",
     "country": "USA",
@@ -4469,7 +4572,7 @@
       },
       {
         "year": 2026,
-        "rank": 26
+        "rank": 27
       }
     ]
   },
@@ -4477,7 +4580,7 @@
     "team_id": "wingate_uni",
     "name": "Wingate University Bulldogs",
     "slug": "wingate",
-    "rank": 27,
+    "rank": 28,
     "league": "NCR D1 Independents",
     "city": "Wingate",
     "country": "USA",
@@ -4550,7 +4653,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 27
+        "rank": 28
       }
     ]
   },
@@ -4558,7 +4661,7 @@
     "team_id": "cal_poly_uni",
     "name": "Cal Poly Mustangs",
     "slug": "cal-poly",
-    "rank": 28,
+    "rank": 29,
     "league": "CRAA D1A California",
     "city": "San Luis Obispo",
     "country": "USA",
@@ -4689,7 +4792,7 @@
       },
       {
         "year": 2026,
-        "rank": 28
+        "rank": 29
       }
     ]
   },
@@ -4697,7 +4800,7 @@
     "team_id": "warringah_prem",
     "name": "Warringah Rats",
     "slug": "warringah-rats",
-    "rank": 29,
+    "rank": 30,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -5084,7 +5187,7 @@
       },
       {
         "year": 2026,
-        "rank": 29
+        "rank": 30
       }
     ]
   },
@@ -5092,7 +5195,7 @@
     "team_id": "linwood_prem",
     "name": "Linwood Bulls",
     "slug": "linwood-bulls",
-    "rank": 30,
+    "rank": 31,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -5377,7 +5480,7 @@
       },
       {
         "year": 2026,
-        "rank": 30
+        "rank": 31
       }
     ]
   },
@@ -5385,7 +5488,7 @@
     "team_id": "marian_uni",
     "name": "Marian University Knights",
     "slug": "marian",
-    "rank": 31,
+    "rank": 32,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Indianapolis",
     "country": "USA",
@@ -5482,124 +5585,9 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 31
-      }
-    ]
-  },
-  {
-    "team_id": "massey_prem",
-    "name": "Massey",
-    "slug": "massey",
-    "rank": 32,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1680.1179279435416,
-    "league_rating": 1614.4165192613018,
-    "wcr_rating": 73.82402353854135,
-    "played": 14,
-    "won": 10,
-    "drawn": 0,
-    "lost": 4,
-    "form": "WWWWL",
-    "logo": "assets/logos/massey_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "East Coast Bays",
-        "score": "14–15",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "Mahurangi",
-        "score": "32–3",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Helensville",
-        "score": "41–12",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-18",
-        "opponent": "Silverdale",
-        "score": "65–17",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-26",
-        "opponent": "Northcote",
-        "score": "45–22",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Takapuna",
-        "score": "26–27",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Kumeu",
-        "score": "10–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "North Shore",
-        "score": "24–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "East Coast Bays",
-        "score": "31–22",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Silverdale",
-        "score": "34–22",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-21",
-        "opponent": "Takapuna",
-        "score": "46–17",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "Mahurangi",
-        "score": "22–13",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Northcote",
-        "score": "40–26",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-12",
-        "opponent": "Takapuna",
-        "score": "14–15",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 26
-      },
-      {
-        "year": 2026,
         "rank": 32
       }
-    ],
-    "history": []
+    ]
   },
   {
     "team_id": "karaka_prem",
@@ -10398,10 +10386,113 @@
     ]
   },
   {
+    "team_id": "east_coast_bays_prem",
+    "name": "East Coast Bays",
+    "slug": "east-coast-bays",
+    "rank": 57,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1602.6778530740744,
+    "league_rating": 1576.8770866901,
+    "wcr_rating": 64.36086051429444,
+    "played": 12,
+    "won": 8,
+    "drawn": 0,
+    "lost": 4,
+    "form": "WWWWL",
+    "logo": "assets/logos/east_coast_bays_rfc.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Helensville",
+        "score": "32–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Massey",
+        "score": "14–24",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Mahurangi",
+        "score": "29–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Silverdale",
+        "score": "55–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "North Shore",
+        "score": "19–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Takapuna",
+        "score": "19–40",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Kumeu",
+        "score": "40–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Northcote",
+        "score": "32–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Mahurangi",
+        "score": "47–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Takapuna",
+        "score": "57–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Takapuna",
+        "score": "23–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Massey",
+        "score": "5–26",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 65
+      },
+      {
+        "year": 2026,
+        "rank": 57
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "boston_college_uni",
     "name": "Boston College Eagles",
     "slug": "boston-college-eagles",
-    "rank": 57,
+    "rank": 58,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Chestnut Hill",
     "country": "USA",
@@ -10462,133 +10553,6 @@
       {
         "year": 2024,
         "rank": 82
-      },
-      {
-        "year": 2026,
-        "rank": 57
-      }
-    ],
-    "history": []
-  },
-  {
-    "team_id": "takapuna_prem",
-    "name": "Takapuna",
-    "slug": "takapuna",
-    "rank": 58,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1598.2521665638924,
-    "league_rating": 1553.2321445807963,
-    "wcr_rating": 63.77437991267887,
-    "played": 16,
-    "won": 12,
-    "drawn": 0,
-    "lost": 4,
-    "form": "LWLWL",
-    "logo": "assets/logos/takapuna_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-04-05",
-        "opponent": "Silverdale",
-        "score": "50–13",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "North Shore",
-        "score": "17–48",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-19",
-        "opponent": "Northcote",
-        "score": "31–30",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-26",
-        "opponent": "East Coast Bays",
-        "score": "54–5",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Massey",
-        "score": "27–26",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Mahurangi",
-        "score": "10–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Kumeu",
-        "score": "106–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "Helensville",
-        "score": "82–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Kumeu",
-        "score": "83–7",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "North Shore",
-        "score": "22–20",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "Northcote",
-        "score": "38–22",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-21",
-        "opponent": "Massey",
-        "score": "17–46",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "Helensville",
-        "score": "27–7",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "East Coast Bays",
-        "score": "22–44",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-12",
-        "opponent": "Massey",
-        "score": "15–14",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-19",
-        "opponent": "North Shore",
-        "score": "15–33",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 40
       },
       {
         "year": 2026,
@@ -10873,10 +10837,131 @@
     ]
   },
   {
+    "team_id": "takapuna_prem",
+    "name": "Takapuna",
+    "slug": "takapuna",
+    "rank": 60,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1596.5282185820563,
+    "league_rating": 1570.748200705426,
+    "wcr_rating": 63.54480077388148,
+    "played": 15,
+    "won": 9,
+    "drawn": 0,
+    "lost": 6,
+    "form": "LLLWL",
+    "logo": "assets/logos/takapuna_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Silverdale",
+        "score": "80–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-03",
+        "opponent": "Helensville",
+        "score": "28–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "North Shore",
+        "score": "22–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Kumeu",
+        "score": "43–28",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-24",
+        "opponent": "Northcote",
+        "score": "42–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "East Coast Bays",
+        "score": "40–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Massey",
+        "score": "32–31",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Mahurangi",
+        "score": "59–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Kumeu",
+        "score": "43–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "North Shore",
+        "score": "31–39",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Massey",
+        "score": "29–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "East Coast Bays",
+        "score": "14–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "East Coast Bays",
+        "score": "20–23",
+        "result": "L"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "North Shore",
+        "score": "38–33",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-11",
+        "opponent": "Massey",
+        "score": "16–18",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 40
+      },
+      {
+        "year": 2026,
+        "rank": 60
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "sydney_university_prem",
     "name": "Sydney University",
     "slug": "sydney-university",
-    "rank": 60,
+    "rank": 61,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -11241,7 +11326,7 @@
       },
       {
         "year": 2026,
-        "rank": 60
+        "rank": 61
       }
     ]
   },
@@ -11249,7 +11334,7 @@
     "team_id": "aquinas_uni",
     "name": "Aquinas College Saints",
     "slug": "aquinas",
-    "rank": 61,
+    "rank": 62,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Grand Rapids",
     "country": "USA",
@@ -11316,7 +11401,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 61
+        "rank": 62
       }
     ]
   },
@@ -11324,7 +11409,7 @@
     "team_id": "northern_suburbs_prem",
     "name": "Northern Suburbs",
     "slug": "northern-suburbs",
-    "rank": 62,
+    "rank": 63,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -11677,7 +11762,7 @@
       },
       {
         "year": 2026,
-        "rank": 62
+        "rank": 63
       }
     ]
   },
@@ -11685,7 +11770,7 @@
     "team_id": "colorado_state_uni",
     "name": "Colorado State University Rams",
     "slug": "colorado-state",
-    "rank": 63,
+    "rank": 64,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Fort Collins",
     "country": "USA",
@@ -11732,7 +11817,7 @@
       },
       {
         "year": 2026,
-        "rank": 63
+        "rank": 64
       }
     ]
   },
@@ -11740,7 +11825,7 @@
     "team_id": "chicago_griffins_prem",
     "name": "Chicago Griffins",
     "slug": "chicago-griffins",
-    "rank": 64,
+    "rank": 65,
     "league": "MWRU Men's D1",
     "city": "Chicago",
     "country": "USA",
@@ -11813,7 +11898,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 64
+        "rank": 65
       }
     ]
   },
@@ -11821,7 +11906,7 @@
     "team_id": "oklahoma_uni",
     "name": "University of Oklahoma Sooners",
     "slug": "oklahoma",
-    "rank": 65,
+    "rank": 66,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Norman",
     "country": "USA",
@@ -11906,7 +11991,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 65
+        "rank": 66
       }
     ]
   },
@@ -11914,7 +11999,7 @@
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 66,
+    "rank": 67,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -12273,7 +12358,7 @@
       },
       {
         "year": 2026,
-        "rank": 66
+        "rank": 67
       }
     ]
   },
@@ -12281,7 +12366,7 @@
     "team_id": "southern_nazarene_uni",
     "name": "Southern Nazarene University Crimson Storm",
     "slug": "southern-nazarene",
-    "rank": 67,
+    "rank": 68,
     "league": "NCR D1 Independents",
     "city": "Bethany",
     "country": "USA",
@@ -12364,7 +12449,7 @@
       },
       {
         "year": 2026,
-        "rank": 67
+        "rank": 68
       }
     ]
   },
@@ -12372,7 +12457,7 @@
     "team_id": "memphis_uni",
     "name": "University of Memphis Tigers",
     "slug": "memphis",
-    "rank": 68,
+    "rank": 69,
     "league": "SEC Rugby Conference",
     "city": "Memphis",
     "country": "USA",
@@ -12439,7 +12524,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 68
+        "rank": 69
       }
     ]
   },
@@ -12447,7 +12532,7 @@
     "team_id": "southernrfc_prem",
     "name": "Southern Magpies",
     "slug": "southern-magpies",
-    "rank": 69,
+    "rank": 70,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -12666,7 +12751,7 @@
       },
       {
         "year": 2026,
-        "rank": 69
+        "rank": 70
       }
     ]
   },
@@ -12674,7 +12759,7 @@
     "team_id": "canberra_royals_prem",
     "name": "Canberra Royals",
     "slug": "canberra-royals",
-    "rank": 70,
+    "rank": 71,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -13007,7 +13092,7 @@
       },
       {
         "year": 2026,
-        "rank": 70
+        "rank": 71
       }
     ]
   },
@@ -13015,7 +13100,7 @@
     "team_id": "bonduniversity_prem",
     "name": "Bond University Bullsharks",
     "slug": "bond-university",
-    "rank": 71,
+    "rank": 72,
     "league": "QPR Hospital Cup",
     "city": "Gold Coast",
     "country": "Australia",
@@ -13336,7 +13421,7 @@
       },
       {
         "year": 2026,
-        "rank": 71
+        "rank": 72
       }
     ]
   },
@@ -13344,7 +13429,7 @@
     "team_id": "davenport_uni",
     "name": "Davenport University Panthers",
     "slug": "davenport",
-    "rank": 72,
+    "rank": 73,
     "league": "CRAA D1A Midwest",
     "city": "Grand Rapids",
     "country": "USA",
@@ -13497,7 +13582,7 @@
       },
       {
         "year": 2026,
-        "rank": 72
+        "rank": 73
       }
     ]
   },
@@ -13505,7 +13590,7 @@
     "team_id": "ohio_state_uni",
     "name": "Ohio State University Buckeyes",
     "slug": "ohio-state",
-    "rank": 73,
+    "rank": 74,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Columbus",
     "country": "USA",
@@ -13646,118 +13731,9 @@
       },
       {
         "year": 2026,
-        "rank": 73
-      }
-    ]
-  },
-  {
-    "team_id": "northcote_prem",
-    "name": "Northcote",
-    "slug": "northcote",
-    "rank": 74,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1556.5392051694423,
-    "league_rating": 1522.0569448882673,
-    "wcr_rating": 58.06557355812145,
-    "played": 13,
-    "won": 7,
-    "drawn": 0,
-    "lost": 6,
-    "form": "WLLWL",
-    "logo": "assets/logos/northcote rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "Mahurangi",
-        "score": "32–19",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "Helensville",
-        "score": "61–7",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Silverdale",
-        "score": "34–28",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-19",
-        "opponent": "Takapuna",
-        "score": "30–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-26",
-        "opponent": "Massey",
-        "score": "22–45",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Kumeu",
-        "score": "80–5",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "North Shore",
-        "score": "10–41",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "East Coast Bays",
-        "score": "28–24",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Silverdale",
-        "score": "47–26",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "Takapuna",
-        "score": "22–38",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-20",
-        "opponent": "Mahurangi",
-        "score": "21–25",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "East Coast Bays",
-        "score": "19–15",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Massey",
-        "score": "26–40",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 62
-      },
-      {
-        "year": 2026,
         "rank": 74
       }
-    ],
-    "history": []
+    ]
   },
   {
     "team_id": "florida_state_uni",
@@ -14716,131 +14692,10 @@
     "history": []
   },
   {
-    "team_id": "east_coast_bays_prem",
-    "name": "East Coast Bays",
-    "slug": "east-coast-bays",
-    "rank": 81,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1545.7188116573213,
-    "league_rating": 1513.970059727987,
-    "wcr_rating": 56.541750964677604,
-    "played": 15,
-    "won": 8,
-    "drawn": 0,
-    "lost": 7,
-    "form": "WLLWL",
-    "logo": "assets/logos/east_coast_bays_rfc.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "Massey",
-        "score": "15–14",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "Kumeu",
-        "score": "64–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-18",
-        "opponent": "North Shore",
-        "score": "5–23",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-26",
-        "opponent": "Takapuna",
-        "score": "5–54",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Mahurangi",
-        "score": "36–17",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Helensville",
-        "score": "43–20",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Silverdale",
-        "score": "38–10",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "Northcote",
-        "score": "24–28",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Massey",
-        "score": "22–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Helensville",
-        "score": "31–21",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "Kumeu",
-        "score": "83–12",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-20",
-        "opponent": "North Shore",
-        "score": "12–47",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "Northcote",
-        "score": "15–19",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Takapuna",
-        "score": "44–22",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-12",
-        "opponent": "North Shore",
-        "score": "5–60",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 65
-      },
-      {
-        "year": 2026,
-        "rank": 81
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "notre_dame_uni",
     "name": "University of Notre Dame Fighting Irish",
     "slug": "notre-dame",
-    "rank": 82,
+    "rank": 81,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Notre Dame",
     "country": "USA",
@@ -14935,7 +14790,7 @@
       },
       {
         "year": 2026,
-        "rank": 82
+        "rank": 81
       }
     ]
   },
@@ -14943,7 +14798,7 @@
     "team_id": "south_carolina_uni",
     "name": "University of South Carolina Gamecocks",
     "slug": "south-carolina",
-    "rank": 83,
+    "rank": 82,
     "league": "SEC Rugby Conference",
     "city": "Columbia",
     "country": "USA",
@@ -15016,7 +14871,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 83
+        "rank": 82
       }
     ]
   },
@@ -15024,7 +14879,7 @@
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
-    "rank": 84,
+    "rank": 83,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -15279,7 +15134,7 @@
       },
       {
         "year": 2026,
-        "rank": 84
+        "rank": 83
       }
     ]
   },
@@ -15287,7 +15142,7 @@
     "team_id": "chicago_blaze_prem",
     "name": "Chicago Blaze",
     "slug": "chicago-blaze",
-    "rank": 85,
+    "rank": 84,
     "league": "MWRU Men's D1",
     "city": "Lemont",
     "country": "USA",
@@ -15354,7 +15209,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 85
+        "rank": 84
       }
     ]
   },
@@ -15362,7 +15217,7 @@
     "team_id": "white_plains_prem",
     "name": "White Plains RFC",
     "slug": "white-plains-rfc",
-    "rank": 86,
+    "rank": 85,
     "league": "American Rugby Premiership",
     "city": "White Plains",
     "country": "USA",
@@ -15424,7 +15279,7 @@
       },
       {
         "year": 2026,
-        "rank": 86
+        "rank": 85
       }
     ],
     "history": []
@@ -15433,7 +15288,7 @@
     "team_id": "indiana_tech_uni",
     "name": "Indiana Tech Warriors",
     "slug": "indiana-tech",
-    "rank": 87,
+    "rank": 86,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Wayne",
     "country": "USA",
@@ -15512,7 +15367,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 87
+        "rank": 86
       }
     ]
   },
@@ -15520,7 +15375,7 @@
     "team_id": "olympic_club_prem",
     "name": "Olympic Club",
     "slug": "olympic-club",
-    "rank": 88,
+    "rank": 87,
     "league": "NCRFU Men's D1/D2",
     "city": "San Francisco",
     "country": "USA",
@@ -15589,7 +15444,7 @@
       },
       {
         "year": 2026,
-        "rank": 88
+        "rank": 87
       }
     ]
   },
@@ -15597,7 +15452,7 @@
     "team_id": "northeastern_uni",
     "name": "Northeastern University Huskies",
     "slug": "northeastern-university-huskies",
-    "rank": 89,
+    "rank": 88,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Boston",
     "country": "USA",
@@ -15657,7 +15512,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 89
+        "rank": 88
       }
     ],
     "history": []
@@ -15666,7 +15521,7 @@
     "team_id": "fairfield_uni",
     "name": "Fairfield University Stags",
     "slug": "fairfield",
-    "rank": 90,
+    "rank": 89,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Fairfield",
     "country": "USA",
@@ -15727,7 +15582,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 90
+        "rank": 89
       }
     ]
   },
@@ -15735,7 +15590,7 @@
     "team_id": "queanbeyan_prem",
     "name": "Queanbeyan Whites",
     "slug": "queanbeyan-whites",
-    "rank": 91,
+    "rank": 90,
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
@@ -15986,9 +15841,118 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 91
+        "rank": 90
       }
     ]
+  },
+  {
+    "team_id": "northcote_prem",
+    "name": "Northcote",
+    "slug": "northcote",
+    "rank": 91,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1531.0193893649962,
+    "league_rating": 1505.460394449304,
+    "wcr_rating": 54.45222555147253,
+    "played": 13,
+    "won": 6,
+    "drawn": 0,
+    "lost": 7,
+    "form": "WWLLL",
+    "logo": "assets/logos/northcote rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Massey",
+        "score": "19–60",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-01",
+        "opponent": "Kumeu",
+        "score": "31–23",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Silverdale",
+        "score": "14–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-24",
+        "opponent": "Takapuna",
+        "score": "19–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Mahurangi",
+        "score": "56–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "North Shore",
+        "score": "14–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Helensville",
+        "score": "40–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "East Coast Bays",
+        "score": "24–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Silverdale",
+        "score": "36–20",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Kumeu",
+        "score": "54–14",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "North Shore",
+        "score": "21–78",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Massey",
+        "score": "24–26",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Massey",
+        "score": "5–45",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 62
+      },
+      {
+        "year": 2026,
+        "rank": 91
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "louisville_uni",
@@ -17892,125 +17856,10 @@
     "history": []
   },
   {
-    "team_id": "mahurangi_prem",
-    "name": "Mahurangi",
-    "slug": "mahurangi",
-    "rank": 101,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1501.973914671604,
-    "league_rating": 1481.2762433824448,
-    "wcr_rating": 50.28406609973876,
-    "played": 14,
-    "won": 6,
-    "drawn": 0,
-    "lost": 8,
-    "form": "WLWLL",
-    "logo": "assets/logos/mahurangi_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "Northcote",
-        "score": "19–32",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "Massey",
-        "score": "3–32",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Kumeu",
-        "score": "29–22",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-25",
-        "opponent": "North Shore",
-        "score": "12–97",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "East Coast Bays",
-        "score": "17–36",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Takapuna",
-        "score": "0–10",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Helensville",
-        "score": "26–7",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "Silverdale",
-        "score": "14–3",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Helensville",
-        "score": "50–5",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Kumeu",
-        "score": "68–12",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "North Shore",
-        "score": "15–29",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-20",
-        "opponent": "Northcote",
-        "score": "25–21",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "Massey",
-        "score": "13–22",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "North Shore",
-        "score": "3–50",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 78
-      },
-      {
-        "year": 2026,
-        "rank": 101
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "iona_uni",
     "name": "Iona University Gaels",
     "slug": "iona-university-gaels",
-    "rank": 102,
+    "rank": 101,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "New Rochelle",
     "country": "USA",
@@ -18070,7 +17919,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 102
+        "rank": 101
       }
     ],
     "history": []
@@ -18079,7 +17928,7 @@
     "team_id": "siena_uni",
     "name": "Siena University Saints",
     "slug": "siena",
-    "rank": 103,
+    "rank": 102,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Loudonville",
     "country": "USA",
@@ -18140,7 +17989,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 103
+        "rank": 102
       }
     ]
   },
@@ -18148,7 +17997,7 @@
     "team_id": "southbrisbane_prem",
     "name": "Souths Magpies",
     "slug": "souths-magpies",
-    "rank": 104,
+    "rank": 103,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -18457,7 +18306,7 @@
       },
       {
         "year": 2026,
-        "rank": 104
+        "rank": 103
       }
     ]
   },
@@ -18465,7 +18314,7 @@
     "team_id": "manurewa_prem",
     "name": "Manurewa",
     "slug": "manurewa",
-    "rank": 105,
+    "rank": 104,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -18734,7 +18583,7 @@
       },
       {
         "year": 2026,
-        "rank": 105
+        "rank": 104
       }
     ]
   },
@@ -18742,7 +18591,7 @@
     "team_id": "north_texas_uni",
     "name": "University of North Texas Mean Green",
     "slug": "university-of-north-texas-mean-green",
-    "rank": 106,
+    "rank": 105,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Denton",
     "country": "USA",
@@ -18790,7 +18639,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 106
+        "rank": 105
       }
     ],
     "history": []
@@ -18799,7 +18648,7 @@
     "team_id": "iowa_uni",
     "name": "University of Iowa Hawkeyes",
     "slug": "iowa",
-    "rank": 107,
+    "rank": 106,
     "league": "CRAA D1AA Heart of America",
     "city": "Iowa City",
     "country": "USA",
@@ -18872,7 +18721,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 107
+        "rank": 106
       }
     ]
   },
@@ -18880,7 +18729,7 @@
     "team_id": "manly_prem",
     "name": "Manly Marlins",
     "slug": "manly",
-    "rank": 108,
+    "rank": 107,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -19225,7 +19074,7 @@
       },
       {
         "year": 2026,
-        "rank": 108
+        "rank": 107
       }
     ]
   },
@@ -19233,7 +19082,7 @@
     "team_id": "pakuranga_united_prem",
     "name": "Pakuranga United",
     "slug": "pakuranga-united",
-    "rank": 109,
+    "rank": 108,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -19484,7 +19333,7 @@
       },
       {
         "year": 2026,
-        "rank": 109
+        "rank": 108
       }
     ]
   },
@@ -19492,7 +19341,7 @@
     "team_id": "harvard_uni",
     "name": "Harvard University Crimson",
     "slug": "harvard-university-crimson",
-    "rank": 110,
+    "rank": 109,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Cambridge",
     "country": "USA",
@@ -19552,7 +19401,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 110
+        "rank": 109
       }
     ],
     "history": []
@@ -19561,7 +19410,7 @@
     "team_id": "ucla_uni",
     "name": "UCLA Bruins",
     "slug": "ucla",
-    "rank": 111,
+    "rank": 110,
     "league": "NCR D1 Independents",
     "city": "Los Angeles",
     "country": "USA",
@@ -19698,7 +19547,7 @@
       },
       {
         "year": 2026,
-        "rank": 111
+        "rank": 110
       }
     ]
   },
@@ -19706,7 +19555,7 @@
     "team_id": "uni_north_prem",
     "name": "Uni-North Owls",
     "slug": "uni-north-owls",
-    "rank": 112,
+    "rank": 111,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -20009,7 +19858,7 @@
       },
       {
         "year": 2026,
-        "rank": 112
+        "rank": 111
       }
     ]
   },
@@ -20017,7 +19866,7 @@
     "team_id": "sydenham_prem",
     "name": "Sydenham RC",
     "slug": "sydenham",
-    "rank": 113,
+    "rank": 112,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -20284,7 +20133,7 @@
       },
       {
         "year": 2026,
-        "rank": 113
+        "rank": 112
       }
     ]
   },
@@ -20292,7 +20141,7 @@
     "team_id": "kutztown_uni",
     "name": "Kutztown University Golden Bears",
     "slug": "kutztown",
-    "rank": 114,
+    "rank": 113,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Kutztown",
     "country": "USA",
@@ -20397,7 +20246,7 @@
       },
       {
         "year": 2026,
-        "rank": 114
+        "rank": 113
       }
     ]
   },
@@ -20405,7 +20254,7 @@
     "team_id": "gungahlin_prem",
     "name": "Gungahlin Eagles",
     "slug": "gungahlin-eagles",
-    "rank": 115,
+    "rank": 114,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -20710,7 +20559,7 @@
       },
       {
         "year": 2026,
-        "rank": 115
+        "rank": 114
       }
     ]
   },
@@ -20718,7 +20567,7 @@
     "team_id": "dunedin_prem",
     "name": "Dunedin Sharks",
     "slug": "dunedin-sharks",
-    "rank": 116,
+    "rank": 115,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -20921,7 +20770,7 @@
       },
       {
         "year": 2026,
-        "rank": 116
+        "rank": 115
       }
     ]
   },
@@ -20929,7 +20778,7 @@
     "team_id": "kentucky_uni",
     "name": "University of Kentucky Wildcats",
     "slug": "kentucky",
-    "rank": 117,
+    "rank": 116,
     "league": "SEC Rugby Conference",
     "city": "Lexington",
     "country": "USA",
@@ -20996,7 +20845,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 117
+        "rank": 116
       }
     ]
   },
@@ -21004,7 +20853,7 @@
     "team_id": "sumner_prem",
     "name": "Sumner",
     "slug": "sumner",
-    "rank": 118,
+    "rank": 117,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -21281,7 +21130,7 @@
       },
       {
         "year": 2026,
-        "rank": 118
+        "rank": 117
       }
     ]
   },
@@ -21289,7 +21138,7 @@
     "team_id": "arizona_state_uni",
     "name": "Arizona State University Sun Devils",
     "slug": "arizona-state",
-    "rank": 119,
+    "rank": 118,
     "league": "CRAA D1AA Southwest",
     "city": "Tempe",
     "country": "USA",
@@ -21376,7 +21225,7 @@
       },
       {
         "year": 2026,
-        "rank": 119
+        "rank": 118
       }
     ]
   },
@@ -21384,7 +21233,7 @@
     "team_id": "buffalo_uni",
     "name": "University at Buffalo Bulls",
     "slug": "university-at-buffalo-bulls",
-    "rank": 120,
+    "rank": 119,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Buffalo",
     "country": "USA",
@@ -21444,7 +21293,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 120
+        "rank": 119
       }
     ],
     "history": []
@@ -21453,7 +21302,7 @@
     "team_id": "bowling_green_uni",
     "name": "Bowling Green State University Falcons",
     "slug": "bowling-green",
-    "rank": 121,
+    "rank": 120,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Bowling Green",
     "country": "USA",
@@ -21508,7 +21357,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 121
+        "rank": 120
       }
     ]
   },
@@ -21516,7 +21365,7 @@
     "team_id": "unc_wilmington_uni",
     "name": "UNC Wilmington Seahawks",
     "slug": "unc-wilmington",
-    "rank": 122,
+    "rank": 121,
     "league": "NCR Southern Rugby Conference",
     "city": "Wilmington",
     "country": "USA",
@@ -21583,7 +21432,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 122
+        "rank": 121
       }
     ]
   },
@@ -21591,7 +21440,7 @@
     "team_id": "lander_uni",
     "name": "Lander University Bearcats",
     "slug": "lander",
-    "rank": 123,
+    "rank": 122,
     "league": "NCR Southern Rugby Conference",
     "city": "Greenwood",
     "country": "USA",
@@ -21640,7 +21489,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 123
+        "rank": 122
       }
     ]
   },
@@ -21648,7 +21497,7 @@
     "team_id": "wayne_state_college_uni",
     "name": "Wayne State College Wildcats",
     "slug": "wayne-state-college-wildcats",
-    "rank": 124,
+    "rank": 123,
     "league": "CRAA D1AA Heart of America",
     "city": "Wayne",
     "country": "USA",
@@ -21702,7 +21551,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 124
+        "rank": 123
       }
     ],
     "history": []
@@ -21711,7 +21560,7 @@
     "team_id": "oregon_uni",
     "name": "University of Oregon Ducks",
     "slug": "university-of-oregon-ducks",
-    "rank": 125,
+    "rank": 124,
     "league": "CRAA D1AA Northwest",
     "city": "Eugene",
     "country": "USA",
@@ -21777,7 +21626,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 125
+        "rank": 124
       }
     ],
     "history": []
@@ -21786,7 +21635,7 @@
     "team_id": "purdue_uni",
     "name": "Purdue University Boilermakers",
     "slug": "purdue",
-    "rank": 126,
+    "rank": 125,
     "league": "NCR Big Ten Men's Rugby",
     "city": "West Lafayette",
     "country": "USA",
@@ -21867,7 +21716,7 @@
       },
       {
         "year": 2026,
-        "rank": 126
+        "rank": 125
       }
     ]
   },
@@ -21875,7 +21724,7 @@
     "team_id": "drury_uni",
     "name": "Drury University Panthers",
     "slug": "drury",
-    "rank": 127,
+    "rank": 126,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Springfield",
     "country": "USA",
@@ -21912,7 +21761,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 127
+        "rank": 126
       }
     ]
   },
@@ -21920,7 +21769,7 @@
     "team_id": "auburn_uni",
     "name": "Auburn University Tigers",
     "slug": "auburn",
-    "rank": 128,
+    "rank": 127,
     "league": "SEC Rugby Conference",
     "city": "Auburn",
     "country": "USA",
@@ -21975,7 +21824,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 128
+        "rank": 127
       }
     ]
   },
@@ -21983,7 +21832,7 @@
     "team_id": "green_island_prem",
     "name": "Green Island Grizzlies",
     "slug": "green-island-grizzlies",
-    "rank": 129,
+    "rank": 128,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -22198,7 +22047,7 @@
       },
       {
         "year": 2026,
-        "rank": 129
+        "rank": 128
       }
     ]
   },
@@ -22206,7 +22055,7 @@
     "team_id": "penn_state_uni",
     "name": "Penn State University Nittany Lions",
     "slug": "penn-state",
-    "rank": 130,
+    "rank": 129,
     "league": "CRAA D1A Rugby East",
     "city": "University Park",
     "country": "USA",
@@ -22371,7 +22220,7 @@
       },
       {
         "year": 2026,
-        "rank": 130
+        "rank": 129
       }
     ]
   },
@@ -22379,7 +22228,7 @@
     "team_id": "mary_washington_uni",
     "name": "University of Mary Washington Eagles",
     "slug": "mary-washington",
-    "rank": 131,
+    "rank": 130,
     "league": "CRAA D1A Rugby East",
     "city": "Fredericksburg",
     "country": "USA",
@@ -22528,7 +22377,7 @@
       },
       {
         "year": 2026,
-        "rank": 131
+        "rank": 130
       }
     ]
   },
@@ -22536,7 +22385,7 @@
     "team_id": "san_diego_state_uni",
     "name": "San Diego State University Aztecs",
     "slug": "san-diego-state",
-    "rank": 132,
+    "rank": 131,
     "league": "CRAA D1A California",
     "city": "San Diego",
     "country": "USA",
@@ -22649,7 +22498,7 @@
       },
       {
         "year": 2026,
-        "rank": 132
+        "rank": 131
       }
     ]
   },
@@ -22657,7 +22506,7 @@
     "team_id": "st_thomas_fl_uni",
     "name": "St. Thomas University Bobcats",
     "slug": "st-thomas-fl",
-    "rank": 133,
+    "rank": 132,
     "league": "CRAA D1A Independent",
     "city": "Miami Gardens",
     "country": "USA",
@@ -22774,9 +22623,112 @@
       },
       {
         "year": 2026,
-        "rank": 133
+        "rank": 132
       }
     ]
+  },
+  {
+    "team_id": "silverdale_prem",
+    "name": "Silverdale",
+    "slug": "silverdale",
+    "rank": 133,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1452.8619539226786,
+    "league_rating": 1427.5666576260467,
+    "wcr_rating": 43.25760934390346,
+    "played": 12,
+    "won": 4,
+    "drawn": 0,
+    "lost": 8,
+    "form": "LLWWL",
+    "logo": "assets/logos/silverdale_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Takapuna",
+        "score": "5–80",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-03",
+        "opponent": "Massey",
+        "score": "15–62",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Northcote",
+        "score": "10–14",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Helensville",
+        "score": "41–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "East Coast Bays",
+        "score": "21–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Kumeu",
+        "score": "39–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Mahurangi",
+        "score": "20–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "North Shore",
+        "score": "0–10",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Northcote",
+        "score": "20–36",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Mahurangi",
+        "score": "40–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Helensville",
+        "score": "50–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "North Shore",
+        "score": "12–59",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 99
+      },
+      {
+        "year": 2026,
+        "rank": 133
+      }
+    ],
+    "history": []
   },
   {
     "team_id": "duke_uni",
@@ -23040,125 +22992,10 @@
     ]
   },
   {
-    "team_id": "silverdale_prem",
-    "name": "Silverdale",
-    "slug": "silverdale",
-    "rank": 137,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1444.2969270401234,
-    "league_rating": 1438.1699390836047,
-    "wcr_rating": 42.05166969758484,
-    "played": 14,
-    "won": 5,
-    "drawn": 0,
-    "lost": 9,
-    "form": "LWWWL",
-    "logo": "assets/logos/silverdale_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "Helensville",
-        "score": "30–12",
-        "result": "W"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "Takapuna",
-        "score": "13–50",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Northcote",
-        "score": "28–34",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-18",
-        "opponent": "Massey",
-        "score": "17–65",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-25",
-        "opponent": "Kumeu",
-        "score": "41–20",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "North Shore",
-        "score": "0–85",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "East Coast Bays",
-        "score": "10–38",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "Mahurangi",
-        "score": "3–14",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Northcote",
-        "score": "26–47",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Massey",
-        "score": "22–34",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "Helensville",
-        "score": "31–3",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-21",
-        "opponent": "Kumeu",
-        "score": "31–10",
-        "result": "W"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "North Shore",
-        "score": "16–15",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-12",
-        "opponent": "Helensville",
-        "score": "19–22",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 99
-      },
-      {
-        "year": 2026,
-        "rank": 137
-      }
-    ],
-    "history": []
-  },
-  {
     "team_id": "tennessee_uni",
     "name": "University of Tennessee Volunteers",
     "slug": "tennessee",
-    "rank": 138,
+    "rank": 137,
     "league": "SEC Rugby Conference",
     "city": "Knoxville",
     "country": "USA",
@@ -23225,7 +23062,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 138
+        "rank": 137
       }
     ]
   },
@@ -23233,7 +23070,7 @@
     "team_id": "chico_state_uni",
     "name": "Chico State Wildcats",
     "slug": "chico-state",
-    "rank": 139,
+    "rank": 138,
     "league": "CRAA D1AA Northern California",
     "city": "Chico",
     "country": "USA",
@@ -23311,7 +23148,7 @@
       },
       {
         "year": 2026,
-        "rank": 139
+        "rank": 138
       }
     ],
     "history": []
@@ -23320,7 +23157,7 @@
     "team_id": "texas_am_uni",
     "name": "Texas A&M University Aggies",
     "slug": "texas-a-m",
-    "rank": 140,
+    "rank": 139,
     "league": "NCR Lonestar Rugby Conference",
     "city": "College Station",
     "country": "USA",
@@ -23381,7 +23218,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 140
+        "rank": 139
       }
     ]
   },
@@ -23389,7 +23226,7 @@
     "team_id": "kansas_state_uni",
     "name": "Kansas State University Wildcats",
     "slug": "kansas-state",
-    "rank": 141,
+    "rank": 140,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Manhattan",
     "country": "USA",
@@ -23480,7 +23317,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 141
+        "rank": 140
       }
     ]
   },
@@ -23488,7 +23325,7 @@
     "team_id": "fordham_uni",
     "name": "Fordham University Rams",
     "slug": "fordham",
-    "rank": 142,
+    "rank": 141,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Bronx",
     "country": "USA",
@@ -23543,7 +23380,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 142
+        "rank": 141
       }
     ]
   },
@@ -23551,7 +23388,7 @@
     "team_id": "two_blues_prem",
     "name": "Two Blues",
     "slug": "two-blues",
-    "rank": 143,
+    "rank": 142,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -23824,7 +23661,7 @@
       },
       {
         "year": 2026,
-        "rank": 143
+        "rank": 142
       }
     ]
   },
@@ -23832,7 +23669,7 @@
     "team_id": "uc_santa_barbara_uni",
     "name": "UC Santa Barbara Gauchos",
     "slug": "uc-santa-barbara",
-    "rank": 144,
+    "rank": 143,
     "league": "CRAA D1A California",
     "city": "Santa Barbara",
     "country": "USA",
@@ -23953,7 +23790,7 @@
       },
       {
         "year": 2026,
-        "rank": 144
+        "rank": 143
       }
     ]
   },
@@ -23961,7 +23798,7 @@
     "team_id": "wisconsin_uni",
     "name": "University of Wisconsin–Madison Badgers",
     "slug": "wisconsin",
-    "rank": 145,
+    "rank": 144,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Madison",
     "country": "USA",
@@ -24048,7 +23885,7 @@
       },
       {
         "year": 2026,
-        "rank": 145
+        "rank": 144
       }
     ]
   },
@@ -24056,7 +23893,7 @@
     "team_id": "eden_prem",
     "name": "Eden Eagles",
     "slug": "eden",
-    "rank": 146,
+    "rank": 145,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -24321,7 +24158,7 @@
       },
       {
         "year": 2026,
-        "rank": 146
+        "rank": 145
       }
     ]
   },
@@ -24329,7 +24166,7 @@
     "team_id": "georgia_uni",
     "name": "University of Georgia Bulldogs",
     "slug": "georgia",
-    "rank": 147,
+    "rank": 146,
     "league": "SEC Rugby Conference",
     "city": "Athens",
     "country": "USA",
@@ -24384,7 +24221,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 147
+        "rank": 146
       }
     ]
   },
@@ -24392,7 +24229,7 @@
     "team_id": "indiana_uni",
     "name": "Indiana University Hoosiers",
     "slug": "indiana",
-    "rank": 148,
+    "rank": 147,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Bloomington",
     "country": "USA",
@@ -24495,7 +24332,7 @@
       },
       {
         "year": 2026,
-        "rank": 148
+        "rank": 147
       }
     ]
   },
@@ -24503,7 +24340,7 @@
     "team_id": "nyac_prem",
     "name": "New York Athletic Club",
     "slug": "new-york-athletic-club",
-    "rank": 149,
+    "rank": 148,
     "league": "American Rugby Premiership",
     "city": "New York",
     "country": "USA",
@@ -24565,7 +24402,7 @@
       },
       {
         "year": 2026,
-        "rank": 149
+        "rank": 148
       }
     ],
     "history": []
@@ -24574,7 +24411,7 @@
     "team_id": "bombay_prem",
     "name": "Bombay",
     "slug": "bombay",
-    "rank": 150,
+    "rank": 149,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -24847,7 +24684,7 @@
       },
       {
         "year": 2026,
-        "rank": 150
+        "rank": 149
       }
     ]
   },
@@ -24855,7 +24692,7 @@
     "team_id": "cal_poly_humboldt_uni",
     "name": "Cal Poly Humboldt Lumberjacks",
     "slug": "cal-poly-humboldt-lumberjacks",
-    "rank": 151,
+    "rank": 150,
     "league": "CRAA D1AA Northern California",
     "city": "Arcata",
     "country": "USA",
@@ -24927,7 +24764,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 151
+        "rank": 150
       }
     ],
     "history": []
@@ -24936,7 +24773,7 @@
     "team_id": "indianapolis_impalas_prem",
     "name": "Indianapolis Impalas",
     "slug": "indianapolis-impalas",
-    "rank": 152,
+    "rank": 151,
     "league": "MWRU Men's D1",
     "city": "Indianapolis",
     "country": "USA",
@@ -25003,7 +24840,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 152
+        "rank": 151
       }
     ]
   },
@@ -25011,7 +24848,7 @@
     "team_id": "michigan_uni",
     "name": "University of Michigan Wolverines",
     "slug": "michigan",
-    "rank": 153,
+    "rank": 152,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Ann Arbor",
     "country": "USA",
@@ -25104,7 +24941,7 @@
       },
       {
         "year": 2026,
-        "rank": 153
+        "rank": 152
       }
     ]
   },
@@ -25112,7 +24949,7 @@
     "team_id": "yale_uni",
     "name": "Yale University Bulldogs",
     "slug": "yale-university-bulldogs",
-    "rank": 154,
+    "rank": 153,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "New Haven",
     "country": "USA",
@@ -25172,7 +25009,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 154
+        "rank": 153
       }
     ],
     "history": []
@@ -25181,7 +25018,7 @@
     "team_id": "georgia_tech_uni",
     "name": "Georgia Tech Yellow Jackets",
     "slug": "georgia-tech-yellow-jackets",
-    "rank": 155,
+    "rank": 154,
     "league": "SEC Rugby Conference",
     "city": "Atlanta",
     "country": "USA",
@@ -25242,7 +25079,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 155
+        "rank": 154
       }
     ]
   },
@@ -25250,7 +25087,7 @@
     "team_id": "uconn_uni",
     "name": "University of Connecticut Huskies",
     "slug": "university-of-connecticut-huskies",
-    "rank": 156,
+    "rank": 155,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Storrs",
     "country": "USA",
@@ -25310,7 +25147,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 156
+        "rank": 155
       }
     ],
     "history": []
@@ -25319,7 +25156,7 @@
     "team_id": "cincinnati_wolfhounds_prem",
     "name": "Cincinnati Wolfhounds",
     "slug": "cincinnati-wolfhounds",
-    "rank": 157,
+    "rank": 156,
     "league": "MWRU Men's D1",
     "city": "Cincinnati",
     "country": "USA",
@@ -25386,7 +25223,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 157
+        "rank": 156
       }
     ]
   },
@@ -25394,7 +25231,7 @@
     "team_id": "charlotte_uni",
     "name": "UNC Charlotte 49ers",
     "slug": "charlotte",
-    "rank": 158,
+    "rank": 157,
     "league": "NCR Southern Rugby Conference",
     "city": "Charlotte",
     "country": "USA",
@@ -25461,7 +25298,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 158
+        "rank": 157
       }
     ]
   },
@@ -25469,7 +25306,7 @@
     "team_id": "suburbs_prem",
     "name": "Suburbs",
     "slug": "suburbs",
-    "rank": 159,
+    "rank": 158,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -25716,7 +25553,7 @@
       },
       {
         "year": 2026,
-        "rank": 159
+        "rank": 158
       }
     ]
   },
@@ -25724,7 +25561,7 @@
     "team_id": "texas_uni",
     "name": "University of Texas at Austin Longhorns",
     "slug": "university-of-texas-at-austin-longhorns",
-    "rank": 160,
+    "rank": 159,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Austin",
     "country": "USA",
@@ -25772,7 +25609,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 160
+        "rank": 159
       }
     ],
     "history": []
@@ -25781,7 +25618,7 @@
     "team_id": "cornell_uni",
     "name": "Cornell University Big Red",
     "slug": "cornell-university-big-red",
-    "rank": 161,
+    "rank": 160,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Ithaca",
     "country": "USA",
@@ -25847,7 +25684,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 161
+        "rank": 160
       }
     ],
     "history": []
@@ -25856,7 +25693,7 @@
     "team_id": "wildfires_prem",
     "name": "Hunter Wildfires",
     "slug": "hunter-wildfires",
-    "rank": 162,
+    "rank": 161,
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
@@ -26205,7 +26042,7 @@
       },
       {
         "year": 2026,
-        "rank": 162
+        "rank": 161
       }
     ]
   },
@@ -26213,7 +26050,7 @@
     "team_id": "thomas_more_uni",
     "name": "Thomas More University Saints",
     "slug": "thomas-more",
-    "rank": 163,
+    "rank": 162,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Crestview Hills",
     "country": "USA",
@@ -26272,7 +26109,7 @@
       },
       {
         "year": 2026,
-        "rank": 163
+        "rank": 162
       }
     ]
   },
@@ -26280,7 +26117,7 @@
     "team_id": "belfast_prem",
     "name": "Belfast Cobras",
     "slug": "belfast",
-    "rank": 164,
+    "rank": 163,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -26551,7 +26388,7 @@
       },
       {
         "year": 2026,
-        "rank": 164
+        "rank": 163
       }
     ]
   },
@@ -26559,7 +26396,7 @@
     "team_id": "utsa_uni",
     "name": "University of Texas at San Antonio Roadrunners",
     "slug": "university-of-texas-at-san-antonio-roadrunners",
-    "rank": 165,
+    "rank": 164,
     "league": "NCR Lonestar Rugby Conference",
     "city": "San Antonio",
     "country": "USA",
@@ -26601,7 +26438,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 165
+        "rank": 164
       }
     ],
     "history": []
@@ -26610,7 +26447,7 @@
     "team_id": "central_washington_uni",
     "name": "Central Washington University Wildcats",
     "slug": "central-washington-university-wildcats",
-    "rank": 166,
+    "rank": 165,
     "league": "CRAA D1AA Northwest",
     "city": "Ellensburg",
     "country": "USA",
@@ -26675,6 +26512,115 @@
       {
         "year": 2025,
         "rank": 76
+      },
+      {
+        "year": 2026,
+        "rank": 165
+      }
+    ],
+    "history": []
+  },
+  {
+    "team_id": "mahurangi_prem",
+    "name": "Mahurangi",
+    "slug": "mahurangi",
+    "rank": 166,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1403.6702481602208,
+    "league_rating": 1378.5409218036893,
+    "wcr_rating": 36.481668991969876,
+    "played": 13,
+    "won": 3,
+    "drawn": 0,
+    "lost": 10,
+    "form": "LLLLW",
+    "logo": "assets/logos/mahurangi_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Kumeu",
+        "score": "32–30",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-03",
+        "opponent": "North Shore",
+        "score": "0–10",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Helensville",
+        "score": "19–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "East Coast Bays",
+        "score": "12–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "Massey",
+        "score": "12–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Northcote",
+        "score": "5–56",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Silverdale",
+        "score": "12–20",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Takapuna",
+        "score": "7–59",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "East Coast Bays",
+        "score": "24–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Silverdale",
+        "score": "19–40",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Kumeu",
+        "score": "33–37",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "North Shore",
+        "score": "0–10",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Helensville",
+        "score": "34–17",
+        "result": "W"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 78
       },
       {
         "year": 2026,
@@ -26932,10 +26878,113 @@
     ]
   },
   {
+    "team_id": "kumeu_prem",
+    "name": "Kumeu",
+    "slug": "kumeu",
+    "rank": 169,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1400.3304552769052,
+    "league_rating": 1375.2123971863589,
+    "wcr_rating": 36.03733614358056,
+    "played": 12,
+    "won": 4,
+    "drawn": 0,
+    "lost": 8,
+    "form": "LLLWW",
+    "logo": "assets/logos/kumeu_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Mahurangi",
+        "score": "30–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-01",
+        "opponent": "Northcote",
+        "score": "23–31",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Takapuna",
+        "score": "28–43",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "North Shore",
+        "score": "12–71",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Silverdale",
+        "score": "45–39",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Helensville",
+        "score": "36–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "East Coast Bays",
+        "score": "12–40",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Massey",
+        "score": "14–40",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Takapuna",
+        "score": "21–43",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Northcote",
+        "score": "14–54",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Mahurangi",
+        "score": "37–33",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Helensville",
+        "score": "25–17",
+        "result": "W"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 155
+      },
+      {
+        "year": 2026,
+        "rank": 169
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "christchurch_prem",
     "name": "Christchurch",
     "slug": "christchurch",
-    "rank": 169,
+    "rank": 170,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -27202,7 +27251,7 @@
       },
       {
         "year": 2026,
-        "rank": 169
+        "rank": 170
       }
     ]
   },
@@ -27210,7 +27259,7 @@
     "team_id": "wheeling_uni",
     "name": "Wheeling University Cardinals",
     "slug": "wheeling",
-    "rank": 170,
+    "rank": 171,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Wheeling",
     "country": "USA",
@@ -27285,7 +27334,7 @@
       },
       {
         "year": 2026,
-        "rank": 170
+        "rank": 171
       }
     ]
   },
@@ -27293,7 +27342,7 @@
     "team_id": "missouri_uni",
     "name": "University of Missouri Tigers",
     "slug": "missouri",
-    "rank": 171,
+    "rank": 172,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Columbia",
     "country": "USA",
@@ -27378,7 +27427,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 171
+        "rank": 172
       }
     ]
   },
@@ -27386,7 +27435,7 @@
     "team_id": "american_international_uni",
     "name": "American International College Yellow Jackets",
     "slug": "american-international",
-    "rank": 172,
+    "rank": 173,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Springfield",
     "country": "USA",
@@ -27441,7 +27490,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 172
+        "rank": 173
       }
     ]
   },
@@ -27449,7 +27498,7 @@
     "team_id": "uhsp_uni",
     "name": "University of Health Sciences and Pharmacy Eutectics",
     "slug": "university-of-health-sciences-and-pharmacy-eutectics",
-    "rank": 173,
+    "rank": 174,
     "league": "CRAA D1AA Heart of America",
     "city": "St. Louis",
     "country": "USA",
@@ -27497,7 +27546,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 173
+        "rank": 174
       }
     ],
     "history": []
@@ -27506,7 +27555,7 @@
     "team_id": "clemson_uni",
     "name": "Clemson University Tigers",
     "slug": "clemson",
-    "rank": 174,
+    "rank": 175,
     "league": "SEC Rugby Conference",
     "city": "Clemson",
     "country": "USA",
@@ -27573,7 +27622,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 174
+        "rank": 175
       }
     ]
   },
@@ -27581,7 +27630,7 @@
     "team_id": "metropolis_prem",
     "name": "Metropolis",
     "slug": "metropolis",
-    "rank": 175,
+    "rank": 176,
     "league": "MWRU Men's D1",
     "city": "Minneapolis",
     "country": "USA",
@@ -27648,7 +27697,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 175
+        "rank": 176
       }
     ]
   },
@@ -27656,7 +27705,7 @@
     "team_id": "st_thomas_fl_reserves_uni",
     "name": "St. Thomas University Bobcats (D2)",
     "slug": "st-thomas-university-bobcats-d2",
-    "rank": 176,
+    "rank": 177,
     "league": "Florida Collegiate Conference D2",
     "city": "Miami Gardens",
     "country": "USA",
@@ -27722,7 +27771,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 176
+        "rank": 177
       }
     ],
     "history": []
@@ -27731,7 +27780,7 @@
     "team_id": "santa_monica_prem",
     "name": "Santa Monica",
     "slug": "santa-monica",
-    "rank": 177,
+    "rank": 178,
     "league": "SCRFU SoCal D1",
     "city": "Santa Monica",
     "country": "USA",
@@ -27814,7 +27863,7 @@
       },
       {
         "year": 2026,
-        "rank": 177
+        "rank": 178
       }
     ]
   },
@@ -27822,7 +27871,7 @@
     "team_id": "iowa_central_uni",
     "name": "Iowa Central Community College Tritons",
     "slug": "iowa-central",
-    "rank": 178,
+    "rank": 179,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Dodge",
     "country": "USA",
@@ -27913,124 +27962,9 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 178
-      }
-    ]
-  },
-  {
-    "team_id": "helensville_prem",
-    "name": "Helensville",
-    "slug": "helensville",
-    "rank": 179,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1382.369565779279,
-    "league_rating": 1391.8870143235545,
-    "wcr_rating": 33.690099349015284,
-    "played": 14,
-    "won": 3,
-    "drawn": 0,
-    "lost": 11,
-    "form": "LLLWW",
-    "logo": "assets/logos/helensville_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "Silverdale",
-        "score": "12–30",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "Northcote",
-        "score": "7–61",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Massey",
-        "score": "12–41",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-17",
-        "opponent": "Kumeu",
-        "score": "22–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "North Shore",
-        "score": "0–65",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "East Coast Bays",
-        "score": "20–43",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Mahurangi",
-        "score": "7–26",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-24",
-        "opponent": "Takapuna",
-        "score": "0–82",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Mahurangi",
-        "score": "5–50",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "East Coast Bays",
-        "score": "21–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "Silverdale",
-        "score": "3–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-28",
-        "opponent": "Takapuna",
-        "score": "7–27",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Kumeu",
-        "score": "10–0",
-        "result": "W"
-      },
-      {
-        "date": "2025-07-12",
-        "opponent": "Silverdale",
-        "score": "22–19",
-        "result": "W"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 126
-      },
-      {
-        "year": 2026,
         "rank": 179
       }
-    ],
-    "history": []
+    ]
   },
   {
     "team_id": "kansas_uni",
@@ -33030,10 +32964,113 @@
     "history": []
   },
   {
+    "team_id": "helensville_prem",
+    "name": "Helensville",
+    "slug": "helensville",
+    "rank": 231,
+    "league": "NHRFU Kennards Hire Premier 1",
+    "city": "North Shore",
+    "country": "New Zealand",
+    "global_rating": 1312.474525442084,
+    "league_rating": 1287.6528881238237,
+    "wcr_rating": 25.36037897886285,
+    "played": 12,
+    "won": 0,
+    "drawn": 0,
+    "lost": 12,
+    "form": "LLLLL",
+    "logo": "assets/logos/helensville_rugby.png",
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "East Coast Bays",
+        "score": "12–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-03",
+        "opponent": "Takapuna",
+        "score": "17–28",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Mahurangi",
+        "score": "17–19",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Silverdale",
+        "score": "29–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Massey",
+        "score": "20–55",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Kumeu",
+        "score": "22–36",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Northcote",
+        "score": "29–40",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "North Shore",
+        "score": "5–76",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-30",
+        "opponent": "Massey",
+        "score": "5–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Silverdale",
+        "score": "12–50",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Kumeu",
+        "score": "17–25",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Mahurangi",
+        "score": "17–34",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 126
+      },
+      {
+        "year": 2026,
+        "rank": 231
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "cincinnati_uni",
     "name": "University of Cincinnati Bearcats",
     "slug": "cincinnati",
-    "rank": 231,
+    "rank": 232,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Cincinnati",
     "country": "USA",
@@ -33070,7 +33107,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 231
+        "rank": 232
       }
     ]
   },
@@ -33078,7 +33115,7 @@
     "team_id": "kennesaw_uni",
     "name": "Kennesaw State University Owls",
     "slug": "kennesaw",
-    "rank": 232,
+    "rank": 233,
     "league": "SEC Rugby Conference",
     "city": "Kennesaw",
     "country": "USA",
@@ -33115,7 +33152,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 232
+        "rank": 233
       }
     ]
   },
@@ -33123,7 +33160,7 @@
     "team_id": "baylor_uni",
     "name": "Baylor University Bears",
     "slug": "baylor-university-bears",
-    "rank": 233,
+    "rank": 234,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Waco",
     "country": "USA",
@@ -33159,7 +33196,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 233
+        "rank": 234
       }
     ],
     "history": []
@@ -33168,7 +33205,7 @@
     "team_id": "oregon_state_uni",
     "name": "Oregon State University Beavers",
     "slug": "oregon-state-university-beavers",
-    "rank": 234,
+    "rank": 235,
     "league": "CRAA D1AA Northwest",
     "city": "Corvallis",
     "country": "USA",
@@ -33228,7 +33265,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 234
+        "rank": 235
       }
     ],
     "history": []
@@ -33237,7 +33274,7 @@
     "team_id": "minnesota_uni",
     "name": "University of Minnesota Golden Gophers",
     "slug": "university-of-minnesota-golden-gophers",
-    "rank": 235,
+    "rank": 236,
     "league": "CRAA D1AA Heart of America",
     "city": "Minneapolis",
     "country": "USA",
@@ -33297,7 +33334,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 235
+        "rank": 236
       }
     ],
     "history": []
@@ -33306,7 +33343,7 @@
     "team_id": "ut_dallas_uni",
     "name": "University of Texas at Dallas Comets",
     "slug": "university-of-texas-at-dallas-comets",
-    "rank": 236,
+    "rank": 237,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Richardson",
     "country": "USA",
@@ -33354,7 +33391,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 236
+        "rank": 237
       }
     ],
     "history": []
@@ -33363,7 +33400,7 @@
     "team_id": "trine_uni",
     "name": "Trine University Thunder",
     "slug": "trine",
-    "rank": 237,
+    "rank": 238,
     "league": "CRAA D1AA Independent",
     "city": "Angola",
     "country": "USA",
@@ -33400,7 +33437,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 237
+        "rank": 238
       }
     ]
   },
@@ -33408,7 +33445,7 @@
     "team_id": "albany_uni",
     "name": "University at Albany Great Danes",
     "slug": "university-at-albany-great-danes",
-    "rank": 238,
+    "rank": 239,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Albany",
     "country": "USA",
@@ -33474,7 +33511,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 238
+        "rank": 239
       }
     ],
     "history": []
@@ -33483,7 +33520,7 @@
     "team_id": "louisiana_uni",
     "name": "University of Louisiana at Lafayette Ragin' Cajuns",
     "slug": "louisiana",
-    "rank": 239,
+    "rank": 240,
     "league": "SEC Rugby Conference",
     "city": "Baton Rouge",
     "country": "USA",
@@ -33532,7 +33569,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 239
+        "rank": 240
       }
     ]
   },
@@ -33540,7 +33577,7 @@
     "team_id": "virginia_uni",
     "name": "University of Virginia Cavaliers",
     "slug": "university-of-virginia-cavaliers",
-    "rank": 240,
+    "rank": 241,
     "league": "NCR Southern Rugby Conference",
     "city": "Charlottesville",
     "country": "USA",
@@ -33594,7 +33631,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 240
+        "rank": 241
       }
     ],
     "history": []
@@ -33603,7 +33640,7 @@
     "team_id": "alhambra_prem",
     "name": "Alhambra Union Broncos",
     "slug": "alhambra-union-broncos",
-    "rank": 241,
+    "rank": 242,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -33802,7 +33839,7 @@
       },
       {
         "year": 2026,
-        "rank": 241
+        "rank": 242
       }
     ]
   },
@@ -33810,7 +33847,7 @@
     "team_id": "michigan_state_uni",
     "name": "Michigan State University Spartans",
     "slug": "michigan-state",
-    "rank": 242,
+    "rank": 243,
     "league": "NCR Big Ten Men's Rugby",
     "city": "East Lansing",
     "country": "USA",
@@ -33915,7 +33952,7 @@
       },
       {
         "year": 2026,
-        "rank": 242
+        "rank": 243
       }
     ]
   },
@@ -33923,7 +33960,7 @@
     "team_id": "princeton_uni",
     "name": "Princeton University Tigers",
     "slug": "princeton-university-tigers",
-    "rank": 243,
+    "rank": 244,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Princeton",
     "country": "USA",
@@ -33977,7 +34014,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 243
+        "rank": 244
       }
     ],
     "history": []
@@ -33986,7 +34023,7 @@
     "team_id": "mckendree_uni",
     "name": "McKendree University Bearcats",
     "slug": "mckendree",
-    "rank": 244,
+    "rank": 245,
     "league": "CRAA D1A Midwest",
     "city": "Lebanon",
     "country": "USA",
@@ -34101,7 +34138,7 @@
       },
       {
         "year": 2026,
-        "rank": 244
+        "rank": 245
       }
     ]
   },
@@ -34109,7 +34146,7 @@
     "team_id": "western_michigan_uni",
     "name": "Western Michigan University Broncos",
     "slug": "western-michigan",
-    "rank": 245,
+    "rank": 246,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Kalamazoo",
     "country": "USA",
@@ -34170,7 +34207,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 245
+        "rank": 246
       }
     ]
   },
@@ -34178,7 +34215,7 @@
     "team_id": "nazareth_uni",
     "name": "Nazareth University Golden Flyers",
     "slug": "nazareth-university-golden-flyers",
-    "rank": 246,
+    "rank": 247,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Rochester",
     "country": "USA",
@@ -34244,7 +34281,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 246
+        "rank": 247
       }
     ],
     "history": []
@@ -34253,7 +34290,7 @@
     "team_id": "tulane_uni",
     "name": "Tulane University Green Wave",
     "slug": "tulane-university-green-wave",
-    "rank": 247,
+    "rank": 248,
     "league": "SEC Rugby Conference",
     "city": "New Orleans",
     "country": "USA",
@@ -34290,118 +34327,9 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 247
-      }
-    ]
-  },
-  {
-    "team_id": "kumeu_prem",
-    "name": "Kumeu",
-    "slug": "kumeu",
-    "rank": 248,
-    "league": "NHRFU Kennards Hire Premier 1",
-    "city": "North Shore",
-    "country": "New Zealand",
-    "global_rating": 1283.4554854296034,
-    "league_rating": 1317.9611624008407,
-    "wcr_rating": 22.330131613563577,
-    "played": 13,
-    "won": 0,
-    "drawn": 0,
-    "lost": 13,
-    "form": "LLLLL",
-    "logo": "assets/logos/kumeu_rugby.png",
-    "recent_matches": [
-      {
-        "date": "2025-03-29",
-        "opponent": "North Shore",
-        "score": "3–59",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-05",
-        "opponent": "East Coast Bays",
-        "score": "0–64",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-12",
-        "opponent": "Mahurangi",
-        "score": "22–29",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-17",
-        "opponent": "Helensville",
-        "score": "0–22",
-        "result": "L"
-      },
-      {
-        "date": "2025-04-25",
-        "opponent": "Silverdale",
-        "score": "20–41",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-03",
-        "opponent": "Northcote",
-        "score": "5–80",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-10",
-        "opponent": "Massey",
-        "score": "0–10",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-17",
-        "opponent": "Takapuna",
-        "score": "0–106",
-        "result": "L"
-      },
-      {
-        "date": "2025-05-31",
-        "opponent": "Takapuna",
-        "score": "7–83",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-07",
-        "opponent": "Mahurangi",
-        "score": "12–68",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-14",
-        "opponent": "East Coast Bays",
-        "score": "12–83",
-        "result": "L"
-      },
-      {
-        "date": "2025-06-21",
-        "opponent": "Silverdale",
-        "score": "10–31",
-        "result": "L"
-      },
-      {
-        "date": "2025-07-05",
-        "opponent": "Helensville",
-        "score": "0–10",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 155
-      },
-      {
-        "year": 2026,
         "rank": 248
       }
-    ],
-    "history": []
+    ]
   },
   {
     "team_id": "western_districts_prem",
