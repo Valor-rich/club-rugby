@@ -1,6 +1,6 @@
 # CRFU Bascik Transport Cup — 2023 import audit
 
-Status: partial, updated 9 December 2026. 65 fixtures in matches.csv (57 regular season, 7 non-grand-final postseason, 1 grand final). Rounds 1–9 are fully reconciled with user-supplied MyTribe screenshots (54 fixtures); rounds 10–11 and the postseason still require full screenshot reconciliation. Do not regard this season as complete. Historical Elo remains provisional until gaps are filled.
+Status: complete, updated 9 December 2026. All 81 fixtures in matches.csv (66 regular season, 14 non-grand-final postseason, 1 grand final) reconciled against user-supplied MyTribe screenshots. Scores, dates and listed home/away ordering verified; venue details remain only as previously documented.
 
 ## Sources
 - New Brighton RFC official season summary: https://www.newbrightonrugby.co.nz/assets/Premier-teams-season-stats/SENMATCH2023.pdf (all 14 fixtures; imported totals agree with 356 points for, 272 against).
@@ -15,24 +15,14 @@ Status: partial, updated 9 December 2026. 65 fixtures in matches.csv (57 regular
 - Sydenham club's R4 match video listing: https://www.youtube.com/watch?v=Bh0TvfrsTXs
 
 ## Decisions and uncertainties
-- Some match dates were inferred from the round calendar (15 April to 1 July, with King's Birthday weekend break); confirm against primary fixture records.
+- Previously inferred round dates are now confirmed by user-supplied screenshots.
 - New Brighton 26–3 Belfast taken from official club summary rather than The Star's 27–3 report. Official summary totals reconcile.
-- Grand final score is corroborated. Date entered as Sunday 30 July at Rugby Park per local preview; Club Rugby NZ's post-event report calls it Saturday. Verify actual date. Neutral flag follows the competition convention.
+- Grand final score and Sunday 30 July date confirmed by MyTribe screenshot; Rugby Park venue and neutral flag retained from earlier research and competition convention, not verified by screenshot.
 - Venue names normalized to home grounds based on draws, club records and contextual reports; no unverified score-only fixtures entered with guessed home sides.
 - No methodology changes; only main championship final marked grand final.
 
-## Score-only records awaiting home/away or other verification
-These are NOT in matches.csv; orientation below does not imply home side. Round numbers from finalist histories or contemporary reports. Verify venue/date before importing.
-
-| Round | Team | Score | Opponent |
-|---|---|---|---|
-| 10 | HSOB | 29–23 | Lincoln University |
-| 11 | HSOB | 34–6 | Christchurch |
-| 11 | Marist Albion | 27–14 | Linwood |
-| 11 | University of Canterbury | 43–31 | Belfast |
-| Semi-final | Linwood | 40–39 | University of Canterbury |
-
-Other fixtures still need score recovery. Christchurch FC's 3 August newsletter gives a 19–25 result on 15 July but the heading names Sumner while the report names Belfast; not imported.
+## Previously outstanding results
+All previously outstanding score-only entries are resolved by the screenshots, including the 15 July Christchurch 19–25 Belfast placement match and the 15 July University of Canterbury 39–40 Linwood semi-final.
 
 ## MyTribe reconciliation — rounds 1–9
 - Source: user-provided screenshots IMG_7398.png–IMG_7406.png (2023 CRFU Metro Men's Premier).
@@ -40,3 +30,11 @@ Other fixtures still need score recovery. Christchurch FC's 3 August newsletter 
 - All 12 clubs appear once per round; 54 distinct regular-season pairings. Nine regular fixtures remain missing across rounds 10–11. Existing records and IDs preserved; venue blank for new fixtures because screenshots do not list venues. First-listed team treated as home per prior imports.
 - Earlier unresolved score-only entries for rounds 1–9, including Belfast 24–7 Burnside (round 8), are now resolved and removed from the pending table. Dates for rounds 1–9 are confirmed by screenshots.
 - Data commit: 6906c8e51f3fb0222a8f042ff5da9205bb418bb2.
+
+## MyTribe reconciliation — rounds 10–11 and finals
+- Source: user-provided screenshots IMG_7407.png–IMG_7412.png (2023 CRFU Metro Men's Premier).
+- 27 results reviewed: 11 matched existing date, scores and home/away ordering exactly; 16 new records added (CHCH-D1-2023-0066–0081). All prior IDs and data preserved. No corrections required.
+- Season validation: 66 unique regular-season pairings, 12 teams each playing 11 regular-season matches, 15 postseason fixtures, one championship final. All 81 season fixtures have unique IDs and date/opponent keys.
+- Marist Albion 31–26 HSOB on 30 July confirmed as championship final. Sumner 20–17 Burnside on 22 July is the Plate final, not a championship bonus match.
+- New venues left blank; first-listed team treated as home and only main grand final retains neutral and grand-final flags, consistent with previous imports.
+- Data commit: 4d0959e6f566d7bc9f2f2c857da5a1d453bf5f1a.
