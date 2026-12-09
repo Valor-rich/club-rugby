@@ -367,13 +367,13 @@
       },
       {
         "date": "2025-11-22",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "33–17",
         "result": "W"
       },
       {
         "date": "2026-02-14",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "45–25",
         "result": "W"
       },
@@ -469,7 +469,7 @@
       },
       {
         "date": "2026-11-20",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "46–24",
         "result": "W"
       }
@@ -624,7 +624,7 @@
       },
       {
         "date": "2026-11-22",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "107–5",
         "result": "W"
       },
@@ -806,7 +806,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WWWWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/black_knights_rugby.png",
     "recent_matches": [
       {
         "date": "2025-09-12",
@@ -870,7 +870,7 @@
       },
       {
         "date": "2026-04-10",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "42–17",
         "result": "W"
       },
@@ -973,7 +973,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "WWWLW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/life_university_eagles.png",
     "recent_matches": [
       {
         "date": "2025-09-20",
@@ -1043,7 +1043,7 @@
       },
       {
         "date": "2026-03-21",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "31–14",
         "result": "W"
       },
@@ -2187,13 +2187,13 @@
     "recent_matches": [
       {
         "date": "2026-01-25",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "42–29",
         "result": "W"
       },
       {
         "date": "2026-02-01",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "118–0",
         "result": "W"
       },
@@ -2223,7 +2223,7 @@
       },
       {
         "date": "2026-04-05",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "101–15",
         "result": "W"
       },
@@ -2266,7 +2266,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWW",
-    "logo": "assets/logos/North Shore rugby.png",
+    "logo": "assets/logos/northshore_rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -3694,7 +3694,7 @@
   },
   {
     "team_id": "arkansas_state_uni",
-    "name": "Arkansas State University Red Wolves",
+    "name": "Arkansas State Red Wolves",
     "slug": "arkansas-state",
     "rank": 20,
     "league": "CRAA D1A Midwest",
@@ -3708,7 +3708,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WWWWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/arkansas_state_red_wolves.png",
     "recent_matches": [
       {
         "date": "2025-10-11",
@@ -3859,7 +3859,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLLWW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/american_river_college_beavers.png",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -3893,7 +3893,7 @@
       },
       {
         "date": "2026-02-14",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "134–14",
         "result": "W"
       },
@@ -3905,7 +3905,7 @@
       },
       {
         "date": "2026-02-28",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "52–22",
         "result": "W"
       },
@@ -3923,7 +3923,7 @@
       },
       {
         "date": "2026-03-21",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "68–19",
         "result": "W"
       },
@@ -3947,7 +3947,7 @@
       },
       {
         "date": "2026-12-05",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "29–0",
         "result": "W"
       }
@@ -4065,7 +4065,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-08",
@@ -4658,7 +4658,7 @@
       },
       {
         "date": "2026-11-08",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "47–24",
         "result": "W"
       },
@@ -5502,7 +5502,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWWWL",
-    "logo": "assets/logos/Massey rugby.png",
+    "logo": "assets/logos/massey_rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -6225,7 +6225,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -10413,7 +10413,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -10486,7 +10486,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLWL",
-    "logo": "assets/logos/Takapuna rugby.png",
+    "logo": "assets/logos/takapuna_rugby.png",
     "recent_matches": [
       {
         "date": "2025-04-05",
@@ -13366,7 +13366,7 @@
       },
       {
         "date": "2025-10-31",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "26–41",
         "result": "L"
       },
@@ -13396,7 +13396,7 @@
       },
       {
         "date": "2026-02-28",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "29–51",
         "result": "L"
       },
@@ -13456,7 +13456,7 @@
       },
       {
         "date": "2026-11-06",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "30–35",
         "result": "L"
       },
@@ -13605,7 +13605,7 @@
       },
       {
         "date": "2026-10-31",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "42–44",
         "result": "L"
       },
@@ -13666,7 +13666,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "WLLWL",
-    "logo": "assets/logos/Northcote rugby.png",
+    "logo": "assets/logos/northcote rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -13775,7 +13775,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-12-06",
@@ -14674,7 +14674,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -14731,7 +14731,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "WLLWL",
-    "logo": "assets/logos/East Coast Bays.png",
+    "logo": "assets/logos/east_coast_bays_rfc.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -15374,7 +15374,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -15532,7 +15532,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWWWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/olympic_club.png",
     "recent_matches": [
       {
         "date": "2026-02-01",
@@ -15542,7 +15542,7 @@
       },
       {
         "date": "2026-02-08",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "143–0",
         "result": "W"
       },
@@ -15554,7 +15554,7 @@
       },
       {
         "date": "2026-03-01",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "20–0",
         "result": "W"
       },
@@ -15609,7 +15609,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -16621,7 +16621,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -17820,7 +17820,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -17907,7 +17907,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "WLWLL",
-    "logo": "assets/logos/Mahurangi rugby.png",
+    "logo": "assets/logos/mahurangi_rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -18022,7 +18022,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -18754,7 +18754,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -19504,7 +19504,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -21353,7 +21353,7 @@
       },
       {
         "date": "2026-04-11",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "40–31",
         "result": "W"
       },
@@ -21396,7 +21396,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -21660,7 +21660,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-13",
@@ -21723,7 +21723,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-18",
@@ -22276,7 +22276,7 @@
       },
       {
         "date": "2026-03-14",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "17–32",
         "result": "L"
       },
@@ -22673,7 +22673,7 @@
     "recent_matches": [
       {
         "date": "2025-10-11",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "14–45",
         "result": "L"
       },
@@ -22794,7 +22794,7 @@
     "drawn": 0,
     "lost": 0,
     "form": "WWWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-11",
@@ -22863,7 +22863,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -22900,7 +22900,7 @@
   },
   {
     "team_id": "san_jose_state_uni",
-    "name": "San Jose State University Spartans",
+    "name": "San Jose State Spartans",
     "slug": "san-jose-state",
     "rank": 136,
     "league": "CRAA D1AA Northern California",
@@ -22914,7 +22914,7 @@
     "drawn": 1,
     "lost": 8,
     "form": "LLLLW",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/san_jose_spartans.png",
     "recent_matches": [
       {
         "date": "2025-10-18",
@@ -22936,7 +22936,7 @@
       },
       {
         "date": "2026-01-24",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "25–0",
         "result": "W"
       },
@@ -23055,7 +23055,7 @@
     "drawn": 0,
     "lost": 9,
     "form": "LWWWL",
-    "logo": "assets/logos/Silverdale rugby.png",
+    "logo": "assets/logos/silverdale_rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -23273,7 +23273,7 @@
       },
       {
         "date": "2026-02-28",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "34–12",
         "result": "W"
       },
@@ -24426,7 +24426,7 @@
       },
       {
         "date": "2026-09-05",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "26–38",
         "result": "L"
       },
@@ -24515,7 +24515,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -24867,7 +24867,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -24889,13 +24889,13 @@
       },
       {
         "date": "2026-02-14",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "28–43",
         "result": "L"
       },
       {
         "date": "2026-02-21",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "60–34",
         "result": "W"
       },
@@ -24913,13 +24913,13 @@
       },
       {
         "date": "2026-03-14",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "29–75",
         "result": "L"
       },
       {
         "date": "2026-12-05",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "22–36",
         "result": "L"
       }
@@ -25124,7 +25124,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -25262,7 +25262,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -25736,7 +25736,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-13",
@@ -25793,7 +25793,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -26571,7 +26571,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-20",
@@ -26622,7 +26622,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-18",
@@ -26824,7 +26824,7 @@
       },
       {
         "date": "2025-12-07",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "27–33",
         "result": "L"
       },
@@ -27461,7 +27461,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-05",
@@ -27668,7 +27668,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -27933,7 +27933,7 @@
     "drawn": 0,
     "lost": 11,
     "form": "LLLWW",
-    "logo": "assets/logos/Helensville rugby.png",
+    "logo": "assets/logos/helensville_rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -28147,7 +28147,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-05",
@@ -28301,7 +28301,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WWWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -28632,7 +28632,7 @@
     "drawn": 1,
     "lost": 2,
     "form": "WWLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -28780,7 +28780,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "LWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -28831,7 +28831,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/silicon_valley_rugby.png",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -28853,13 +28853,13 @@
       },
       {
         "date": "2026-03-01",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "67–17",
         "result": "W"
       },
       {
         "date": "2026-03-08",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "65–12",
         "result": "W"
       },
@@ -28910,7 +28910,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -28961,7 +28961,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-02-14",
@@ -29048,7 +29048,7 @@
       },
       {
         "date": "2026-01-31",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "71–33",
         "result": "W"
       },
@@ -29078,7 +29078,7 @@
       },
       {
         "date": "2026-03-07",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "31–57",
         "result": "L"
       },
@@ -29121,7 +29121,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -29235,7 +29235,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -29460,7 +29460,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -29606,7 +29606,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -29720,7 +29720,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -29771,7 +29771,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-26",
@@ -29814,7 +29814,7 @@
       },
       {
         "date": "2025-11-15",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "21–69",
         "result": "L"
       },
@@ -30284,7 +30284,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -30371,7 +30371,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -31162,7 +31162,7 @@
     "recent_matches": [
       {
         "date": "2025-10-25",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "7–7",
         "result": "D"
       },
@@ -31258,7 +31258,7 @@
       },
       {
         "date": "2026-11-15",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "52–49",
         "result": "W"
       },
@@ -31305,7 +31305,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -31374,17 +31374,17 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-26",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "10–48",
         "result": "L"
       },
       {
         "date": "2026-10-10",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "12–41",
         "result": "L"
       },
@@ -31419,7 +31419,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-11",
@@ -31476,7 +31476,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -31527,7 +31527,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-25",
@@ -32976,7 +32976,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -33135,7 +33135,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-05",
@@ -33180,7 +33180,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -33249,7 +33249,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-20",
@@ -33318,7 +33318,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -33420,7 +33420,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -33552,7 +33552,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "WWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -33935,7 +33935,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-19",
@@ -34020,7 +34020,7 @@
       },
       {
         "date": "2025-11-08",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "26–64",
         "result": "L"
       },
@@ -34038,7 +34038,7 @@
       },
       {
         "date": "2026-03-07",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "7–66",
         "result": "L"
       },
@@ -34068,7 +34068,7 @@
       },
       {
         "date": "2026-10-23",
-        "opponent": "Arkansas State University Red Wolves",
+        "opponent": "Arkansas State Red Wolves",
         "score": "12–36",
         "result": "L"
       },
@@ -34190,7 +34190,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -34310,7 +34310,7 @@
     "drawn": 0,
     "lost": 13,
     "form": "LLLLL",
-    "logo": "assets/logos/Kumeu rugby.png",
+    "logo": "assets/logos/kumeu_rugby.png",
     "recent_matches": [
       {
         "date": "2025-03-29",
@@ -34815,7 +34815,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -34878,7 +34878,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "WLWWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -34935,7 +34935,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WLLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -35004,7 +35004,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-31",
@@ -35356,7 +35356,7 @@
       },
       {
         "date": "2025-10-18",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "35–17",
         "result": "W"
       },
@@ -35428,7 +35428,7 @@
       },
       {
         "date": "2026-10-11",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "47–33",
         "result": "W"
       },
@@ -35834,7 +35834,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -35966,7 +35966,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-11-08",
@@ -36110,7 +36110,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLWLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -36465,7 +36465,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LWWWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -36597,7 +36597,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "WWLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -36972,7 +36972,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/santa_rosa_rugby.png",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -36988,7 +36988,7 @@
       },
       {
         "date": "2026-02-08",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "52–17",
         "result": "W"
       },
@@ -37000,7 +37000,7 @@
       },
       {
         "date": "2026-03-08",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "0–20",
         "result": "L"
       },
@@ -37041,7 +37041,7 @@
   },
   {
     "team_id": "east_palo_alto_prem",
-    "name": "East Palo Alto",
+    "name": "East Palo Alto Razorbacks",
     "slug": "east-palo-alto",
     "rank": 273,
     "league": "NCRFU Men's D1/D2",
@@ -37055,7 +37055,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLWWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/east_palo_alto.png",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -37071,7 +37071,7 @@
       },
       {
         "date": "2026-02-15",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "90–5",
         "result": "W"
       },
@@ -37095,7 +37095,7 @@
       },
       {
         "date": "2026-03-29",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "21–17",
         "result": "W"
       },
@@ -37195,7 +37195,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-08-29",
@@ -37321,7 +37321,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -37376,7 +37376,7 @@
   },
   {
     "team_id": "san_jose_prem",
-    "name": "San Jose",
+    "name": "San Jose Seahawks",
     "slug": "san-jose",
     "rank": 278,
     "league": "NCRFU Men's D1/D2",
@@ -37390,7 +37390,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/san_jose_seahawks.png",
     "recent_matches": [
       {
         "date": "2026-01-25",
@@ -37412,7 +37412,7 @@
       },
       {
         "date": "2026-02-15",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "5–90",
         "result": "L"
       },
@@ -37430,7 +37430,7 @@
       },
       {
         "date": "2026-03-29",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "17–21",
         "result": "L"
       }
@@ -37463,7 +37463,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -37532,7 +37532,7 @@
     "drawn": 0,
     "lost": 7,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -37613,7 +37613,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -37848,7 +37848,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-10-25",
@@ -38010,7 +38010,7 @@
     "drawn": 1,
     "lost": 5,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -38079,7 +38079,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "WLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -38152,7 +38152,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "WLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -38227,7 +38227,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-02-14",
@@ -38403,7 +38403,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-13",
@@ -38454,7 +38454,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LWLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-24",
@@ -38525,7 +38525,7 @@
     "drawn": 0,
     "lost": 1,
     "form": "L",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -38580,7 +38580,7 @@
       },
       {
         "date": "2026-02-07",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "12–38",
         "result": "L"
       },
@@ -38604,7 +38604,7 @@
       },
       {
         "date": "2026-03-07",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "26–12",
         "result": "W"
       }
@@ -38627,7 +38627,7 @@
   },
   {
     "team_id": "san_francisco_state_uni",
-    "name": "San Francisco State University Gators",
+    "name": "San Francisco State Gators",
     "slug": "san-francisco-state",
     "rank": 297,
     "league": "CRAA D1AA Northern California",
@@ -38645,7 +38645,7 @@
     "recent_matches": [
       {
         "date": "2026-01-24",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "0–25",
         "result": "L"
       },
@@ -38767,7 +38767,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -38914,7 +38914,7 @@
     "drawn": 0,
     "lost": 5,
     "form": "WLWLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -38989,7 +38989,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -39056,7 +39056,7 @@
     "recent_matches": [
       {
         "date": "2026-01-25",
-        "opponent": "San Jose",
+        "opponent": "San Jose Seahawks",
         "score": "17–22",
         "result": "L"
       },
@@ -39080,7 +39080,7 @@
       },
       {
         "date": "2026-03-15",
-        "opponent": "East Palo Alto",
+        "opponent": "East Palo Alto Razorbacks",
         "score": "0–20",
         "result": "L"
       },
@@ -39115,7 +39115,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLWW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-05",
@@ -39178,7 +39178,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -39280,7 +39280,7 @@
     "drawn": 0,
     "lost": 2,
     "form": "LL",
-    "logo": "assets/logos/",
+    "logo": "assets/logos/bend_roughriders_rugby.png",
     "recent_matches": [
       {
         "date": "2025-09-14",
@@ -39323,7 +39323,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -39425,7 +39425,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLWL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -39587,7 +39587,7 @@
     "drawn": 0,
     "lost": 3,
     "form": "LLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2025-09-06",
@@ -39632,7 +39632,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLLW",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -39689,7 +39689,7 @@
     "drawn": 0,
     "lost": 8,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -39831,7 +39831,7 @@
       },
       {
         "date": "2026-02-07",
-        "opponent": "San Francisco State University Gators",
+        "opponent": "San Francisco State Gators",
         "score": "17–86",
         "result": "L"
       },
@@ -39843,7 +39843,7 @@
       },
       {
         "date": "2026-02-21",
-        "opponent": "San Jose State University Spartans",
+        "opponent": "San Jose State Spartans",
         "score": "0–25",
         "result": "L"
       },
@@ -39902,7 +39902,7 @@
     "drawn": 0,
     "lost": 4,
     "form": "LLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-26",
@@ -39953,7 +39953,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-09-12",
@@ -40061,7 +40061,7 @@
     "drawn": 0,
     "lost": 6,
     "form": "LLLLL",
-    "logo": "",
+    "logo": "assets/logos/",
     "recent_matches": [
       {
         "date": "2026-01-31",
