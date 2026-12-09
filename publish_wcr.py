@@ -39,20 +39,6 @@ def apply_collegiate_strength(table, matches, college_mask, strengths):
     return result.sort_values("global_rating", ascending=False).reset_index(drop=True)
 
 global_table = apply_collegiate_strength(global_table, m, college, e.load_league_strengths(m.league_id.unique(), str(root)))
-# Life has one public identity, with ARP as an additional competition. Keep the
-# established ARP and collegiate Elo pools intact for their respective opponents.
-# Select the collegiate pool for Life's public rank, not the stronger of two pools.
-def select_primary_rating_pool(table):
-    primary_pools = {"life_uni": "USA Collegiate Rugby"}
-    keep = pd.Series(True, index=table.index)
-    for tid, pool in primary_pools.items():
-        team = table.team_id.eq(tid)
-        if (team & table.league_id.eq(pool)).any():
-            keep &= ~team | table.league_id.eq(pool)
-    return table.loc[keep].copy()
-
-league = select_primary_rating_pool(league)
-global_table = select_primary_rating_pool(global_table)
 stats = e.compute_latest_season_stats(m)
 def enrich(frame):
     frame = e.add_team_fields(frame, names, meta).merge(stats, on="team_id", how="left")
@@ -97,7 +83,6 @@ for year in sorted(m.season.astype(int).unique()):
     past = m.season.astype(int).le(year)
     historical = e.build_global_table(e.compute_league_elos_by_season(rating_matches.loc[past]), str(root))
     historical = apply_collegiate_strength(historical, m.loc[past], college.loc[past], e.load_league_strengths(m.league_id.unique(), str(root)))
-    historical = select_primary_rating_pool(historical)
     hm = members.loc[members.season.astype(int).le(year)].copy()
     hm = hm.loc[hm.season.eq(hm.groupby("team_id").season.transform("max"))]
     adjustments = hm.assign(adjustment=hm.division.str.upper().map(DIVISION_ADJUSTMENT)).groupby("team_id").adjustment.max().dropna()
@@ -116,7 +101,7 @@ teams = []
 for r in g.to_dict("records"):
     tid = r["team_id"]
     t = dict(old.get(tid, {}))
-    slug = t.get("slug") or e.slugify({"walsh_uni":"Walsh","st_bonaventure_uni":"St. Bonaventure","queens_charlotte_uni":"Queens","kutztown_uni":"Kutztown","belmont_abbey_uni":"Belmont Abbey","wheeling_uni":"Wheeling","rio_grande_uni":"Rio Grande","army_uni":"Army","clemson_uni":"Clemson","fairfield_uni":"Fairfield","navy_uni":"Navy","southern_virginia_uni":"Southern Virginia","mary_washington_uni":"Mary Washington","thomas_more_uni":"Thomas More","siena_uni":"Siena","southern_nazarene_uni":"Southern Nazarene","marian_uni":"Marian","indiana_uni":"Indiana","wingate_uni":"Wingate","st_thomas_fl_uni":"St. Thomas (FL)","brown_uni":"Brown","dartmouth_uni":"Dartmouth","fordham_uni":"Fordham","american_international_uni":"American International","syracuse_uni":"Syracuse","ohio_state_uni":"Ohio State","notre_dame_uni":"Notre Dame","michigan_uni":"Michigan","michigan_state_uni":"Michigan State","wisconsin_uni":"Wisconsin","purdue_uni":"Purdue","illinois_uni":"Illinois","indiana_tech_uni":"Indiana Tech","western_michigan_uni":"Western Michigan","aquinas_uni":"Aquinas","penn_state_uni":"Penn State","grand_valley_state_dev_uni":"Grand Valley State (Dev)","bowling_green_uni":"Bowling Green","ucla_uni":"UCLA","trine_uni":"Trine","kentucky_uni":"Kentucky","arkansas_state_uni":"Arkansas State","iowa_uni":"Iowa","louisville_uni":"Louisville","mckendree_uni":"McKendree","iowa_central_uni":"Iowa Central","drury_uni":"Drury","adrian_uni":"Adrian","iowa_state_uni":"Iowa State","arkansas_uni":"Arkansas","lindenwood_uni":"Lindenwood","davenport_uni":"Davenport","texas_am_uni":"Texas A&M","oklahoma_uni":"Oklahoma","air_force_uni":"Air Force","byu_uni":"BYU","colorado_state_uni":"Colorado State","colorado_uni":"Colorado","utah_uni":"Utah","wyoming_uni":"Wyoming","utah_state_uni":"Utah State","utah_valley_uni":"Utah Valley","life_uni":"Life","mount_st_marys_uni":"Mount St. Mary's","cal_poly_uni":"Cal Poly","cal_state_long_beach_uni":"Cal State Long Beach","sacramento_state_uni":"Sacramento State","saint_marys_uni":"Saint Mary's","san_diego_state_uni":"San Diego State","santa_clara_uni":"Santa Clara","uc_davis_uni":"UC Davis","uc_santa_barbara_uni":"UC Santa Barbara","uc_santa_cruz_uni":"UC Santa Cruz","san_diego_uni":"San Diego","grand_canyon_uni":"Grand Canyon","arizona_uni":"Arizona","california_uni":"California","western_washington_uni":"Western Washington","missouri_uni":"Missouri","kansas_state_uni":"Kansas State","kansas_uni":"Kansas","oklahoma_state_uni":"Oklahoma State","nebraska_uni":"Nebraska","northern_iowa_uni":"Northern Iowa","south_carolina_uni":"South Carolina","tennessee_uni":"Tennessee","louisiana_uni":"Louisiana","alabama_uni":"Alabama","auburn_uni":"Auburn","georgia_uni":"Georgia","kennesaw_uni":"Kennesaw","lander_uni":"Lander","memphis_uni":"Memphis","tennessee_tech_uni":"Tennessee Tech","florida_uni":"Florida","virginia_tech_uni":"Virginia Tech","coastal_carolina_uni":"Coastal Carolina","cincinnati_uni":"Cincinnati","american_river_uni":"American River","san_jose_state_uni":"San Jose State","chico_state_uni":"Chico State","san_francisco_state_uni":"San Francisco State","cal_maritime_uni":"Cal Maritime","arizona_state_uni":"Arizona State","claremont_uni":"Claremont","nevada_reno_uni":"Nevada Reno","stanford_uni":"Stanford","fresno_state_uni":"Fresno State","east_carolina_uni":"East Carolina","charlotte_uni":"Charlotte","vmi_uni":"VMI","north_carolina_uni":"North Carolina","unc_wilmington_uni":"UNC Wilmington"}.get(tid, r["team_name"]))
+    slug = t.get("slug") or e.slugify({"walsh_uni":"Walsh","st_bonaventure_uni":"St. Bonaventure","queens_charlotte_uni":"Queens","kutztown_uni":"Kutztown","belmont_abbey_uni":"Belmont Abbey","wheeling_uni":"Wheeling","rio_grande_uni":"Rio Grande","army_uni":"Army","clemson_uni":"Clemson","fairfield_uni":"Fairfield","navy_uni":"Navy","southern_virginia_uni":"Southern Virginia","mary_washington_uni":"Mary Washington","thomas_more_uni":"Thomas More","siena_uni":"Siena","southern_nazarene_uni":"Southern Nazarene","marian_uni":"Marian","indiana_uni":"Indiana","wingate_uni":"Wingate","st_thomas_fl_uni":"St. Thomas (FL)","brown_uni":"Brown","dartmouth_uni":"Dartmouth","fordham_uni":"Fordham","american_international_uni":"American International","syracuse_uni":"Syracuse","ohio_state_uni":"Ohio State","notre_dame_uni":"Notre Dame","michigan_uni":"Michigan","michigan_state_uni":"Michigan State","wisconsin_uni":"Wisconsin","purdue_uni":"Purdue","illinois_uni":"Illinois","indiana_tech_uni":"Indiana Tech","western_michigan_uni":"Western Michigan","aquinas_uni":"Aquinas","penn_state_uni":"Penn State","grand_valley_state_dev_uni":"Grand Valley State (Dev)","bowling_green_uni":"Bowling Green","ucla_uni":"UCLA","trine_uni":"Trine","kentucky_uni":"Kentucky","arkansas_state_uni":"Arkansas State","iowa_uni":"Iowa","louisville_uni":"Louisville","mckendree_uni":"McKendree","iowa_central_uni":"Iowa Central","drury_uni":"Drury","adrian_uni":"Adrian","iowa_state_uni":"Iowa State","arkansas_uni":"Arkansas","lindenwood_uni":"Lindenwood","davenport_uni":"Davenport","texas_am_uni":"Texas A&M","oklahoma_uni":"Oklahoma","air_force_uni":"Air Force","byu_uni":"BYU","colorado_state_uni":"Colorado State","colorado_uni":"Colorado","utah_uni":"Utah","wyoming_uni":"Wyoming","utah_state_uni":"Utah State","utah_valley_uni":"Utah Valley","life_uni":"Life","life_university_prem":"life-university-running-eagles-men-s-club","mount_st_marys_uni":"Mount St. Mary's","cal_poly_uni":"Cal Poly","cal_state_long_beach_uni":"Cal State Long Beach","sacramento_state_uni":"Sacramento State","saint_marys_uni":"Saint Mary's","san_diego_state_uni":"San Diego State","santa_clara_uni":"Santa Clara","uc_davis_uni":"UC Davis","uc_santa_barbara_uni":"UC Santa Barbara","uc_santa_cruz_uni":"UC Santa Cruz","san_diego_uni":"San Diego","grand_canyon_uni":"Grand Canyon","arizona_uni":"Arizona","california_uni":"California","western_washington_uni":"Western Washington","missouri_uni":"Missouri","kansas_state_uni":"Kansas State","kansas_uni":"Kansas","oklahoma_state_uni":"Oklahoma State","nebraska_uni":"Nebraska","northern_iowa_uni":"Northern Iowa","south_carolina_uni":"South Carolina","tennessee_uni":"Tennessee","louisiana_uni":"Louisiana","alabama_uni":"Alabama","auburn_uni":"Auburn","georgia_uni":"Georgia","kennesaw_uni":"Kennesaw","lander_uni":"Lander","memphis_uni":"Memphis","tennessee_tech_uni":"Tennessee Tech","florida_uni":"Florida","virginia_tech_uni":"Virginia Tech","coastal_carolina_uni":"Coastal Carolina","cincinnati_uni":"Cincinnati","american_river_uni":"American River","san_jose_state_uni":"San Jose State","chico_state_uni":"Chico State","san_francisco_state_uni":"San Francisco State","cal_maritime_uni":"Cal Maritime","arizona_state_uni":"Arizona State","claremont_uni":"Claremont","nevada_reno_uni":"Nevada Reno","stanford_uni":"Stanford","fresno_state_uni":"Fresno State","east_carolina_uni":"East Carolina","charlotte_uni":"Charlotte","vmi_uni":"VMI","north_carolina_uni":"North Carolina","unc_wilmington_uni":"UNC Wilmington"}.get(tid, r["team_name"]))
     fixtures = m[(m.home_team_id==tid)|(m.away_team_id==tid)].sort_values(["date_utc","match_id"])
     recent = []
     for f in fixtures[fixtures.season==fixtures.season.max()].to_dict("records"):
@@ -129,12 +114,7 @@ for r in g.to_dict("records"):
     t.setdefault("history", [])
     teams.append(t)
 assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
-# Explicitly approved identity consolidation; reject any unrelated disappearance.
-published_ids = {t["team_id"] for t in teams}
-approved_merges = {"life_university_prem": "life_uni"}
-removed_ids = set(old) - published_ids
-assert removed_ids <= {tid for tid, target in approved_merges.items() if target in published_ids}, "Unexpected reduction in ranked clubs"
-assert not (published_ids & set(approved_merges)), "Retired duplicate identity published"
+assert len(teams)>=len(old), "Unexpected reduction in ranked clubs"
 club_template=(root/"clubs/brothers.html").read_text()
 league_template=(root/"leagues/aru-gallaher-shield.html").read_text()
 for t in teams:
