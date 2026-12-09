@@ -8,12 +8,30 @@ XVN.load('').then(data=>{
  const countries=new Set(competitions.map(c=>c.country).filter(Boolean)).size;
  const summary=document.getElementById('competitionSummary');
  if(summary)summary.innerHTML='<strong>'+competitions.length+'</strong> competitions <span>·</span> <strong>'+clubCount+'</strong> clubs <span>·</span> <strong>'+countries+'</strong> countries';
- host.innerHTML=competitions.map((c,i)=>{
+ const countryFilter=document.getElementById('competitionCountry'),divisionFilter=document.getElementById('competitionDivision'),reset=document.getElementById('competitionReset'),status=document.getElementById('competitionFilterStatus');
+ const entries=competitions.map(c=>{
+  const all=data.teamCompetitions.filter(m=>m.competition_id===c.competition_id);
+  const season=Math.max(0,...all.map(m=>Number(m.season)||0));
+  const divisions=new Set(all.filter(m=>Number(m.season)===season).flatMap(m=>String(m.division||'').trim().split('/').map(d=>d.trim()).filter(Boolean)));
+  return {c,divisions};
+ });
+ const label=d=>/^D[0-9]+$/.test(d)?'Division '+d.slice(1):d==='D1A'?'Division 1A':d==='D1AA'?'Division 1AA':d;
+ function options(select,values,format){for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=format(v);select.append(o);}}
+ options(countryFilter,[...new Set(competitions.map(c=>c.country).filter(Boolean))].sort(),v=>v);
+ options(divisionFilter,[...new Set(entries.flatMap(e=>[...e.divisions]))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true})),label);
+ function draw(){
+ const filtered=entries.filter(({c,divisions})=>(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value)));
+ status.textContent='Showing '+filtered.length+' of '+competitions.length+' competitions';
+ host.innerHTML=filtered.map(({c},i)=>{
   const all=data.teamCompetitions.filter(m=>m.competition_id===c.competition_id); const season=Math.max(0,...all.map(m=>Number(m.season))); const members=all.filter(m=>Number(m.season)===season); const memberIds=new Set(members.map(m=>XVN.key(m.team_id)));
   const ranked=data.teams.filter(t=>memberIds.has(XVN.key(t.team_id))&&t.rank!=null).sort((a,b)=>a.rank-b.rank);
   const leading=ranked[0]?.name||'No ranked club yet';
   const logo=c.logo ? '<img class="competition-logo" src="'+esc(c.logo)+'" alt="'+esc(c.competition_name)+' logo" onerror="this.remove()">' : '';
   const union=c.union ? '<div class="competition-card-union">'+esc(c.union)+'</div>' : '';
   return '<a class="card competition-feature-card" href="leagues/'+encodeURIComponent(c.competition_id)+'.html"><div class="competition-card-top"><span class="competition-number">'+String(i+1).padStart(2,'0')+'</span><span class="competition-country">'+esc(c.country||'International')+'</span></div><div class="competition-card-main"><div class="competition-logo-area">'+logo+'</div><div class="competition-title-row"><div><h3>'+esc(c.competition_name)+'</h3>'+union+'</div></div><div class="competition-card-rule"></div><div class="competition-card-stats"><span><strong>'+memberIds.size+'</strong> clubs</span><span><strong>'+(season||'—')+'</strong> season</span></div></div><div class="competition-card-bottom"><div><span class="competition-leading-label">CURRENT RANKING LEADER</span><strong>'+esc(leading)+'</strong></div><span class="competition-card-arrow" aria-hidden="true">↗</span></div></a>';
- }).join('');
+ }).join('')||'<p class="empty">No competitions match these filters.</p>';
+ }
+ countryFilter.addEventListener('change',draw);divisionFilter.addEventListener('change',draw);
+ reset.addEventListener('click',()=>{countryFilter.value='';divisionFilter.value='';draw();});
+ draw();
 }).catch(e=>{const host=document.getElementById('competitionGrid');if(host)host.innerHTML='<p class="empty">'+esc(e.message)+'</p>';});
