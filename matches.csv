@@ -1230,7 +1230,7 @@ B10-2026-0007,11/09/2026,2026,NCR Big Ten Men's Rugby,D1,purdue_uni,Purdue,weste
 B10-2026-0008,12/09/2026,2026,NCR Big Ten Men's Rugby,D1,ohio_state_uni,Ohio State,penn_state_uni,Penn State,Ohio State University,Columbus,USA,7,14,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0009,12/09/2026,2026,NCR Big Ten Men's Rugby,D1,wisconsin_uni,Wisconsin,iowa_uni,Iowa,University of Wisconsin–Madison,Madison,USA,17,61,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0010,13/09/2026,2026,NCR Big Ten Men's Rugby,D1,notre_dame_uni,Notre Dame,michigan_state_uni,Michigan State,University of Notre Dame,Notre Dame,USA,50,10,FALSE,FALSE,NONE,CONFERENCE
-B10-2026-0011,18/09/2026,2026,NCR Big Ten Men's Rugby,D1,notre_dame_uni,Notre Dame,grand_valley_state_dev_uni,Grand Valley State (Dev),University of Notre Dame,Notre Dame,USA,19,48,FALSE,FALSE,NONE,NON_CONFERENCE
+B10-2026-0011,18/09/2026,2026,NCR Big Ten Men's Rugby,D1,notre_dame_uni,Notre Dame,grand_valley_state_uni,Grand Valley State University Lakers,University of Notre Dame,Notre Dame,USA,19,48,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0012,18/09/2026,2026,NCR Big Ten Men's Rugby,D1,michigan_uni,Michigan,bowling_green_uni,Bowling Green,University of Michigan,Ann Arbor,USA,32,19,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0013,18/09/2026,2026,NCR Big Ten Men's Rugby,D1,indiana_uni,Indiana,purdue_uni,Purdue,Indiana University,Bloomington,USA,43,12,FALSE,FALSE,NONE,CONFERENCE
 B10-2026-0014,18/09/2026,2026,NCR Big Ten Men's Rugby,D1,wisconsin_uni,Wisconsin,louisville_uni,Louisville,University of Wisconsin–Madison,Madison,USA,7,45,FALSE,FALSE,NONE,NON_CONFERENCE
@@ -1241,7 +1241,7 @@ B10-2026-0018,26/09/2026,2026,NCR Big Ten Men's Rugby,D1,michigan_state_uni,Mich
 B10-2026-0019,26/09/2026,2026,NCR Big Ten Men's Rugby,D1,michigan_uni,Michigan,ucla_uni,UCLA,University of Michigan,Ann Arbor,USA,30,33,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0020,26/09/2026,2026,NCR Big Ten Men's Rugby,D1,illinois_uni,Illinois,indiana_uni,Indiana,Florida & Lincoln Playfields,Urbana-Champaign,USA,10,71,FALSE,FALSE,NONE,CONFERENCE
 B10-2026-0021,26/09/2026,2026,NCR Big Ten Men's Rugby,D1,wisconsin_uni,Wisconsin,purdue_uni,Purdue,University of Wisconsin–Madison,Madison,USA,21,17,FALSE,FALSE,NONE,CONFERENCE
-B10-2026-0022,03/10/2026,2026,NCR Big Ten Men's Rugby,D1,michigan_state_uni,Michigan State,grand_valley_state_dev_uni,Grand Valley State (Dev),Michigan State University,East Lansing,USA,31,26,FALSE,FALSE,NONE,NON_CONFERENCE
+B10-2026-0022,03/10/2026,2026,NCR Big Ten Men's Rugby,D1,michigan_state_uni,Michigan State,grand_valley_state_uni,Grand Valley State University Lakers,Michigan State University,East Lansing,USA,31,26,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0023,03/10/2026,2026,NCR Big Ten Men's Rugby,D1,ohio_state_uni,Ohio State,notre_dame_uni,Notre Dame,Ohio State University,Columbus,USA,31,24,FALSE,FALSE,NONE,CONFERENCE
 B10-2026-0024,03/10/2026,2026,NCR Big Ten Men's Rugby,D1,indiana_uni,Indiana,marian_uni,Marian,Indiana University,Bloomington,USA,14,29,FALSE,FALSE,NONE,NON_CONFERENCE
 B10-2026-0025,03/10/2026,2026,NCR Big Ten Men's Rugby,D1,purdue_uni,Purdue,iowa_uni,Iowa,Purdue University,West Lafayette,USA,26,17,FALSE,FALSE,NONE,NON_CONFERENCE
