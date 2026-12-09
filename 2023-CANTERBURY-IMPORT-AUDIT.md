@@ -1,6 +1,6 @@
 # CRFU Bascik Transport Cup — 2023 import audit
 
-Status: partial, 9 December 2026. 34 fixtures committed to matches.csv (26 regular season, 7 non-grand-final postseason, 1 grand final). Do not regard this season as complete. Results can affect subsequent Elo ratings and should be considered provisional until gaps are filled.
+Status: partial, updated 9 December 2026. 65 fixtures in matches.csv (57 regular season, 7 non-grand-final postseason, 1 grand final). Rounds 1–9 are fully reconciled with user-supplied MyTribe screenshots (54 fixtures); rounds 10–11 and the postseason still require full screenshot reconciliation. Do not regard this season as complete. Historical Elo remains provisional until gaps are filled.
 
 ## Sources
 - New Brighton RFC official season summary: https://www.newbrightonrugby.co.nz/assets/Premier-teams-season-stats/SENMATCH2023.pdf (all 14 fixtures; imported totals agree with 356 points for, 272 against).
@@ -26,23 +26,17 @@ These are NOT in matches.csv; orientation below does not imply home side. Round 
 
 | Round | Team | Score | Opponent |
 |---|---|---|---|
-| 1 | Burnside | 22–17 | HSOB (conflicting home indications) |
-| 2 | Marist Albion | 49–14 | Burnside |
-| 3 | Marist Albion | 46–28 | HSOB |
-| 4 | HSOB | 33–29 | Shirley |
-| 4 | Linwood | 57–0 | Christchurch |
-| 4 | Lincoln University | 24–17 | Burnside |
-| 6 | University of Canterbury | 37–35 | HSOB |
-| 6 | Marist Albion | 57–7 | Belfast |
-| 7 | HSOB | 39–27 | Sydenham |
-| 7 | Marist Albion | 38–33 | Shirley |
-| 8 | Sydenham | 82–0 | Christchurch |
-| 9 | HSOB | 24–6 | Belfast |
 | 10 | HSOB | 29–23 | Lincoln University |
 | 11 | HSOB | 34–6 | Christchurch |
 | 11 | Marist Albion | 27–14 | Linwood |
 | 11 | University of Canterbury | 43–31 | Belfast |
-| Unknown | Belfast | 24–7 | Burnside |
 | Semi-final | Linwood | 40–39 | University of Canterbury |
 
 Other fixtures still need score recovery. Christchurch FC's 3 August newsletter gives a 19–25 result on 15 July but the heading names Sumner while the report names Belfast; not imported.
+
+## MyTribe reconciliation — rounds 1–9
+- Source: user-provided screenshots IMG_7398.png–IMG_7406.png (2023 CRFU Metro Men's Premier).
+- 54 results reviewed: 23 matched existing date, home/away and score exactly; 31 new records appended, IDs CHCH-D1-2023-0035–0065. No existing scores required correction.
+- All 12 clubs appear once per round; 54 distinct regular-season pairings. Nine regular fixtures remain missing across rounds 10–11. Existing records and IDs preserved; venue blank for new fixtures because screenshots do not list venues. First-listed team treated as home per prior imports.
+- Earlier unresolved score-only entries for rounds 1–9, including Belfast 24–7 Burnside (round 8), are now resolved and removed from the pending table. Dates for rounds 1–9 are confirmed by screenshots.
+- Data commit: 6906c8e51f3fb0222a8f042ff5da9205bb418bb2.
