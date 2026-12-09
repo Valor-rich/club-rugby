@@ -5,8 +5,8 @@ XVN.load('').then(data=>{window.__xvnData=data;const rows=data.matches.slice().s
 const labels=new Map(data.competitions.map(c=>[c.competition_id,[c.governing_body,c.competition_name].filter(Boolean).join(' · ')]));
 const associations=new Map();
 for(const a of data.matchCompetitions){if(!associations.has(a.match_id))associations.set(a.match_id,new Set());associations.get(a.match_id).add(a.competition_id);}
-const ids=m=>{const primary=leagueCompetition[m.league_id]||data.competitions.find(c=>c.competition_name===m.league_id)?.competition_id;const result=new Set(associations.get(m.match_id)||[]);if(primary)result.add(primary);if(!result.size)result.add('league:'+String(m.league_id||'Unclassified'));return result;};
-for(const m of rows)for(const id of ids(m))if(!labels.has(id))labels.set(id,id.startsWith('league:')?id.slice(7):id);
+const ids=m=>{const primary=XVN.competitionKey(XVN.sourceLeagueIds[m.league_id]||leagueCompetition[m.league_id]||data.sourceCompetitions.find(c=>c.competition_name===m.league_id)?.competition_id);const result=new Set(associations.get(m.match_id)||[]);if(primary)result.add(primary);if(!result.size)result.add('league:'+String(m.league_id||'Unclassified'));return result;};
+for(const m of rows)for(const id of ids(m))if(!labels.has(id))labels.set(id,id.startsWith('league:')?id.slice(7):(data.competitionsById.get(id)?.competition_name||id));
 const countries=new Map(data.competitions.map(c=>[c.competition_id,String(c.country||'').trim()]));
 const optionLabels=[...labels].filter(([id])=>id!=='usa-collegiate-pending').map(([id,label])=>[id,[countries.get(id),label].filter(Boolean).join(' · ')]);
 for(const [id,label] of optionLabels.sort((a,b)=>a[1].localeCompare(b[1])))select.add(new Option(label,id));

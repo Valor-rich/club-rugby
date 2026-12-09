@@ -20,6 +20,21 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
   };
   const aliases = {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','queanbeyan_prem':'queanbeyan_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'};
   const key = id => { const k=String(id ?? '').trim().toLowerCase(); return aliases[k] || k; };
+  // Public lineage only: preserve original competition IDs, match facts and rating pools.
+  const competitionAliases = {'craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
+  const competitionKey = id => competitionAliases[id] || id;
+  const archiveCompetitionIds = new Set(['craa-d1a-pac','usa-collegiate-pending']);
+  const sourceLeagueIds = {'CRAA D1A Mid-South':'craa-d1a-mid-south','CRAA D1A Midwest':'craa-d1a-midwest','CRAA D1A PAC':'craa-d1a-pac','NCR Great Midwest Collegiate Rugby Conference D2':'ncr-great-midwest-d2','NCR Great Midwest Collegiate Rugby Conference D3':'ncr-great-midwest-d3'};
+  const competitionHistoryLabel = id => id==='craa-d1a-mid-south'?'Former Mid-South':id==='ncr-great-midwest-d3'?'Division III':'';
+  function consolidatedMemberships(rows){
+    const out=new Map();
+    for(const m of rows){
+      const cid=competitionKey(m.competition_id),k=JSON.stringify([m.season,key(m.team_id),cid,m.division]);
+      const entry={...m,competition_id:cid,source_competition_id:m.competition_id};
+      if(!out.has(k)||m.competition_id===cid)out.set(k,entry);
+    }
+    return [...out.values()];
+  }
   async function get(url) { const r=await fetch(url,{cache:'no-store'}); if(!r.ok) throw new Error(`Could not load ${url} (${r.status})`); return r; }
   async function load(root='') {
     const [teamRes, metaRes, matchRes, compRes, membershipRes, associationRes] = await Promise.all([
@@ -27,13 +42,20 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       get(`${root}competitions_meta.csv`), get(`${root}team_competitions.csv`), get(`${root}match_competitions.csv`)
     ]);
     const [baseTeams,csv,matches,compCsv,membershipCsv, associationCsv] = await Promise.all([teamRes.json(),metaRes.text(),matchRes.json(),compRes.text(),membershipRes.text(),associationRes.text()]);
-    const metaRows=parseCSV(csv), competitions=parseCSV(compCsv), teamCompetitions=cleanMemberships(parseCSV(membershipCsv)), matchCompetitions=parseCSV(associationCsv);
+    const metaRows=parseCSV(csv), sourceCompetitions=parseCSV(compCsv), sourceMemberships=cleanMemberships(parseCSV(membershipCsv));
+    const competitions=sourceCompetitions.filter(c=>!competitionAliases[c.competition_id]&&!archiveCompetitionIds.has(c.competition_id)).map(c=>{
+      if(c.competition_id==='craa-d1a-midwest')return {...c,description:(c.description||'')+' Includes the former Mid-South conference archive (2021–2023); historical matches retain their original competition designation.'};
+      if(c.competition_id==='ncr-great-midwest-d2')return {...c,description:"Men's Division II and III collegiate XVs; historical divisions and regional groups retained.",format:"Men's Division II and III university rugby"};
+      return c;
+    });
+    const teamCompetitions=consolidatedMemberships(sourceMemberships);
+    const matchCompetitions=parseCSV(associationCsv).map(a=>({...a,source_competition_id:a.competition_id,competition_id:competitionKey(a.competition_id)}));
     const meta=new Map();
     for(const row of metaRows){ const k=key(row.team_id); if(!k) continue; if(meta.has(k)) throw new Error(`Duplicate team_id in teams_meta.csv: ${row.team_id}`); meta.set(k,row); }
-    const competitionsById=new Map(competitions.map(c=>[c.competition_id,c]));
+    const competitionsById=new Map([...sourceCompetitions,...competitions].map(c=>[c.competition_id,c]));
     const currentSeason=Math.max(0,...teamCompetitions.map(m=>Number(m.season)||0));
     const currentMembershipByTeam=new Map();
-    for(const membership of [...teamCompetitions].sort((a,b)=>Number(a.season)-Number(b.season))) {const prev=currentMembershipByTeam.get(key(membership.team_id));if(!prev||Number(membership.season)>Number(prev.season)||prev.competition_id==="usa-collegiate-pending")currentMembershipByTeam.set(key(membership.team_id),membership);}
+    for(const membership of [...sourceMemberships].sort((a,b)=>Number(a.season)-Number(b.season))) {const prev=currentMembershipByTeam.get(key(membership.team_id));if(!prev||Number(membership.season)>Number(prev.season)||prev.competition_id==="usa-collegiate-pending")currentMembershipByTeam.set(key(membership.team_id),{...membership,competition_id:competitionKey(membership.competition_id)});}
     // Old generated data can briefly coexist with newer metadata during publishing.
     const canonicalBaseTeams=new Map();
     for(const base of baseTeams){const k=key(base.team_id);if(!canonicalBaseTeams.has(k)||base.team_id===k)canonicalBaseTeams.set(k,base);}
@@ -42,7 +64,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       if(!m) throw new Error(`No teams_meta.csv row for team_id ${base.team_id}`);
       const membership=currentMembershipByTeam.get(key(base.team_id));
       const competition=competitionsById.get(membership?.competition_id);
-      const affiliations=teamCompetitions.filter(x=>key(x.team_id)===key(base.team_id)&&x.season===membership?.season).map(x=>competitionsById.get(x.competition_id)?.competition_name).filter(Boolean);
+      const affiliations=[...new Set(teamCompetitions.filter(x=>key(x.team_id)===key(base.team_id)&&x.season===membership?.season).map(x=>competitionsById.get(x.competition_id)?.competition_name).filter(Boolean))];
       return {...base, affiliations, wcr_rating:wcrRating(base.global_rating),
         name:m.team_name || base.name, league:competition?.competition_name || m.league_id,
         competition_name:competition?.competition_name || '',
@@ -56,7 +78,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     });
     const byId=new Map(teams.map(t=>[key(t.team_id),t]));
     const metaById=new Map(metaRows.map(row=>[key(row.team_id),row]));
-    return {teams,byId,metaById,matches,metaRows,competitions,competitionsById,teamCompetitions,matchCompetitions,currentSeason,currentMembershipByTeam};
+    return {teams,byId,metaById,matches,metaRows,competitions,sourceCompetitions,competitionsById,teamCompetitions,matchCompetitions,currentSeason,currentMembershipByTeam};
   }
   function teamName(data,id){ return data.byId.get(key(id))?.name || data.metaById.get(key(id))?.team_name || String(id||'Unknown club'); }
   function matchesForTeam(data, teamId){
@@ -69,5 +91,5 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
   }
   function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>data.teamCompetitions.some(m=>key(m.team_id)===key(t.team_id)&&m.competition_id===competitionId&&m.season===data.currentMembershipByTeam.get(key(t.team_id))?.season)).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}
   function membershipsForCompetition(data,competitionId){return data.teamCompetitions.filter(m=>m.competition_id===competitionId).map(m=>({...m,team_name:data.metaById.get(key(m.team_id))?.team_name || m.team_id}));}
-  window.XVN={load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating};
+  window.XVN={load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
 })();
