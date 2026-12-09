@@ -164,7 +164,7 @@
       },
       {
         "date": "2025-10-04",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "29–21",
         "result": "W"
       },
@@ -212,7 +212,7 @@
       },
       {
         "date": "2026-04-25",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "35–21",
         "result": "W"
       },
@@ -254,7 +254,7 @@
       },
       {
         "date": "2026-10-10",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "27–10",
         "result": "W"
       },
@@ -385,7 +385,7 @@
       },
       {
         "date": "2026-02-28",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "18–15",
         "result": "W"
       },
@@ -421,7 +421,7 @@
       },
       {
         "date": "2026-04-18",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "24–31",
         "result": "L"
       },
@@ -816,7 +816,7 @@
       },
       {
         "date": "2025-09-20",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "7–35",
         "result": "L"
       },
@@ -924,7 +924,7 @@
       },
       {
         "date": "2026-11-14",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "34–17",
         "result": "W"
       }
@@ -959,7 +959,7 @@
   },
   {
     "team_id": "life_uni",
-    "name": "Life University Running Eagles",
+    "name": "Life University Running Eagles (Varsity)",
     "slug": "life",
     "rank": 7,
     "league": "CRAA D1A Rugby East",
@@ -968,10 +968,10 @@
     "global_rating": 1841.6932123874444,
     "league_rating": 1678.9855131641834,
     "wcr_rating": 87.72825158812994,
-    "played": 29,
-    "won": 22,
+    "played": 23,
+    "won": 17,
     "drawn": 0,
-    "lost": 7,
+    "lost": 6,
     "form": "WWWLW",
     "logo": "assets/logos/life_university_eagles.png",
     "recent_matches": [
@@ -1066,34 +1066,10 @@
         "result": "L"
       },
       {
-        "date": "2026-09-12",
-        "opponent": "White Plains RFC",
-        "score": "38–16",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "White Plains RFC",
-        "score": "53–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Mystic River Rugby Club",
-        "score": "40–19",
-        "result": "W"
-      },
-      {
         "date": "2026-09-26",
         "opponent": "Millennia Atlantic University Macaws",
         "score": "33–35",
         "result": "L"
-      },
-      {
-        "date": "2026-10-03",
-        "opponent": "Mystic River Rugby Club",
-        "score": "55–12",
-        "result": "W"
       },
       {
         "date": "2026-10-03",
@@ -1105,18 +1081,6 @@
         "date": "2026-10-10",
         "opponent": "Navy Midshipmen",
         "score": "10–27",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-11",
-        "opponent": "New York Athletic Club",
-        "score": "43–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "New York Athletic Club",
-        "score": "19–26",
         "result": "L"
       },
       {
@@ -2413,11 +2377,11 @@
       },
       {
         "year": 2024,
-        "rank": 55
+        "rank": 56
       },
       {
         "year": 2025,
-        "rank": 91
+        "rank": 92
       },
       {
         "year": 2026,
@@ -2520,7 +2484,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 39
+        "rank": 40
       },
       {
         "year": 2025,
@@ -2898,7 +2862,7 @@
       },
       {
         "year": 2025,
-        "rank": 55
+        "rank": 56
       },
       {
         "year": 2026,
@@ -3233,7 +3197,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 46
+        "rank": 47
       },
       {
         "year": 2026,
@@ -3332,11 +3296,11 @@
       },
       {
         "year": 2024,
-        "rank": 33
+        "rank": 34
       },
       {
         "year": 2025,
-        "rank": 72
+        "rank": 73
       },
       {
         "year": 2026,
@@ -3905,7 +3869,7 @@
       },
       {
         "date": "2026-03-21",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "14–31",
         "result": "L"
       },
@@ -3970,11 +3934,11 @@
       },
       {
         "year": 2024,
-        "rank": 62
+        "rank": 63
       },
       {
         "year": 2025,
-        "rank": 86
+        "rank": 87
       },
       {
         "year": 2026,
@@ -4099,7 +4063,7 @@
       },
       {
         "year": 2025,
-        "rank": 34
+        "rank": 35
       },
       {
         "year": 2026,
@@ -4208,7 +4172,7 @@
     "recent_matches": [
       {
         "date": "2025-11-08",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "7–54",
         "result": "L"
       },
@@ -4268,7 +4232,7 @@
       },
       {
         "date": "2026-09-26",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "35–33",
         "result": "W"
       }
@@ -4276,11 +4240,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 105
+        "rank": 106
       },
       {
         "year": 2025,
-        "rank": 137
+        "rank": 138
       },
       {
         "year": 2026,
@@ -4600,11 +4564,11 @@
       },
       {
         "year": 2024,
-        "rank": 42
+        "rank": 43
       },
       {
         "year": 2025,
-        "rank": 44
+        "rank": 45
       },
       {
         "year": 2026,
@@ -5508,7 +5472,7 @@
       },
       {
         "year": 2024,
-        "rank": 32
+        "rank": 33
       },
       {
         "year": 2025,
@@ -6225,7 +6189,7 @@
       },
       {
         "year": 2025,
-        "rank": 48
+        "rank": 49
       },
       {
         "year": 2026,
@@ -6234,10 +6198,81 @@
     ]
   },
   {
+    "team_id": "life_university_prem",
+    "name": "Life University Running Eagles (Men's Club)",
+    "slug": "life-university-running-eagles-men-s-club",
+    "rank": 35,
+    "league": "American Rugby Premiership",
+    "city": "Marietta",
+    "country": "USA",
+    "global_rating": 1671.8050977445746,
+    "league_rating": 1605.2333891216194,
+    "wcr_rating": 72.88883116239549,
+    "played": 6,
+    "won": 5,
+    "drawn": 0,
+    "lost": 1,
+    "form": "WWWWL",
+    "logo": "assets/logos/life_university_eagles.png",
+    "recent_matches": [
+      {
+        "date": "2026-09-12",
+        "opponent": "White Plains RFC",
+        "score": "38–16",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "White Plains RFC",
+        "score": "53–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Mystic River Rugby Club",
+        "score": "40–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-03",
+        "opponent": "Mystic River Rugby Club",
+        "score": "55–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-11",
+        "opponent": "New York Athletic Club",
+        "score": "43–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "New York Athletic Club",
+        "score": "19–26",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2024,
+        "rank": 32
+      },
+      {
+        "year": 2025,
+        "rank": 34
+      },
+      {
+        "year": 2026,
+        "rank": 35
+      }
+    ],
+    "history": []
+  },
+  {
     "team_id": "taieri_prem",
     "name": "Taieri Eels",
     "slug": "taieri-eels",
-    "rank": 35,
+    "rank": 36,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -6456,11 +6491,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 47
+        "rank": 48
       },
       {
         "year": 2026,
-        "rank": 35
+        "rank": 36
       }
     ]
   },
@@ -6468,7 +6503,7 @@
     "team_id": "walsh_uni",
     "name": "Walsh University Cavaliers",
     "slug": "walsh",
-    "rank": 36,
+    "rank": 37,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "North Canton",
     "country": "USA",
@@ -6567,15 +6602,15 @@
       },
       {
         "year": 2024,
-        "rank": 64
+        "rank": 65
       },
       {
         "year": 2025,
-        "rank": 85
+        "rank": 86
       },
       {
         "year": 2026,
-        "rank": 36
+        "rank": 37
       }
     ]
   },
@@ -6583,7 +6618,7 @@
     "team_id": "iowa_state_uni",
     "name": "Iowa State University Cyclones",
     "slug": "iowa-state",
-    "rank": 37,
+    "rank": 38,
     "league": "CRAA D1AA Heart of America",
     "city": "Ames",
     "country": "USA",
@@ -6668,7 +6703,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 37
+        "rank": 38
       }
     ]
   },
@@ -6676,7 +6711,7 @@
     "team_id": "queens_charlotte_uni",
     "name": "Queens University of Charlotte Royals",
     "slug": "queens",
-    "rank": 38,
+    "rank": 39,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Charlotte",
     "country": "USA",
@@ -6803,15 +6838,15 @@
       },
       {
         "year": 2024,
-        "rank": 48
+        "rank": 49
       },
       {
         "year": 2025,
-        "rank": 62
+        "rank": 63
       },
       {
         "year": 2026,
-        "rank": 38
+        "rank": 39
       }
     ]
   },
@@ -6819,7 +6854,7 @@
     "team_id": "ardmore_marist_prem",
     "name": "Ardmore Marist",
     "slug": "ardmore-marist",
-    "rank": 39,
+    "rank": 40,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -7060,15 +7095,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 97
+        "rank": 98
       },
       {
         "year": 2025,
-        "rank": 111
+        "rank": 112
       },
       {
         "year": 2026,
-        "rank": 39
+        "rank": 40
       }
     ]
   },
@@ -7076,7 +7111,7 @@
     "team_id": "harbourhawks_prem",
     "name": "Harbour Hawks",
     "slug": "harbour-hawks",
-    "rank": 40,
+    "rank": 41,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -7307,11 +7342,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 66
+        "rank": 67
       },
       {
         "year": 2026,
-        "rank": 40
+        "rank": 41
       }
     ]
   },
@@ -7319,7 +7354,7 @@
     "team_id": "st_louis_bombers_prem",
     "name": "St. Louis Bombers",
     "slug": "st-louis-bombers",
-    "rank": 41,
+    "rank": 42,
     "league": "MWRU Men's D1",
     "city": "St. Louis",
     "country": "USA",
@@ -7392,7 +7427,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 41
+        "rank": 42
       }
     ]
   },
@@ -7400,7 +7435,7 @@
     "team_id": "grand_canyon_uni",
     "name": "Grand Canyon University Lopes",
     "slug": "grand-canyon",
-    "rank": 42,
+    "rank": 43,
     "league": "CRAA D1A Independent",
     "city": "Phoenix",
     "country": "USA",
@@ -7509,11 +7544,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 68
+        "rank": 69
       },
       {
         "year": 2026,
-        "rank": 42
+        "rank": 43
       }
     ]
   },
@@ -7521,7 +7556,7 @@
     "team_id": "boise_united_prem",
     "name": "Boise United",
     "slug": "boise-united",
-    "rank": 43,
+    "rank": 44,
     "league": "PNW Rugby Premiership",
     "city": "Boise",
     "country": "USA",
@@ -7588,11 +7623,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 54
+        "rank": 55
       },
       {
         "year": 2026,
-        "rank": 43
+        "rank": 44
       }
     ]
   },
@@ -7600,7 +7635,7 @@
     "team_id": "dartmouth_uni",
     "name": "Dartmouth College Big Green",
     "slug": "dartmouth",
-    "rank": 44,
+    "rank": 45,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Hanover",
     "country": "USA",
@@ -7667,11 +7702,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 45
+        "rank": 46
       },
       {
         "year": 2026,
-        "rank": 44
+        "rank": 45
       }
     ]
   },
@@ -7679,7 +7714,7 @@
     "team_id": "belmont_shore_prem",
     "name": "Belmont Shore",
     "slug": "belmont-shore",
-    "rank": 45,
+    "rank": 46,
     "league": "SCRFU SoCal D1",
     "city": "Long Beach",
     "country": "USA",
@@ -7774,7 +7809,7 @@
       },
       {
         "year": 2026,
-        "rank": 45
+        "rank": 46
       }
     ]
   },
@@ -7782,7 +7817,7 @@
     "team_id": "detroit_tradesmen_prem",
     "name": "Detroit Tradesmen",
     "slug": "detroit-tradesmen",
-    "rank": 46,
+    "rank": 47,
     "league": "MWRU Men's D1",
     "city": "Detroit",
     "country": "USA",
@@ -7855,7 +7890,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 46
+        "rank": 47
       }
     ]
   },
@@ -7863,7 +7898,7 @@
     "team_id": "patumahoe_prem",
     "name": "Patumahoe",
     "slug": "patumahoe",
-    "rank": 47,
+    "rank": 48,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -8150,7 +8185,7 @@
       },
       {
         "year": 2026,
-        "rank": 47
+        "rank": 48
       }
     ]
   },
@@ -8158,7 +8193,7 @@
     "team_id": "gordon_prem",
     "name": "Gordon Highlanders",
     "slug": "gordon",
-    "rank": 48,
+    "rank": 49,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -8519,11 +8554,11 @@
       },
       {
         "year": 2025,
-        "rank": 40
+        "rank": 41
       },
       {
         "year": 2026,
-        "rank": 48
+        "rank": 49
       }
     ]
   },
@@ -8531,7 +8566,7 @@
     "team_id": "westbrisbane_prem",
     "name": "Wests Bulldogs",
     "slug": "wests-bulldogs",
-    "rank": 49,
+    "rank": 50,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -8874,7 +8909,7 @@
       },
       {
         "year": 2026,
-        "rank": 49
+        "rank": 50
       }
     ]
   },
@@ -8882,7 +8917,7 @@
     "team_id": "university of canterbury_prem",
     "name": "University of Canterbury",
     "slug": "university-of-canterbury",
-    "rank": 50,
+    "rank": 51,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -9155,11 +9190,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 35
+        "rank": 36
       },
       {
         "year": 2026,
-        "rank": 50
+        "rank": 51
       }
     ]
   },
@@ -9167,7 +9202,7 @@
     "team_id": "marist_prem",
     "name": "Auckland Marist",
     "slug": "marist",
-    "rank": 51,
+    "rank": 52,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -9428,11 +9463,11 @@
       },
       {
         "year": 2025,
-        "rank": 38
+        "rank": 39
       },
       {
         "year": 2026,
-        "rank": 51
+        "rank": 52
       }
     ]
   },
@@ -9440,7 +9475,7 @@
     "team_id": "kaikorai_prem",
     "name": "Kaikorai Demons",
     "slug": "kaikorai-demons",
-    "rank": 52,
+    "rank": 53,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -9673,7 +9708,7 @@
       },
       {
         "year": 2026,
-        "rank": 52
+        "rank": 53
       }
     ]
   },
@@ -9681,7 +9716,7 @@
     "team_id": "lincoln_university_prem",
     "name": "Lincoln University",
     "slug": "lincoln-university",
-    "rank": 53,
+    "rank": 54,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -9958,11 +9993,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 52
+        "rank": 53
       },
       {
         "year": 2026,
-        "rank": 53
+        "rank": 54
       }
     ]
   },
@@ -9970,7 +10005,7 @@
     "team_id": "cal_state_long_beach_uni",
     "name": "Long Beach State Beach",
     "slug": "cal-state-long-beach",
-    "rank": 54,
+    "rank": 55,
     "league": "CRAA D1A California",
     "city": "Long Beach",
     "country": "USA",
@@ -10073,11 +10108,11 @@
       },
       {
         "year": 2025,
-        "rank": 45
+        "rank": 46
       },
       {
         "year": 2026,
-        "rank": 54
+        "rank": 55
       }
     ]
   },
@@ -10085,7 +10120,7 @@
     "team_id": "grammar_tec_prem",
     "name": "Grammar TEC",
     "slug": "grammar-tec",
-    "rank": 55,
+    "rank": 56,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -10342,11 +10377,11 @@
       },
       {
         "year": 2025,
-        "rank": 67
+        "rank": 68
       },
       {
         "year": 2026,
-        "rank": 55
+        "rank": 56
       }
     ]
   },
@@ -10354,7 +10389,7 @@
     "team_id": "east_coast_bays_prem",
     "name": "East Coast Bays",
     "slug": "east-coast-bays",
-    "rank": 56,
+    "rank": 57,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -10444,11 +10479,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 64
+        "rank": 65
       },
       {
         "year": 2026,
-        "rank": 56
+        "rank": 57
       }
     ],
     "history": []
@@ -10457,7 +10492,7 @@
     "team_id": "high school old boys_prem",
     "name": "HSOB Polar Bears",
     "slug": "hsob-polar-bears",
-    "rank": 57,
+    "rank": 58,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -10724,7 +10759,7 @@
       },
       {
         "year": 2026,
-        "rank": 57
+        "rank": 58
       }
     ]
   },
@@ -10732,7 +10767,7 @@
     "team_id": "boston_college_uni",
     "name": "Boston College Eagles",
     "slug": "boston-college-eagles",
-    "rank": 58,
+    "rank": 59,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Chestnut Hill",
     "country": "USA",
@@ -10792,11 +10827,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 81
+        "rank": 82
       },
       {
         "year": 2026,
-        "rank": 58
+        "rank": 59
       }
     ],
     "history": []
@@ -10805,7 +10840,7 @@
     "team_id": "takapuna_prem",
     "name": "Takapuna",
     "slug": "takapuna",
-    "rank": 59,
+    "rank": 60,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -10913,11 +10948,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 39
+        "rank": 40
       },
       {
         "year": 2026,
-        "rank": 59
+        "rank": 60
       }
     ],
     "history": []
@@ -10926,7 +10961,7 @@
     "team_id": "sydney_university_prem",
     "name": "Sydney University",
     "slug": "sydney-university",
-    "rank": 60,
+    "rank": 61,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -11283,15 +11318,15 @@
       },
       {
         "year": 2024,
-        "rank": 52
+        "rank": 53
       },
       {
         "year": 2025,
-        "rank": 79
+        "rank": 80
       },
       {
         "year": 2026,
-        "rank": 60
+        "rank": 61
       }
     ]
   },
@@ -11299,7 +11334,7 @@
     "team_id": "aquinas_uni",
     "name": "Aquinas College Saints",
     "slug": "aquinas",
-    "rank": 61,
+    "rank": 62,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Grand Rapids",
     "country": "USA",
@@ -11366,7 +11401,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 61
+        "rank": 62
       }
     ]
   },
@@ -11374,7 +11409,7 @@
     "team_id": "northern_suburbs_prem",
     "name": "Northern Suburbs",
     "slug": "northern-suburbs",
-    "rank": 62,
+    "rank": 63,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -11727,7 +11762,7 @@
       },
       {
         "year": 2026,
-        "rank": 62
+        "rank": 63
       }
     ]
   },
@@ -11735,7 +11770,7 @@
     "team_id": "colorado_state_uni",
     "name": "Colorado State University Rams",
     "slug": "colorado-state",
-    "rank": 63,
+    "rank": 64,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Fort Collins",
     "country": "USA",
@@ -11778,11 +11813,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 43
+        "rank": 44
       },
       {
         "year": 2026,
-        "rank": 63
+        "rank": 64
       }
     ]
   },
@@ -11790,7 +11825,7 @@
     "team_id": "chicago_griffins_prem",
     "name": "Chicago Griffins",
     "slug": "chicago-griffins",
-    "rank": 64,
+    "rank": 65,
     "league": "MWRU Men's D1",
     "city": "Chicago",
     "country": "USA",
@@ -11863,7 +11898,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 64
+        "rank": 65
       }
     ]
   },
@@ -11871,7 +11906,7 @@
     "team_id": "oklahoma_uni",
     "name": "University of Oklahoma Sooners",
     "slug": "oklahoma",
-    "rank": 65,
+    "rank": 66,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Norman",
     "country": "USA",
@@ -11956,7 +11991,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 65
+        "rank": 66
       }
     ]
   },
@@ -11964,7 +11999,7 @@
     "team_id": "randwick_prem",
     "name": "Randwick",
     "slug": "randwick",
-    "rank": 66,
+    "rank": 67,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -12319,11 +12354,11 @@
       },
       {
         "year": 2025,
-        "rank": 36
+        "rank": 37
       },
       {
         "year": 2026,
-        "rank": 66
+        "rank": 67
       }
     ]
   },
@@ -12331,7 +12366,7 @@
     "team_id": "southern_nazarene_uni",
     "name": "Southern Nazarene University Crimson Storm",
     "slug": "southern-nazarene",
-    "rank": 67,
+    "rank": 68,
     "league": "NCR D1 Independents",
     "city": "Bethany",
     "country": "USA",
@@ -12410,11 +12445,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 81
+        "rank": 82
       },
       {
         "year": 2026,
-        "rank": 67
+        "rank": 68
       }
     ]
   },
@@ -12422,7 +12457,7 @@
     "team_id": "memphis_uni",
     "name": "University of Memphis Tigers",
     "slug": "memphis",
-    "rank": 68,
+    "rank": 69,
     "league": "SEC Rugby Conference",
     "city": "Memphis",
     "country": "USA",
@@ -12489,7 +12524,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 68
+        "rank": 69
       }
     ]
   },
@@ -12497,7 +12532,7 @@
     "team_id": "southernrfc_prem",
     "name": "Southern Magpies",
     "slug": "southern-magpies",
-    "rank": 69,
+    "rank": 70,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -12712,11 +12747,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 56
+        "rank": 57
       },
       {
         "year": 2026,
-        "rank": 69
+        "rank": 70
       }
     ]
   },
@@ -12724,7 +12759,7 @@
     "team_id": "canberra_royals_prem",
     "name": "Canberra Royals",
     "slug": "canberra-royals",
-    "rank": 70,
+    "rank": 71,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -13053,11 +13088,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 41
+        "rank": 42
       },
       {
         "year": 2026,
-        "rank": 70
+        "rank": 71
       }
     ]
   },
@@ -13065,7 +13100,7 @@
     "team_id": "new_brighton_prem",
     "name": "New Brighton",
     "slug": "new-brighton",
-    "rank": 71,
+    "rank": 72,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -13332,11 +13367,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 65
+        "rank": 66
       },
       {
         "year": 2026,
-        "rank": 71
+        "rank": 72
       }
     ]
   },
@@ -13344,7 +13379,7 @@
     "team_id": "bonduniversity_prem",
     "name": "Bond University Bullsharks",
     "slug": "bond-university",
-    "rank": 72,
+    "rank": 73,
     "league": "QPR Hospital Cup",
     "city": "Gold Coast",
     "country": "Australia",
@@ -13665,7 +13700,7 @@
       },
       {
         "year": 2026,
-        "rank": 72
+        "rank": 73
       }
     ]
   },
@@ -13673,7 +13708,7 @@
     "team_id": "davenport_uni",
     "name": "Davenport University Panthers",
     "slug": "davenport",
-    "rank": 73,
+    "rank": 74,
     "league": "CRAA D1A Midwest",
     "city": "Grand Rapids",
     "country": "USA",
@@ -13731,7 +13766,7 @@
       },
       {
         "date": "2026-03-14",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "19–45",
         "result": "L"
       },
@@ -13818,15 +13853,15 @@
       },
       {
         "year": 2024,
-        "rank": 78
+        "rank": 79
       },
       {
         "year": 2025,
-        "rank": 112
+        "rank": 113
       },
       {
         "year": 2026,
-        "rank": 73
+        "rank": 74
       }
     ]
   },
@@ -13834,7 +13869,7 @@
     "team_id": "ohio_state_uni",
     "name": "Ohio State University Buckeyes",
     "slug": "ohio-state",
-    "rank": 74,
+    "rank": 75,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Columbus",
     "country": "USA",
@@ -13856,7 +13891,7 @@
       },
       {
         "date": "2025-10-18",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "16–55",
         "result": "L"
       },
@@ -13971,11 +14006,11 @@
       },
       {
         "year": 2025,
-        "rank": 60
+        "rank": 61
       },
       {
         "year": 2026,
-        "rank": 74
+        "rank": 75
       }
     ]
   },
@@ -13983,7 +14018,7 @@
     "team_id": "florida_state_uni",
     "name": "Florida State University Seminoles",
     "slug": "florida-state-university-seminoles",
-    "rank": 75,
+    "rank": 76,
     "league": "CRAA D1AA Florida",
     "city": "Tallahassee",
     "country": "USA",
@@ -14065,15 +14100,15 @@
       },
       {
         "year": 2024,
-        "rank": 50
-      },
-      {
-        "year": 2025,
         "rank": 51
       },
       {
+        "year": 2025,
+        "rank": 52
+      },
+      {
         "year": 2026,
-        "rank": 75
+        "rank": 76
       }
     ],
     "history": []
@@ -14082,7 +14117,7 @@
     "team_id": "eastbrisbane_prem",
     "name": "Easts Tigers",
     "slug": "easts-tigers",
-    "rank": 76,
+    "rank": 77,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -14409,7 +14444,7 @@
       },
       {
         "year": 2026,
-        "rank": 76
+        "rank": 77
       }
     ]
   },
@@ -14417,7 +14452,7 @@
     "team_id": "utah_uni",
     "name": "University of Utah Utes",
     "slug": "utah",
-    "rank": 77,
+    "rank": 78,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Salt Lake City",
     "country": "USA",
@@ -14504,15 +14539,15 @@
       },
       {
         "year": 2024,
-        "rank": 77
+        "rank": 78
       },
       {
         "year": 2025,
-        "rank": 71
+        "rank": 72
       },
       {
         "year": 2026,
-        "rank": 77
+        "rank": 78
       }
     ]
   },
@@ -14520,7 +14555,7 @@
     "team_id": "belmont_abbey_uni",
     "name": "Belmont Abbey College Crusaders",
     "slug": "belmont-abbey",
-    "rank": 78,
+    "rank": 79,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Belmont",
     "country": "USA",
@@ -14587,15 +14622,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 59
+        "rank": 60
       },
       {
         "year": 2025,
-        "rank": 92
+        "rank": 93
       },
       {
         "year": 2026,
-        "rank": 78
+        "rank": 79
       }
     ]
   },
@@ -14603,7 +14638,7 @@
     "team_id": "texas_tech_uni",
     "name": "Texas Tech University Red Raiders",
     "slug": "texas-tech-university-red-raiders",
-    "rank": 79,
+    "rank": 80,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Lubbock",
     "country": "USA",
@@ -14651,7 +14686,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 79
+        "rank": 80
       }
     ],
     "history": []
@@ -14660,7 +14695,7 @@
     "team_id": "notre_dame_uni",
     "name": "University of Notre Dame Fighting Irish",
     "slug": "notre-dame",
-    "rank": 80,
+    "rank": 81,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Notre Dame",
     "country": "USA",
@@ -14747,7 +14782,7 @@
       },
       {
         "year": 2024,
-        "rank": 35
+        "rank": 36
       },
       {
         "year": 2025,
@@ -14755,7 +14790,7 @@
       },
       {
         "year": 2026,
-        "rank": 80
+        "rank": 81
       }
     ]
   },
@@ -14763,7 +14798,7 @@
     "team_id": "south_carolina_uni",
     "name": "University of South Carolina Gamecocks",
     "slug": "south-carolina",
-    "rank": 81,
+    "rank": 82,
     "league": "SEC Rugby Conference",
     "city": "Columbia",
     "country": "USA",
@@ -14836,7 +14871,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 81
+        "rank": 82
       }
     ]
   },
@@ -14844,7 +14879,7 @@
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
-    "rank": 82,
+    "rank": 83,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -15091,15 +15126,15 @@
       },
       {
         "year": 2024,
-        "rank": 54
+        "rank": 55
       },
       {
         "year": 2025,
-        "rank": 77
+        "rank": 78
       },
       {
         "year": 2026,
-        "rank": 82
+        "rank": 83
       }
     ]
   },
@@ -15107,7 +15142,7 @@
     "team_id": "chicago_blaze_prem",
     "name": "Chicago Blaze",
     "slug": "chicago-blaze",
-    "rank": 83,
+    "rank": 84,
     "league": "MWRU Men's D1",
     "city": "Lemont",
     "country": "USA",
@@ -15174,7 +15209,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 83
+        "rank": 84
       }
     ]
   },
@@ -15182,7 +15217,7 @@
     "team_id": "white_plains_prem",
     "name": "White Plains RFC",
     "slug": "white-plains-rfc",
-    "rank": 84,
+    "rank": 85,
     "league": "American Rugby Premiership",
     "city": "White Plains",
     "country": "USA",
@@ -15198,13 +15233,13 @@
     "recent_matches": [
       {
         "date": "2026-09-12",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Men's Club)",
         "score": "16–38",
         "result": "L"
       },
       {
         "date": "2026-09-19",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Men's Club)",
         "score": "5–53",
         "result": "L"
       },
@@ -15240,11 +15275,11 @@
       },
       {
         "year": 2025,
-        "rank": 37
+        "rank": 38
       },
       {
         "year": 2026,
-        "rank": 84
+        "rank": 85
       }
     ],
     "history": []
@@ -15253,7 +15288,7 @@
     "team_id": "indiana_tech_uni",
     "name": "Indiana Tech Warriors",
     "slug": "indiana-tech",
-    "rank": 85,
+    "rank": 86,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Wayne",
     "country": "USA",
@@ -15332,7 +15367,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 85
+        "rank": 86
       }
     ]
   },
@@ -15340,7 +15375,7 @@
     "team_id": "olympic_club_prem",
     "name": "Olympic Club",
     "slug": "olympic-club",
-    "rank": 86,
+    "rank": 87,
     "league": "NCRFU Men's D1/D2",
     "city": "San Francisco",
     "country": "USA",
@@ -15401,15 +15436,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 38
+        "rank": 39
       },
       {
         "year": 2025,
-        "rank": 57
+        "rank": 58
       },
       {
         "year": 2026,
-        "rank": 86
+        "rank": 87
       }
     ]
   },
@@ -15417,7 +15452,7 @@
     "team_id": "northeastern_uni",
     "name": "Northeastern University Huskies",
     "slug": "northeastern-university-huskies",
-    "rank": 87,
+    "rank": 88,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Boston",
     "country": "USA",
@@ -15477,7 +15512,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 87
+        "rank": 88
       }
     ],
     "history": []
@@ -15486,7 +15521,7 @@
     "team_id": "fairfield_uni",
     "name": "Fairfield University Stags",
     "slug": "fairfield",
-    "rank": 88,
+    "rank": 89,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Fairfield",
     "country": "USA",
@@ -15547,7 +15582,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 88
+        "rank": 89
       }
     ]
   },
@@ -15555,7 +15590,7 @@
     "team_id": "queanbeyan_prem",
     "name": "Queanbeyan Whites",
     "slug": "queanbeyan-whites",
-    "rank": 89,
+    "rank": 90,
     "league": "ACT John I Dent Cup",
     "city": "Queanbeyan",
     "country": "Australia",
@@ -15806,7 +15841,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 89
+        "rank": 90
       }
     ]
   },
@@ -15814,7 +15849,7 @@
     "team_id": "northcote_prem",
     "name": "Northcote",
     "slug": "northcote",
-    "rank": 90,
+    "rank": 91,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -15910,11 +15945,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 61
+        "rank": 62
       },
       {
         "year": 2026,
-        "rank": 90
+        "rank": 91
       }
     ],
     "history": []
@@ -15923,7 +15958,7 @@
     "team_id": "louisville_uni",
     "name": "University of Louisville Cardinals",
     "slug": "louisville",
-    "rank": 91,
+    "rank": 92,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Louisville",
     "country": "USA",
@@ -15984,7 +16019,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 91
+        "rank": 92
       }
     ]
   },
@@ -15992,7 +16027,7 @@
     "team_id": "uqrfc_prem",
     "name": "University of Queensland",
     "slug": "university-of-queensland",
-    "rank": 92,
+    "rank": 93,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -16297,11 +16332,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 99
+        "rank": 100
       },
       {
         "year": 2026,
-        "rank": 92
+        "rank": 93
       }
     ]
   },
@@ -16309,7 +16344,7 @@
     "team_id": "ourfc_prem",
     "name": "Otago University",
     "slug": "otago-university",
-    "rank": 93,
+    "rank": 94,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -16526,11 +16561,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 68
+        "rank": 69
       },
       {
         "year": 2026,
-        "rank": 93
+        "rank": 94
       }
     ]
   },
@@ -16538,7 +16573,7 @@
     "team_id": "rit_uni",
     "name": "Rochester Institute of Technology Tigers",
     "slug": "rochester-institute-of-technology-tigers",
-    "rank": 94,
+    "rank": 95,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Rochester",
     "country": "USA",
@@ -16604,7 +16639,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 94
+        "rank": 95
       }
     ],
     "history": []
@@ -16613,7 +16648,7 @@
     "team_id": "northbrisbane_prem",
     "name": "Norths Eagles",
     "slug": "norths-eagles",
-    "rank": 95,
+    "rank": 96,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -16938,11 +16973,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 113
+        "rank": 114
       },
       {
         "year": 2026,
-        "rank": 95
+        "rank": 96
       }
     ]
   },
@@ -16950,7 +16985,7 @@
     "team_id": "eastwood_prem",
     "name": "Eastwood",
     "slug": "eastwood",
-    "rank": 96,
+    "rank": 97,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -17305,15 +17340,15 @@
       },
       {
         "year": 2024,
-        "rank": 58
+        "rank": 59
       },
       {
         "year": 2025,
-        "rank": 69
+        "rank": 70
       },
       {
         "year": 2026,
-        "rank": 96
+        "rank": 97
       }
     ]
   },
@@ -17321,7 +17356,7 @@
     "team_id": "burnside_prem",
     "name": "Burnside",
     "slug": "burnside",
-    "rank": 97,
+    "rank": 98,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -17594,11 +17629,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 106
+        "rank": 107
       },
       {
         "year": 2026,
-        "rank": 97
+        "rank": 98
       }
     ]
   },
@@ -17606,7 +17641,7 @@
     "team_id": "eagle_rock_prem",
     "name": "Eagle Rock",
     "slug": "eagle-rock",
-    "rank": 98,
+    "rank": 99,
     "league": "SCRFU SoCal D1",
     "city": "Sun Valley",
     "country": "USA",
@@ -17691,11 +17726,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 110
+        "rank": 111
       },
       {
         "year": 2026,
-        "rank": 98
+        "rank": 99
       }
     ]
   },
@@ -17737,7 +17772,7 @@
     "team_id": "north_florida_uni",
     "name": "University of North Florida Ospreys",
     "slug": "university-of-north-florida-ospreys",
-    "rank": 99,
+    "rank": 100,
     "league": "Florida Collegiate Conference D2",
     "city": "Jacksonville",
     "country": "USA",
@@ -17807,15 +17842,15 @@
       },
       {
         "year": 2024,
-        "rank": 108
+        "rank": 109
       },
       {
         "year": 2025,
-        "rank": 140
+        "rank": 141
       },
       {
         "year": 2026,
-        "rank": 99
+        "rank": 100
       }
     ],
     "history": []
@@ -17824,7 +17859,7 @@
     "team_id": "iona_uni",
     "name": "Iona University Gaels",
     "slug": "iona-university-gaels",
-    "rank": 100,
+    "rank": 101,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "New Rochelle",
     "country": "USA",
@@ -17884,7 +17919,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 100
+        "rank": 101
       }
     ],
     "history": []
@@ -17893,7 +17928,7 @@
     "team_id": "siena_uni",
     "name": "Siena University Saints",
     "slug": "siena",
-    "rank": 101,
+    "rank": 102,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Loudonville",
     "country": "USA",
@@ -17954,7 +17989,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 101
+        "rank": 102
       }
     ]
   },
@@ -17962,7 +17997,7 @@
     "team_id": "southbrisbane_prem",
     "name": "Souths Magpies",
     "slug": "souths-magpies",
-    "rank": 102,
+    "rank": 103,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -18267,11 +18302,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 94
+        "rank": 95
       },
       {
         "year": 2026,
-        "rank": 102
+        "rank": 103
       }
     ]
   },
@@ -18279,7 +18314,7 @@
     "team_id": "manurewa_prem",
     "name": "Manurewa",
     "slug": "manurewa",
-    "rank": 103,
+    "rank": 104,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -18540,15 +18575,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 51
+        "rank": 52
       },
       {
         "year": 2025,
-        "rank": 103
+        "rank": 104
       },
       {
         "year": 2026,
-        "rank": 103
+        "rank": 104
       }
     ]
   },
@@ -18556,7 +18591,7 @@
     "team_id": "north_texas_uni",
     "name": "University of North Texas Mean Green",
     "slug": "university-of-north-texas-mean-green",
-    "rank": 104,
+    "rank": 105,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Denton",
     "country": "USA",
@@ -18604,7 +18639,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 104
+        "rank": 105
       }
     ],
     "history": []
@@ -18613,7 +18648,7 @@
     "team_id": "iowa_uni",
     "name": "University of Iowa Hawkeyes",
     "slug": "iowa",
-    "rank": 105,
+    "rank": 106,
     "league": "CRAA D1AA Heart of America",
     "city": "Iowa City",
     "country": "USA",
@@ -18686,7 +18721,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 105
+        "rank": 106
       }
     ]
   },
@@ -18694,7 +18729,7 @@
     "team_id": "manly_prem",
     "name": "Manly Marlins",
     "slug": "manly",
-    "rank": 106,
+    "rank": 107,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -19035,11 +19070,11 @@
       },
       {
         "year": 2025,
-        "rank": 84
+        "rank": 85
       },
       {
         "year": 2026,
-        "rank": 106
+        "rank": 107
       }
     ]
   },
@@ -19047,7 +19082,7 @@
     "team_id": "pakuranga_united_prem",
     "name": "Pakuranga United",
     "slug": "pakuranga-united",
-    "rank": 107,
+    "rank": 108,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -19294,11 +19329,11 @@
       },
       {
         "year": 2025,
-        "rank": 49
+        "rank": 50
       },
       {
         "year": 2026,
-        "rank": 107
+        "rank": 108
       }
     ]
   },
@@ -19306,7 +19341,7 @@
     "team_id": "harvard_uni",
     "name": "Harvard University Crimson",
     "slug": "harvard-university-crimson",
-    "rank": 108,
+    "rank": 109,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Cambridge",
     "country": "USA",
@@ -19366,7 +19401,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 108
+        "rank": 109
       }
     ],
     "history": []
@@ -19375,7 +19410,7 @@
     "team_id": "ucla_uni",
     "name": "UCLA Bruins",
     "slug": "ucla",
-    "rank": 109,
+    "rank": 110,
     "league": "NCR D1 Independents",
     "city": "Los Angeles",
     "country": "USA",
@@ -19504,15 +19539,15 @@
       },
       {
         "year": 2024,
-        "rank": 79
+        "rank": 80
       },
       {
         "year": 2025,
-        "rank": 73
+        "rank": 74
       },
       {
         "year": 2026,
-        "rank": 109
+        "rank": 110
       }
     ]
   },
@@ -19520,7 +19555,7 @@
     "team_id": "uni_north_prem",
     "name": "Uni-North Owls",
     "slug": "uni-north-owls",
-    "rank": 110,
+    "rank": 111,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -19823,7 +19858,7 @@
       },
       {
         "year": 2026,
-        "rank": 110
+        "rank": 111
       }
     ]
   },
@@ -19831,7 +19866,7 @@
     "team_id": "sydenham_prem",
     "name": "Sydenham RC",
     "slug": "sydenham",
-    "rank": 111,
+    "rank": 112,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -20094,11 +20129,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 58
+        "rank": 59
       },
       {
         "year": 2026,
-        "rank": 111
+        "rank": 112
       }
     ]
   },
@@ -20106,7 +20141,7 @@
     "team_id": "sumner_prem",
     "name": "Sumner",
     "slug": "sumner",
-    "rank": 112,
+    "rank": 113,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -20379,11 +20414,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 80
+        "rank": 81
       },
       {
         "year": 2026,
-        "rank": 112
+        "rank": 113
       }
     ]
   },
@@ -20391,7 +20426,7 @@
     "team_id": "kutztown_uni",
     "name": "Kutztown University Golden Bears",
     "slug": "kutztown",
-    "rank": 113,
+    "rank": 114,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Kutztown",
     "country": "USA",
@@ -20488,15 +20523,15 @@
       },
       {
         "year": 2024,
-        "rank": 71
+        "rank": 72
       },
       {
         "year": 2025,
-        "rank": 107
+        "rank": 108
       },
       {
         "year": 2026,
-        "rank": 113
+        "rank": 114
       }
     ]
   },
@@ -20504,7 +20539,7 @@
     "team_id": "gungahlin_prem",
     "name": "Gungahlin Eagles",
     "slug": "gungahlin-eagles",
-    "rank": 114,
+    "rank": 115,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -20805,11 +20840,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 128
+        "rank": 129
       },
       {
         "year": 2026,
-        "rank": 114
+        "rank": 115
       }
     ]
   },
@@ -20817,7 +20852,7 @@
     "team_id": "dunedin_prem",
     "name": "Dunedin Sharks",
     "slug": "dunedin-sharks",
-    "rank": 115,
+    "rank": 116,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -21016,11 +21051,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 42
+        "rank": 43
       },
       {
         "year": 2026,
-        "rank": 115
+        "rank": 116
       }
     ]
   },
@@ -21028,7 +21063,7 @@
     "team_id": "kentucky_uni",
     "name": "University of Kentucky Wildcats",
     "slug": "kentucky",
-    "rank": 116,
+    "rank": 117,
     "league": "SEC Rugby Conference",
     "city": "Lexington",
     "country": "USA",
@@ -21095,7 +21130,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 116
+        "rank": 117
       }
     ]
   },
@@ -21103,7 +21138,7 @@
     "team_id": "arizona_state_uni",
     "name": "Arizona State University Sun Devils",
     "slug": "arizona-state",
-    "rank": 117,
+    "rank": 118,
     "league": "CRAA D1AA Southwest",
     "city": "Tempe",
     "country": "USA",
@@ -21182,15 +21217,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 94
+        "rank": 95
       },
       {
         "year": 2025,
-        "rank": 148
+        "rank": 149
       },
       {
         "year": 2026,
-        "rank": 117
+        "rank": 118
       }
     ]
   },
@@ -21198,7 +21233,7 @@
     "team_id": "buffalo_uni",
     "name": "University at Buffalo Bulls",
     "slug": "university-at-buffalo-bulls",
-    "rank": 118,
+    "rank": 119,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Buffalo",
     "country": "USA",
@@ -21258,7 +21293,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 118
+        "rank": 119
       }
     ],
     "history": []
@@ -21267,7 +21302,7 @@
     "team_id": "bowling_green_uni",
     "name": "Bowling Green State University Falcons",
     "slug": "bowling-green",
-    "rank": 119,
+    "rank": 120,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Bowling Green",
     "country": "USA",
@@ -21322,7 +21357,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 119
+        "rank": 120
       }
     ]
   },
@@ -21330,7 +21365,7 @@
     "team_id": "unc_wilmington_uni",
     "name": "UNC Wilmington Seahawks",
     "slug": "unc-wilmington",
-    "rank": 120,
+    "rank": 121,
     "league": "NCR Southern Rugby Conference",
     "city": "Wilmington",
     "country": "USA",
@@ -21397,7 +21432,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 120
+        "rank": 121
       }
     ]
   },
@@ -21405,7 +21440,7 @@
     "team_id": "lander_uni",
     "name": "Lander University Bearcats",
     "slug": "lander",
-    "rank": 121,
+    "rank": 122,
     "league": "NCR Southern Rugby Conference",
     "city": "Greenwood",
     "country": "USA",
@@ -21454,7 +21489,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 121
+        "rank": 122
       }
     ]
   },
@@ -21462,7 +21497,7 @@
     "team_id": "wayne_state_college_uni",
     "name": "Wayne State College Wildcats",
     "slug": "wayne-state-college-wildcats",
-    "rank": 122,
+    "rank": 123,
     "league": "CRAA D1AA Heart of America",
     "city": "Wayne",
     "country": "USA",
@@ -21516,7 +21551,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 122
+        "rank": 123
       }
     ],
     "history": []
@@ -21525,7 +21560,7 @@
     "team_id": "oregon_uni",
     "name": "University of Oregon Ducks",
     "slug": "university-of-oregon-ducks",
-    "rank": 123,
+    "rank": 124,
     "league": "CRAA D1AA Northwest",
     "city": "Eugene",
     "country": "USA",
@@ -21591,7 +21626,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 123
+        "rank": 124
       }
     ],
     "history": []
@@ -21600,7 +21635,7 @@
     "team_id": "purdue_uni",
     "name": "Purdue University Boilermakers",
     "slug": "purdue",
-    "rank": 124,
+    "rank": 125,
     "league": "NCR Big Ten Men's Rugby",
     "city": "West Lafayette",
     "country": "USA",
@@ -21673,15 +21708,15 @@
       },
       {
         "year": 2024,
-        "rank": 76
+        "rank": 77
       },
       {
         "year": 2025,
-        "rank": 133
+        "rank": 134
       },
       {
         "year": 2026,
-        "rank": 124
+        "rank": 125
       }
     ]
   },
@@ -21689,7 +21724,7 @@
     "team_id": "drury_uni",
     "name": "Drury University Panthers",
     "slug": "drury",
-    "rank": 125,
+    "rank": 126,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Springfield",
     "country": "USA",
@@ -21726,7 +21761,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 125
+        "rank": 126
       }
     ]
   },
@@ -21734,7 +21769,7 @@
     "team_id": "auburn_uni",
     "name": "Auburn University Tigers",
     "slug": "auburn",
-    "rank": 126,
+    "rank": 127,
     "league": "SEC Rugby Conference",
     "city": "Auburn",
     "country": "USA",
@@ -21789,7 +21824,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 126
+        "rank": 127
       }
     ]
   },
@@ -21797,7 +21832,7 @@
     "team_id": "green_island_prem",
     "name": "Green Island Grizzlies",
     "slug": "green-island-grizzlies",
-    "rank": 127,
+    "rank": 128,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -22008,11 +22043,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 89
+        "rank": 90
       },
       {
         "year": 2026,
-        "rank": 127
+        "rank": 128
       }
     ]
   },
@@ -22020,7 +22055,7 @@
     "team_id": "penn_state_uni",
     "name": "Penn State University Nittany Lions",
     "slug": "penn-state",
-    "rank": 128,
+    "rank": 129,
     "league": "CRAA D1A Rugby East",
     "city": "University Park",
     "country": "USA",
@@ -22042,7 +22077,7 @@
       },
       {
         "date": "2025-09-27",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "14–52",
         "result": "L"
       },
@@ -22132,7 +22167,7 @@
       },
       {
         "date": "2026-10-17",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "15–46",
         "result": "L"
       },
@@ -22177,15 +22212,15 @@
       },
       {
         "year": 2024,
-        "rank": 92
+        "rank": 93
       },
       {
         "year": 2025,
-        "rank": 114
+        "rank": 115
       },
       {
         "year": 2026,
-        "rank": 128
+        "rank": 129
       }
     ]
   },
@@ -22193,7 +22228,7 @@
     "team_id": "mary_washington_uni",
     "name": "University of Mary Washington Eagles",
     "slug": "mary-washington",
-    "rank": 129,
+    "rank": 130,
     "league": "CRAA D1A Rugby East",
     "city": "Fredericksburg",
     "country": "USA",
@@ -22233,7 +22268,7 @@
       },
       {
         "date": "2025-10-25",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "3–57",
         "result": "L"
       },
@@ -22299,7 +22334,7 @@
       },
       {
         "date": "2026-10-03",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "22–47",
         "result": "L"
       },
@@ -22338,11 +22373,11 @@
       },
       {
         "year": 2024,
-        "rank": 84
+        "rank": 85
       },
       {
         "year": 2026,
-        "rank": 129
+        "rank": 130
       }
     ]
   },
@@ -22350,7 +22385,7 @@
     "team_id": "san_diego_state_uni",
     "name": "San Diego State University Aztecs",
     "slug": "san-diego-state",
-    "rank": 130,
+    "rank": 131,
     "league": "CRAA D1A California",
     "city": "San Diego",
     "country": "USA",
@@ -22455,15 +22490,15 @@
       },
       {
         "year": 2024,
-        "rank": 86
+        "rank": 87
       },
       {
         "year": 2025,
-        "rank": 132
+        "rank": 133
       },
       {
         "year": 2026,
-        "rank": 130
+        "rank": 131
       }
     ]
   },
@@ -22471,7 +22506,7 @@
     "team_id": "st_thomas_fl_uni",
     "name": "St. Thomas University Bobcats",
     "slug": "st-thomas-fl",
-    "rank": 131,
+    "rank": 132,
     "league": "CRAA D1A Independent",
     "city": "Miami Gardens",
     "country": "USA",
@@ -22529,7 +22564,7 @@
       },
       {
         "date": "2026-03-07",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "7–49",
         "result": "L"
       },
@@ -22588,7 +22623,7 @@
       },
       {
         "year": 2026,
-        "rank": 131
+        "rank": 132
       }
     ]
   },
@@ -22596,7 +22631,7 @@
     "team_id": "silverdale_prem",
     "name": "Silverdale",
     "slug": "silverdale",
-    "rank": 132,
+    "rank": 133,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -22686,11 +22721,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 98
+        "rank": 99
       },
       {
         "year": 2026,
-        "rank": 132
+        "rank": 133
       }
     ],
     "history": []
@@ -22699,7 +22734,7 @@
     "team_id": "duke_uni",
     "name": "Duke University Blue Devils",
     "slug": "duke-university-blue-devils",
-    "rank": 133,
+    "rank": 134,
     "league": "NCR Southern Rugby Conference",
     "city": "Durham",
     "country": "USA",
@@ -22759,7 +22794,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 133
+        "rank": 134
       }
     ],
     "history": []
@@ -22768,7 +22803,7 @@
     "team_id": "sam_houston_state_uni",
     "name": "Sam Houston State University Bearkats",
     "slug": "sam-houston-state-university-bearkats",
-    "rank": 134,
+    "rank": 135,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Huntsville",
     "country": "USA",
@@ -22810,7 +22845,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 134
+        "rank": 135
       }
     ],
     "history": []
@@ -22819,7 +22854,7 @@
     "team_id": "san_jose_state_uni",
     "name": "San Jose State Spartans",
     "slug": "san-jose-state",
-    "rank": 135,
+    "rank": 136,
     "league": "CRAA D1AA Northern California",
     "city": "San Jose",
     "country": "USA",
@@ -22944,15 +22979,15 @@
       },
       {
         "year": 2024,
-        "rank": 37
+        "rank": 38
       },
       {
         "year": 2025,
-        "rank": 63
+        "rank": 64
       },
       {
         "year": 2026,
-        "rank": 135
+        "rank": 136
       }
     ]
   },
@@ -22960,7 +22995,7 @@
     "team_id": "tennessee_uni",
     "name": "University of Tennessee Volunteers",
     "slug": "tennessee",
-    "rank": 136,
+    "rank": 137,
     "league": "SEC Rugby Conference",
     "city": "Knoxville",
     "country": "USA",
@@ -23027,7 +23062,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 136
+        "rank": 137
       }
     ]
   },
@@ -23035,7 +23070,7 @@
     "team_id": "chico_state_uni",
     "name": "Chico State Wildcats",
     "slug": "chico-state",
-    "rank": 137,
+    "rank": 138,
     "league": "CRAA D1AA Northern California",
     "city": "Chico",
     "country": "USA",
@@ -23105,15 +23140,15 @@
       },
       {
         "year": 2024,
-        "rank": 63
+        "rank": 64
       },
       {
         "year": 2025,
-        "rank": 129
+        "rank": 130
       },
       {
         "year": 2026,
-        "rank": 137
+        "rank": 138
       }
     ],
     "history": []
@@ -23122,7 +23157,7 @@
     "team_id": "texas_am_uni",
     "name": "Texas A&M University Aggies",
     "slug": "texas-a-m",
-    "rank": 138,
+    "rank": 139,
     "league": "NCR Lonestar Rugby Conference",
     "city": "College Station",
     "country": "USA",
@@ -23183,7 +23218,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 138
+        "rank": 139
       }
     ]
   },
@@ -23191,7 +23226,7 @@
     "team_id": "kansas_state_uni",
     "name": "Kansas State University Wildcats",
     "slug": "kansas-state",
-    "rank": 139,
+    "rank": 140,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Manhattan",
     "country": "USA",
@@ -23282,7 +23317,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 139
+        "rank": 140
       }
     ]
   },
@@ -23290,7 +23325,7 @@
     "team_id": "fordham_uni",
     "name": "Fordham University Rams",
     "slug": "fordham",
-    "rank": 140,
+    "rank": 141,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Bronx",
     "country": "USA",
@@ -23345,7 +23380,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 140
+        "rank": 141
       }
     ]
   },
@@ -23353,7 +23388,7 @@
     "team_id": "two_blues_prem",
     "name": "Two Blues",
     "slug": "two-blues",
-    "rank": 141,
+    "rank": 142,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -23618,15 +23653,15 @@
       },
       {
         "year": 2024,
-        "rank": 56
+        "rank": 57
       },
       {
         "year": 2025,
-        "rank": 104
+        "rank": 105
       },
       {
         "year": 2026,
-        "rank": 141
+        "rank": 142
       }
     ]
   },
@@ -23634,7 +23669,7 @@
     "team_id": "uc_santa_barbara_uni",
     "name": "UC Santa Barbara Gauchos",
     "slug": "uc-santa-barbara",
-    "rank": 142,
+    "rank": 143,
     "league": "CRAA D1A California",
     "city": "Santa Barbara",
     "country": "USA",
@@ -23747,15 +23782,15 @@
       },
       {
         "year": 2024,
-        "rank": 53
+        "rank": 54
       },
       {
         "year": 2025,
-        "rank": 53
+        "rank": 54
       },
       {
         "year": 2026,
-        "rank": 142
+        "rank": 143
       }
     ]
   },
@@ -23763,7 +23798,7 @@
     "team_id": "wisconsin_uni",
     "name": "University of Wisconsin–Madison Badgers",
     "slug": "wisconsin",
-    "rank": 143,
+    "rank": 144,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Madison",
     "country": "USA",
@@ -23842,15 +23877,15 @@
       },
       {
         "year": 2024,
-        "rank": 36
+        "rank": 37
       },
       {
         "year": 2025,
-        "rank": 59
+        "rank": 60
       },
       {
         "year": 2026,
-        "rank": 143
+        "rank": 144
       }
     ]
   },
@@ -23858,7 +23893,7 @@
     "team_id": "eden_prem",
     "name": "Eden Eagles",
     "slug": "eden",
-    "rank": 144,
+    "rank": 145,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -24119,11 +24154,11 @@
       },
       {
         "year": 2025,
-        "rank": 50
+        "rank": 51
       },
       {
         "year": 2026,
-        "rank": 144
+        "rank": 145
       }
     ]
   },
@@ -24131,7 +24166,7 @@
     "team_id": "georgia_uni",
     "name": "University of Georgia Bulldogs",
     "slug": "georgia",
-    "rank": 145,
+    "rank": 146,
     "league": "SEC Rugby Conference",
     "city": "Athens",
     "country": "USA",
@@ -24186,7 +24221,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 145
+        "rank": 146
       }
     ]
   },
@@ -24194,7 +24229,7 @@
     "team_id": "indiana_uni",
     "name": "Indiana University Hoosiers",
     "slug": "indiana",
-    "rank": 146,
+    "rank": 147,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Bloomington",
     "country": "USA",
@@ -24293,11 +24328,11 @@
       },
       {
         "year": 2025,
-        "rank": 70
+        "rank": 71
       },
       {
         "year": 2026,
-        "rank": 146
+        "rank": 147
       }
     ]
   },
@@ -24305,7 +24340,7 @@
     "team_id": "nyac_prem",
     "name": "New York Athletic Club",
     "slug": "new-york-athletic-club",
-    "rank": 147,
+    "rank": 148,
     "league": "American Rugby Premiership",
     "city": "New York",
     "country": "USA",
@@ -24339,13 +24374,13 @@
       },
       {
         "date": "2026-10-11",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Men's Club)",
         "score": "21–43",
         "result": "L"
       },
       {
         "date": "2026-10-17",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Men's Club)",
         "score": "26–19",
         "result": "W"
       },
@@ -24359,15 +24394,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 95
+        "rank": 96
       },
       {
         "year": 2025,
-        "rank": 138
+        "rank": 139
       },
       {
         "year": 2026,
-        "rank": 147
+        "rank": 148
       }
     ],
     "history": []
@@ -24376,7 +24411,7 @@
     "team_id": "bombay_prem",
     "name": "Bombay",
     "slug": "bombay",
-    "rank": 148,
+    "rank": 149,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -24641,15 +24676,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 46
+        "rank": 47
       },
       {
         "year": 2025,
-        "rank": 87
+        "rank": 88
       },
       {
         "year": 2026,
-        "rank": 148
+        "rank": 149
       }
     ]
   },
@@ -24657,7 +24692,7 @@
     "team_id": "cal_poly_humboldt_uni",
     "name": "Cal Poly Humboldt Lumberjacks",
     "slug": "cal-poly-humboldt-lumberjacks",
-    "rank": 149,
+    "rank": 150,
     "league": "CRAA D1AA Northern California",
     "city": "Arcata",
     "country": "USA",
@@ -24729,7 +24764,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 149
+        "rank": 150
       }
     ],
     "history": []
@@ -24738,7 +24773,7 @@
     "team_id": "indianapolis_impalas_prem",
     "name": "Indianapolis Impalas",
     "slug": "indianapolis-impalas",
-    "rank": 150,
+    "rank": 151,
     "league": "MWRU Men's D1",
     "city": "Indianapolis",
     "country": "USA",
@@ -24805,7 +24840,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 150
+        "rank": 151
       }
     ]
   },
@@ -24813,7 +24848,7 @@
     "team_id": "michigan_uni",
     "name": "University of Michigan Wolverines",
     "slug": "michigan",
-    "rank": 151,
+    "rank": 152,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Ann Arbor",
     "country": "USA",
@@ -24898,15 +24933,15 @@
       },
       {
         "year": 2024,
-        "rank": 80
+        "rank": 81
       },
       {
         "year": 2025,
-        "rank": 101
+        "rank": 102
       },
       {
         "year": 2026,
-        "rank": 151
+        "rank": 152
       }
     ]
   },
@@ -24914,7 +24949,7 @@
     "team_id": "yale_uni",
     "name": "Yale University Bulldogs",
     "slug": "yale-university-bulldogs",
-    "rank": 152,
+    "rank": 153,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "New Haven",
     "country": "USA",
@@ -24974,7 +25009,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 152
+        "rank": 153
       }
     ],
     "history": []
@@ -24983,7 +25018,7 @@
     "team_id": "georgia_tech_uni",
     "name": "Georgia Tech Yellow Jackets",
     "slug": "georgia-tech-yellow-jackets",
-    "rank": 153,
+    "rank": 154,
     "league": "SEC Rugby Conference",
     "city": "Atlanta",
     "country": "USA",
@@ -25044,7 +25079,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 153
+        "rank": 154
       }
     ]
   },
@@ -25052,7 +25087,7 @@
     "team_id": "uconn_uni",
     "name": "University of Connecticut Huskies",
     "slug": "university-of-connecticut-huskies",
-    "rank": 154,
+    "rank": 155,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Storrs",
     "country": "USA",
@@ -25112,7 +25147,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 154
+        "rank": 155
       }
     ],
     "history": []
@@ -25121,7 +25156,7 @@
     "team_id": "cincinnati_wolfhounds_prem",
     "name": "Cincinnati Wolfhounds",
     "slug": "cincinnati-wolfhounds",
-    "rank": 155,
+    "rank": 156,
     "league": "MWRU Men's D1",
     "city": "Cincinnati",
     "country": "USA",
@@ -25188,7 +25223,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 155
+        "rank": 156
       }
     ]
   },
@@ -25196,7 +25231,7 @@
     "team_id": "charlotte_uni",
     "name": "UNC Charlotte 49ers",
     "slug": "charlotte",
-    "rank": 156,
+    "rank": 157,
     "league": "NCR Southern Rugby Conference",
     "city": "Charlotte",
     "country": "USA",
@@ -25263,7 +25298,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 156
+        "rank": 157
       }
     ]
   },
@@ -25271,7 +25306,7 @@
     "team_id": "suburbs_prem",
     "name": "Suburbs",
     "slug": "suburbs",
-    "rank": 157,
+    "rank": 158,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -25510,15 +25545,15 @@
       },
       {
         "year": 2024,
-        "rank": 44
+        "rank": 45
       },
       {
         "year": 2025,
-        "rank": 115
+        "rank": 116
       },
       {
         "year": 2026,
-        "rank": 157
+        "rank": 158
       }
     ]
   },
@@ -25526,7 +25561,7 @@
     "team_id": "texas_uni",
     "name": "University of Texas at Austin Longhorns",
     "slug": "university-of-texas-at-austin-longhorns",
-    "rank": 158,
+    "rank": 159,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Austin",
     "country": "USA",
@@ -25574,7 +25609,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 158
+        "rank": 159
       }
     ],
     "history": []
@@ -25583,7 +25618,7 @@
     "team_id": "cornell_uni",
     "name": "Cornell University Big Red",
     "slug": "cornell-university-big-red",
-    "rank": 159,
+    "rank": 160,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Ithaca",
     "country": "USA",
@@ -25649,7 +25684,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 159
+        "rank": 160
       }
     ],
     "history": []
@@ -25658,7 +25693,7 @@
     "team_id": "wildfires_prem",
     "name": "Hunter Wildfires",
     "slug": "hunter-wildfires",
-    "rank": 160,
+    "rank": 161,
     "league": "SRU Shute Shield",
     "city": "Newcastle",
     "country": "Australia",
@@ -25999,15 +26034,15 @@
       },
       {
         "year": 2024,
-        "rank": 83
+        "rank": 84
       },
       {
         "year": 2025,
-        "rank": 74
+        "rank": 75
       },
       {
         "year": 2026,
-        "rank": 160
+        "rank": 161
       }
     ]
   },
@@ -26015,7 +26050,7 @@
     "team_id": "thomas_more_uni",
     "name": "Thomas More University Saints",
     "slug": "thomas-more",
-    "rank": 161,
+    "rank": 162,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Crestview Hills",
     "country": "USA",
@@ -26070,11 +26105,11 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 49
+        "rank": 50
       },
       {
         "year": 2026,
-        "rank": 161
+        "rank": 162
       }
     ]
   },
@@ -26082,7 +26117,7 @@
     "team_id": "utsa_uni",
     "name": "University of Texas at San Antonio Roadrunners",
     "slug": "university-of-texas-at-san-antonio-roadrunners",
-    "rank": 162,
+    "rank": 163,
     "league": "NCR Lonestar Rugby Conference",
     "city": "San Antonio",
     "country": "USA",
@@ -26124,7 +26159,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 162
+        "rank": 163
       }
     ],
     "history": []
@@ -26133,7 +26168,7 @@
     "team_id": "central_washington_uni",
     "name": "Central Washington University Wildcats",
     "slug": "central-washington-university-wildcats",
-    "rank": 163,
+    "rank": 164,
     "league": "CRAA D1AA Northwest",
     "city": "Ellensburg",
     "country": "USA",
@@ -26197,11 +26232,11 @@
       },
       {
         "year": 2025,
-        "rank": 75
+        "rank": 76
       },
       {
         "year": 2026,
-        "rank": 163
+        "rank": 164
       }
     ],
     "history": []
@@ -26210,7 +26245,7 @@
     "team_id": "mahurangi_prem",
     "name": "Mahurangi",
     "slug": "mahurangi",
-    "rank": 164,
+    "rank": 165,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -26306,11 +26341,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 76
+        "rank": 77
       },
       {
         "year": 2026,
-        "rank": 164
+        "rank": 165
       }
     ],
     "history": []
@@ -26319,7 +26354,7 @@
     "team_id": "air_force_uni",
     "name": "Air Force Falcons",
     "slug": "air-force",
-    "rank": 165,
+    "rank": 166,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Colorado Springs",
     "country": "USA",
@@ -26386,11 +26421,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 136
+        "rank": 137
       },
       {
         "year": 2026,
-        "rank": 165
+        "rank": 166
       }
     ]
   },
@@ -26398,7 +26433,7 @@
     "team_id": "mount_st_marys_uni",
     "name": "Mount St. Mary's University Mountaineers",
     "slug": "mount-st-mary-s",
-    "rank": 166,
+    "rank": 167,
     "league": "CRAA D1A Rugby East",
     "city": "Emmitsburg",
     "country": "USA",
@@ -26444,7 +26479,7 @@
       },
       {
         "date": "2025-11-01",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "14–75",
         "result": "L"
       },
@@ -26486,7 +26521,7 @@
       },
       {
         "date": "2026-04-11",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "5–61",
         "result": "L"
       },
@@ -26528,7 +26563,7 @@
       },
       {
         "date": "2026-11-07",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "7–36",
         "result": "L"
       },
@@ -26551,15 +26586,15 @@
       },
       {
         "year": 2024,
-        "rank": 47
+        "rank": 48
       },
       {
         "year": 2025,
-        "rank": 93
+        "rank": 94
       },
       {
         "year": 2026,
-        "rank": 166
+        "rank": 167
       }
     ]
   },
@@ -26567,7 +26602,7 @@
     "team_id": "kumeu_prem",
     "name": "Kumeu",
     "slug": "kumeu",
-    "rank": 167,
+    "rank": 168,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -26657,11 +26692,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 154
+        "rank": 155
       },
       {
         "year": 2026,
-        "rank": 167
+        "rank": 168
       }
     ],
     "history": []
@@ -26670,7 +26705,7 @@
     "team_id": "wheeling_uni",
     "name": "Wheeling University Cardinals",
     "slug": "wheeling",
-    "rank": 168,
+    "rank": 169,
     "league": "NCR Atlantic Rugby Conference D1",
     "city": "Wheeling",
     "country": "USA",
@@ -26741,11 +26776,11 @@
       },
       {
         "year": 2025,
-        "rank": 83
+        "rank": 84
       },
       {
         "year": 2026,
-        "rank": 168
+        "rank": 169
       }
     ]
   },
@@ -26753,7 +26788,7 @@
     "team_id": "belfast_prem",
     "name": "Belfast Cobras",
     "slug": "belfast",
-    "rank": 169,
+    "rank": 170,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -27020,11 +27055,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 82
+        "rank": 83
       },
       {
         "year": 2026,
-        "rank": 169
+        "rank": 170
       }
     ]
   },
@@ -27032,7 +27067,7 @@
     "team_id": "missouri_uni",
     "name": "University of Missouri Tigers",
     "slug": "missouri",
-    "rank": 170,
+    "rank": 171,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Columbia",
     "country": "USA",
@@ -27117,7 +27152,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 170
+        "rank": 171
       }
     ]
   },
@@ -27125,7 +27160,7 @@
     "team_id": "american_international_uni",
     "name": "American International College Yellow Jackets",
     "slug": "american-international",
-    "rank": 171,
+    "rank": 172,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Springfield",
     "country": "USA",
@@ -27180,7 +27215,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 171
+        "rank": 172
       }
     ]
   },
@@ -27188,7 +27223,7 @@
     "team_id": "uhsp_uni",
     "name": "University of Health Sciences and Pharmacy Eutectics",
     "slug": "university-of-health-sciences-and-pharmacy-eutectics",
-    "rank": 172,
+    "rank": 173,
     "league": "CRAA D1AA Heart of America",
     "city": "St. Louis",
     "country": "USA",
@@ -27236,7 +27271,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 172
+        "rank": 173
       }
     ],
     "history": []
@@ -27245,7 +27280,7 @@
     "team_id": "clemson_uni",
     "name": "Clemson University Tigers",
     "slug": "clemson",
-    "rank": 173,
+    "rank": 174,
     "league": "SEC Rugby Conference",
     "city": "Clemson",
     "country": "USA",
@@ -27312,7 +27347,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 173
+        "rank": 174
       }
     ]
   },
@@ -27320,7 +27355,7 @@
     "team_id": "metropolis_prem",
     "name": "Metropolis",
     "slug": "metropolis",
-    "rank": 174,
+    "rank": 175,
     "league": "MWRU Men's D1",
     "city": "Minneapolis",
     "country": "USA",
@@ -27387,7 +27422,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 174
+        "rank": 175
       }
     ]
   },
@@ -27395,7 +27430,7 @@
     "team_id": "st_thomas_fl_reserves_uni",
     "name": "St. Thomas University Bobcats (D2)",
     "slug": "st-thomas-university-bobcats-d2",
-    "rank": 175,
+    "rank": 176,
     "league": "Florida Collegiate Conference D2",
     "city": "Miami Gardens",
     "country": "USA",
@@ -27461,7 +27496,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 175
+        "rank": 176
       }
     ],
     "history": []
@@ -27470,7 +27505,7 @@
     "team_id": "santa_monica_prem",
     "name": "Santa Monica",
     "slug": "santa-monica",
-    "rank": 176,
+    "rank": 177,
     "league": "SCRFU SoCal D1",
     "city": "Santa Monica",
     "country": "USA",
@@ -27549,11 +27584,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 124
+        "rank": 125
       },
       {
         "year": 2026,
-        "rank": 176
+        "rank": 177
       }
     ]
   },
@@ -27561,7 +27596,7 @@
     "team_id": "iowa_central_uni",
     "name": "Iowa Central Community College Tritons",
     "slug": "iowa-central",
-    "rank": 177,
+    "rank": 178,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Fort Dodge",
     "country": "USA",
@@ -27652,7 +27687,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 177
+        "rank": 178
       }
     ]
   },
@@ -27660,7 +27695,7 @@
     "team_id": "kansas_uni",
     "name": "University of Kansas Jayhawks",
     "slug": "kansas",
-    "rank": 178,
+    "rank": 179,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Lawrence",
     "country": "USA",
@@ -27751,7 +27786,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 178
+        "rank": 179
       }
     ]
   },
@@ -27759,7 +27794,7 @@
     "team_id": "texas_state_uni",
     "name": "Texas State University Bobcats",
     "slug": "texas-state-university-bobcats",
-    "rank": 179,
+    "rank": 180,
     "league": "NCR Lonestar Rugby Conference",
     "city": "San Marcos",
     "country": "USA",
@@ -27807,7 +27842,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 179
+        "rank": 180
       }
     ],
     "history": []
@@ -27816,7 +27851,7 @@
     "team_id": "old_aztecs_prem",
     "name": "Old Aztecs",
     "slug": "old-aztecs",
-    "rank": 180,
+    "rank": 181,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -27901,11 +27936,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 127
+        "rank": 128
       },
       {
         "year": 2026,
-        "rank": 180
+        "rank": 181
       }
     ]
   },
@@ -27913,7 +27948,7 @@
     "team_id": "umass_amherst_uni",
     "name": "UMass Minutemen",
     "slug": "university-of-massachusetts-amherst-minutemen",
-    "rank": 181,
+    "rank": 182,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Amherst",
     "country": "USA",
@@ -27973,7 +28008,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 181
+        "rank": 182
       }
     ],
     "history": []
@@ -27982,7 +28017,7 @@
     "team_id": "manukau_prem",
     "name": "Manukau Rovers",
     "slug": "manukau",
-    "rank": 182,
+    "rank": 183,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -28177,11 +28212,11 @@
       },
       {
         "year": 2024,
-        "rank": 72
+        "rank": 73
       },
       {
         "year": 2026,
-        "rank": 182
+        "rank": 183
       }
     ]
   },
@@ -28189,7 +28224,7 @@
     "team_id": "wyoming_uni",
     "name": "University of Wyoming Cowboys",
     "slug": "wyoming",
-    "rank": 183,
+    "rank": 184,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Laramie",
     "country": "USA",
@@ -28231,11 +28266,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 96
+        "rank": 97
       },
       {
         "year": 2026,
-        "rank": 183
+        "rank": 184
       }
     ],
     "history": []
@@ -28244,7 +28279,7 @@
     "team_id": "suny_oswego_uni",
     "name": "SUNY Oswego Lakers",
     "slug": "suny-oswego-lakers",
-    "rank": 184,
+    "rank": 185,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Oswego",
     "country": "USA",
@@ -28310,7 +28345,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 184
+        "rank": 185
       }
     ],
     "history": []
@@ -28319,7 +28354,7 @@
     "team_id": "christchurch_prem",
     "name": "Christchurch",
     "slug": "christchurch",
-    "rank": 185,
+    "rank": 186,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -28582,11 +28617,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 151
+        "rank": 152
       },
       {
         "year": 2026,
-        "rank": 185
+        "rank": 186
       }
     ]
   },
@@ -28594,7 +28629,7 @@
     "team_id": "colorado_uni",
     "name": "University of Colorado Boulder Buffaloes",
     "slug": "colorado",
-    "rank": 186,
+    "rank": 187,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Boulder",
     "country": "USA",
@@ -28655,11 +28690,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 88
+        "rank": 89
       },
       {
         "year": 2026,
-        "rank": 186
+        "rank": 187
       }
     ]
   },
@@ -28667,7 +28702,7 @@
     "team_id": "tcu_uni",
     "name": "Texas Christian University Horned Frogs",
     "slug": "texas-christian-university-horned-frogs",
-    "rank": 187,
+    "rank": 188,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Fort Worth",
     "country": "USA",
@@ -28709,7 +28744,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 187
+        "rank": 188
       }
     ],
     "history": []
@@ -28718,7 +28753,7 @@
     "team_id": "silicon_valley_prem",
     "name": "Silicon Valley",
     "slug": "silicon-valley",
-    "rank": 188,
+    "rank": 189,
     "league": "NCRFU Men's D1/D2",
     "city": "San Jose",
     "country": "USA",
@@ -28785,11 +28820,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 90
+        "rank": 91
       },
       {
         "year": 2026,
-        "rank": 188
+        "rank": 189
       }
     ]
   },
@@ -28797,7 +28832,7 @@
     "team_id": "principia_uni",
     "name": "Principia College Thunder Chickens",
     "slug": "principia-college-thunder-chickens",
-    "rank": 189,
+    "rank": 190,
     "league": "CRAA D1AA Heart of America",
     "city": "Elsah",
     "country": "USA",
@@ -28839,7 +28874,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 189
+        "rank": 190
       }
     ],
     "history": []
@@ -28848,7 +28883,7 @@
     "team_id": "ave_maria_uni",
     "name": "Ave Maria University Gyrenes",
     "slug": "ave-maria-university-gyrenes",
-    "rank": 190,
+    "rank": 191,
     "league": "Florida Collegiate Conference D2",
     "city": "Ave Maria",
     "country": "USA",
@@ -28902,15 +28937,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 106
+        "rank": 107
       },
       {
         "year": 2025,
-        "rank": 152
+        "rank": 153
       },
       {
         "year": 2026,
-        "rank": 190
+        "rank": 191
       }
     ],
     "history": []
@@ -28919,7 +28954,7 @@
     "team_id": "fresno_state_uni",
     "name": "Fresno State Bulldogs",
     "slug": "fresno-state",
-    "rank": 191,
+    "rank": 192,
     "league": "CRAA D1AA Northern California",
     "city": "Fresno",
     "country": "USA",
@@ -28992,15 +29027,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 73
+        "rank": 74
       },
       {
         "year": 2025,
-        "rank": 97
+        "rank": 98
       },
       {
         "year": 2026,
-        "rank": 191
+        "rank": 192
       }
     ]
   },
@@ -29008,7 +29043,7 @@
     "team_id": "james_madison_uni",
     "name": "James Madison University Dukes",
     "slug": "james-madison-university-dukes",
-    "rank": 192,
+    "rank": 193,
     "league": "NCR Mid-Atlantic Rugby Conference D1AA",
     "city": "Harrisonburg",
     "country": "USA",
@@ -29032,7 +29067,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 192
+        "rank": 193
       }
     ],
     "history": []
@@ -29041,7 +29076,7 @@
     "team_id": "rio_grande_uni",
     "name": "University of Rio Grande RedStorm",
     "slug": "rio-grande",
-    "rank": 193,
+    "rank": 194,
     "league": "NCR Big Rivers Rugby Conference D1",
     "city": "Rio Grande",
     "country": "USA",
@@ -29114,7 +29149,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 193
+        "rank": 194
       }
     ]
   },
@@ -29122,7 +29157,7 @@
     "team_id": "houston_uni",
     "name": "University of Houston Cougars",
     "slug": "university-of-houston-cougars",
-    "rank": 194,
+    "rank": 195,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Houston",
     "country": "USA",
@@ -29158,7 +29193,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 194
+        "rank": 195
       }
     ],
     "history": []
@@ -29167,7 +29202,7 @@
     "team_id": "oceanside_prem",
     "name": "Oceanside Chiefs",
     "slug": "oceanside",
-    "rank": 195,
+    "rank": 196,
     "league": "SCRFU SoCal D1",
     "city": "San Diego",
     "country": "USA",
@@ -29246,7 +29281,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 195
+        "rank": 196
       }
     ]
   },
@@ -29254,7 +29289,7 @@
     "team_id": "florida_uni",
     "name": "University of Florida Gators",
     "slug": "florida",
-    "rank": 196,
+    "rank": 197,
     "league": "CRAA D1AA Florida",
     "city": "Gainesville",
     "country": "USA",
@@ -29335,11 +29370,11 @@
       },
       {
         "year": 2025,
-        "rank": 108
+        "rank": 109
       },
       {
         "year": 2026,
-        "rank": 196
+        "rank": 197
       }
     ]
   },
@@ -29347,7 +29382,7 @@
     "team_id": "richmond_uni",
     "name": "University of Richmond Spiders",
     "slug": "university-of-richmond-spiders",
-    "rank": 197,
+    "rank": 198,
     "league": "NCR Southern Rugby Conference",
     "city": "Richmond",
     "country": "USA",
@@ -29413,7 +29448,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 197
+        "rank": 198
       }
     ],
     "history": []
@@ -29422,7 +29457,7 @@
     "team_id": "claremont_uni",
     "name": "Claremont Colleges Lions",
     "slug": "claremont",
-    "rank": 198,
+    "rank": 199,
     "league": "CRAA D1AA Southwest",
     "city": "Claremont",
     "country": "USA",
@@ -29476,15 +29511,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 91
+        "rank": 92
       },
       {
         "year": 2025,
-        "rank": 135
+        "rank": 136
       },
       {
         "year": 2026,
-        "rank": 198
+        "rank": 199
       }
     ],
     "history": []
@@ -29493,7 +29528,7 @@
     "team_id": "mystic_river_prem",
     "name": "Mystic River Rugby Club",
     "slug": "mystic-river-rugby-club",
-    "rank": 199,
+    "rank": 200,
     "league": "American Rugby Premiership",
     "city": "Malden",
     "country": "USA",
@@ -29521,13 +29556,13 @@
       },
       {
         "date": "2026-09-26",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Men's Club)",
         "score": "19–40",
         "result": "L"
       },
       {
         "date": "2026-10-03",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Men's Club)",
         "score": "12–55",
         "result": "L"
       },
@@ -29555,7 +29590,7 @@
       },
       {
         "year": 2026,
-        "rank": 199
+        "rank": 200
       }
     ],
     "history": []
@@ -29564,7 +29599,7 @@
     "team_id": "tsunami_prem",
     "name": "Eastside Tsunami",
     "slug": "eastside-tsunami",
-    "rank": 200,
+    "rank": 201,
     "league": "PNW Rugby Premiership",
     "city": "Portland",
     "country": "USA",
@@ -29595,11 +29630,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 131
+        "rank": 132
       },
       {
         "year": 2026,
-        "rank": 200
+        "rank": 201
       }
     ]
   },
@@ -29607,7 +29642,7 @@
     "team_id": "smu_uni",
     "name": "Southern Methodist University Mustangs",
     "slug": "southern-methodist-university-mustangs",
-    "rank": 201,
+    "rank": 202,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Dallas",
     "country": "USA",
@@ -29649,7 +29684,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 201
+        "rank": 202
       }
     ],
     "history": []
@@ -29658,7 +29693,7 @@
     "team_id": "uc_san_diego_uni",
     "name": "UC San Diego Tritons",
     "slug": "uc-san-diego-tritons",
-    "rank": 202,
+    "rank": 203,
     "league": "CRAA D1AA Southwest",
     "city": "San Diego",
     "country": "USA",
@@ -29682,7 +29717,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 202
+        "rank": 203
       }
     ],
     "history": []
@@ -29691,7 +29726,7 @@
     "team_id": "santa_clara_uni",
     "name": "Santa Clara University Broncos",
     "slug": "santa-clara",
-    "rank": 203,
+    "rank": 204,
     "league": "CRAA D1A California",
     "city": "Santa Clara",
     "country": "USA",
@@ -29802,15 +29837,15 @@
       },
       {
         "year": 2024,
-        "rank": 89
+        "rank": 90
       },
       {
         "year": 2025,
-        "rank": 144
+        "rank": 145
       },
       {
         "year": 2026,
-        "rank": 203
+        "rank": 204
       }
     ]
   },
@@ -29818,7 +29853,7 @@
     "team_id": "westharbour_prem",
     "name": "West Harbour",
     "slug": "west-harbour",
-    "rank": 204,
+    "rank": 205,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -30155,15 +30190,15 @@
       },
       {
         "year": 2024,
-        "rank": 88
+        "rank": 89
       },
       {
         "year": 2025,
-        "rank": 158
+        "rank": 159
       },
       {
         "year": 2026,
-        "rank": 204
+        "rank": 205
       }
     ]
   },
@@ -30171,7 +30206,7 @@
     "team_id": "south_florida_uni",
     "name": "University of South Florida Bulls",
     "slug": "university-of-south-florida-bulls",
-    "rank": 205,
+    "rank": 206,
     "league": "CRAA D1AA Florida",
     "city": "Tampa",
     "country": "USA",
@@ -30241,15 +30276,15 @@
       },
       {
         "year": 2024,
-        "rank": 34
+        "rank": 35
       },
       {
         "year": 2025,
-        "rank": 95
+        "rank": 96
       },
       {
         "year": 2026,
-        "rank": 205
+        "rank": 206
       }
     ],
     "history": []
@@ -30258,7 +30293,7 @@
     "team_id": "columbia_uni",
     "name": "Columbia University Lions",
     "slug": "columbia-university-lions",
-    "rank": 206,
+    "rank": 207,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "New York",
     "country": "USA",
@@ -30318,7 +30353,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 206
+        "rank": 207
       }
     ],
     "history": []
@@ -30327,7 +30362,7 @@
     "team_id": "pittsburgh_forge_prem",
     "name": "Pittsburgh Forge",
     "slug": "pittsburgh-forge",
-    "rank": 207,
+    "rank": 208,
     "league": "MWRU Men's D1",
     "city": "Pittsburgh",
     "country": "USA",
@@ -30394,7 +30429,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 207
+        "rank": 208
       }
     ]
   },
@@ -30402,7 +30437,7 @@
     "team_id": "coastal_carolina_uni",
     "name": "Coastal Carolina University Chanticleers",
     "slug": "coastal-carolina",
-    "rank": 208,
+    "rank": 209,
     "league": "NCR Southern Rugby Conference",
     "city": "Conway",
     "country": "USA",
@@ -30463,7 +30498,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 208
+        "rank": 209
       }
     ]
   },
@@ -30471,7 +30506,7 @@
     "team_id": "papakura_prem",
     "name": "Papakura",
     "slug": "papakura",
-    "rank": 209,
+    "rank": 210,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -30712,15 +30747,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 74
+        "rank": 75
       },
       {
         "year": 2025,
-        "rank": 130
+        "rank": 131
       },
       {
         "year": 2026,
-        "rank": 209
+        "rank": 210
       }
     ]
   },
@@ -30728,7 +30763,7 @@
     "team_id": "gps_prem",
     "name": "GPS Gallopers",
     "slug": "gps-gallopers",
-    "rank": 210,
+    "rank": 211,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -31033,11 +31068,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 121
+        "rank": 122
       },
       {
         "year": 2026,
-        "rank": 210
+        "rank": 211
       }
     ]
   },
@@ -31045,7 +31080,7 @@
     "team_id": "uc_santa_cruz_uni",
     "name": "UC Santa Cruz Banana Slugs",
     "slug": "uc-santa-cruz",
-    "rank": 211,
+    "rank": 212,
     "league": "CRAA D1A California",
     "city": "Santa Cruz",
     "country": "USA",
@@ -31176,15 +31211,15 @@
       },
       {
         "year": 2024,
-        "rank": 85
+        "rank": 86
       },
       {
         "year": 2025,
-        "rank": 145
+        "rank": 146
       },
       {
         "year": 2026,
-        "rank": 211
+        "rank": 212
       }
     ]
   },
@@ -31192,7 +31227,7 @@
     "team_id": "binghamton_uni",
     "name": "Binghamton University Bearcats",
     "slug": "binghamton-university-bearcats",
-    "rank": 212,
+    "rank": 213,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Vestal",
     "country": "USA",
@@ -31252,7 +31287,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 212
+        "rank": 213
       }
     ],
     "history": []
@@ -31261,7 +31296,7 @@
     "team_id": "loyola_new_orleans_uni",
     "name": "Loyola University New Orleans Wolf Pack",
     "slug": "loyola-university-new-orleans-wolf-pack",
-    "rank": 213,
+    "rank": 214,
     "league": "CRAA D1AA Independent",
     "city": "New Orleans",
     "country": "USA",
@@ -31289,7 +31324,7 @@
       },
       {
         "date": "2026-11-21",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "7–80",
         "result": "L"
       }
@@ -31297,7 +31332,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 213
+        "rank": 214
       }
     ],
     "history": []
@@ -31306,7 +31341,7 @@
     "team_id": "nc_state_uni",
     "name": "North Carolina State University Wolfpack",
     "slug": "north-carolina-state-university-wolfpack",
-    "rank": 214,
+    "rank": 215,
     "league": "NCR Southern Rugby Conference",
     "city": "Raleigh",
     "country": "USA",
@@ -31354,7 +31389,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 214
+        "rank": 215
       }
     ],
     "history": []
@@ -31363,7 +31398,7 @@
     "team_id": "rice_uni",
     "name": "Rice University Owls",
     "slug": "rice-university-owls",
-    "rank": 215,
+    "rank": 216,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Houston",
     "country": "USA",
@@ -31405,7 +31440,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 215
+        "rank": 216
       }
     ],
     "history": []
@@ -31414,7 +31449,7 @@
     "team_id": "appalachian_state_uni",
     "name": "Appalachian State University Mountaineers",
     "slug": "appalachian-state-university-mountaineers",
-    "rank": 216,
+    "rank": 217,
     "league": "NCR Southern Rugby Conference",
     "city": "Boone",
     "country": "USA",
@@ -31468,7 +31503,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 216
+        "rank": 217
       }
     ],
     "history": []
@@ -31477,7 +31512,7 @@
     "team_id": "ole_miss_uni",
     "name": "University of Mississippi Rebels",
     "slug": "university-of-mississippi-rebels",
-    "rank": 217,
+    "rank": 218,
     "league": "SEC Rugby Conference",
     "city": "Oxford",
     "country": "USA",
@@ -31514,7 +31549,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 217
+        "rank": 218
       }
     ]
   },
@@ -31522,7 +31557,7 @@
     "team_id": "syracuse_uni",
     "name": "Syracuse University Orange",
     "slug": "syracuse",
-    "rank": 218,
+    "rank": 219,
     "league": "NCR Liberty Rugby Conference D1",
     "city": "Syracuse",
     "country": "USA",
@@ -31577,7 +31612,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 218
+        "rank": 219
       }
     ]
   },
@@ -31585,7 +31620,7 @@
     "team_id": "vmi_uni",
     "name": "Virginia Military Institute Keydets",
     "slug": "vmi",
-    "rank": 219,
+    "rank": 220,
     "league": "NCR Southern Rugby Conference",
     "city": "Lexington",
     "country": "USA",
@@ -31664,7 +31699,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 219
+        "rank": 220
       }
     ]
   },
@@ -31672,7 +31707,7 @@
     "team_id": "virginia_tech_uni",
     "name": "Virginia Tech Hokies",
     "slug": "virginia-tech",
-    "rank": 220,
+    "rank": 221,
     "league": "NCR Southern Rugby Conference",
     "city": "Blacksburg",
     "country": "USA",
@@ -31737,7 +31772,7 @@
       },
       {
         "year": 2026,
-        "rank": 220
+        "rank": 221
       }
     ]
   },
@@ -31745,7 +31780,7 @@
     "team_id": "northern_iowa_uni",
     "name": "University of Northern Iowa Panthers",
     "slug": "northern-iowa",
-    "rank": 221,
+    "rank": 222,
     "league": "NCR Great Midwest Collegiate Rugby Conference D2",
     "city": "Cedar Falls",
     "country": "USA",
@@ -31770,7 +31805,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 221
+        "rank": 222
       }
     ]
   },
@@ -31778,7 +31813,7 @@
     "team_id": "tennessee_tech_uni",
     "name": "Tennessee Tech University Golden Eagles",
     "slug": "tennessee-tech",
-    "rank": 222,
+    "rank": 223,
     "league": "SEC Rugby Conference",
     "city": "Cookeville",
     "country": "USA",
@@ -31839,7 +31874,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 222
+        "rank": 223
       }
     ]
   },
@@ -31847,7 +31882,7 @@
     "team_id": "utah_state_uni",
     "name": "Utah State University Aggies",
     "slug": "utah-state",
-    "rank": 223,
+    "rank": 224,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Logan",
     "country": "USA",
@@ -31889,11 +31924,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 117
+        "rank": 118
       },
       {
         "year": 2026,
-        "rank": 223
+        "rank": 224
       }
     ],
     "history": []
@@ -31902,7 +31937,7 @@
     "team_id": "weymouth_prem",
     "name": "Weymouth",
     "slug": "weymouth",
-    "rank": 224,
+    "rank": 225,
     "league": "CMRFU McNamara Cup",
     "city": "Auckland",
     "country": "New Zealand",
@@ -32123,7 +32158,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 224
+        "rank": 225
       }
     ]
   },
@@ -32131,7 +32166,7 @@
     "team_id": "waitemata_prem",
     "name": "Waitemata",
     "slug": "waitemata",
-    "rank": 225,
+    "rank": 226,
     "league": "ARU Gallaher Shield",
     "city": "Auckland",
     "country": "New Zealand",
@@ -32388,15 +32423,15 @@
       },
       {
         "year": 2024,
-        "rank": 60
+        "rank": 61
       },
       {
         "year": 2025,
-        "rank": 134
+        "rank": 135
       },
       {
         "year": 2026,
-        "rank": 225
+        "rank": 226
       }
     ]
   },
@@ -32404,7 +32439,7 @@
     "team_id": "valley_kangaroos_prem",
     "name": "Valley Kangaroos",
     "slug": "valley-kangaroos",
-    "rank": 226,
+    "rank": 227,
     "league": "PNW Rugby Premiership",
     "city": "Kent",
     "country": "USA",
@@ -32429,11 +32464,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 122
+        "rank": 123
       },
       {
         "year": 2026,
-        "rank": 226
+        "rank": 227
       }
     ]
   },
@@ -32441,7 +32476,7 @@
     "team_id": "arkansas_uni",
     "name": "University of Arkansas Razorbacks",
     "slug": "arkansas",
-    "rank": 227,
+    "rank": 228,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Fayetteville",
     "country": "USA",
@@ -32538,7 +32573,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 227
+        "rank": 228
       }
     ]
   },
@@ -32546,7 +32581,7 @@
     "team_id": "sunnybank_prem",
     "name": "Sunnybank Dragons",
     "slug": "sunnybank-dragons",
-    "rank": 228,
+    "rank": 229,
     "league": "QPR Hospital Cup",
     "city": "Brisbane",
     "country": "Australia",
@@ -32851,11 +32886,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 139
+        "rank": 140
       },
       {
         "year": 2026,
-        "rank": 228
+        "rank": 229
       }
     ]
   },
@@ -32863,7 +32898,7 @@
     "team_id": "babson_uni",
     "name": "Babson College Beavers",
     "slug": "babson-college-beavers",
-    "rank": 229,
+    "rank": 230,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Wellesley",
     "country": "USA",
@@ -32923,7 +32958,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 229
+        "rank": 230
       }
     ],
     "history": []
@@ -32932,7 +32967,7 @@
     "team_id": "helensville_prem",
     "name": "Helensville",
     "slug": "helensville",
-    "rank": 230,
+    "rank": 231,
     "league": "NHRFU Kennards Hire Premier 1",
     "city": "North Shore",
     "country": "New Zealand",
@@ -33022,11 +33057,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 125
+        "rank": 126
       },
       {
         "year": 2026,
-        "rank": 230
+        "rank": 231
       }
     ],
     "history": []
@@ -33035,7 +33070,7 @@
     "team_id": "cincinnati_uni",
     "name": "University of Cincinnati Bearcats",
     "slug": "cincinnati",
-    "rank": 231,
+    "rank": 232,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Cincinnati",
     "country": "USA",
@@ -33072,7 +33107,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 231
+        "rank": 232
       }
     ]
   },
@@ -33080,7 +33115,7 @@
     "team_id": "kennesaw_uni",
     "name": "Kennesaw State University Owls",
     "slug": "kennesaw",
-    "rank": 232,
+    "rank": 233,
     "league": "SEC Rugby Conference",
     "city": "Kennesaw",
     "country": "USA",
@@ -33117,7 +33152,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 232
+        "rank": 233
       }
     ]
   },
@@ -33125,7 +33160,7 @@
     "team_id": "baylor_uni",
     "name": "Baylor University Bears",
     "slug": "baylor-university-bears",
-    "rank": 233,
+    "rank": 234,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Waco",
     "country": "USA",
@@ -33161,7 +33196,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 233
+        "rank": 234
       }
     ],
     "history": []
@@ -33170,7 +33205,7 @@
     "team_id": "oregon_state_uni",
     "name": "Oregon State University Beavers",
     "slug": "oregon-state-university-beavers",
-    "rank": 234,
+    "rank": 235,
     "league": "CRAA D1AA Northwest",
     "city": "Corvallis",
     "country": "USA",
@@ -33230,7 +33265,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 234
+        "rank": 235
       }
     ],
     "history": []
@@ -33239,7 +33274,7 @@
     "team_id": "minnesota_uni",
     "name": "University of Minnesota Golden Gophers",
     "slug": "university-of-minnesota-golden-gophers",
-    "rank": 235,
+    "rank": 236,
     "league": "CRAA D1AA Heart of America",
     "city": "Minneapolis",
     "country": "USA",
@@ -33299,7 +33334,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 235
+        "rank": 236
       }
     ],
     "history": []
@@ -33308,7 +33343,7 @@
     "team_id": "ut_dallas_uni",
     "name": "University of Texas at Dallas Comets",
     "slug": "university-of-texas-at-dallas-comets",
-    "rank": 236,
+    "rank": 237,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Richardson",
     "country": "USA",
@@ -33356,7 +33391,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 236
+        "rank": 237
       }
     ],
     "history": []
@@ -33365,7 +33400,7 @@
     "team_id": "trine_uni",
     "name": "Trine University Thunder",
     "slug": "trine",
-    "rank": 237,
+    "rank": 238,
     "league": "CRAA D1AA Independent",
     "city": "Angola",
     "country": "USA",
@@ -33402,7 +33437,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 237
+        "rank": 238
       }
     ]
   },
@@ -33410,7 +33445,7 @@
     "team_id": "albany_uni",
     "name": "University at Albany Great Danes",
     "slug": "university-at-albany-great-danes",
-    "rank": 238,
+    "rank": 239,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Albany",
     "country": "USA",
@@ -33476,7 +33511,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 238
+        "rank": 239
       }
     ],
     "history": []
@@ -33485,7 +33520,7 @@
     "team_id": "louisiana_uni",
     "name": "University of Louisiana at Lafayette Ragin' Cajuns",
     "slug": "louisiana",
-    "rank": 239,
+    "rank": 240,
     "league": "SEC Rugby Conference",
     "city": "Baton Rouge",
     "country": "USA",
@@ -33534,7 +33569,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 239
+        "rank": 240
       }
     ]
   },
@@ -33542,7 +33577,7 @@
     "team_id": "virginia_uni",
     "name": "University of Virginia Cavaliers",
     "slug": "university-of-virginia-cavaliers",
-    "rank": 240,
+    "rank": 241,
     "league": "NCR Southern Rugby Conference",
     "city": "Charlottesville",
     "country": "USA",
@@ -33596,7 +33631,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 240
+        "rank": 241
       }
     ],
     "history": []
@@ -33605,7 +33640,7 @@
     "team_id": "alhambra_prem",
     "name": "Alhambra Union Broncos",
     "slug": "alhambra-union-broncos",
-    "rank": 241,
+    "rank": 242,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -33800,11 +33835,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 156
+        "rank": 157
       },
       {
         "year": 2026,
-        "rank": 241
+        "rank": 242
       }
     ]
   },
@@ -33812,7 +33847,7 @@
     "team_id": "michigan_state_uni",
     "name": "Michigan State University Spartans",
     "slug": "michigan-state",
-    "rank": 242,
+    "rank": 243,
     "league": "NCR Big Ten Men's Rugby",
     "city": "East Lansing",
     "country": "USA",
@@ -33913,11 +33948,11 @@
       },
       {
         "year": 2025,
-        "rank": 105
+        "rank": 106
       },
       {
         "year": 2026,
-        "rank": 242
+        "rank": 243
       }
     ]
   },
@@ -33925,7 +33960,7 @@
     "team_id": "princeton_uni",
     "name": "Princeton University Tigers",
     "slug": "princeton-university-tigers",
-    "rank": 243,
+    "rank": 244,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Princeton",
     "country": "USA",
@@ -33979,7 +34014,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 243
+        "rank": 244
       }
     ],
     "history": []
@@ -33988,7 +34023,7 @@
     "team_id": "mckendree_uni",
     "name": "McKendree University Bearcats",
     "slug": "mckendree",
-    "rank": 244,
+    "rank": 245,
     "league": "CRAA D1A Midwest",
     "city": "Lebanon",
     "country": "USA",
@@ -34095,15 +34130,15 @@
       },
       {
         "year": 2024,
-        "rank": 67
+        "rank": 68
       },
       {
         "year": 2025,
-        "rank": 102
+        "rank": 103
       },
       {
         "year": 2026,
-        "rank": 244
+        "rank": 245
       }
     ]
   },
@@ -34111,7 +34146,7 @@
     "team_id": "western_michigan_uni",
     "name": "Western Michigan University Broncos",
     "slug": "western-michigan",
-    "rank": 245,
+    "rank": 246,
     "league": "NCR Mid-American Conference Men's Rugby D1AA",
     "city": "Kalamazoo",
     "country": "USA",
@@ -34172,7 +34207,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 245
+        "rank": 246
       }
     ]
   },
@@ -34180,7 +34215,7 @@
     "team_id": "nazareth_uni",
     "name": "Nazareth University Golden Flyers",
     "slug": "nazareth-university-golden-flyers",
-    "rank": 246,
+    "rank": 247,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Rochester",
     "country": "USA",
@@ -34246,7 +34281,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 246
+        "rank": 247
       }
     ],
     "history": []
@@ -34255,7 +34290,7 @@
     "team_id": "tulane_uni",
     "name": "Tulane University Green Wave",
     "slug": "tulane-university-green-wave",
-    "rank": 247,
+    "rank": 248,
     "league": "SEC Rugby Conference",
     "city": "New Orleans",
     "country": "USA",
@@ -34292,7 +34327,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 247
+        "rank": 248
       }
     ]
   },
@@ -34300,7 +34335,7 @@
     "team_id": "western_districts_prem",
     "name": "Western Districts Lions",
     "slug": "western-districts-lions",
-    "rank": 248,
+    "rank": 249,
     "league": "ACT John I Dent Cup",
     "city": "Canberra",
     "country": "Australia",
@@ -34591,11 +34626,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 119
+        "rank": 120
       },
       {
         "year": 2026,
-        "rank": 248
+        "rank": 249
       }
     ]
   },
@@ -34603,7 +34638,7 @@
     "team_id": "illinois_uni",
     "name": "University of Illinois Urbana-Champaign Fighting Illini",
     "slug": "illinois",
-    "rank": 249,
+    "rank": 250,
     "league": "NCR Big Ten Men's Rugby",
     "city": "Urbana-Champaign",
     "country": "USA",
@@ -34680,15 +34715,15 @@
       },
       {
         "year": 2024,
-        "rank": 40
+        "rank": 41
       },
       {
         "year": 2025,
-        "rank": 109
+        "rank": 110
       },
       {
         "year": 2026,
-        "rank": 249
+        "rank": 250
       }
     ]
   },
@@ -34696,7 +34731,7 @@
     "team_id": "christendom_uni",
     "name": "Christendom College Crusaders",
     "slug": "christendom-college-crusaders",
-    "rank": 250,
+    "rank": 251,
     "league": "NCR Southern Rugby Conference",
     "city": "Front Royal",
     "country": "USA",
@@ -34750,7 +34785,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 250
+        "rank": 251
       }
     ],
     "history": []
@@ -34759,7 +34794,7 @@
     "team_id": "st_edwards_uni",
     "name": "St. Edward's University Hilltoppers",
     "slug": "st-edward-s-university-hilltoppers",
-    "rank": 251,
+    "rank": 252,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Austin",
     "country": "USA",
@@ -34807,7 +34842,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 251
+        "rank": 252
       }
     ],
     "history": []
@@ -34816,7 +34851,7 @@
     "team_id": "william_mary_uni",
     "name": "William & Mary Tribe",
     "slug": "william-mary-tribe",
-    "rank": 252,
+    "rank": 253,
     "league": "NCR Southern Rugby Conference",
     "city": "Williamsburg",
     "country": "USA",
@@ -34876,7 +34911,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 252
+        "rank": 253
       }
     ],
     "history": []
@@ -34885,7 +34920,7 @@
     "team_id": "loyola_marymount_uni",
     "name": "Loyola Marymount University Lions",
     "slug": "loyola-marymount-university-lions",
-    "rank": 253,
+    "rank": 254,
     "league": "CRAA D1AA Southwest",
     "city": "Los Angeles",
     "country": "USA",
@@ -34939,7 +34974,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 253
+        "rank": 254
       }
     ],
     "history": []
@@ -34948,7 +34983,7 @@
     "team_id": "utah_valley_uni",
     "name": "Utah Valley University Wolverines",
     "slug": "utah-valley",
-    "rank": 254,
+    "rank": 255,
     "league": "CRAA D1A Rocky Mountain",
     "city": "Orem",
     "country": "USA",
@@ -35015,11 +35050,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 120
+        "rank": 121
       },
       {
         "year": 2026,
-        "rank": 254
+        "rank": 255
       }
     ]
   },
@@ -35027,7 +35062,7 @@
     "team_id": "southern_virginia_uni",
     "name": "Southern Virginia University Knights",
     "slug": "southern-virginia",
-    "rank": 255,
+    "rank": 256,
     "league": "CRAA D1A Rugby East",
     "city": "Buena Vista",
     "country": "USA",
@@ -35049,7 +35084,7 @@
       },
       {
         "date": "2025-10-11",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "19–59",
         "result": "L"
       },
@@ -35121,7 +35156,7 @@
       },
       {
         "date": "2026-10-31",
-        "opponent": "Life University Running Eagles",
+        "opponent": "Life University Running Eagles (Varsity)",
         "score": "21–54",
         "result": "L"
       },
@@ -35140,11 +35175,11 @@
       },
       {
         "year": 2024,
-        "rank": 57
+        "rank": 58
       },
       {
         "year": 2026,
-        "rank": 255
+        "rank": 256
       }
     ]
   },
@@ -35152,7 +35187,7 @@
     "team_id": "kansas_city_blues_prem",
     "name": "Kansas City Blues",
     "slug": "kansas-city-blues",
-    "rank": 256,
+    "rank": 257,
     "league": "MWRU Men's D1",
     "city": "Kansas City",
     "country": "USA",
@@ -35219,7 +35254,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 256
+        "rank": 257
       }
     ]
   },
@@ -35227,7 +35262,7 @@
     "team_id": "sacramento_state_uni",
     "name": "Sacramento State University Hornets",
     "slug": "sacramento-state",
-    "rank": 257,
+    "rank": 258,
     "league": "CRAA D1A California",
     "city": "Sacramento",
     "country": "USA",
@@ -35346,15 +35381,15 @@
       },
       {
         "year": 2024,
-        "rank": 96
+        "rank": 97
       },
       {
         "year": 2025,
-        "rank": 147
+        "rank": 148
       },
       {
         "year": 2026,
-        "rank": 257
+        "rank": 258
       }
     ]
   },
@@ -35362,7 +35397,7 @@
     "team_id": "southern_districts_prem",
     "name": "Southern Districts",
     "slug": "southern-districts",
-    "rank": 258,
+    "rank": 259,
     "league": "SRU Shute Shield",
     "city": "Sydney",
     "country": "Australia",
@@ -35699,15 +35734,15 @@
       },
       {
         "year": 2024,
-        "rank": 100
+        "rank": 101
       },
       {
         "year": 2025,
-        "rank": 142
+        "rank": 143
       },
       {
         "year": 2026,
-        "rank": 258
+        "rank": 259
       }
     ]
   },
@@ -35715,7 +35750,7 @@
     "team_id": "hampden_sydney_uni",
     "name": "Hampden-Sydney College Tigers",
     "slug": "hampden-sydney-college-tigers",
-    "rank": 259,
+    "rank": 260,
     "league": "NCR Southern Rugby Conference",
     "city": "Hampden-Sydney",
     "country": "USA",
@@ -35775,7 +35810,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 259
+        "rank": 260
       }
     ],
     "history": []
@@ -35784,7 +35819,7 @@
     "team_id": "vanderbilt_uni",
     "name": "Vanderbilt University Commodores",
     "slug": "vanderbilt-university-commodores",
-    "rank": 260,
+    "rank": 261,
     "league": "SEC Rugby Conference",
     "city": "Nashville",
     "country": "USA",
@@ -35839,7 +35874,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 260
+        "rank": 261
       }
     ]
   },
@@ -35847,7 +35882,7 @@
     "team_id": "usc_uni",
     "name": "University of Southern California Trojans",
     "slug": "university-of-southern-california-trojans",
-    "rank": 261,
+    "rank": 262,
     "league": "CRAA D1AA Southwest",
     "city": "Los Angeles",
     "country": "USA",
@@ -35919,7 +35954,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 261
+        "rank": 262
       }
     ],
     "history": []
@@ -35928,7 +35963,7 @@
     "team_id": "north_alabama_uni",
     "name": "University of North Alabama Lions",
     "slug": "university-of-north-alabama-lions",
-    "rank": 262,
+    "rank": 263,
     "league": "SEC Rugby Conference",
     "city": "Florence",
     "country": "USA",
@@ -35983,7 +36018,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 262
+        "rank": 263
       }
     ]
   },
@@ -35991,7 +36026,7 @@
     "team_id": "florida_atlantic_uni",
     "name": "Florida Atlantic University Owls",
     "slug": "florida-atlantic-university-owls",
-    "rank": 263,
+    "rank": 264,
     "league": "CRAA D1AA Florida",
     "city": "Boca Raton",
     "country": "USA",
@@ -36055,15 +36090,15 @@
       },
       {
         "year": 2024,
-        "rank": 90
+        "rank": 91
       },
       {
         "year": 2025,
-        "rank": 161
+        "rank": 162
       },
       {
         "year": 2026,
-        "rank": 263
+        "rank": 264
       }
     ],
     "history": []
@@ -36072,7 +36107,7 @@
     "team_id": "zingari_prem",
     "name": "Zingari Richmond Dragons",
     "slug": "zingari-richmond-dragons",
-    "rank": 264,
+    "rank": 265,
     "league": "ORFU Speight's Championship Shield",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -36277,11 +36312,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 160
+        "rank": 161
       },
       {
         "year": 2026,
-        "rank": 264
+        "rank": 265
       }
     ]
   },
@@ -36289,7 +36324,7 @@
     "team_id": "shirley_prem",
     "name": "Shirley",
     "slug": "shirley",
-    "rank": 265,
+    "rank": 266,
     "league": "CRFU Bascik Transport Cup",
     "city": "Christchurch",
     "country": "New Zealand",
@@ -36552,11 +36587,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 155
+        "rank": 156
       },
       {
         "year": 2026,
-        "rank": 265
+        "rank": 266
       }
     ]
   },
@@ -36564,7 +36599,7 @@
     "team_id": "north_carolina_uni",
     "name": "UNC Chapel Hill Tar Heels",
     "slug": "north-carolina",
-    "rank": 266,
+    "rank": 267,
     "league": "NCR Southern Rugby Conference",
     "city": "Chapel Hill",
     "country": "USA",
@@ -36613,7 +36648,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 266
+        "rank": 267
       }
     ]
   },
@@ -36621,7 +36656,7 @@
     "team_id": "college_of_charleston_uni",
     "name": "College of Charleston Cougars",
     "slug": "college-of-charleston-cougars",
-    "rank": 267,
+    "rank": 268,
     "league": "NCR Southern Rugby Conference",
     "city": "Charleston",
     "country": "USA",
@@ -36681,7 +36716,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 267
+        "rank": 268
       }
     ],
     "history": []
@@ -36690,7 +36725,7 @@
     "team_id": "alabama_uni",
     "name": "University of Alabama Crimson Tide",
     "slug": "alabama",
-    "rank": 268,
+    "rank": 269,
     "league": "SEC Rugby Conference",
     "city": "Tuscaloosa",
     "country": "USA",
@@ -36745,7 +36780,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 268
+        "rank": 269
       }
     ]
   },
@@ -36753,7 +36788,7 @@
     "team_id": "washington_lee_uni",
     "name": "Washington and Lee University Generals",
     "slug": "washington-and-lee-university-generals",
-    "rank": 269,
+    "rank": 270,
     "league": "NCR Southern Rugby Conference",
     "city": "Lexington",
     "country": "USA",
@@ -36801,7 +36836,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 269
+        "rank": 270
       }
     ],
     "history": []
@@ -36810,7 +36845,7 @@
     "team_id": "chuckanut_bay_prem",
     "name": "Chuckanut Bay Geoducks",
     "slug": "chuckanut-bay-geoducks",
-    "rank": 270,
+    "rank": 271,
     "league": "PNW Rugby Premiership",
     "city": "Ferndale",
     "country": "USA",
@@ -36841,11 +36876,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 153
+        "rank": 154
       },
       {
         "year": 2026,
-        "rank": 270
+        "rank": 271
       }
     ]
   },
@@ -36853,7 +36888,7 @@
     "team_id": "santa_rosa_prem",
     "name": "Santa Rosa",
     "slug": "santa-rosa",
-    "rank": 271,
+    "rank": 272,
     "league": "NCRFU Men's D1/D2",
     "city": "Santa Rosa",
     "country": "USA",
@@ -36920,15 +36955,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 82
+        "rank": 83
       },
       {
         "year": 2025,
-        "rank": 123
+        "rank": 124
       },
       {
         "year": 2026,
-        "rank": 271
+        "rank": 272
       }
     ]
   },
@@ -36936,7 +36971,7 @@
     "team_id": "east_palo_alto_prem",
     "name": "East Palo Alto Razorbacks",
     "slug": "east-palo-alto",
-    "rank": 272,
+    "rank": 273,
     "league": "NCRFU Men's D1/D2",
     "city": "East Palo Alto",
     "country": "USA",
@@ -37003,15 +37038,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 75
+        "rank": 76
       },
       {
         "year": 2025,
-        "rank": 126
+        "rank": 127
       },
       {
         "year": 2026,
-        "rank": 272
+        "rank": 273
       }
     ]
   },
@@ -37019,7 +37054,7 @@
     "team_id": "middle_tennessee_uni",
     "name": "Middle Tennessee State University Blue Raiders",
     "slug": "middle-tennessee-state-university-blue-raiders",
-    "rank": 273,
+    "rank": 274,
     "league": "SEC Rugby Conference",
     "city": "Murfreesboro",
     "country": "USA",
@@ -37068,7 +37103,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 273
+        "rank": 274
       }
     ]
   },
@@ -37076,7 +37111,7 @@
     "team_id": "virginia_commonwealth_uni",
     "name": "Virginia Commonwealth University Rams",
     "slug": "virginia-commonwealth-university-rams",
-    "rank": 274,
+    "rank": 275,
     "league": "NCR Southern Rugby Conference",
     "city": "Richmond",
     "country": "USA",
@@ -37124,7 +37159,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 274
+        "rank": 275
       }
     ],
     "history": []
@@ -37133,7 +37168,7 @@
     "team_id": "east_carolina_uni",
     "name": "East Carolina University Pirates",
     "slug": "east-carolina",
-    "rank": 275,
+    "rank": 276,
     "league": "NCR Southern Rugby Conference",
     "city": "Greenville",
     "country": "USA",
@@ -37194,7 +37229,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 275
+        "rank": 276
       }
     ]
   },
@@ -37202,7 +37237,7 @@
     "team_id": "rhode_island_uni",
     "name": "University of Rhode Island Rams",
     "slug": "university-of-rhode-island-rams",
-    "rank": 276,
+    "rank": 277,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Kingston",
     "country": "USA",
@@ -37262,7 +37297,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 276
+        "rank": 277
       }
     ],
     "history": []
@@ -37271,7 +37306,7 @@
     "team_id": "san_jose_prem",
     "name": "San Jose Seahawks",
     "slug": "san-jose",
-    "rank": 277,
+    "rank": 278,
     "league": "NCRFU Men's D1/D2",
     "city": "San Jose",
     "country": "USA",
@@ -37332,11 +37367,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 100
+        "rank": 101
       },
       {
         "year": 2026,
-        "rank": 277
+        "rank": 278
       }
     ]
   },
@@ -37344,7 +37379,7 @@
     "team_id": "niagara_uni",
     "name": "Niagara University Purple Eagles",
     "slug": "niagara-university-purple-eagles",
-    "rank": 278,
+    "rank": 279,
     "league": "NCR Liberty Rugby Conference D1AA",
     "city": "Lewiston",
     "country": "USA",
@@ -37404,7 +37439,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 278
+        "rank": 279
       }
     ],
     "history": []
@@ -37413,7 +37448,7 @@
     "team_id": "central_florida_uni",
     "name": "University of Central Florida Knights",
     "slug": "university-of-central-florida-knights",
-    "rank": 279,
+    "rank": 280,
     "league": "CRAA D1AA Florida",
     "city": "Orlando",
     "country": "USA",
@@ -37477,15 +37512,15 @@
       },
       {
         "year": 2024,
-        "rank": 61
+        "rank": 62
       },
       {
         "year": 2025,
-        "rank": 116
+        "rank": 117
       },
       {
         "year": 2026,
-        "rank": 279
+        "rank": 280
       }
     ],
     "history": []
@@ -37494,7 +37529,7 @@
     "team_id": "western_carolina_uni",
     "name": "Western Carolina University Catamounts",
     "slug": "western-carolina-university-catamounts",
-    "rank": 280,
+    "rank": 281,
     "league": "NCR Southern Rugby Conference",
     "city": "Cullowhee",
     "country": "USA",
@@ -37542,7 +37577,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 280
+        "rank": 281
       }
     ],
     "history": []
@@ -37551,7 +37586,7 @@
     "team_id": "eastern_kentucky_uni",
     "name": "Eastern Kentucky University Colonels",
     "slug": "eastern-kentucky-university-colonels",
-    "rank": 281,
+    "rank": 282,
     "league": "SEC Rugby Conference",
     "city": "Richmond",
     "country": "USA",
@@ -37594,7 +37629,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 281
+        "rank": 282
       }
     ]
   },
@@ -37602,7 +37637,7 @@
     "team_id": "mississippi_state_uni",
     "name": "Mississippi State University Bulldogs",
     "slug": "mississippi-state-university-bulldogs",
-    "rank": 282,
+    "rank": 283,
     "league": "SEC Rugby Conference",
     "city": "Starkville",
     "country": "USA",
@@ -37645,7 +37680,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 282
+        "rank": 283
       }
     ]
   },
@@ -37653,7 +37688,7 @@
     "team_id": "orsu_jesters_prem",
     "name": "Portland Jesters",
     "slug": "orsu-jesters",
-    "rank": 283,
+    "rank": 284,
     "league": "PNW Rugby Premiership",
     "city": "West Linn",
     "country": "USA",
@@ -37678,11 +37713,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 165
+        "rank": 166
       },
       {
         "year": 2026,
-        "rank": 283
+        "rank": 284
       }
     ]
   },
@@ -37690,7 +37725,7 @@
     "team_id": "louisiana_tech_uni",
     "name": "Louisiana Tech University Bulldogs",
     "slug": "louisiana-tech-university-bulldogs",
-    "rank": 284,
+    "rank": 285,
     "league": "SEC Rugby Conference",
     "city": "Ruston",
     "country": "USA",
@@ -37721,7 +37756,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 284
+        "rank": 285
       }
     ]
   },
@@ -37729,7 +37764,7 @@
     "team_id": "washington_uni",
     "name": "University of Washington Huskies",
     "slug": "university-of-washington-huskies",
-    "rank": 285,
+    "rank": 286,
     "league": "CRAA D1AA Northwest",
     "city": "Seattle",
     "country": "USA",
@@ -37795,7 +37830,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 285
+        "rank": 286
       }
     ],
     "history": []
@@ -37804,7 +37839,7 @@
     "team_id": "oklahoma_state_uni",
     "name": "Oklahoma State University Cowboys",
     "slug": "oklahoma-state",
-    "rank": 286,
+    "rank": 287,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Stillwater",
     "country": "USA",
@@ -37883,7 +37918,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 286
+        "rank": 287
       }
     ]
   },
@@ -37891,7 +37926,7 @@
     "team_id": "marist_uni",
     "name": "Marist University Red Foxes",
     "slug": "marist-university-red-foxes",
-    "rank": 287,
+    "rank": 288,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Poughkeepsie",
     "country": "USA",
@@ -37951,7 +37986,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 287
+        "rank": 288
       }
     ],
     "history": []
@@ -37960,7 +37995,7 @@
     "team_id": "embry_riddle_uni",
     "name": "Embry-Riddle Aeronautical University Eagles",
     "slug": "embry-riddle-aeronautical-university-eagles",
-    "rank": 288,
+    "rank": 289,
     "league": "Florida Collegiate Conference D2",
     "city": "Daytona Beach",
     "country": "USA",
@@ -38020,11 +38055,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 168
+        "rank": 169
       },
       {
         "year": 2026,
-        "rank": 288
+        "rank": 289
       }
     ],
     "history": []
@@ -38033,7 +38068,7 @@
     "team_id": "stony_brook_uni",
     "name": "Stony Brook University Seawolves",
     "slug": "stony-brook-university-seawolves",
-    "rank": 289,
+    "rank": 290,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Stony Brook",
     "country": "USA",
@@ -38099,7 +38134,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 289
+        "rank": 290
       }
     ],
     "history": []
@@ -38108,7 +38143,7 @@
     "team_id": "eckerd_uni",
     "name": "Eckerd College Tritons",
     "slug": "eckerd-college-tritons",
-    "rank": 290,
+    "rank": 291,
     "league": "Florida Collegiate Conference D2",
     "city": "St. Petersburg",
     "country": "USA",
@@ -38156,15 +38191,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 98
+        "rank": 99
       },
       {
         "year": 2025,
-        "rank": 141
+        "rank": 142
       },
       {
         "year": 2026,
-        "rank": 290
+        "rank": 291
       }
     ],
     "history": []
@@ -38173,7 +38208,7 @@
     "team_id": "uc_davis_uni",
     "name": "UC Davis Aggies",
     "slug": "uc-davis",
-    "rank": 291,
+    "rank": 292,
     "league": "CRAA D1A California",
     "city": "Davis",
     "country": "USA",
@@ -38268,15 +38303,15 @@
       },
       {
         "year": 2024,
-        "rank": 66
+        "rank": 67
       },
       {
         "year": 2025,
-        "rank": 149
+        "rank": 150
       },
       {
         "year": 2026,
-        "rank": 291
+        "rank": 292
       }
     ]
   },
@@ -38284,7 +38319,7 @@
     "team_id": "angelo_state_uni",
     "name": "Angelo State University Rams",
     "slug": "angelo-state-university-rams",
-    "rank": 292,
+    "rank": 293,
     "league": "NCR Lonestar Rugby Conference",
     "city": "San Angelo",
     "country": "USA",
@@ -38326,7 +38361,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 292
+        "rank": 293
       }
     ],
     "history": []
@@ -38335,7 +38370,7 @@
     "team_id": "miami_uni",
     "name": "University of Miami Hurricanes",
     "slug": "university-of-miami-hurricanes",
-    "rank": 293,
+    "rank": 294,
     "league": "Florida Collegiate Conference D2",
     "city": "Coral Gables",
     "country": "USA",
@@ -38389,15 +38424,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 102
+        "rank": 103
       },
       {
         "year": 2025,
-        "rank": 163
+        "rank": 164
       },
       {
         "year": 2026,
-        "rank": 293
+        "rank": 294
       }
     ],
     "history": []
@@ -38406,7 +38441,7 @@
     "team_id": "roanoke_uni",
     "name": "Roanoke College Maroons",
     "slug": "roanoke-college-maroons",
-    "rank": 294,
+    "rank": 295,
     "league": "NCR Southern Rugby Conference",
     "city": "Salem",
     "country": "USA",
@@ -38430,7 +38465,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 294
+        "rank": 295
       }
     ],
     "history": []
@@ -38439,7 +38474,7 @@
     "team_id": "nevada_reno_uni",
     "name": "University of Nevada Wolf Pack",
     "slug": "nevada-reno",
-    "rank": 295,
+    "rank": 296,
     "league": "CRAA D1AA Northern California",
     "city": "Reno",
     "country": "USA",
@@ -38506,15 +38541,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 103
+        "rank": 104
       },
       {
         "year": 2025,
-        "rank": 166
+        "rank": 167
       },
       {
         "year": 2026,
-        "rank": 295
+        "rank": 296
       }
     ]
   },
@@ -38522,7 +38557,7 @@
     "team_id": "san_francisco_state_uni",
     "name": "San Francisco State Gators",
     "slug": "san-francisco-state",
-    "rank": 296,
+    "rank": 297,
     "league": "CRAA D1AA Northern California",
     "city": "San Francisco",
     "country": "USA",
@@ -38588,15 +38623,15 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 104
+        "rank": 105
       },
       {
         "year": 2025,
-        "rank": 157
+        "rank": 158
       },
       {
         "year": 2026,
-        "rank": 296
+        "rank": 297
       }
     ],
     "history": []
@@ -38605,7 +38640,7 @@
     "team_id": "tacoma_nomads_prem",
     "name": "Tacoma Nomads",
     "slug": "tacoma-nomads",
-    "rank": 297,
+    "rank": 298,
     "league": "PNW Rugby Premiership",
     "city": "Tacoma",
     "country": "USA",
@@ -38636,11 +38671,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 164
+        "rank": 165
       },
       {
         "year": 2026,
-        "rank": 297
+        "rank": 298
       }
     ]
   },
@@ -38648,7 +38683,7 @@
     "team_id": "unc_greensboro_uni",
     "name": "UNC Greensboro Spartans",
     "slug": "unc-greensboro-spartans",
-    "rank": 298,
+    "rank": 299,
     "league": "NCR Southern Rugby Conference",
     "city": "Greensboro",
     "country": "USA",
@@ -38702,7 +38737,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 298
+        "rank": 299
       }
     ],
     "history": []
@@ -38711,7 +38746,7 @@
     "team_id": "north_georgia_uni",
     "name": "University of North Georgia Nighthawks",
     "slug": "university-of-north-georgia-nighthawks",
-    "rank": 299,
+    "rank": 300,
     "league": "SEC Rugby Conference",
     "city": "Dahlonega",
     "country": "USA",
@@ -38742,7 +38777,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 299
+        "rank": 300
       }
     ]
   },
@@ -38750,7 +38785,7 @@
     "team_id": "western_kentucky_uni",
     "name": "Western Kentucky University Hilltoppers",
     "slug": "western-kentucky-university-hilltoppers",
-    "rank": 300,
+    "rank": 301,
     "league": "SEC Rugby Conference",
     "city": "Bowling Green",
     "country": "USA",
@@ -38787,7 +38822,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 300
+        "rank": 301
       }
     ]
   },
@@ -38795,7 +38830,7 @@
     "team_id": "citadel_uni",
     "name": "The Citadel Bulldogs",
     "slug": "the-citadel-bulldogs",
-    "rank": 301,
+    "rank": 302,
     "league": "NCR Southern Rugby Conference",
     "city": "Charleston",
     "country": "USA",
@@ -38861,7 +38896,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 301
+        "rank": 302
       }
     ],
     "history": []
@@ -38870,7 +38905,7 @@
     "team_id": "radford_uni",
     "name": "Radford University Highlanders",
     "slug": "radford-university-highlanders",
-    "rank": 302,
+    "rank": 303,
     "league": "NCR Southern Rugby Conference",
     "city": "Radford",
     "country": "USA",
@@ -38924,7 +38959,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 302
+        "rank": 303
       }
     ],
     "history": []
@@ -38933,7 +38968,7 @@
     "team_id": "sacramento_prem",
     "name": "Sacramento",
     "slug": "sacramento",
-    "rank": 303,
+    "rank": 304,
     "league": "NCRFU Men's D1/D2",
     "city": "Sacramento",
     "country": "USA",
@@ -38988,7 +39023,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 303
+        "rank": 304
       }
     ]
   },
@@ -38996,7 +39031,7 @@
     "team_id": "emory_henry_uni",
     "name": "Emory & Henry University Wasps",
     "slug": "emory-henry-university-wasps",
-    "rank": 304,
+    "rank": 305,
     "league": "NCR Southern Rugby Conference",
     "city": "Emory",
     "country": "USA",
@@ -39050,7 +39085,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 304
+        "rank": 305
       }
     ],
     "history": []
@@ -39059,7 +39094,7 @@
     "team_id": "university_of_dallas_uni",
     "name": "University of Dallas Crusaders",
     "slug": "university-of-dallas-crusaders",
-    "rank": 305,
+    "rank": 306,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Irving",
     "country": "USA",
@@ -39101,7 +39136,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 305
+        "rank": 306
       }
     ],
     "history": []
@@ -39110,7 +39145,7 @@
     "team_id": "southeastern_louisiana_uni",
     "name": "Southeastern Louisiana University Lions",
     "slug": "southeastern-louisiana-university-lions",
-    "rank": 306,
+    "rank": 307,
     "league": "SEC Rugby Conference",
     "city": "Hammond",
     "country": "USA",
@@ -39153,7 +39188,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 306
+        "rank": 307
       }
     ]
   },
@@ -39161,7 +39196,7 @@
     "team_id": "bend_roughriders_prem",
     "name": "Bend Roughriders",
     "slug": "bend-roughriders",
-    "rank": 307,
+    "rank": 308,
     "league": "PNW Rugby Premiership",
     "city": "Bend",
     "country": "USA",
@@ -39192,11 +39227,11 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 167
+        "rank": 168
       },
       {
         "year": 2026,
-        "rank": 307
+        "rank": 308
       }
     ]
   },
@@ -39204,7 +39239,7 @@
     "team_id": "texas_am_corpus_christi_uni",
     "name": "Texas A&M University–Corpus Christi Islanders",
     "slug": "texas-a-m-university-corpus-christi-islanders",
-    "rank": 308,
+    "rank": 309,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Corpus Christi",
     "country": "USA",
@@ -39246,7 +39281,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 308
+        "rank": 309
       }
     ],
     "history": []
@@ -39255,7 +39290,7 @@
     "team_id": "sewanee_uni",
     "name": "Sewanee Tigers",
     "slug": "sewanee-tigers",
-    "rank": 309,
+    "rank": 310,
     "league": "SEC Rugby Conference",
     "city": "Sewanee",
     "country": "USA",
@@ -39298,7 +39333,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 309
+        "rank": 310
       }
     ]
   },
@@ -39306,7 +39341,7 @@
     "team_id": "wake_forest_uni",
     "name": "Wake Forest University Demon Deacons",
     "slug": "wake-forest-university-demon-deacons",
-    "rank": 310,
+    "rank": 311,
     "league": "NCR Southern Rugby Conference",
     "city": "Winston-Salem",
     "country": "USA",
@@ -39354,7 +39389,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 310
+        "rank": 311
       }
     ],
     "history": []
@@ -39363,7 +39398,7 @@
     "team_id": "nebraska_uni",
     "name": "University of Nebraska–Lincoln Cornhuskers",
     "slug": "nebraska",
-    "rank": 311,
+    "rank": 312,
     "league": "NCR Great Plains Rugby Conference D1AA",
     "city": "Lincoln",
     "country": "USA",
@@ -39460,7 +39495,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 311
+        "rank": 312
       }
     ]
   },
@@ -39468,7 +39503,7 @@
     "team_id": "letourneau_uni",
     "name": "LeTourneau University YellowJackets",
     "slug": "letourneau-university-yellowjackets",
-    "rank": 312,
+    "rank": 313,
     "league": "NCR Lonestar Rugby Conference",
     "city": "Longview",
     "country": "USA",
@@ -39504,7 +39539,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 312
+        "rank": 313
       }
     ],
     "history": []
@@ -39513,7 +39548,7 @@
     "team_id": "elon_uni",
     "name": "Elon University Phoenix",
     "slug": "elon-university-phoenix",
-    "rank": 313,
+    "rank": 314,
     "league": "NCR Southern Rugby Conference",
     "city": "Elon",
     "country": "USA",
@@ -39561,7 +39596,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 313
+        "rank": 314
       }
     ],
     "history": []
@@ -39570,7 +39605,7 @@
     "team_id": "rpi_uni",
     "name": "Rensselaer Polytechnic Institute Engineers",
     "slug": "rensselaer-polytechnic-institute-engineers",
-    "rank": 314,
+    "rank": 315,
     "league": "NCR Liberty Rugby Conference D2",
     "city": "Troy",
     "country": "USA",
@@ -39636,7 +39671,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 314
+        "rank": 315
       }
     ],
     "history": []
@@ -39645,7 +39680,7 @@
     "team_id": "tennessee_reserves_uni",
     "name": "University of Tennessee Volunteers (Reserves)",
     "slug": "university-of-tennessee-volunteers-reserves",
-    "rank": 315,
+    "rank": 316,
     "league": "SEC Rugby Conference",
     "city": "Knoxville",
     "country": "USA",
@@ -39682,7 +39717,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 315
+        "rank": 316
       }
     ]
   },
@@ -39690,7 +39725,7 @@
     "team_id": "stanford_uni",
     "name": "Stanford University Cardinal",
     "slug": "stanford",
-    "rank": 316,
+    "rank": 317,
     "league": "CRAA D1AA Northern California",
     "city": "Stanford",
     "country": "USA",
@@ -39767,15 +39802,15 @@
       },
       {
         "year": 2024,
-        "rank": 99
+        "rank": 100
       },
       {
         "year": 2025,
-        "rank": 159
+        "rank": 160
       },
       {
         "year": 2026,
-        "rank": 316
+        "rank": 317
       }
     ]
   },
@@ -39783,7 +39818,7 @@
     "team_id": "furman_uni",
     "name": "Furman University Paladins",
     "slug": "furman-university-paladins",
-    "rank": 317,
+    "rank": 318,
     "league": "NCR Southern Rugby Conference",
     "city": "Greenville",
     "country": "USA",
@@ -39825,7 +39860,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 317
+        "rank": 318
       }
     ],
     "history": []
@@ -39834,7 +39869,7 @@
     "team_id": "christopher_newport_uni",
     "name": "Christopher Newport University Captains",
     "slug": "christopher-newport-university-captains",
-    "rank": 318,
+    "rank": 319,
     "league": "NCR Southern Rugby Conference",
     "city": "Newport News",
     "country": "USA",
@@ -39888,7 +39923,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 318
+        "rank": 319
       }
     ],
     "history": []
@@ -39897,7 +39932,7 @@
     "team_id": "georgia_college_uni",
     "name": "Georgia College & State University Bobcats",
     "slug": "georgia-college-state-university-bobcats",
-    "rank": 319,
+    "rank": 320,
     "league": "SEC Rugby Conference",
     "city": "Milledgeville",
     "country": "USA",
@@ -39934,7 +39969,7 @@
     "rank_history": [
       {
         "year": 2026,
-        "rank": 319
+        "rank": 320
       }
     ]
   },
@@ -39942,7 +39977,7 @@
     "team_id": "florida_international_uni",
     "name": "Florida International University Panthers",
     "slug": "florida-international-university-panthers",
-    "rank": 320,
+    "rank": 321,
     "league": "Florida Collegiate Conference D2",
     "city": "Miami",
     "country": "USA",
@@ -40000,15 +40035,15 @@
       },
       {
         "year": 2024,
-        "rank": 107
+        "rank": 108
       },
       {
         "year": 2025,
-        "rank": 170
+        "rank": 171
       },
       {
         "year": 2026,
-        "rank": 320
+        "rank": 321
       }
     ],
     "history": []
