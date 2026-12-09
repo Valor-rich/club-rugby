@@ -23,5 +23,60 @@ class ChampionshipBonusTests(unittest.TestCase):
     def test_final_flag(self):
         self.assertEqual(e.stage_from_row({"is_grand_final":True}),"final")
         self.assertEqual(e.stage_from_row({"is_grand_final":False}),"regular")
+
+class NZDivisionTests(unittest.TestCase):
+    def setUp(self):
+        import pandas as pd
+        self.pd = pd
+        self.meta = pd.DataFrame([
+            ["ponsonby_prem","Ponsonby","New Zealand","ponsonby_prem","flagship"],
+            ["ponsonby_d2","Ponsonby D2","New Zealand","ponsonby_prem","additional"],
+            ["waitakere_city_prem","Waitakere City","New Zealand","waitakere_city_prem","flagship"],
+            ["ponsonby_d3","Ponsonby D3","New Zealand","ponsonby_prem","additional"],
+            ["waitakere_d3","Waitakere City D3","New Zealand","waitakere_city_prem","additional"],
+        ], columns=["team_id","team_name","country","parent_team_id","team_role"])
+        self.members = pd.DataFrame([
+            ["2026",tid,"aru-gallaher-shield",div] for tid,div in [
+                ("ponsonby_d2","D2"),("waitakere_city_prem","D2"),("ponsonby_d3","D3"),("waitakere_d3","D3")
+            ]
+        ], columns=["season","team_id","competition_id","division"])
+        self.matches = pd.DataFrame([
+            ["old","2025","2025-06-01","ARU Gallaher Shield","D1","New Zealand","ponsonby_prem","waitakere_city_prem"],
+            ["new","2026","2026-06-01","Auckland Club Rugby","D2","New Zealand","ponsonby_d2","waitakere_city_prem"],
+            ["third","2026","2026-06-01","ARU Gallaher Shield D3","D3","New Zealand","ponsonby_d3","waitakere_d3"],
+            ["us","2026","2026-06-01","Other","D2","USA","u1","u2"],
+        ], columns=["match_id","season","date_utc","league_id","level","country","home_team_id","away_team_id"])
+
+    def test_separate_pools_and_source_unchanged(self):
+        import nz_divisions as nz
+        out = nz.prepare_rating_matches(self.matches,self.meta,self.members)
+        self.assertEqual(list(out.league_id), ["ARU Gallaher Shield","ARU Gallaher Shield D2","ARU Gallaher Shield D3","Other"])
+        self.assertEqual(self.matches.loc[1,"league_id"],"Auckland Club Rugby")
+        old = self.matches.iloc[[0,3]]
+        self.pd.testing.assert_frame_equal(nz.prepare_rating_matches(old,self.meta,self.members),old)
+
+    def test_bad_identity_or_membership_rejected(self):
+        import nz_divisions as nz
+        with self.assertRaises(ValueError):
+            nz.prepare_rating_matches(self.matches,self.meta,self.members.iloc[1:])
+        with self.assertRaises(ValueError):
+            nz.prepare_rating_matches(self.matches,self.meta.assign(team_role="additional"),self.members)
+        with self.assertRaises(ValueError):
+            nz.prepare_rating_matches(self.matches,self.meta.assign(team_name="invalid"),self.members)
+
+    def test_flagship_move_uses_latest_pool(self):
+        import nz_divisions as nz
+        out = nz.prepare_rating_matches(self.matches,self.meta,self.members)
+        table = self.pd.DataFrame([
+            ["waitakere_city_prem","ARU Gallaher Shield",1700],
+            ["waitakere_city_prem","ARU Gallaher Shield D2",1400],
+            ["ponsonby_d2","ARU Gallaher Shield D2",1600],
+            ["ponsonby_prem","ARU Gallaher Shield",1700],
+        ], columns=["team_id","league_id","global_rating"])
+        selected = nz.select_latest_pool(table,out,self.pd.Timestamp)
+        self.assertEqual(len(selected),3)
+        self.assertEqual(selected.loc[selected.team_id.eq("waitakere_city_prem"),"league_id"].iat[0],"ARU Gallaher Shield D2")
+        self.pd.testing.assert_frame_equal(nz.select_latest_pool(table,self.matches.iloc[[0,3]],self.pd.Timestamp),table)
+
 if __name__=="__main__":
     unittest.main()

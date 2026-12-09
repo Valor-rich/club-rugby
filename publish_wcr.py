@@ -3,6 +3,7 @@ from pathlib import Path
 import json, re, html
 import pandas as pd
 import rugby_rankings as e
+import nz_divisions as nz
 
 root = Path(__file__).resolve().parent
 m = e._clean_team_columns(e.load_matches_any(str(root)).fillna(""))
@@ -14,12 +15,14 @@ for col in ("home_score", "away_score"):
     assert pd.to_numeric(m[col], errors="coerce").notna().all(), "Invalid score"
 names = e.compute_team_names(m, meta)
 # One shared collegiate rating pool; match league remains the source conference.
-rating_matches = m.copy()
+members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
+rating_matches = nz.prepare_rating_matches(m, meta, members)
 university_ids = set(meta.loc[meta.club_type.eq("University"), "team_id"])
 college = rating_matches.home_team_id.isin(university_ids) & rating_matches.away_team_id.isin(university_ids)
 rating_matches.loc[college, "league_id"] = "USA Collegiate Rugby"
 league = e.compute_league_elos_by_season(rating_matches)
-global_table = e.build_global_table(league, str(root))
+global_table = nz.select_latest_pool(e.build_global_table(league, str(root)), rating_matches, e.parse_local_date)
+league = nz.select_latest_pool(league, rating_matches, e.parse_local_date)
 def apply_collegiate_strength(table, matches, college_mask, strengths):
     """Use the highest competition LSI played in each university's latest season, not a sum."""
     college_matches = matches.loc[college_mask, ["season", "league_id", "home_team_id", "away_team_id"]]
@@ -81,7 +84,7 @@ rank_map = dict(zip(ranked.team_id, ranked["rank"]))
 rank_history = {}
 for year in sorted(m.season.astype(int).unique()):
     past = m.season.astype(int).le(year)
-    historical = e.build_global_table(e.compute_league_elos_by_season(rating_matches.loc[past]), str(root))
+    historical = nz.select_latest_pool(e.build_global_table(e.compute_league_elos_by_season(rating_matches.loc[past]), str(root)), rating_matches.loc[past], e.parse_local_date)
     historical = apply_collegiate_strength(historical, m.loc[past], college.loc[past], e.load_league_strengths(m.league_id.unique(), str(root)))
     hm = members.loc[members.season.astype(int).le(year)].copy()
     hm = hm.loc[hm.season.eq(hm.groupby("team_id").season.transform("max"))]
