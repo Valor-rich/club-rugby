@@ -18,7 +18,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     const value = Number(elo);
     return Number.isFinite(value) ? 100 / (1 + Math.pow(10, (1500 - value) / 400)) : null;
   };
-  const aliases = {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','queanbeyan_prem':'queanbeyan_prem'};
+  const aliases = {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','queanbeyan_prem':'queanbeyan_prem','life_university_prem':'life_uni'};
   const key = id => { const k=String(id ?? '').trim().toLowerCase(); return aliases[k] || k; };
   async function get(url) { const r=await fetch(url,{cache:'no-store'}); if(!r.ok) throw new Error(`Could not load ${url} (${r.status})`); return r; }
   async function load(root='') {
@@ -33,8 +33,14 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     const competitionsById=new Map(competitions.map(c=>[c.competition_id,c]));
     const currentSeason=Math.max(0,...teamCompetitions.map(m=>Number(m.season)||0));
     const currentMembershipByTeam=new Map();
-    for(const membership of [...teamCompetitions].sort((a,b)=>Number(a.season)-Number(b.season))) {const prev=currentMembershipByTeam.get(key(membership.team_id));if(!prev||Number(membership.season)>Number(prev.season)||prev.competition_id==="usa-collegiate-pending")currentMembershipByTeam.set(key(membership.team_id),membership);}
-    const teams=baseTeams.map(base=>{
+    // An additional tournament must not displace Life's primary conference.
+    const preferredCompetition = {'life_uni':'craa-d1a-rugby-east'};
+    for(const membership of [...teamCompetitions].sort((a,b)=>Number(a.season)-Number(b.season))) {
+      const tid=key(membership.team_id),prev=currentMembershipByTeam.get(tid);
+      if(!prev||Number(membership.season)>Number(prev.season)||(membership.season===prev.season&&(prev.competition_id==="usa-collegiate-pending"||membership.competition_id===preferredCompetition[tid])))currentMembershipByTeam.set(tid,membership);
+    }
+    // Allow the previous generated dataset to load during the publication transition.
+    const teams=baseTeams.filter(base=>base.team_id!=='life_university_prem').map(base=>{
       const m=meta.get(key(base.team_id));
       if(!m) throw new Error(`No teams_meta.csv row for team_id ${base.team_id}`);
       const membership=currentMembershipByTeam.get(key(base.team_id));

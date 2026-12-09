@@ -471,11 +471,11 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2024,white_plains_prem,american-rugby-premiership,D1,,,
 2024,mystic_river_prem,american-rugby-premiership,D1,,,
 2024,miami_tridents_prem,american-rugby-premiership,D1,,,
-2024,life_university_prem,american-rugby-premiership,D1,,,
+2024,life_uni,american-rugby-premiership,D1,,,
 2024,old_blue_prem,american-rugby-premiership,D1,,,
 2024,charlotte_prem,american-rugby-premiership,D1,,,
 2024,nyac_prem,american-rugby-premiership,D1,,,
-2025,life_university_prem,american-rugby-premiership,D1,,,
+2025,life_uni,american-rugby-premiership,D1,,,
 2025,atlanta_premier_prem,american-rugby-premiership,D1,,,
 2025,miami_tridents_prem,american-rugby-premiership,D1,,,
 2025,nyac_prem,american-rugby-premiership,D1,,,
@@ -485,7 +485,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,white_plains_prem,american-rugby-premiership,D1,,,
 2026,nyac_prem,american-rugby-premiership,D1,,,
 2026,mystic_river_prem,american-rugby-premiership,D1,,,
-2026,life_university_prem,american-rugby-premiership,D1,,,
+2026,life_uni,american-rugby-premiership,D1,,,
 2021,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
 2021,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
 2021,walsh_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East

@@ -39,6 +39,20 @@ def apply_collegiate_strength(table, matches, college_mask, strengths):
     return result.sort_values("global_rating", ascending=False).reset_index(drop=True)
 
 global_table = apply_collegiate_strength(global_table, m, college, e.load_league_strengths(m.league_id.unique(), str(root)))
+# Life has one public identity, with ARP as an additional competition. Keep the
+# established ARP and collegiate Elo pools intact for their respective opponents.
+# Select the collegiate pool for Life's public rank, not the stronger of two pools.
+def select_primary_rating_pool(table):
+    primary_pools = {"life_uni": "USA Collegiate Rugby"}
+    keep = pd.Series(True, index=table.index)
+    for tid, pool in primary_pools.items():
+        team = table.team_id.eq(tid)
+        if (team & table.league_id.eq(pool)).any():
+            keep &= ~team | table.league_id.eq(pool)
+    return table.loc[keep].copy()
+
+league = select_primary_rating_pool(league)
+global_table = select_primary_rating_pool(global_table)
 stats = e.compute_latest_season_stats(m)
 def enrich(frame):
     frame = e.add_team_fields(frame, names, meta).merge(stats, on="team_id", how="left")
@@ -83,6 +97,7 @@ for year in sorted(m.season.astype(int).unique()):
     past = m.season.astype(int).le(year)
     historical = e.build_global_table(e.compute_league_elos_by_season(rating_matches.loc[past]), str(root))
     historical = apply_collegiate_strength(historical, m.loc[past], college.loc[past], e.load_league_strengths(m.league_id.unique(), str(root)))
+    historical = select_primary_rating_pool(historical)
     hm = members.loc[members.season.astype(int).le(year)].copy()
     hm = hm.loc[hm.season.eq(hm.groupby("team_id").season.transform("max"))]
     adjustments = hm.assign(adjustment=hm.division.str.upper().map(DIVISION_ADJUSTMENT)).groupby("team_id").adjustment.max().dropna()
@@ -114,7 +129,12 @@ for r in g.to_dict("records"):
     t.setdefault("history", [])
     teams.append(t)
 assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
-assert len(teams)>=len(old), "Unexpected reduction in ranked clubs"
+# Explicitly approved identity consolidation; reject any unrelated disappearance.
+published_ids = {t["team_id"] for t in teams}
+approved_merges = {"life_university_prem": "life_uni"}
+removed_ids = set(old) - published_ids
+assert removed_ids <= {tid for tid, target in approved_merges.items() if target in published_ids}, "Unexpected reduction in ranked clubs"
+assert not (published_ids & set(approved_merges)), "Retired duplicate identity published"
 club_template=(root/"clubs/brothers.html").read_text()
 league_template=(root/"leagues/aru-gallaher-shield.html").read_text()
 for t in teams:
