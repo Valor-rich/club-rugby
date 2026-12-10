@@ -78,5 +78,36 @@ class NZDivisionTests(unittest.TestCase):
         self.assertEqual(selected.loc[selected.team_id.eq("waitakere_city_prem"),"league_id"].iat[0],"ARU Gallaher Shield D2")
         self.pd.testing.assert_frame_equal(nz.select_latest_pool(table,self.matches.iloc[[0,3]],self.pd.Timestamp),table)
 
+class AustralianDivisionTests(NZDivisionTests):
+    def setUp(self):
+        super().setUp()
+        self.meta["country"] = "Australia"
+        self.members["competition_id"] = "sru-shute-shield"
+        mask = self.matches.country.eq("New Zealand")
+        self.matches.loc[mask, "country"] = "Australia"
+        self.matches.loc[mask, "league_id"] = ["SRU Shute Shield", "Sydney Club Rugby", "SRU Shute Shield D3"]
+
+    def test_separate_pools_and_source_unchanged(self):
+        import nz_divisions as nz
+        out = nz.prepare_rating_matches(self.matches,self.meta,self.members)
+        self.assertEqual(list(out.league_id), ["SRU Shute Shield","SRU Shute Shield D2","SRU Shute Shield D3","Other"])
+        self.assertEqual(self.matches.loc[1,"league_id"],"Sydney Club Rugby")
+        old = self.matches.iloc[[0,3]]
+        self.pd.testing.assert_frame_equal(nz.prepare_rating_matches(old,self.meta,self.members),old)
+
+    def test_flagship_move_uses_latest_pool(self):
+        import nz_divisions as nz
+        out = nz.prepare_rating_matches(self.matches,self.meta,self.members)
+        table = self.pd.DataFrame([
+            ["waitakere_city_prem","SRU Shute Shield",1700],
+            ["waitakere_city_prem","SRU Shute Shield D2",1400],
+            ["ponsonby_d2","SRU Shute Shield D2",1600],
+            ["ponsonby_prem","SRU Shute Shield",1700],
+        ], columns=["team_id","league_id","global_rating"])
+        selected = nz.select_latest_pool(table,out,self.pd.Timestamp)
+        self.assertEqual(len(selected),3)
+        self.assertEqual(selected.loc[selected.team_id.eq("waitakere_city_prem"),"league_id"].iat[0],"SRU Shute Shield D2")
+        self.pd.testing.assert_frame_equal(nz.select_latest_pool(table,self.matches.iloc[[0,3]],self.pd.Timestamp),table)
+
 if __name__=="__main__":
     unittest.main()
