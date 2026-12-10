@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "competition_id": "top-14",
+  "as_of": "2026-12-11",
+  "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+  "timezone_status": "display timezone unconfirmed",
+  "fixtures": [
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "02:30",
+      "source_round": "Round 12",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:35",
+      "source_round": "Round 12",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_castres",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:35",
+      "source_round": "Round 12",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:35",
+      "source_round": "Round 12",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:35",
+      "source_round": "Round 12",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "09:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-21",
+      "kickoff_display": "09:05",
+      "source_round": "Round 12",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "02:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "04:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "04:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "04:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "04:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "06:05",
+      "source_round": "Round 13",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "09:05",
+      "source_round": "Round 13",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "02:30",
+      "source_round": "Round 14",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:35",
+      "source_round": "Round 14",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_castres",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:35",
+      "source_round": "Round 14",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:35",
+      "source_round": "Round 14",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:35",
+      "source_round": "Round 14",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "09:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-04",
+      "kickoff_display": "09:05",
+      "source_round": "Round 14",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:35",
+      "source_round": "Round 15",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_castres",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:35",
+      "source_round": "Round 16",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 17",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_castres",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 18",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:35",
+      "source_round": "Round 19",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_castres",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:35",
+      "source_round": "Round 20",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:35",
+      "source_round": "Round 21",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_castres",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:35",
+      "source_round": "Round 22",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_castres",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:35",
+      "source_round": "Round 23",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:35",
+      "source_round": "Round 24",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_castres",
+      "away_team_id": "pro_pau",
+      "venue_name": "Stade Pierre-Fabre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_vannes",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_bayonne",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "Stade Jean Dauger",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_toulon",
+      "away_team_id": "pro_perpignan",
+      "venue_name": "Stade Felix Mayol",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:35",
+      "source_round": "Round 25",
+      "home_team_id": "pro_lyon",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Matmut Stadium",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_castres",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_bayonne",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_vannes",
+      "away_team_id": "pro_lyon",
+      "venue_name": "Stade de la Rabine",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_perpignan",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Stade Aimé Giral",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_toulon",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "07:00",
+      "source_round": "Round 26",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-13",
+      "kickoff_display": "08:05",
+      "source_round": "Final",
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-13",
+      "kickoff_display": "08:05",
+      "source_round": "Final",
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-19",
+      "kickoff_display": "07:05",
+      "source_round": "Semi Final",
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "Stade Atlantique",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-19",
+      "kickoff_display": "07:05",
+      "source_round": "Semi Final",
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "Stade Atlantique",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-27",
+      "kickoff_display": "07:00",
+      "source_round": "Final",
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "Stade de France",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/"
+    }
+  ]
+}
