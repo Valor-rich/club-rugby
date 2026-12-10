@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "competition_id": "prem-rugby",
+  "as_of": "2026-12-11",
+  "timezone_status": "display timezone unconfirmed",
+  "fixtures": [
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-19",
+      "kickoff_display": "08:45",
+      "source_round": "Round 7",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_bath",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:00",
+      "source_round": "Round 7",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_saracens",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:05",
+      "source_round": "Round 7",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_sale",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "06:30",
+      "source_round": "Round 7",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 7",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_harlequins",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "04:05",
+      "source_round": "Round 8",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_newcastle",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "06:30",
+      "source_round": "Round 8",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-28",
+      "kickoff_display": "04:05",
+      "source_round": "Round 8",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_saracens",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-28",
+      "kickoff_display": "06:30",
+      "source_round": "Round 8",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_leicester",
+      "venue_name": "The Rec",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-29",
+      "kickoff_display": "06:00",
+      "source_round": "Round 8",
+      "home_team_id": "pro_harlequins",
+      "away_team_id": "pro_northampton",
+      "venue_name": "Allianz Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-02",
+      "kickoff_display": "08:45",
+      "source_round": "Round 9",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_bristol",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:05",
+      "source_round": "Round 9",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_bath",
+      "venue_name": "StoneX Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "06:30",
+      "source_round": "Round 9",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "06:30",
+      "source_round": "Round 9",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_harlequins",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-04",
+      "kickoff_display": "04:00",
+      "source_round": "Round 9",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_sale",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-23",
+      "kickoff_display": "08:45",
+      "source_round": "Round 10",
+      "home_team_id": "pro_harlequins",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "Twickenham Stoop",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "03:00",
+      "source_round": "Round 10",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_northampton",
+      "venue_name": "The Rec",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:00",
+      "source_round": "Round 10",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_bristol",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "05:15",
+      "source_round": "Round 10",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_leicester",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "06:30",
+      "source_round": "Round 10",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_saracens",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_newcastle",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_sale",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_harlequins",
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_northampton",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "The Rec",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_saracens",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_harlequins",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "Twickenham Stoop",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_bath",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_bristol",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_leicester",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_newcastle",
+      "venue_name": "The Rec",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_harlequins",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "Principality Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_leicester",
+      "venue_name": "StoneX Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_sale",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_saracens",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_bath",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_northampton",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_harlequins",
+      "away_team_id": "pro_bristol",
+      "venue_name": "Twickenham Stoop",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:00",
+      "source_round": "Round 15",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_leicester",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:00",
+      "source_round": "Round 15",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_sale",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:00",
+      "source_round": "Round 15",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_saracens",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:00",
+      "source_round": "Round 15",
+      "home_team_id": "pro_harlequins",
+      "away_team_id": "pro_newcastle",
+      "venue_name": "Allianz Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:00",
+      "source_round": "Round 15",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_bath",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:00",
+      "source_round": "Round 16",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_bristol",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:00",
+      "source_round": "Round 16",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "StoneX Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:00",
+      "source_round": "Round 16",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:00",
+      "source_round": "Round 16",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_northampton",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:05",
+      "source_round": "Round 16",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_harlequins",
+      "venue_name": "Select Car Leasing Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:00",
+      "source_round": "Round 17",
+      "home_team_id": "pro_newcastle",
+      "away_team_id": "pro_northampton",
+      "venue_name": "Kingston Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:00",
+      "source_round": "Round 17",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_leicester",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:00",
+      "source_round": "Round 17",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "StoneX Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:00",
+      "source_round": "Round 17",
+      "home_team_id": "pro_harlequins",
+      "away_team_id": "pro_sale",
+      "venue_name": "Twickenham Stoop",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-30",
+      "kickoff_display": "02:00",
+      "source_round": "Round 17",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_bath",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "01:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_saracens",
+      "venue_name": "Select Car Leasing Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "02:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_bristol",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "02:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "02:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_newcastle",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "02:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_harlequins",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-13",
+      "kickoff_display": "02:00",
+      "source_round": "Semi Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-13",
+      "kickoff_display": "02:00",
+      "source_round": "Semi Final",
+      "slot": 2,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-20",
+      "kickoff_display": "02:00",
+      "source_round": "Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "Allianz Stadium",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/"
+    }
+  ]
+}
