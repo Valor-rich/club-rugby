@@ -12,6 +12,16 @@
  }
  const rating=elo=>100/(1+10**((1500-elo)/400));
  const ranked=data=>data.teams.filter(t=>t.rank!=null).sort((a,b)=>a.rank-b.rank);
- async function load(){const r=await fetch('data/pro.json',{cache:'no-store'});if(!r.ok)throw Error('Professional data unavailable');return validate(await r.json());}
- root.WCRPro={validate,rating,ranked,load};
+ function mergeArchive(base,archive){
+ if(!archive||archive.schema_version!==1||!['teams','matches','competitions'].every(k=>Array.isArray(archive[k])))throw Error('Invalid professional history schema');
+ const competitions=new Map(base.competitions.map(c=>[c.competition_id,c]));
+ const seen=new Set();for(const c of archive.competitions){if(!c.competition_id||seen.has(c.competition_id))throw Error('Duplicate history competition');seen.add(c.competition_id);competitions.set(c.competition_id,{...competitions.get(c.competition_id),...c});}
+ return validate({...base,competitions:[...competitions.values()],teams:[...base.teams,...archive.teams],matches:[...base.matches,...archive.matches].sort((a,b)=>b.date_utc.localeCompare(a.date_utc)||a.match_id.localeCompare(b.match_id))});
+ }
+ async function load(){
+ const [r,a]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'})]);
+ if(!r.ok||!a.ok)throw Error('Professional data unavailable');
+ return mergeArchive(await r.json(),await a.json());
+ }
+ root.WCRPro={validate,rating,ranked,load,mergeArchive};
 })(typeof window==='undefined'?globalThis:window);
