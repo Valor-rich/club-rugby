@@ -3863,3 +3863,17 @@ CM-D3-2026-0068,13/06/2026,2026,CMRFU McNamara Cup,D3,tuakau_prem,Tuakau,karaka_
 CM-D3-2026-0069,13/06/2026,2026,CMRFU McNamara Cup,D3,pukekohe_d3,Pukekohe D3,te_kohanga_prem,Te Kohanga,Colin Lawrie Field 1,Auckland,New Zealand,36,24,FALSE,FALSE,NONE,CONFERENCE
 CM-D3-2026-0070,06/06/2026,2026,CMRFU McNamara Cup,D3,karaka_d3,Karaka RFC D3,pukekohe_d3,Pukekohe D3,Karaka Sports Park 1,Auckland,New Zealand,10,25,FALSE,FALSE,NONE,CONFERENCE
 CM-D3-2026-0071,06/06/2026,2026,CMRFU McNamara Cup,D3,puni_prem,Puni,tuakau_prem,Tuakau,Puni Domain 1,Auckland,New Zealand,35,5,FALSE,FALSE,NONE,CONFERENCE
+AKL-KO-D3-2026-001,11/04/2026,2026,ARU Gallaher Shield,D3,waitakere_city_prem,Waitakere City,manukau_d3,Manukau Rovers D3,Waitakere Stadium 3,Auckland,New Zealand,39,0,FALSE,FALSE,NONE,AKL_KNOCKOUT_THIRD_PLACE
+AKL-KO-D3-2026-002,11/04/2026,2026,ARU Gallaher Shield,D3,college_rifles_d3,College Rifles D3,east_tamaki_prem,East Tamaki,College Rifles Park 1,Auckland,New Zealand,51,27,FALSE,FALSE,NONE,AKL_KNOCKOUT_FINAL
+AKL-KO-D3-2026-003,04/04/2026,2026,ARU Gallaher Shield,D3,east_tamaki_prem,East Tamaki,manukau_d3,Manukau Rovers D3,East Tamaki Reserve 1,Auckland,New Zealand,25,20,FALSE,FALSE,NONE,AKL_KNOCKOUT_SEMI_FINAL
+AKL-KO-D3-2026-004,04/04/2026,2026,ARU Gallaher Shield,D3,waitemata_d2,Waitemata D2,puketapapa_roskill_prem,Puketapapa Roskill,Waitemata Park 1,Auckland,New Zealand,48,17,FALSE,FALSE,NONE,AKL_KNOCKOUT_PLATE_SEMI_FINAL
+AKL-KO-D3-2026-005,04/04/2026,2026,ARU Gallaher Shield,D3,college_rifles_d3,College Rifles D3,waitakere_city_prem,Waitakere City,College Rifles Park 1,Auckland,New Zealand,15,14,FALSE,FALSE,NONE,AKL_KNOCKOUT_SEMI_FINAL
+AKL-KO-D3-2026-006,04/04/2026,2026,ARU Gallaher Shield,D3,ponsonby_d2,Ponsonby D2,marist_d3,Auckland Marist D3,Western Springs Stadium 1,Auckland,New Zealand,33,26,FALSE,FALSE,NONE,AKL_KNOCKOUT_PLATE_SEMI_FINAL
+AKL-KO-D3-2026-007,28/03/2026,2026,ARU Gallaher Shield,D3,east_tamaki_prem,East Tamaki,waitemata_d2,Waitemata D2,East Tamaki Reserve 1,Auckland,New Zealand,22,17,FALSE,FALSE,NONE,AKL_KNOCKOUT_QUARTER_FINAL
+AKL-KO-D3-2026-008,28/03/2026,2026,ARU Gallaher Shield,D3,puketapapa_roskill_prem,Puketapapa Roskill,manukau_d3,Manukau Rovers D3,Fearon Park 1,Auckland,New Zealand,31,34,FALSE,FALSE,NONE,AKL_KNOCKOUT_QUARTER_FINAL
+AKL-KO-D3-2026-009,28/03/2026,2026,ARU Gallaher Shield,D3,marist_d3,Auckland Marist D3,waitakere_city_prem,Waitakere City,Mount Wellington War Memorial Park 1,Auckland,New Zealand,5,15,FALSE,FALSE,NONE,AKL_KNOCKOUT_QUARTER_FINAL
+AKL-KO-D3-2026-010,28/03/2026,2026,ARU Gallaher Shield,D3,college_rifles_d3,College Rifles D3,ponsonby_d2,Ponsonby D2,College Rifles Park 1,Auckland,New Zealand,35,24,FALSE,FALSE,NONE,AKL_KNOCKOUT_QUARTER_FINAL
+AKL-KO-D4-2026-011,04/04/2026,2026,ARU Gallaher Shield,D4,eden_d3,Eden Eagles D3,suburbs_d3,Suburbs D3,Gribblehirst Park 1,Auckland,New Zealand,25,27,FALSE,FALSE,NONE,AKL_KNOCKOUT_FINAL
+AKL-KO-D4-2026-012,04/04/2026,2026,ARU Gallaher Shield,D4,east_tamaki_d3,East Tamaki D3,mt_wellington_prem,Mt Wellington,East Tamaki Reserve 1,Auckland,New Zealand,23,30,FALSE,FALSE,NONE,AKL_KNOCKOUT_PLATE_FINAL
+AKL-KO-D4-2026-013,28/03/2026,2026,ARU Gallaher Shield,D4,mt_wellington_prem,Mt Wellington,eden_d3,Eden Eagles D3,Hamlin Park 1,Auckland,New Zealand,40,42,FALSE,FALSE,NONE,AKL_KNOCKOUT_SEMI_FINAL
+AKL-KO-D4-2026-014,28/03/2026,2026,ARU Gallaher Shield,D4,east_tamaki_d3,East Tamaki D3,suburbs_d3,Suburbs D3,East Tamaki Reserve 1,Auckland,New Zealand,24,32,FALSE,FALSE,NONE,AKL_KNOCKOUT_SEMI_FINAL
