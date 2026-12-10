@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "competition_id": "champions-cup",
+  "as_of": "2026-12-11",
+  "timezone_status": "display timezone unconfirmed",
+  "fixtures": [
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-12",
+      "kickoff_display": "09:00",
+      "source_round": "Round 2",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_pau",
+      "venue_name": "Scotstoun Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-12",
+      "kickoff_display": "09:00",
+      "source_round": "Round 2",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_northampton",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "02:00",
+      "source_round": "Round 2",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "04:15",
+      "source_round": "Round 2",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_bulls",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "04:15",
+      "source_round": "Round 2",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_clermont",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "06:30",
+      "source_round": "Round 2",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_sale",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "06:30",
+      "source_round": "Round 2",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "StoneX Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "09:00",
+      "source_round": "Round 2",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_bath",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-13",
+      "kickoff_display": "09:00",
+      "source_round": "Round 2",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_munster",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-14",
+      "kickoff_display": "02:00",
+      "source_round": "Round 2",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-14",
+      "kickoff_display": "04:15",
+      "source_round": "Round 2",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_stormers",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-14",
+      "kickoff_display": "06:30",
+      "source_round": "Round 2",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "Plenitude Arena",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-09",
+      "kickoff_display": "09:00",
+      "source_round": "Round 3",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_leicester",
+      "venue_name": "Scotstoun Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "02:00",
+      "source_round": "Round 3",
+      "home_team_id": "pro_gloucester",
+      "away_team_id": "pro_stormers",
+      "venue_name": "Kingsholm Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "04:15",
+      "source_round": "Round 3",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_bath",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "04:15",
+      "source_round": "Round 3",
+      "home_team_id": "pro_exeter_chiefs",
+      "away_team_id": "pro_stade_rochelais",
+      "venue_name": "Sandy Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "06:30",
+      "source_round": "Round 3",
+      "home_team_id": "pro_montpellier",
+      "away_team_id": "pro_northampton",
+      "venue_name": "Septeo Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "06:30",
+      "source_round": "Round 3",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_pau",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "09:00",
+      "source_round": "Round 3",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_toulouse",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-10",
+      "kickoff_display": "09:00",
+      "source_round": "Round 3",
+      "home_team_id": "pro_stade_francais",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "Stade Jean Bouin",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-11",
+      "kickoff_display": "02:00",
+      "source_round": "Round 3",
+      "home_team_id": "pro_racing_92",
+      "away_team_id": "pro_bristol",
+      "venue_name": "Stade Dominique Duvauchelle",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-11",
+      "kickoff_display": "04:15",
+      "source_round": "Round 3",
+      "home_team_id": "pro_bordeaux",
+      "away_team_id": "pro_munster",
+      "venue_name": "Stade Chaban-Delmas",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-11",
+      "kickoff_display": "04:15",
+      "source_round": "Round 3",
+      "home_team_id": "pro_saracens",
+      "away_team_id": "pro_lions",
+      "venue_name": "StoneX Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-11",
+      "kickoff_display": "06:30",
+      "source_round": "Round 3",
+      "home_team_id": "pro_sale",
+      "away_team_id": "pro_clermont",
+      "venue_name": "CorpAcq Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-16",
+      "kickoff_display": "09:00",
+      "source_round": "Round 4",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_montpellier",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-16",
+      "kickoff_display": "09:00",
+      "source_round": "Round 4",
+      "home_team_id": "pro_northampton",
+      "away_team_id": "pro_bulls",
+      "venue_name": "DPD Stadium at Franklin's Gardens",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "02:00",
+      "source_round": "Round 4",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_exeter_chiefs",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "02:00",
+      "source_round": "Round 4",
+      "home_team_id": "pro_pau",
+      "away_team_id": "pro_sale",
+      "venue_name": "Stade du Hameau",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "04:15",
+      "source_round": "Round 4",
+      "home_team_id": "pro_bristol",
+      "away_team_id": "pro_bordeaux",
+      "venue_name": "Ashton Gate",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "04:15",
+      "source_round": "Round 4",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_racing_92",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "06:30",
+      "source_round": "Round 4",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_gloucester",
+      "venue_name": "Thomond Park",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "06:30",
+      "source_round": "Round 4",
+      "home_team_id": "pro_stade_rochelais",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Stade Marcel Deflandre",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "09:00",
+      "source_round": "Round 4",
+      "home_team_id": "pro_clermont",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Stade Marcel Michelin",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-17",
+      "kickoff_display": "09:00",
+      "source_round": "Round 4",
+      "home_team_id": "pro_leicester",
+      "away_team_id": "pro_leinster",
+      "venue_name": "Mattioli Woods Welford Road",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-18",
+      "kickoff_display": "04:15",
+      "source_round": "Round 4",
+      "home_team_id": "pro_toulouse",
+      "away_team_id": "pro_saracens",
+      "venue_name": "Stade Ernest Wallon",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-18",
+      "kickoff_display": "06:30",
+      "source_round": "Round 4",
+      "home_team_id": "pro_bath",
+      "away_team_id": "pro_stade_francais",
+      "venue_name": "The Rec",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 2,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 3,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 4,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 5,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 6,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 7,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-03",
+      "kickoff_display": "03:00",
+      "source_round": "Round of 16",
+      "slot": 8,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-10",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-10",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 2,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-10",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 3,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-10",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 4,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-02",
+      "kickoff_display": "02:00",
+      "source_round": "Semi Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-02",
+      "kickoff_display": "02:00",
+      "source_round": "Semi Final",
+      "slot": 2,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-23",
+      "kickoff_display": "01:45",
+      "source_round": "Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "OL Stadium",
+      "source_url": "https://www.rugbypass.com/european-champions-cup/fixtures-results/"
+    }
+  ]
+}
