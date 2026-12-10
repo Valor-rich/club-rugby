@@ -20,7 +20,8 @@ LOWER_POOLS = {labels[0] + " " + d for labels in REGIONS.values() for d in LOWER
 def prepare_rating_matches(matches, meta, members):
     """Route new NZ lower-grade matches to distinct pools; never mutate source fixtures."""
     result = matches.copy()
-    mask = matches.country.eq("New Zealand") & matches.level.str.strip().str.upper().isin(LOWER)
+    knockout = matches.get("match_type", pd.Series("", index=matches.index)).str.startswith("AKL_KNOCKOUT_")
+    mask = matches.country.eq("New Zealand") & (matches.level.str.strip().str.upper().isin(LOWER) | knockout)
     if not mask.any():
         return result
     indexed = meta.set_index("team_id")
@@ -48,13 +49,21 @@ def prepare_rating_matches(matches, meta, members):
                     raise ValueError(f"Flagship ID must be its own parent: {tid}")
             elif tid == parent or not re.fullmatch(re.escape(flagship.team_name) + r" D[0-9]+", team.team_name):
                 raise ValueError(f"Additional team must have its own ID and a division-suffixed name: {tid}")
-            if (str(row.season), tid, cid, division) not in memberships:
+            if not knockout.at[i] and (str(row.season), tid, cid, division) not in memberships:
                 raise ValueError(f"Missing {row.season} {division} membership: {tid} / {cid}")
-        result.at[i, "league_id"] = REGIONS[cid][0] + " " + division
+        if knockout.at[i]:
+            # Early-season knockout grades can differ from regular-season grades.
+            # Use a separate event pool; do not let it replace regular-season ratings.
+            result.at[i, "league_id"] = REGIONS[cid][0] + " knockout " + division
+        else:
+            result.at[i, "league_id"] = REGIONS[cid][0] + " " + division
     return result
 
 def select_latest_pool(table, rating_matches, parse_date):
     """For NZ teams with lower-grade appearances, don't select a stale higher-rated pool."""
+    event = rating_matches.league_id.str.contains(" knockout ", regex=False)
+    table = table.loc[~table.league_id.str.contains(" knockout ", regex=False)].copy() if event.any() else table
+    rating_matches = rating_matches.loc[~event]
     lower = rating_matches.league_id.isin(LOWER_POOLS) & rating_matches.country.eq("New Zealand")
     if not lower.any():
         return table
