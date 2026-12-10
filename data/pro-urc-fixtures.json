@@ -1,0 +1,1046 @@
+{
+  "schema_version": 1,
+  "competition_id": "united-rugby-championship",
+  "as_of": "2026-12-11",
+  "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+  "timezone_status": "display timezone unconfirmed",
+  "fixtures": [
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-19",
+      "kickoff_display": "08:45",
+      "source_round": "Round 7",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_ospreys",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-19",
+      "kickoff_display": "08:45",
+      "source_round": "Round 7",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_scarlets",
+      "venue_name": "Virgin Media Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "02:30",
+      "source_round": "Round 7",
+      "home_team_id": "pro_zebre",
+      "away_team_id": "pro_benetton",
+      "venue_name": "Stadio Sergio Lanfranchi",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "03:00",
+      "source_round": "Round 7",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_lions",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "04:00",
+      "source_round": "Round 7",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_dragons_rfc",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "05:30",
+      "source_round": "Round 7",
+      "home_team_id": "pro_sharks",
+      "away_team_id": "pro_bulls",
+      "venue_name": "Hollywoodbets Kings Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "06:30",
+      "source_round": "Round 7",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-20",
+      "kickoff_display": "08:45",
+      "source_round": "Round 7",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_edinburgh",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "04:00",
+      "source_round": "Round 8",
+      "home_team_id": "pro_dragons_rfc",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "Rodney Parade",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-27",
+      "kickoff_display": "06:30",
+      "source_round": "Round 8",
+      "home_team_id": "pro_ospreys",
+      "away_team_id": "pro_scarlets",
+      "venue_name": "St Helen's",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-28",
+      "kickoff_display": "02:30",
+      "source_round": "Round 8",
+      "home_team_id": "pro_benetton",
+      "away_team_id": "pro_zebre",
+      "venue_name": "Stadio Monigo",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 8",
+      "home_team_id": "pro_edinburgh",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Scottish Gas Murrayfield",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-28",
+      "kickoff_display": "06:30",
+      "source_round": "Round 8",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2026-12-28",
+      "kickoff_display": "08:45",
+      "source_round": "Round 8",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_leinster",
+      "venue_name": "Thomond Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:00",
+      "source_round": "Round 9",
+      "home_team_id": "pro_scarlets",
+      "away_team_id": "pro_dragons_rfc",
+      "venue_name": "Parc y Scarlets",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:00",
+      "source_round": "Round 9",
+      "home_team_id": "pro_sharks",
+      "away_team_id": "pro_lions",
+      "venue_name": "Hollywoodbets Kings Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "04:00",
+      "source_round": "Round 9",
+      "home_team_id": "pro_zebre",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Stadio Sergio Lanfranchi",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "06:15",
+      "source_round": "Round 9",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_munster",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "06:30",
+      "source_round": "Round 9",
+      "home_team_id": "pro_edinburgh",
+      "away_team_id": "pro_benetton",
+      "venue_name": "Hive Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "06:30",
+      "source_round": "Round 9",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_ospreys",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-03",
+      "kickoff_display": "08:45",
+      "source_round": "Round 9",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_ulster",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-04",
+      "kickoff_display": "03:00",
+      "source_round": "Round 9",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_bulls",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-23",
+      "kickoff_display": "08:45",
+      "source_round": "Round 10",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_sharks",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-23",
+      "kickoff_display": "08:45",
+      "source_round": "Round 10",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_scarlets",
+      "venue_name": "Scotstoun Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "01:45",
+      "source_round": "Round 10",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_zebre",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:00",
+      "source_round": "Round 10",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "04:00",
+      "source_round": "Round 10",
+      "home_team_id": "pro_ospreys",
+      "away_team_id": "pro_edinburgh",
+      "venue_name": "St Helen's",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "06:30",
+      "source_round": "Round 10",
+      "home_team_id": "pro_benetton",
+      "away_team_id": "pro_bulls",
+      "venue_name": "Stadio Monigo",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "06:30",
+      "source_round": "Round 10",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_dragons_rfc",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-24",
+      "kickoff_display": "08:45",
+      "source_round": "Round 10",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Thomond Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-30",
+      "kickoff_display": "08:45",
+      "source_round": "Round 11",
+      "home_team_id": "pro_dragons_rfc",
+      "away_team_id": "pro_munster",
+      "venue_name": "Rodney Parade",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-30",
+      "kickoff_display": "08:45",
+      "source_round": "Round 11",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_ospreys",
+      "venue_name": "Scotstoun Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "01:45",
+      "source_round": "Round 11",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_scarlets",
+      "away_team_id": "pro_edinburgh",
+      "venue_name": "Parc y Scarlets",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "04:00",
+      "source_round": "Round 11",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_zebre",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "06:30",
+      "source_round": "Round 11",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_bulls",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "08:45",
+      "source_round": "Round 11",
+      "home_team_id": "pro_benetton",
+      "away_team_id": "pro_sharks",
+      "venue_name": "Stadio Monigo",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-01-31",
+      "kickoff_display": "08:45",
+      "source_round": "Round 11",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_ulster",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-21",
+      "kickoff_display": "01:00",
+      "source_round": "Round 8",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_sharks",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-22",
+      "kickoff_display": "02:00",
+      "source_round": "Round 8",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_stormers",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-27",
+      "kickoff_display": "08:45",
+      "source_round": "Round 12",
+      "home_team_id": "pro_dragons_rfc",
+      "away_team_id": "pro_ulster",
+      "venue_name": "Rodney Parade",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-27",
+      "kickoff_display": "08:45",
+      "source_round": "Round 12",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_benetton",
+      "venue_name": "Virgin Media Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "01:30",
+      "source_round": "Round 12",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_stormers",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_sharks",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "04:00",
+      "source_round": "Round 12",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "06:30",
+      "source_round": "Round 12",
+      "home_team_id": "pro_zebre",
+      "away_team_id": "pro_scarlets",
+      "venue_name": "Stadio Sergio Lanfranchi",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "06:30",
+      "source_round": "Round 12",
+      "home_team_id": "pro_ospreys",
+      "away_team_id": "pro_connacht",
+      "venue_name": "St Helen's",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-02-28",
+      "kickoff_display": "08:45",
+      "source_round": "Round 12",
+      "home_team_id": "pro_edinburgh",
+      "away_team_id": "pro_leinster",
+      "venue_name": "Hive Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-20",
+      "kickoff_display": "06:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_sharks",
+      "away_team_id": "pro_edinburgh",
+      "venue_name": "Hollywoodbets Kings Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-20",
+      "kickoff_display": "08:45",
+      "source_round": "Round 13",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-20",
+      "kickoff_display": "08:45",
+      "source_round": "Round 13",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_stormers",
+      "venue_name": "Scotstoun Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_dragons_rfc",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "04:00",
+      "source_round": "Round 13",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_zebre",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "06:30",
+      "source_round": "Round 13",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_ospreys",
+      "venue_name": "Thomond Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "06:30",
+      "source_round": "Round 13",
+      "home_team_id": "pro_scarlets",
+      "away_team_id": "pro_lions",
+      "venue_name": "Parc y Scarlets",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-21",
+      "kickoff_display": "08:45",
+      "source_round": "Round 13",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_benetton",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-27",
+      "kickoff_display": "08:45",
+      "source_round": "Round 14",
+      "home_team_id": "pro_scarlets",
+      "away_team_id": "pro_leinster",
+      "venue_name": "Parc y Scarlets",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-27",
+      "kickoff_display": "08:45",
+      "source_round": "Round 14",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_zebre",
+      "venue_name": "Scotstoun Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "01:00",
+      "source_round": "Round 14",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_edinburgh",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "03:15",
+      "source_round": "Round 14",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_lions",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "05:30",
+      "source_round": "Round 14",
+      "home_team_id": "pro_sharks",
+      "away_team_id": "pro_dragons_rfc",
+      "venue_name": "Hollywoodbets Kings Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "06:30",
+      "source_round": "Round 14",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_munster",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "08:45",
+      "source_round": "Round 14",
+      "home_team_id": "pro_benetton",
+      "away_team_id": "pro_ulster",
+      "venue_name": "Stadio Monigo",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-03-28",
+      "kickoff_display": "08:45",
+      "source_round": "Round 14",
+      "home_team_id": "pro_ospreys",
+      "away_team_id": "pro_stormers",
+      "venue_name": "St Helen's",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-17",
+      "kickoff_display": "05:30",
+      "source_round": "Round 15",
+      "home_team_id": "pro_zebre",
+      "away_team_id": "pro_sharks",
+      "venue_name": "Stadio Sergio Lanfranchi",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-17",
+      "kickoff_display": "06:45",
+      "source_round": "Round 15",
+      "home_team_id": "pro_dragons_rfc",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Rodney Parade",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-17",
+      "kickoff_display": "06:45",
+      "source_round": "Round 15",
+      "home_team_id": "pro_edinburgh",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "Hive Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-17",
+      "kickoff_display": "23:45",
+      "source_round": "Round 15",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_munster",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "02:00",
+      "source_round": "Round 15",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_benetton",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "04:30",
+      "source_round": "Round 15",
+      "home_team_id": "pro_ospreys",
+      "away_team_id": "pro_bulls",
+      "venue_name": "St Helen's",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "04:45",
+      "source_round": "Round 15",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-18",
+      "kickoff_display": "06:45",
+      "source_round": "Round 15",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_scarlets",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-24",
+      "kickoff_display": "05:00",
+      "source_round": "Round 16",
+      "home_team_id": "pro_zebre",
+      "away_team_id": "pro_ospreys",
+      "venue_name": "Stadio Sergio Lanfranchi",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-24",
+      "kickoff_display": "06:45",
+      "source_round": "Round 16",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_leinster",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-24",
+      "kickoff_display": "07:05",
+      "source_round": "Round 16",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_bulls",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-24",
+      "kickoff_display": "23:45",
+      "source_round": "Round 16",
+      "home_team_id": "pro_lions",
+      "away_team_id": "pro_benetton",
+      "venue_name": "10bet Ellis Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "02:00",
+      "source_round": "Round 16",
+      "home_team_id": "pro_scarlets",
+      "away_team_id": "pro_sharks",
+      "venue_name": "Parc y Scarlets",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "04:05",
+      "source_round": "Round 16",
+      "home_team_id": "pro_stormers",
+      "away_team_id": "pro_munster",
+      "venue_name": "DHL Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "04:45",
+      "source_round": "Round 16",
+      "home_team_id": "pro_glasgow",
+      "away_team_id": "pro_edinburgh",
+      "venue_name": "Hampden Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-04-25",
+      "kickoff_display": "06:45",
+      "source_round": "Round 16",
+      "home_team_id": "pro_connacht",
+      "away_team_id": "pro_dragons_rfc",
+      "venue_name": "Dexcom Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-08",
+      "kickoff_display": "06:45",
+      "source_round": "Round 17",
+      "home_team_id": "pro_dragons_rfc",
+      "away_team_id": "pro_lions",
+      "venue_name": "Rodney Parade",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-08",
+      "kickoff_display": "06:45",
+      "source_round": "Round 17",
+      "home_team_id": "pro_edinburgh",
+      "away_team_id": "pro_zebre",
+      "venue_name": "Hive Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-08",
+      "kickoff_display": "23:30",
+      "source_round": "Round 17",
+      "home_team_id": "pro_sharks",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Hollywoodbets Kings Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "02:00",
+      "source_round": "Round 17",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "04:15",
+      "source_round": "Round 17",
+      "home_team_id": "pro_munster",
+      "away_team_id": "pro_ulster",
+      "venue_name": "Thomond Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "04:30",
+      "source_round": "Round 17",
+      "home_team_id": "pro_scarlets",
+      "away_team_id": "pro_ospreys",
+      "venue_name": "Parc y Scarlets",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "06:45",
+      "source_round": "Round 17",
+      "home_team_id": "pro_benetton",
+      "away_team_id": "pro_cardiff_rugby",
+      "venue_name": "Stadio Monigo",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-09",
+      "kickoff_display": "06:45",
+      "source_round": "Round 17",
+      "home_team_id": "pro_leinster",
+      "away_team_id": "pro_stormers",
+      "venue_name": "Laya Arena",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-15",
+      "kickoff_display": "06:45",
+      "source_round": "Round 18",
+      "home_team_id": "pro_ulster",
+      "away_team_id": "pro_lions",
+      "venue_name": "Affidea Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-15",
+      "kickoff_display": "06:45",
+      "source_round": "Round 18",
+      "home_team_id": "pro_edinburgh",
+      "away_team_id": "pro_munster",
+      "venue_name": "Hive Stadium",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-15",
+      "kickoff_display": "06:45",
+      "source_round": "Round 18",
+      "home_team_id": "pro_ospreys",
+      "away_team_id": "pro_benetton",
+      "venue_name": "St Helen's",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-15",
+      "kickoff_display": "23:30",
+      "source_round": "Round 18",
+      "home_team_id": "pro_bulls",
+      "away_team_id": "pro_connacht",
+      "venue_name": "Loftus Versfeld",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_sharks",
+      "away_team_id": "pro_glasgow",
+      "venue_name": "Hollywoodbets Kings Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "02:00",
+      "source_round": "Round 18",
+      "home_team_id": "pro_cardiff_rugby",
+      "away_team_id": "pro_scarlets",
+      "venue_name": "Cardiff Arms Park",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "04:30",
+      "source_round": "Round 18",
+      "home_team_id": "pro_dragons_rfc",
+      "away_team_id": "pro_stormers",
+      "venue_name": "Rodney Parade",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-16",
+      "kickoff_display": "04:30",
+      "source_round": "Round 18",
+      "home_team_id": "pro_zebre",
+      "away_team_id": "pro_leinster",
+      "venue_name": "Stadio Sergio Lanfranchi",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-29",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-29",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 2,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-29",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 3,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-05-29",
+      "kickoff_display": "02:00",
+      "source_round": "Quarter Final",
+      "slot": 4,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "02:00",
+      "source_round": "Semi Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-06",
+      "kickoff_display": "02:00",
+      "source_round": "Semi Final",
+      "slot": 2,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    },
+    {
+      "season": "2026/27",
+      "date_source": "2027-06-20",
+      "kickoff_display": "02:00",
+      "source_round": "Final",
+      "slot": 1,
+      "home_team_id": null,
+      "away_team_id": null,
+      "venue_name": "TBD",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/"
+    }
+  ]
+}
