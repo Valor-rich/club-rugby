@@ -10,6 +10,8 @@ on:
       - competitions_meta.csv
       - team_competitions.csv
       - rugby_rankings.py
+      - nz_divisions.py
+      - test_championship_bonus.py
       - publish_wcr.py
       - maintain_site.py
       - '**/*.html'
@@ -38,7 +40,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
           EVENT: ${{ github.event_name }}
         run: |
-          if [ "$EVENT" = workflow_dispatch ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null || ! git diff --quiet "$BEFORE" HEAD -- matches.csv league_strengths.csv teams_meta.csv competitions_meta.csv team_competitions.csv rugby_rankings.py publish_wcr.py; then
+          if [ "$EVENT" = workflow_dispatch ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null || ! git diff --quiet "$BEFORE" HEAD -- matches.csv league_strengths.csv teams_meta.csv competitions_meta.csv team_competitions.csv rugby_rankings.py publish_wcr.py nz_divisions.py test_championship_bonus.py; then
             echo "rebuild=true" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.data.outputs.rebuild == 'true'

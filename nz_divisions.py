@@ -1,27 +1,36 @@
-"""NZ multi-division preparation; historical match rows and D1 rating pools stay intact."""
+"""NZ and Australian multi-division rating pools; historical D1 pools stay intact."""
 import re
 import pandas as pd
 
 REGIONS = {
+    "act-john-i-dent-cup": ("ACT John I Dent Cup", "ACT Club Rugby"),
+    "qpr-hospital-cup": ("QPR Hospital Cup", "Queensland Club Rugby"),
+    "sru-shute-shield": ("SRU Shute Shield", "Sydney Club Rugby"),
     "aru-gallaher-shield": ("ARU Gallaher Shield", "Auckland Club Rugby"),
     "cmrfu-mcnamara-cup": ("CMRFU McNamara Cup", "Counties Manukau Club Rugby"),
     "crfu-bascik-transport-cup": ("CRFU Bascik Transport Cup", "Canterbury Metro Club Rugby"),
     "orfu-speight-s-championship-shield": ("ORFU Speight's Championship Shield", "Otago Club Rugby"),
     "nhrfu-kennards-hire-premier-1": ("NHRFU Kennards Hire Premier 1", "North Harbour Club Rugby"),
 }
+COUNTRIES = {"New Zealand", "Australia"}
 LOWER = {"D2", "D3"}
 SOURCE_IDS = {}
 for cid, labels in REGIONS.items():
     for label in labels:
         for suffix in ("", " D2", " D3"):
             SOURCE_IDS[(label + suffix).replace("’", "'")] = cid
+SOURCE_IDS.update({"Queensland Hospital Cup": "qpr-hospital-cup", "Sydney Shute Shield": "sru-shute-shield"})
+for label, cid in list(SOURCE_IDS.items()):
+    if not label.endswith((" D2", " D3")):
+        for division in LOWER:
+            SOURCE_IDS[label + " " + division] = cid
 LOWER_POOLS = {labels[0] + " " + d for labels in REGIONS.values() for d in LOWER}
 
 def prepare_rating_matches(matches, meta, members):
-    """Route new NZ lower-grade matches to distinct pools; never mutate source fixtures."""
+    """Route new NZ and Australian lower-grade matches to distinct pools; never mutate source fixtures."""
     result = matches.copy()
     knockout = matches.get("match_type", pd.Series("", index=matches.index)).str.startswith("AKL_KNOCKOUT_")
-    mask = matches.country.eq("New Zealand") & (matches.level.str.strip().str.upper().isin(LOWER) | knockout)
+    mask = matches.country.isin(COUNTRIES) & (matches.level.str.strip().str.upper().isin(LOWER) | knockout)
     if not mask.any():
         return result
     indexed = meta.set_index("team_id")
@@ -30,7 +39,7 @@ def prepare_rating_matches(matches, meta, members):
         division = row.level.strip().upper()
         cid = SOURCE_IDS.get(row.league_id.strip().replace("’", "'"))
         if not cid:
-            raise ValueError(f"Unmapped NZ lower-grade competition: {row.league_id}")
+            raise ValueError(f"Unmapped Oceania lower-grade competition: {row.league_id}")
         if row.home_team_id == row.away_team_id:
             raise ValueError(f"Self-match: {row.match_id}")
         for tid in (row.home_team_id, row.away_team_id):
@@ -39,10 +48,10 @@ def prepare_rating_matches(matches, meta, members):
             team = indexed.loc[tid]
             role = team.get("team_role", "")
             parent = team.get("parent_team_id", "")
-            if team.country != "New Zealand" or role not in {"flagship", "additional"} or parent not in indexed.index:
-                raise ValueError(f"Missing NZ team identity: {tid}")
+            if team.country != row.country or role not in {"flagship", "additional"} or parent not in indexed.index:
+                raise ValueError(f"Missing Oceania team identity: {tid}")
             flagship = indexed.loc[parent]
-            if flagship.get("team_role", "") != "flagship" or flagship.get("parent_team_id", "") != parent or flagship.country != "New Zealand":
+            if flagship.get("team_role", "") != "flagship" or flagship.get("parent_team_id", "") != parent or flagship.country != row.country:
                 raise ValueError(f"Invalid flagship reference: {tid}")
             if role == "flagship":
                 if parent != tid:
@@ -60,11 +69,11 @@ def prepare_rating_matches(matches, meta, members):
     return result
 
 def select_latest_pool(table, rating_matches, parse_date):
-    """For NZ teams with lower-grade appearances, don't select a stale higher-rated pool."""
+    """For NZ and Australian teams with lower-grade appearances, don't select a stale higher-rated pool."""
     event = rating_matches.league_id.str.contains(" knockout ", regex=False)
     table = table.loc[~table.league_id.str.contains(" knockout ", regex=False)].copy() if event.any() else table
     rating_matches = rating_matches.loc[~event]
-    lower = rating_matches.league_id.isin(LOWER_POOLS) & rating_matches.country.eq("New Zealand")
+    lower = rating_matches.league_id.isin(LOWER_POOLS) & rating_matches.country.isin(COUNTRIES)
     if not lower.any():
         return table
     ids = set(rating_matches.loc[lower, "home_team_id"]) | set(rating_matches.loc[lower, "away_team_id"])
