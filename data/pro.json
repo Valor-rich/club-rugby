@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "ranking_status": "pre-launch",
+  "competitions": [
+    {
+      "competition_id": "super-rugby-pacific",
+      "name": "Super Rugby Pacific",
+      "region": "Asia-Pacific",
+      "status": "planned"
+    },
+    {
+      "competition_id": "top-14",
+      "name": "Top 14",
+      "region": "France",
+      "status": "planned"
+    },
+    {
+      "competition_id": "united-rugby-championship",
+      "name": "United Rugby Championship",
+      "region": "Europe & South Africa",
+      "status": "planned"
+    },
+    {
+      "competition_id": "prem-rugby",
+      "name": "PREM Rugby",
+      "region": "England",
+      "status": "planned"
+    },
+    {
+      "competition_id": "japan-league-one-d1",
+      "name": "Japan Rugby League One D1",
+      "region": "Japan",
+      "status": "planned"
+    },
+    {
+      "competition_id": "champions-cup",
+      "name": "Investec Champions Cup",
+      "region": "Europe & South Africa",
+      "status": "planned"
+    },
+    {
+      "competition_id": "challenge-cup",
+      "name": "EPCR Challenge Cup",
+      "region": "Europe & South Africa",
+      "status": "planned"
+    }
+  ],
+  "teams": [],
+  "matches": []
+}

@@ -20,7 +20,7 @@ XVN.load('').then(data=>{
  options(countryFilter,[...new Set(competitions.map(c=>c.country).filter(Boolean))].sort(),v=>v);
  options(divisionFilter,[...new Set(entries.flatMap(e=>[...e.divisions]))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true})),label);
  function draw(){
- const filtered=entries.filter(({c,divisions})=>(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value)));
+ const q=(document.getElementById('competitionSearch')?.value||'').toLowerCase(),type=document.getElementById('competitionType')?.value||'';const filtered=entries.filter(({c,divisions})=>(!q||[c.competition_name,c.country,c.city,c.union].join(' ').toLowerCase().includes(q))&&(!type||c.club_type===type)&&(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value)));
  status.textContent='Showing '+filtered.length+' of '+competitions.length+' competitions';
  host.innerHTML=filtered.map(({c},i)=>{
   const all=data.teamCompetitions.filter(m=>m.competition_id===c.competition_id); const season=Math.max(0,...all.map(m=>Number(m.season))); const members=all.filter(m=>Number(m.season)===season); const memberIds=new Set(members.map(m=>XVN.key(m.team_id)));
@@ -32,6 +32,6 @@ XVN.load('').then(data=>{
  }).join('')||'<p class="empty">No competitions match these filters.</p>';
  }
  countryFilter.addEventListener('change',draw);divisionFilter.addEventListener('change',draw);
- reset.addEventListener('click',()=>{countryFilter.value='';divisionFilter.value='';draw();});
+ const search=document.getElementById('competitionSearch'),type=document.getElementById('competitionType');[search,type].forEach(el=>el?.addEventListener('input',draw));reset.addEventListener('click',()=>{countryFilter.value='';divisionFilter.value='';if(search)search.value='';if(type)type.value='';draw();});
  draw();
 }).catch(e=>{const host=document.getElementById('competitionGrid');if(host)host.innerHTML='<p class="empty">'+esc(e.message)+'</p>';});

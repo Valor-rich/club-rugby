@@ -4,6 +4,18 @@
     <loc>https://www.worldclubrugby.com/</loc>
   </url>
   <url>
+    <loc>https://www.worldclubrugby.com/about.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/club-competitions.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/club-directory.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/club-results.html</loc>
+  </url>
+  <url>
     <loc>https://www.worldclubrugby.com/clubs.html</loc>
   </url>
   <url>
@@ -1351,9 +1363,24 @@
     <loc>https://www.worldclubrugby.com/news.html</loc>
   </url>
   <url>
+    <loc>https://www.worldclubrugby.com/pro-clubs.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/pro-competitions.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/pro-rankings.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/pro-results.html</loc>
+  </url>
+  <url>
     <loc>https://www.worldclubrugby.com/rankings.html</loc>
   </url>
   <url>
     <loc>https://www.worldclubrugby.com/results.html</loc>
+  </url>
+  <url>
+    <loc>https://www.worldclubrugby.com/stadiums.html</loc>
   </url>
 </urlset>
