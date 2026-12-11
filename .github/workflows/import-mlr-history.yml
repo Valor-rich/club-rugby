@@ -1,0 +1,42 @@
+name: MLR historical backfill
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - import_mlr_history.cjs
+      - .github/workflows/import-mlr-history.yml
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: wcr-publish
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node import_mlr_history.cjs --self-test
+      - run: node import_mlr_history.cjs
+      - name: Commit validated results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/pro-history-mlr.json; then
+            echo "No additional validated results"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pro-history-mlr.json
+          git commit -m "Import validated MLR historical seasons"
+          git push origin HEAD:main
+          gh api --method POST repos/${{ github.repository }}/pages/builds
