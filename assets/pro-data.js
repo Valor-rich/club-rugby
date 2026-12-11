@@ -81,7 +81,7 @@
  }
 
  // Authoritative professional team metadata. Match archives retain IDs and source provenance.
- function parseMetadata(text){
+ function parseCsv(text){
   const rows=[];let row=[],cell='',quoted=false;
   for(let i=0;i<text.length;i++){
    const c=text[i];
@@ -94,12 +94,18 @@
   if(quoted)throw Error('Unclosed quote in professional metadata');
   if(cell||row.length){row.push(cell);rows.push(row);}
   const headers=(rows.shift()||[]).map(h=>h.trim().replace(/^\uFEFF/,''));
-  for(const k of ['team_id','team_name','competition_id','status'])if(!headers.includes(k))throw Error('Missing professional metadata column: '+k);
+
   if(new Set(headers).size!==headers.length)throw Error('Duplicate professional metadata columns');
-  const seen=new Set();
-  return rows.filter(r=>r.some(v=>v.trim())).map(r=>{
+  return {headers,rows:rows.filter(r=>r.some(v=>v.trim())).map(r=>{
    if(r.length!==headers.length)throw Error('Invalid professional metadata row');
-   const t=Object.fromEntries(headers.map((h,i)=>[h,r[i].trim()]));
+   return Object.fromEntries(headers.map((h,i)=>[h,r[i].trim()]));
+  })};
+ }
+ function parseMetadata(text){
+  const {headers,rows}=parseCsv(text);
+  for(const k of ['team_id','team_name','competition_id','status'])if(!headers.includes(k))throw Error('Missing professional metadata column: '+k);
+  const seen=new Set();
+  return rows.map(t=>{
    if(!t.team_id||!t.team_name||!t.competition_id||!['recorded','active','historical'].includes(t.status)||seen.has(t.team_id))throw Error('Invalid or duplicate professional metadata team: '+t.team_id);
    seen.add(t.team_id);
    // Only metadata fields may flow into computed rankings.
@@ -113,12 +119,26 @@
   for(const id of archiveIds)if(!byId.has(id))throw Error('Missing professional metadata for '+id);
   return validate({...data,teams:meta});
  }
- async function load(){
- const [r,a,f,m]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'}),fetch('pro_teams_meta.csv',{cache:'no-store'})]);
- if(!r.ok||!a.ok||!f.ok||!m.ok)throw Error('Professional data unavailable');
- return validate(calculate(applyMetadata(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json()),await m.text())));
+ function applyCompetitionMetadata(data,text){
+  const {headers,rows}=parseCsv(text);
+  for(const k of ['competition_id','name','region','status','logo'])if(!headers.includes(k))throw Error('Missing competition metadata column: '+k);
+  const known=new Set(data.competitions.map(c=>c.competition_id)),byId=new Map();
+  for(const c of rows){
+   if(!known.has(c.competition_id)||byId.has(c.competition_id))throw Error('Unknown or duplicate competition metadata: '+c.competition_id);
+   byId.set(c.competition_id,c);
+  }
+  // Presentation metadata only; archive coverage status remains authoritative.
+  return {...data,competitions:data.competitions.map(c=>{const m=byId.get(c.competition_id);return m?{...c,name:m.name||c.name,region:m.region||c.region,logo:m.logo}:c;})};
  }
- root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi,parseMetadata,applyMetadata};
+ async function load(){
+ const [r,a,f,m,c]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'}),fetch('pro_teams_meta.csv',{cache:'no-store'}),fetch('pro_competitions_meta.csv',{cache:'no-store'})]);
+ if(!r.ok||!a.ok||!f.ok||!m.ok)throw Error('Professional data unavailable');
+ const data=applyMetadata(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json()),await m.text());
+ let decorated=data;
+ if(c.ok){try{decorated=applyCompetitionMetadata(data,await c.text());}catch(e){console.warn('Competition metadata ignored:',e.message);}}
+ return validate(calculate(decorated));
+ }
+ root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi,parseMetadata,applyMetadata,applyCompetitionMetadata};
 })(typeof window==='undefined'?globalThis:window);
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */

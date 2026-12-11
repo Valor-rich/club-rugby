@@ -8,6 +8,8 @@ on:
       - league_strengths.csv
       - teams_meta.csv
       - competitions_meta.csv
+      - pro_competitions_meta.csv
+      - 'assets/competitions/**'
       - team_competitions.csv
       - rugby_rankings.py
       - nz_divisions.py

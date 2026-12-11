@@ -1,0 +1,13 @@
+competition_id,name,region,status,logo
+"super-rugby-pacific","Super Rugby Pacific","Asia-Pacific","results imported","assets/competitions/super_rugby.png"
+"top-14","Top 14","France","results imported","assets/competitions/top_14.png"
+"united-rugby-championship","URC","Europe & South Africa","results imported","assets/competitions/urc.png"
+"prem-rugby","PREM Rugby","England","results imported","assets/competitions/prem_rugby.png"
+"japan-league-one-d1","Japan Rugby League One D1","Japan","results imported","assets/competitions/japan_league_one.png"
+"champions-cup","Investec Champions Cup","Europe & South Africa","results imported","assets/competitions/champions_cup.png"
+"challenge-cup","EPCR Challenge Cup","Europe & South Africa","planned","assets/competitions/challenge_cup.png"
+"super-rugby-aotearoa","Super Rugby Aotearoa","New Zealand","historical","assets/competitions/super_rugby_aotearoa.png"
+"super-rugby-au","Super Rugby AU","Australia","historical","assets/competitions/super_rugby_au.png"
+"super-rugby-trans-tasman","Super Rugby Trans-Tasman","Asia-Pacific","historical","assets/competitions/super_rugby_trans_tasman.png"
+"super-rugby-12","Super 12","New Zealand, Australia & South Africa","historical",""
+"super-rugby-15","Super 15","New Zealand, Australia & South Africa","historical",""
