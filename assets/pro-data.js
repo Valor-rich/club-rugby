@@ -20,9 +20,11 @@
  }
 
  // WCR professional adapter: constants mirrored from rugby_rankings.py.
- // Competition offsets remain zero until professional LSI calibration is supplied.
+ // WCR Pro LSI: Tier 1 = +30 Elo, Tier 2 = +15 Elo; unassigned competitions = 0.
  const C={"ELO_CENTER":1500,"HGA":50,"K_REGULAR":20,"K_PLAYOFF":30,"K_FINAL":35,"CHAMPIONSHIP_WIN_BONUS":20,"MARGIN_CAP":1.8,"SD_FLOOR":60,"SIGMA_GLOBAL":150,"BLEND_WEIGHT":0.7};
  const family=id=>/^super-rugby(?:-|$)/.test(id)?'super-rugby-pacific':id;
+ const leagueStrength=Object.freeze({'top-14':30,'prem-rugby':30,'super-rugby-pacific':30,'united-rugby-championship':30,'japan-league-one-d1':15});
+ const lsi=id=>leagueStrength[family(id)]??0;
  const season=m=>String(m.season||m.date_utc.slice(0,4));
  const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
  const order=(a,b)=>a.date_utc.localeCompare(b.date_utc)||a.match_id.localeCompare(b.match_id);
@@ -41,7 +43,7 @@
   const current=[];
   function standardized(ratings,id){
    const vals=[...ratings.values()],avg=mean(vals),sd=Math.max(C.SD_FLOOR,vals.length>1?Math.sqrt(vals.reduce((s,v)=>s+(v-avg)**2,0)/(vals.length-1)):0);
-   return [...ratings].map(([team_id,elo])=>({team_id,elo,competition_id:id,global_rating:C.ELO_CENTER+(elo-avg)/sd*C.SIGMA_GLOBAL}));
+   return [...ratings].map(([team_id,elo])=>({team_id,elo,competition_id:id,global_rating:C.ELO_CENTER+lsi(id)+(elo-avg)/sd*C.SIGMA_GLOBAL}));
   }
   for(const [id,seasons] of pools){
    let prev=null;
@@ -70,7 +72,7 @@
   for(const [year,groups] of [...snapshots].sort((a,b)=>a[0]-b[0])){
    for(const r of uniqueRank([...groups.values()].flat())){if(!rankHistory.has(r.team_id))rankHistory.set(r.team_id,[]);rankHistory.get(r.team_id).push({year,rank:r.rank});}
   }
-  return {...data,ranking_status:'published',ranking_method:'provisional: equal competition offsets; supplied results',teams:data.teams.map(t=>{
+  return {...data,ranking_status:'published',ranking_method:'provisional: tiered competition offsets; supplied results',teams:data.teams.map(t=>{
    const r=ranks.get(t.team_id),rec=records.get(t.team_id),seq=rec?rec.get([...rec.keys()].sort().at(-1)):[],count=x=>seq.filter(v=>v===x).length;
    // Profile chart follows the primary domestic competition, not mixed Elo pools.
    const hist=(history.get(t.team_id)||[]).filter(h=>h.competition_id===family(t.competition_id)).sort((a,b)=>a.date.localeCompare(b.date));
@@ -82,5 +84,5 @@
  if(!r.ok||!a.ok||!f.ok)throw Error('Professional data unavailable');
  return validate(calculate(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json())));
  }
- root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate};
+ root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi};
 })(typeof window==='undefined'?globalThis:window);
