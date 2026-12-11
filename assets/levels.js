@@ -13,27 +13,40 @@ const value=id=>$(id)?.value||'';
 const match=(q,...v)=>v.join(' ').toLowerCase().includes(q.toLowerCase());
 const compName=(d,id)=>d.competitions.find(c=>c.competition_id===id)?.name||id;
 const labelTeam=(d,id)=>d.teams.find(t=>t.team_id===id)?.name||id;
-const inCompetition=(d,t,id)=>t.competition_id===id||d.matches.some(m=>m.competition_id===id&&(m.home_team_id===t.team_id||m.away_team_id===t.team_id));
+const family=id=>/^super-rugby(?:-|$)/.test(id||'')?'super-rugby-pacific':id;
+const sameCompetition=(a,b)=>family(a)===family(b);
+const publicCompetitions=d=>d.competitions.filter(c=>family(c.competition_id)===c.competition_id).map(c=>c.competition_id==='super-rugby-pacific'?{...c,name:'Super Rugby',region:'International'}:c);
+const competitionUrl=id=>'pro-competition.html?competition='+encodeURIComponent(family(id));
+const inCompetition=(d,t,id)=>sameCompetition(t.competition_id,id)||d.matches.some(m=>sameCompetition(m.competition_id,id)&&(m.home_team_id===t.team_id||m.away_team_id===t.team_id));
 const teamLeague=(d,t)=>({...t,competition_name:compName(d,t.competition_id)});
 function bind(ids,draw){ids.forEach(id=>$(id)?.addEventListener('input',draw));draw();}
 function proPages(d){
  const ranked=WCRPro.ranked(d);
  if($('proTop25')){$('proTop25').innerHTML=ranked.length?ranked.slice(0,25).map(t=>row(teamLeague(d,t),true)).join(''):pending();$('proLadderNote').textContent=ranked.length?'Independent WCR Pro ratings.':'Professional results are being collected; global rankings await verification and calibration.';}
  if($('proCompetitionGrid')){
- $('proCompetitionGrid').innerHTML=d.competitions.map(c=>'<a class="card wcr-pro-card" href="pro-competitions.html?competition='+encodeURIComponent(c.competition_id)+'#proCompetitionDetail"><div class="eyebrow">'+esc(c.region)+'</div><h3>'+esc(c.name)+'</h3><p>'+esc(c.status==='planned'?'Planned coverage':c.status==='historical'?'Historical competition': 'Results available')+'</p><span class="text-link">Explore competition →</span></a>').join('');
- const id=new URLSearchParams(location.search).get('competition'),c=d.competitions.find(c=>c.competition_id===id);
- if(c){const detail=$('proCompetitionDetail');detail.hidden=false;const ts=d.teams.filter(t=>inCompetition(d,t,id)),ms=d.matches.filter(m=>m.competition_id===id);detail.innerHTML='<div class="card"><h2>'+esc(c.name)+'</h2><p>'+ts.length+' recorded teams · '+ms.length+' recorded matches</p><p><a class="text-link" href="pro-clubs.html?competition='+encodeURIComponent(id)+'">View teams →</a> · <a class="text-link" href="pro-results.html?competition='+encodeURIComponent(id)+'">View results →</a></p></div>';}
+ const old=new URLSearchParams(location.search).get('competition');
+ if(old&&publicCompetitions(d).some(c=>c.competition_id===family(old))){location.replace(competitionUrl(old));return;}
+ $('proCompetitionGrid').innerHTML=publicCompetitions(d).map(c=>'<a class="card wcr-pro-card" href="'+competitionUrl(c.competition_id)+'"><div class="eyebrow">'+esc(c.region)+'</div><h3>'+esc(c.name)+'</h3><p>'+esc(d.matches.some(m=>sameCompetition(m.competition_id,c.competition_id))?'Results available':c.status==='planned'?'Planned coverage':'Historical competition')+'</p><span class="text-link">Explore competition →</span></a>').join('');
+ }
+ if($('proCompetitionHome')){
+ const id=family(new URLSearchParams(location.search).get('competition')||''),c=publicCompetitions(d).find(c=>c.competition_id===id),el=$('proCompetitionHome');
+ if(!c){el.innerHTML='<h1>Competition not found</h1><p><a href="pro-competitions.html">Browse competitions</a></p>';return;}
+ document.title=c.name+' | World Club Rugby';
+ const ms=d.matches.filter(m=>sameCompetition(m.competition_id,id)),ts=d.teams.filter(t=>inCompetition(d,t,id)),seasons=[...new Set(ms.map(m=>String(m.season||m.date_utc.slice(0,4))))].sort().reverse(),q=encodeURIComponent(id);
+ const variants=d.competitions.filter(v=>sameCompetition(v.competition_id,id));
+ el.innerHTML='<section class="wcr-intro"><a class="text-link" href="pro-competitions.html">← All professional competitions</a><div class="eyebrow">'+esc(c.region)+'</div><h1>'+esc(c.name)+'</h1><p>'+ts.length+' recorded teams · '+ms.length+' recorded matches · '+seasons.length+' recorded seasons</p></section><div class="grid"><a class="card wcr-pro-card" href="pro-clubs.html?competition='+q+'"><h3>Teams</h3><p>Explore participating teams</p></a><a class="card wcr-pro-card" href="pro-results.html?competition='+q+'"><h3>Results</h3><p>Browse match history</p></a><a class="card wcr-pro-card" href="pro-rankings.html?competition='+q+'"><h3>Rankings</h3><p>WCR professional ratings</p></a></div><section class="section"><h2>Season archive</h2><div class="grid">'+(seasons.map(s=>'<a class="card wcr-pro-card" href="pro-results.html?competition='+q+'&amp;season='+encodeURIComponent(s)+'"><h3>'+esc(s)+'</h3><p>'+ms.filter(m=>String(m.season||m.date_utc.slice(0,4))===s).length+' recorded matches</p></a>').join('')||'<p>Results coverage is planned.</p>')+'</div></section>'+(variants.length>1?'<section class="section"><h2>Competition history</h2><p>'+variants.map(v=>esc(v.name)).join(' · ')+'</p></section>':'');
  }
  if(!$('proStatus'))return;
- const select=$('proCompetition');for(const c of d.competitions)select.add(new Option(c.name,c.competition_id));
- const chosen=new URLSearchParams(location.search).get('competition');if(d.competitions.some(c=>c.competition_id===chosen))select.value=chosen;
+ const select=$('proCompetition');for(const c of publicCompetitions(d))select.add(new Option(c.name,c.competition_id));
+ const chosen=new URLSearchParams(location.search).get('competition');if(chosen&&publicCompetitions(d).some(c=>c.competition_id===family(chosen)))select.value=family(chosen);
  options($('proCountry'),d.teams.map(t=>t.country));options($('proSeason'),d.matches.map(m=>String(m.season||m.date_utc.slice(0,4))));
+ if($('proSeason'))$('proSeason').value=new URLSearchParams(location.search).get('season')||'';
  bind(['proSearch','proCompetition','proCountry','proSeason'],()=>{
  const q=value('proSearch'),cid=value('proCompetition'),country=value('proCountry'),season=value('proSeason');
  const teams=( $('proRankRows')?ranked:d.teams.slice().sort((a,b)=>a.name.localeCompare(b.name))).filter(t=>(!cid||inCompetition(d,t,cid))&&(!country||t.country===country)&&match(q,t.name,t.country,compName(d,t.competition_id)));
  if($('proRankRows')){$('proRankRows').innerHTML=teams.map(t=>'<tr><td class="rank">'+esc(t.rank)+'</td><td>'+teamCell(teamLeague(d,t),true)+'</td><td>'+esc(compName(d,t.competition_id))+'</td><td>'+esc(t.country)+'</td>'+['played','won','drawn','lost','form'].map(k=>'<td>'+esc(t[k]??'—')+'</td>').join('')+'<td><strong>'+WCRPro.rating(t.global_rating).toFixed(1)+'</strong></td></tr>').join('')||empty(10,d.ranking_status==='pre-launch'?'Professional rankings coming soon — no calibrated rankings published.':'No matching professional teams.');$('proStatus').textContent=teams.length+' ranked teams';}
  if($('proClubGrid')){$('proClubGrid').innerHTML=teams.map(t=>'<article class="card"><div class="teamcell">'+logo(t)+'<strong>'+esc(t.name)+'</strong></div><p>'+esc(compName(d,t.competition_id))+' · '+esc(t.country)+'</p><p>'+esc(t.stadium||'Venue not recorded')+(t.status==='historical'?' · Historical team':'')+'</p></article>').join('')||'<p class="empty">No professional teams available for this selection.</p>';$('proStatus').textContent=teams.length+' teams';}
- if($('proResultRows')){const ms=d.matches.filter(m=>(!cid||m.competition_id===cid)&&(!season||String(m.season||m.date_utc.slice(0,4))===season)&&match(q,labelTeam(d,m.home_team_id),labelTeam(d,m.away_team_id),m.home_team_source,m.away_team_source,m.venue_name)).sort((a,b)=>b.date_utc.localeCompare(a.date_utc));$('proResultRows').innerHTML=ms.map(m=>'<tr><td>'+esc(m.date_utc)+'</td><td>'+esc(compName(d,m.competition_id))+'</td><td>'+esc(m.home_team_source||labelTeam(d,m.home_team_id))+'</td><td><strong>'+m.home_score+' – '+m.away_score+'</strong></td><td>'+esc(m.away_team_source||labelTeam(d,m.away_team_id))+'</td><td>'+esc(m.venue_name||'')+'</td></tr>').join('')||empty(6,'No professional matches recorded for this selection.');$('proStatus').textContent=ms.length+' matches';}
+ if($('proResultRows')){const ms=d.matches.filter(m=>(!cid||sameCompetition(m.competition_id,cid))&&(!season||String(m.season||m.date_utc.slice(0,4))===season)&&match(q,labelTeam(d,m.home_team_id),labelTeam(d,m.away_team_id),m.home_team_source,m.away_team_source,m.venue_name)).sort((a,b)=>b.date_utc.localeCompare(a.date_utc));$('proResultRows').innerHTML=ms.map(m=>'<tr><td>'+esc(m.date_utc)+'</td><td>'+esc(compName(d,m.competition_id))+'</td><td>'+esc(m.home_team_source||labelTeam(d,m.home_team_id))+'</td><td><strong>'+m.home_score+' – '+m.away_score+'</strong></td><td>'+esc(m.away_team_source||labelTeam(d,m.away_team_id))+'</td><td>'+esc(m.venue_name||'')+'</td></tr>').join('')||empty(6,'No professional matches recorded for this selection.');$('proStatus').textContent=ms.length+' matches';}
  });
 }
 function groupVenues(rows){const groups=new Map();let missing=0;for(const t of rows){if(!String(t.stadium||'').trim()){missing++;continue;}const k=[t.stadium,t.city,t.country].map(v=>String(v||'').trim().toLowerCase()).join('|');if(!groups.has(k))groups.set(k,{key:k,name:t.stadium,city:t.city,country:t.country,teams:[],levels:new Set()});const g=groups.get(k);g.teams.push(t);g.levels.add(t.level);}return {venues:[...groups.values()].sort((a,b)=>a.name.localeCompare(b.name)),missing};}
@@ -47,5 +60,5 @@ function venuePage(club,pro,photos){
 window.WCRLevels={groupVenues,pending};
 if($('clubTop25'))XVN.load('').then(d=>{$('clubTop25').innerHTML=d.teams.filter(t=>t.rank!=null).sort((a,b)=>a.rank-b.rank).slice(0,25).map(t=>row(t,false)).join('')||empty(3,'No ranked teams.');}).catch(e=>{$('clubTop25').innerHTML=empty(3,e.message);});
 if($('venueGrid'))Promise.all([XVN.load(''),WCRPro.load(),fetch('data/venue_photos.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([c,p,photos])=>venuePage(c,p,Array.isArray(photos)?photos:[])).catch(e=>{$('venueStatus').textContent=e.message;});
-else if($('proTop25')||$('proStatus')||$('proCompetitionGrid'))WCRPro.load().then(proPages).catch(e=>{if($('proTop25'))$('proTop25').innerHTML=empty(3,e.message);if($('proStatus'))$('proStatus').textContent=e.message;if($('proCompetitionGrid'))$('proCompetitionGrid').textContent=e.message;});
+else if($('proTop25')||$('proStatus')||$('proCompetitionGrid')||$('proCompetitionHome'))WCRPro.load().then(proPages).catch(e=>{if($('proTop25'))$('proTop25').innerHTML=empty(3,e.message);if($('proStatus'))$('proStatus').textContent=e.message;if($('proCompetitionGrid'))$('proCompetitionGrid').textContent=e.message;if($('proCompetitionHome'))$('proCompetitionHome').textContent=e.message;});
 })();
