@@ -3,7 +3,7 @@
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const initials=s=>String(s||'WCR').split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
-const logo=t=>'<span class="badge">'+esc(initials(t.name))+(t.logo&&!t.logo.endsWith('/')?'<img src="'+esc(t.logo)+'" alt="" loading="lazy" onerror="this.remove()" style="background:white">':'')+'</span>';
+const logo=t=>'<span class="badge" data-initials="'+esc(initials(t.name))+'">'+(t.logo&&!t.logo.endsWith('/')?'<img src="'+esc(t.logo)+'" alt="" loading="lazy" onerror="this.parentElement.textContent=this.parentElement.dataset.initials" style="background:white">':esc(initials(t.name)))+'</span>';
 const teamCell=(t,pro)=>{const name=esc(t.name),inner=logo(t)+'<span>'+name+'<small>'+esc(t.league||t.competition_name||t.country||'')+'</small></span>';return !pro&&t.slug?'<a class="teamcell" href="clubs/'+encodeURIComponent(t.slug)+'.html">'+inner+'</a>' :pro?'<a class="teamcell" href="pro-club.html?team='+encodeURIComponent(t.team_id)+'">'+inner+'</a>':'<span class="teamcell">'+inner+'</span>';};
 const row=(t,pro)=>'<tr><td class="rank">'+esc(t.rank)+'</td><td>'+teamCell(t,pro)+'</td><td>'+Number(pro?WCRPro.rating(t.global_rating):t.wcr_rating).toFixed(1)+'</td></tr>';
 const pending=()=>Array.from({length:25},(_,i)=>'<tr class="pending"><td class="rank">'+(i+1)+'</td><td><span class="teamcell"><span class="badge">—</span>Awaiting rankings</span></td><td>—</td></tr>').join('');
