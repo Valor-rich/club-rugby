@@ -86,7 +86,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       .slice().sort((a,b)=>String(b.date_utc||'').localeCompare(String(a.date_utc||''))).map(m=>{
         const isHome=key(m.home_team_id)===key(teamId), opponentId=isHome?m.away_team_id:m.home_team_id;
         const own=Number(isHome?m.home_score:m.away_score), opp=Number(isHome?m.away_score:m.home_score);
-        return {season:m.season, match_type:m.match_type || "", date:m.date_utc, opponent:teamName(data,opponentId), score:`${own}–${opp}`, result:own===opp?'D':own>opp?'W':'L'};
+        return {season:m.season, match_type:m.match_type || "", date:m.date_utc, opponent:teamName(data,opponentId), opponent_logo:data.byId.get(key(opponentId))?.logo||data.metaById.get(key(opponentId))?.logo||'', score:`${own}–${opp}`, result:own===opp?'D':own>opp?'W':'L'};
       });
   }
   function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>data.teamCompetitions.some(m=>key(m.team_id)===key(t.team_id)&&m.competition_id===competitionId&&m.season===data.currentMembershipByTeam.get(key(t.team_id))?.season)).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}
