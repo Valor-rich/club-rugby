@@ -19,9 +19,9 @@
  return validate({...base,competitions:[...competitions.values()],teams:[...base.teams,...archive.teams],matches:[...base.matches,...archive.matches].sort((a,b)=>b.date_utc.localeCompare(a.date_utc)||a.match_id.localeCompare(b.match_id))});
  }
  async function load(){
- const [r,a]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'})]);
- if(!r.ok||!a.ok)throw Error('Professional data unavailable');
- return mergeArchive(await r.json(),await a.json());
+ const [r,a,f]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'})]);
+ if(!r.ok||!a.ok||!f.ok)throw Error('Professional data unavailable');
+ return mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json());
  }
  root.WCRPro={validate,rating,ranked,load,mergeArchive};
 })(typeof window==='undefined'?globalThis:window);
