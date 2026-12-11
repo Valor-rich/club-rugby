@@ -6,7 +6,7 @@
       "name": "Major League Rugby",
       "region": "North America",
       "status": "results imported",
-      "coverage_status": "Partial: 2018, 2020, 2021, 2022, 2024, 2025, 2026 imported; missing 2019, 2023",
+      "coverage_status": "Partial: missing seasons 2019, 2023",
       "imported_seasons": [
         "2018",
         "2020",
