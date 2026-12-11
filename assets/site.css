@@ -177,3 +177,21 @@
 .match-score{display:inline-grid;grid-template-columns:24px auto 24px;gap:6px;align-items:center;white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:middle}.match-score strong{text-align:center}.score-crest{display:block;width:24px;height:24px;overflow:hidden}.score-crest img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 
 .home-competition-section{margin-top:22px}.home-competition-section .section-head{align-items:center;flex-direction:row;margin-bottom:12px}.home-competition-section h3{margin:0;font-size:19px}.home-competition-actions{text-align:center;margin:16px 0 24px}.home-competition-actions button{cursor:pointer;border:0;font:inherit;font-size:13px;font-weight:800}.home-competition-actions button[hidden]{display:none}
+
+/* Club profile: separate rankings from season and all-time performance. */
+.profile-ranking-summary,.profile-playing-summary{margin-top:24px}
+.profile-ranking-summary h2,.profile-playing-summary h2{font-size:21px;letter-spacing:-.025em;margin:0 0 12px}
+.profile-ranking-summary .club-kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
+.profile-performance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.profile-performance-card{min-width:0;display:flex;flex-direction:column;gap:3px}
+.profile-performance-card h3{font-size:18px;margin:0;line-height:1.3}
+.profile-period,.profile-win-label{margin:0;color:var(--muted);font-size:13px}
+.profile-win-value{font-size:clamp(36px,5vw,52px);font-weight:900;line-height:1.15;color:#008E8D;margin-top:12px;font-variant-numeric:tabular-nums}
+.profile-win-track{height:8px;border-radius:999px;background:#D9E8E7;overflow:hidden;margin:10px 0 5px}
+.profile-win-fill{height:100%;background:#008E8D;border-radius:inherit}
+.profile-record-breakdown{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid var(--line);padding-top:13px;margin:15px 0 0}
+.profile-record-breakdown div{display:flex;flex-direction:column;min-width:0}
+.profile-record-breakdown dt{order:2;color:var(--muted);font-size:12px}
+.profile-record-breakdown dd{order:1;margin:0;font-size:23px;font-weight:850;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.profile-coverage-note{margin:10px 0}
+@media(max-width:700px){.profile-ranking-summary .club-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.profile-performance-grid{grid-template-columns:1fr}}
