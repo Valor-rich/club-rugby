@@ -128,7 +128,7 @@
    byId.set(c.competition_id,c);
   }
   // Presentation metadata only; archive coverage status remains authoritative.
-  return {...data,competitions:data.competitions.map(c=>{const m=byId.get(c.competition_id);return m?{...c,name:m.name||c.name,region:m.region||c.region,logo:m.logo}:c;})};
+  return {...data,competitions:data.competitions.map(c=>{const m=byId.get(c.competition_id);return m?{...c,name:c.competition_id==='super-rugby-pacific'?c.name:(m.name||c.name),region:c.competition_id==='super-rugby-pacific'?c.region:(m.region||c.region),logo:m.logo}:c;})};
  }
  async function load(){
  const [r,a,f,m,c]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'}),fetch('pro_teams_meta.csv',{cache:'no-store'}),fetch('pro_competitions_meta.csv',{cache:'no-store'})]);
