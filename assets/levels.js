@@ -2,10 +2,11 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const scoreCrest=(src)=>src?'<span class="score-crest"><img src="'+esc(src)+'" alt="" loading="lazy" onerror="this.remove()"></span>':'<span class="score-crest" aria-hidden="true"></span>';
+const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loading="lazy" decoding="async"';
+const scoreCrest=(src)=>src?'<span class="score-crest"><img '+smallLogoAttrs(src)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove()"></span>':'<span class="score-crest" aria-hidden="true"></span>';
 const scoreWithCrests=(score,home,away)=>'<span class="match-score">'+scoreCrest(home)+'<strong>'+esc(score)+'</strong>'+scoreCrest(away)+'</span>';
 const initials=s=>String(s||'WCR').split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
-const logo=t=>'<span class="badge" data-initials="'+esc(initials(t.name))+'">'+(t.logo&&!t.logo.endsWith('/')?'<img src="'+esc(t.logo)+'" alt="" loading="lazy" onerror="this.parentElement.textContent=this.parentElement.dataset.initials" style="background:white">':esc(initials(t.name)))+'</span>';
+const logo=t=>'<span class="badge" data-initials="'+esc(initials(t.name))+'">'+(t.logo&&!t.logo.endsWith('/')?'<img '+smallLogoAttrs(t.logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.parentElement.textContent=this.parentElement.dataset.initials" style="background:white">':esc(initials(t.name)))+'</span>';
 const teamCell=(t,pro)=>{const name=esc(t.name),inner=logo(t)+'<span>'+name+'<small>'+esc(t.league||t.competition_name||t.country||'')+'</small></span>';return !pro&&t.slug?'<a class="teamcell" href="clubs/'+encodeURIComponent(t.slug)+'.html">'+inner+'</a>' :pro?'<a class="teamcell" href="pro-club.html?team='+encodeURIComponent(t.team_id)+'">'+inner+'</a>':'<span class="teamcell">'+inner+'</span>';};
 const row=(t,pro)=>'<tr><td class="rank">'+esc(t.rank)+'</td><td>'+teamCell(t,pro)+'</td><td>'+Number(pro?WCRPro.rating(t.global_rating):t.wcr_rating).toFixed(1)+'</td></tr>';
 const pending=()=>Array.from({length:25},(_,i)=>'<tr class="pending"><td class="rank">'+(i+1)+'</td><td><span class="teamcell"><span class="badge">—</span>Awaiting rankings</span></td><td>—</td></tr>').join('');
@@ -23,6 +24,10 @@ const inCompetition=(d,t,id)=>sameCompetition(t.competition_id,id)||d.matches.so
 const teamLeague=(d,t)=>({...t,competition_name:compName(d,t.competition_id)});
 function bind(ids,draw){ids.forEach(id=>$(id)?.addEventListener('input',draw));draw();}
 function proPages(d){
+ if($('homeProCompetitionGrid')&&window.WCRHomeCompetitions){
+  window.WCRHomeCompetitions.render('homeProCompetitionGrid',publicCompetitions(d).map(c=>({name:c.name,logo:c.logo,subtitle:[c.region,c.status==='planned'?'Planned coverage':c.status==='historical'?'Historical':'Professional'].filter(Boolean).join(' · '),href:competitionUrl(c.competition_id)})));
+ }
+
  const ranked=WCRPro.ranked(d);
  if($('proTop25')){$('proTop25').innerHTML=ranked.length?ranked.slice(0,25).map(t=>row(teamLeague(d,t),true)).join(''):pending();$('proLadderNote').textContent=ranked.length?'Provisional WCR Pro ratings · tiered league-strength offsets.':'Professional results are being collected; global rankings await verification and calibration.';}
  if($('proCompetitionGrid')){
@@ -62,5 +67,5 @@ function venuePage(club,pro,photos){
 window.WCRLevels={groupVenues,pending};
 if($('clubTop25'))XVN.load('').then(d=>{$('clubTop25').innerHTML=d.teams.filter(t=>t.rank!=null).sort((a,b)=>a.rank-b.rank).slice(0,25).map(t=>row(t,false)).join('')||empty(3,'No ranked teams.');}).catch(e=>{$('clubTop25').innerHTML=empty(3,e.message);});
 if($('venueGrid'))Promise.all([XVN.load(''),WCRPro.load(),fetch('data/venue_photos.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([c,p,photos])=>venuePage(c,p,Array.isArray(photos)?photos:[])).catch(e=>{$('venueStatus').textContent=e.message;});
-else if($('proTop25')||$('proStatus')||$('proCompetitionGrid')||$('proCompetitionHome'))WCRPro.load().then(proPages).catch(e=>{if($('proTop25'))$('proTop25').innerHTML=empty(3,e.message);if($('proStatus'))$('proStatus').textContent=e.message;if($('proCompetitionGrid'))$('proCompetitionGrid').textContent=e.message;if($('proCompetitionHome'))$('proCompetitionHome').textContent=e.message;});
+else if($('proTop25')||$('proStatus')||$('proCompetitionGrid')||$('proCompetitionHome'))WCRPro.load().then(proPages).catch(e=>{if($('homeProCompetitionGrid'))window.WCRHomeCompetitions?.error('homeProCompetitionGrid');if($('proTop25'))$('proTop25').innerHTML=empty(3,e.message);if($('proStatus'))$('proStatus').textContent=e.message;if($('proCompetitionGrid'))$('proCompetitionGrid').textContent=e.message;if($('proCompetitionHome'))$('proCompetitionHome').textContent=e.message;});
 })();

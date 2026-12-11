@@ -156,13 +156,13 @@
 @media(max-width:560px){.competition-feature-card .competition-logo-area{height:204px}.competition-feature-card .competition-logo{width:196px;height:196px}}
 
 /* Homepage competition cards: full-width logo and two centered text rows. */
-#homeCompetitionGrid .home-competition-card{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;padding:0;overflow:hidden;text-align:center}
-#homeCompetitionGrid .home-competition-logo{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:16/10;flex:none;overflow:hidden;background:#f3faf9;color:var(--muted);font-size:clamp(32px,5vw,60px);font-weight:850}
-#homeCompetitionGrid .home-competition-logo img{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;object-fit:contain;background:#fff}
-#homeCompetitionGrid .home-competition-copy{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:6px;flex:1;min-width:0;padding:14px 12px 18px;overflow-wrap:anywhere}
-#homeCompetitionGrid .home-competition-meta{font-size:11px;line-height:1.4;letter-spacing:.08em}
-#homeCompetitionGrid .home-competition-copy h3{font-size:18px;line-height:1.25;margin:0;text-align:center}
-@media(max-width:540px){#homeCompetitionGrid .home-competition-copy{padding:10px 8px 13px;gap:5px}#homeCompetitionGrid .home-competition-meta{font-size:10px;letter-spacing:.04em}#homeCompetitionGrid .home-competition-copy h3{font-size:14px;line-height:1.25}}
+.home-competition-grid .home-competition-card{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;padding:0;overflow:hidden;text-align:center}
+.home-competition-grid .home-competition-logo{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:16/10;flex:none;overflow:hidden;background:#f3faf9;color:var(--muted);font-size:clamp(32px,5vw,60px);font-weight:850}
+.home-competition-grid .home-competition-logo img{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;object-fit:contain;background:#fff}
+.home-competition-grid .home-competition-copy{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:6px;flex:1;min-width:0;padding:14px 12px 18px;overflow-wrap:anywhere}
+.home-competition-grid .home-competition-meta{font-size:11px;line-height:1.4;letter-spacing:.08em}
+.home-competition-grid .home-competition-copy h3{font-size:18px;line-height:1.25;margin:0;text-align:center}
+@media(max-width:540px){.home-competition-grid .home-competition-copy{padding:10px 8px 13px;gap:5px}.home-competition-grid .home-competition-meta{font-size:10px;letter-spacing:.04em}.home-competition-grid .home-competition-copy h3{font-size:14px;line-height:1.25}}
 
 /* Centered crests, scoped to team directories and profile headers. */
 #clubGrid .card,#proClubGrid .card{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
@@ -175,3 +175,5 @@
 
 /* Compact crests adjacent to scores in results and match history. */
 .match-score{display:inline-grid;grid-template-columns:24px auto 24px;gap:6px;align-items:center;white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:middle}.match-score strong{text-align:center}.score-crest{display:block;width:24px;height:24px;overflow:hidden}.score-crest img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+
+.home-competition-section{margin-top:22px}.home-competition-section .section-head{align-items:center;flex-direction:row;margin-bottom:12px}.home-competition-section h3{margin:0;font-size:19px}.home-competition-actions{text-align:center;margin:16px 0 24px}.home-competition-actions button{cursor:pointer;border:0;font:inherit;font-size:13px;font-weight:800}.home-competition-actions button[hidden]{display:none}

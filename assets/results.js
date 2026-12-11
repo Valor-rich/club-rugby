@@ -1,5 +1,6 @@
 const esc=s=>XVN.escape(s);
-const scoreCrest=(src)=>src?'<span class="score-crest"><img src="'+esc(src)+'" alt="" loading="lazy" onerror="this.remove()"></span>':'<span class="score-crest" aria-hidden="true"></span>';
+const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loading="lazy" decoding="async"';
+const scoreCrest=(src)=>src?'<span class="score-crest"><img '+smallLogoAttrs(src)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove()"></span>':'<span class="score-crest" aria-hidden="true"></span>';
 const scoreWithCrests=(score,home,away)=>'<span class="match-score">'+scoreCrest(home)+'<strong>'+esc(score)+'</strong>'+scoreCrest(away)+'</span>';
 const resultLogo=(data,id)=>data.byId.get(XVN.key(id))?.logo||data.metaById.get(XVN.key(id))?.logo||'';
 const profileById=id=>{const t=window.__xvnData.byId.get(XVN.key(id));return t?`<a href="clubs/${encodeURIComponent(t.slug)}.html">${esc(t.name)}</a>`:esc(XVN.teamName(window.__xvnData,id))};

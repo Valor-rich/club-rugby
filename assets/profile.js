@@ -1,6 +1,7 @@
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const initials = s => String(s||'WCR').split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
-const scoreCrest=(src)=>src?'<span class="score-crest"><img src="'+esc(src)+'" alt="" loading="lazy" onerror="this.remove()"></span>':'<span class="score-crest" aria-hidden="true"></span>';
+const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loading="lazy" decoding="async"';
+const scoreCrest=(src)=>src?'<span class="score-crest"><img '+smallLogoAttrs(src)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove()"></span>':'<span class="score-crest" aria-hidden="true"></span>';
 const scoreWithCrests=(score,home,away)=>'<span class="match-score">'+scoreCrest(home)+'<strong>'+esc(score)+'</strong>'+scoreCrest(away)+'</span>';
 function safeUrl(value){let v=String(value||'').trim();if(!v)return '';if(!/^https?:\/\//i.test(v))v='https://'+v.replace(/^@/,'');try{const u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:'';}catch{return '';}}
 function assetPath(path){const v=String(path||'').trim();if(!v)return '';if(/^https?:\/\//i.test(v))return v;if(document.getElementById('clubProfile')?.dataset.level==='pro')return v.replace(/^\.\//,'');return v.startsWith('../')?v:`../${v.replace(/^\.\//,'').replace(/^\//,'')}`;}

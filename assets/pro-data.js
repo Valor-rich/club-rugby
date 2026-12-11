@@ -120,3 +120,18 @@
  }
  root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi,parseMetadata,applyMetadata};
 })(typeof window==='undefined'?globalThis:window);
+
+/* Display-only logo thumbnails. Original metadata paths remain authoritative. */
+(function(root){
+ if(root.WCRLogo)return;
+ const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function thumbnail(src){
+  const path=String(src||'').trim(),match=path.match(/^((?:\.\.\/)*(?:\.\/)?|\/)assets\/logos\/(.+\.png)$/i);
+  return match?match[1]+'assets/logo-thumbnails/'+match[2]+'.webp':path;
+ }
+ function attrs(src){
+  const path=String(src||'').trim(),small=thumbnail(path);
+  return 'src="'+escape(small)+'"'+(small!==path?' data-original="'+escape(path)+'"':'')+' loading="lazy" decoding="async"';
+ }
+ root.WCRLogo={thumbnail,attrs};
+})(typeof window==='undefined'?globalThis:window);

@@ -93,3 +93,18 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
   function membershipsForCompetition(data,competitionId){return data.teamCompetitions.filter(m=>m.competition_id===competitionId).map(m=>({...m,team_name:data.metaById.get(key(m.team_id))?.team_name || m.team_id}));}
   window.XVN={load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
 })();
+
+/* Display-only logo thumbnails. Original metadata paths remain authoritative. */
+(function(root){
+ if(root.WCRLogo)return;
+ const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function thumbnail(src){
+  const path=String(src||'').trim(),match=path.match(/^((?:\.\.\/)*(?:\.\/)?|\/)assets\/logos\/(.+\.png)$/i);
+  return match?match[1]+'assets/logo-thumbnails/'+match[2]+'.webp':path;
+ }
+ function attrs(src){
+  const path=String(src||'').trim(),small=thumbnail(path);
+  return 'src="'+escape(small)+'"'+(small!==path?' data-original="'+escape(path)+'"':'')+' loading="lazy" decoding="async"';
+ }
+ root.WCRLogo={thumbnail,attrs};
+})(typeof window==='undefined'?globalThis:window);

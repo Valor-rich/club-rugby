@@ -14,6 +14,10 @@ on:
       - test_championship_bonus.py
       - publish_wcr.py
       - maintain_site.py
+      - optimize_logos.py
+      - 'assets/logos/**'
+      - 'assets/*.js'
+      - 'assets/*.css'
       - '**/*.html'
       - 'data/**'
       - .github/workflows/publish-wcr.yml
@@ -49,13 +53,17 @@ jobs:
         run: python -m unittest test_championship_bonus
       - if: steps.data.outputs.rebuild == 'true'
         run: python publish_wcr.py
+      - name: Generate lossless logo thumbnails
+        run: |
+          pip install Pillow==11.3.0
+          python optimize_logos.py
       - run: python maintain_site.py
       - name: Commit validated website changes
         id: commit
         run: |
           git config user.name "WCR publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data global_rankings.csv league_team_ratings.csv clubs leagues sitemap.xml robots.txt
+          git add data global_rankings.csv league_team_ratings.csv clubs leagues sitemap.xml robots.txt assets/logo-thumbnails
           git add -- '*.html'
           if ! git diff --cached --quiet; then
             git commit -m "Publish WCR data and search metadata"
