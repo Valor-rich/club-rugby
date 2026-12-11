@@ -163,3 +163,12 @@
 #homeCompetitionGrid .home-competition-meta{font-size:11px;line-height:1.4;letter-spacing:.08em}
 #homeCompetitionGrid .home-competition-copy h3{font-size:18px;line-height:1.25;margin:0;text-align:center}
 @media(max-width:540px){#homeCompetitionGrid .home-competition-copy{padding:10px 8px 13px;gap:5px}#homeCompetitionGrid .home-competition-meta{font-size:10px;letter-spacing:.04em}#homeCompetitionGrid .home-competition-copy h3{font-size:14px;line-height:1.25}}
+
+/* Centered crests, scoped to team directories and profile headers. */
+#clubGrid .card,#proClubGrid .card{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+#clubGrid .card>div:first-child,#proClubGrid .card>.teamcell{display:flex;flex-direction:column;align-items:center;gap:12px}
+#clubGrid .badge,#proClubGrid .badge{width:96px;height:96px;position:relative;font-size:22px;background:#fff}
+#clubGrid .badge img,#proClubGrid .badge img{position:absolute;inset:0;object-fit:contain;padding:5px}
+.club-hero{flex-direction:column;text-align:center;align-items:center}
+.club-hero .badge{width:clamp(128px,20vw,180px);height:clamp(128px,20vw,180px);font-size:32px}
+.club-hero .badge img{object-fit:contain;padding:8px}
