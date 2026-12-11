@@ -172,3 +172,6 @@
 .club-hero{flex-direction:column;text-align:center;align-items:center}
 .club-hero .badge{width:clamp(128px,20vw,180px);height:clamp(128px,20vw,180px);font-size:32px}
 .club-hero .badge img{object-fit:contain;padding:8px}
+
+/* Compact crests adjacent to scores in results and match history. */
+.match-score{display:inline-grid;grid-template-columns:24px auto 24px;gap:6px;align-items:center;white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:middle}.match-score strong{text-align:center}.score-crest{display:block;width:24px;height:24px;overflow:hidden}.score-crest img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
