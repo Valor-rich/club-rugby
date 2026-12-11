@@ -1,4 +1,4 @@
-/* Isolated professional feed. No unverified or placeholder scores enter rankings. */
+/* Isolated professional feed. Provisional Elo uses repository-supplied sourced results. */
 (function(root){
  function validate(data){
   if(!data||data.schema_version!==1||!['pre-launch','published'].includes(data.ranking_status)||!['teams','matches','competitions'].every(k=>Array.isArray(data[k])))throw Error('Invalid professional data schema');
@@ -18,10 +18,69 @@
  const seen=new Set();for(const c of archive.competitions){if(!c.competition_id||seen.has(c.competition_id))throw Error('Duplicate history competition');seen.add(c.competition_id);competitions.set(c.competition_id,{...competitions.get(c.competition_id),...c});}
  return validate({...base,competitions:[...competitions.values()],teams:[...base.teams,...archive.teams],matches:[...base.matches,...archive.matches].sort((a,b)=>b.date_utc.localeCompare(a.date_utc)||a.match_id.localeCompare(b.match_id))});
  }
+
+ // WCR professional adapter: constants mirrored from rugby_rankings.py.
+ // Competition offsets remain zero until professional LSI calibration is supplied.
+ const C={"ELO_CENTER":1500,"HGA":50,"K_REGULAR":20,"K_PLAYOFF":30,"K_FINAL":35,"CHAMPIONSHIP_WIN_BONUS":20,"MARGIN_CAP":1.8,"SD_FLOOR":60,"SIGMA_GLOBAL":150,"BLEND_WEIGHT":0.7};
+ const family=id=>/^super-rugby(?:-|$)/.test(id)?'super-rugby-pacific':id;
+ const season=m=>String(m.season||m.date_utc.slice(0,4));
+ const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
+ const order=(a,b)=>a.date_utc.localeCompare(b.date_utc)||a.match_id.localeCompare(b.match_id);
+ function calculate(data){
+  const pools=new Map(),history=new Map(),snapshots=new Map(),records=new Map();
+  const eligible=new Set(data.teams.filter(t=>t.status!=='historical').map(t=>t.team_id));
+  for(const m of [...data.matches].sort(order)){
+   const id=family(m.competition_id),s=season(m);
+   if(!pools.has(id))pools.set(id,new Map());
+   const p=pools.get(id);if(!p.has(s))p.set(s,[]);p.get(s).push(m);
+   for(const [tid,a,b] of [[m.home_team_id,m.home_score,m.away_score],[m.away_team_id,m.away_score,m.home_score]]){
+    if(!records.has(tid))records.set(tid,new Map());const r=records.get(tid);
+    if(!r.has(s))r.set(s,[]);r.get(s).push(a>b?'W':a<b?'L':'D');
+   }
+  }
+  const current=[];
+  function standardized(ratings,id){
+   const vals=[...ratings.values()],avg=mean(vals),sd=Math.max(C.SD_FLOOR,vals.length>1?Math.sqrt(vals.reduce((s,v)=>s+(v-avg)**2,0)/(vals.length-1)):0);
+   return [...ratings].map(([team_id,elo])=>({team_id,elo,competition_id:id,global_rating:C.ELO_CENTER+(elo-avg)/sd*C.SIGMA_GLOBAL}));
+  }
+  for(const [id,seasons] of pools){
+   let prev=null;
+   for(const s of [...seasons.keys()].sort()){
+    const ms=seasons.get(s),ids=new Set(ms.flatMap(m=>[m.home_team_id,m.away_team_id])),avg=prev?mean([...prev.values()]):C.ELO_CENTER;
+    const r=new Map([...ids].map(t=>[t,prev?C.BLEND_WEIGHT*(prev.get(t)??avg)+(1-C.BLEND_WEIGHT)*avg:C.ELO_CENTER]));
+    for(const m of ms){
+     const h=m.home_team_id,a=m.away_team_id,rh=r.get(h),ra=r.get(a),diff=m.home_score-m.away_score;
+     const e=1/(1+10**(-(rh+(m.neutral_venue===true?0:C.HGA)-ra)/400));
+     const result=diff>0?1:diff<0?0:.5,final=m.is_grand_final===true,k=final?C.K_FINAL:m.stage==='playoff'?C.K_PLAYOFF:C.K_REGULAR;
+     const delta=k*Math.min(Math.log(Math.abs(diff)+1),C.MARGIN_CAP)*(result-e);
+     r.set(h,rh+delta+(final&&diff>0?C.CHAMPIONSHIP_WIN_BONUS:0));r.set(a,ra-delta+(final&&diff<0?C.CHAMPIONSHIP_WIN_BONUS:0));
+     for(const t of [h,a]){if(!history.has(t))history.set(t,[]);history.get(t).push({date:m.date_utc,elo:r.get(t),competition_id:id});}
+    }
+    const year=Number(ms.at(-1).date_utc.slice(0,4));if(!snapshots.has(year))snapshots.set(year,new Map());snapshots.get(year).set(id,standardized(r,id));
+    prev=r;
+   }
+   if(prev)current.push(...standardized(prev,id));
+  }
+  function uniqueRank(rows){
+   const best=new Map();for(const r of rows)if(!best.has(r.team_id)||best.get(r.team_id).global_rating<r.global_rating)best.set(r.team_id,r);
+   return [...best.values()].sort((a,b)=>b.global_rating-a.global_rating||a.team_id.localeCompare(b.team_id)).map((r,i)=>({...r,rank:i+1}));
+  }
+  const ranks=new Map(uniqueRank(current.filter(r=>eligible.has(r.team_id))).map(r=>[r.team_id,r]));
+  const rankHistory=new Map();
+  for(const [year,groups] of [...snapshots].sort((a,b)=>a[0]-b[0])){
+   for(const r of uniqueRank([...groups.values()].flat())){if(!rankHistory.has(r.team_id))rankHistory.set(r.team_id,[]);rankHistory.get(r.team_id).push({year,rank:r.rank});}
+  }
+  return {...data,ranking_status:'published',ranking_method:'provisional: equal competition offsets; supplied results',teams:data.teams.map(t=>{
+   const r=ranks.get(t.team_id),rec=records.get(t.team_id),seq=rec?rec.get([...rec.keys()].sort().at(-1)):[],count=x=>seq.filter(v=>v===x).length;
+   // Profile chart follows the primary domestic competition, not mixed Elo pools.
+   const hist=(history.get(t.team_id)||[]).filter(h=>h.competition_id===family(t.competition_id)).sort((a,b)=>a.date.localeCompare(b.date));
+   return {...t,rank:r?.rank??null,global_rating:r?.global_rating??null,played:seq.length,won:count('W'),drawn:count('D'),lost:count('L'),form:seq.slice(-5).join(''),history:hist,rank_history:rankHistory.get(t.team_id)||[]};
+  })};
+ }
  async function load(){
  const [r,a,f]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'})]);
  if(!r.ok||!a.ok||!f.ok)throw Error('Professional data unavailable');
- return mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json());
+ return validate(calculate(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json())));
  }
- root.WCRPro={validate,rating,ranked,load,mergeArchive};
+ root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate};
 })(typeof window==='undefined'?globalThis:window);
