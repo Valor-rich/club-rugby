@@ -79,10 +79,44 @@
    return {...t,rank:r?.rank??null,global_rating:r?.global_rating??null,played:seq.length,won:count('W'),drawn:count('D'),lost:count('L'),form:seq.slice(-5).join(''),history:hist,rank_history:rankHistory.get(t.team_id)||[]};
   })};
  }
- async function load(){
- const [r,a,f]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'})]);
- if(!r.ok||!a.ok||!f.ok)throw Error('Professional data unavailable');
- return validate(calculate(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json())));
+
+ // Authoritative professional team metadata. Match archives retain IDs and source provenance.
+ function parseMetadata(text){
+  const rows=[];let row=[],cell='',quoted=false;
+  for(let i=0;i<text.length;i++){
+   const c=text[i];
+   if(quoted){if(c==='"'&&text[i+1]==='"'){cell+='"';i++;}else if(c==='"')quoted=false;else cell+=c;}
+   else if(c==='"'&&cell==='')quoted=true;
+   else if(c===','){row.push(cell);cell='';}
+   else if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n')i++;row.push(cell);rows.push(row);row=[];cell='';}
+   else cell+=c;
+  }
+  if(quoted)throw Error('Unclosed quote in professional metadata');
+  if(cell||row.length){row.push(cell);rows.push(row);}
+  const headers=(rows.shift()||[]).map(h=>h.trim().replace(/^\uFEFF/,''));
+  for(const k of ['team_id','team_name','competition_id','status'])if(!headers.includes(k))throw Error('Missing professional metadata column: '+k);
+  if(new Set(headers).size!==headers.length)throw Error('Duplicate professional metadata columns');
+  const seen=new Set();
+  return rows.filter(r=>r.some(v=>v.trim())).map(r=>{
+   if(r.length!==headers.length)throw Error('Invalid professional metadata row');
+   const t=Object.fromEntries(headers.map((h,i)=>[h,r[i].trim()]));
+   if(!t.team_id||!t.team_name||!t.competition_id||!['recorded','active','historical'].includes(t.status)||seen.has(t.team_id))throw Error('Invalid or duplicate professional metadata team: '+t.team_id);
+   seen.add(t.team_id);
+   // Only metadata fields may flow into computed rankings.
+   const {team_name,...rest}=t;
+   return {...Object.fromEntries(["team_id","competition_id","logo","city","state","country","stadium","website","instagram","facebook","x","youtube","street_address","suburb","postcode","latitude","longitude","location_source","location_verified","geographic_union","local_area_union","regional_pro_team","club_type","governing_body","institution","nickname","parent_team_id","team_role","primary_color","text_color","status","venue_source"].map(k=>[k,rest[k]||''])),name:team_name,rank:null};
+  });
  }
- root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi};
+ function applyMetadata(data,text){
+  const meta=parseMetadata(text),byId=new Map(meta.map(t=>[t.team_id,t]));
+  const archiveIds=new Set(data.teams.map(t=>t.team_id));
+  for(const id of archiveIds)if(!byId.has(id))throw Error('Missing professional metadata for '+id);
+  return validate({...data,teams:meta});
+ }
+ async function load(){
+ const [r,a,f,m]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'}),fetch('pro_teams_meta.csv',{cache:'no-store'})]);
+ if(!r.ok||!a.ok||!f.ok||!m.ok)throw Error('Professional data unavailable');
+ return validate(calculate(applyMetadata(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json()),await m.text())));
+ }
+ root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi,parseMetadata,applyMetadata};
 })(typeof window==='undefined'?globalThis:window);
