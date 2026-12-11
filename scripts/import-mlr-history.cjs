@@ -59,10 +59,12 @@ function parseCalendar(html,year){
   // April 14 fixture postponed; played May 9, verified against both team schedules and match report.
   const rescheduled=String(year)==='2019'&&p.home==='toronto_arrows'&&p.away==='austin_gilgronis';
   if(rescheduled){dates.splice(0,dates.length,'May 9, 2019');scores.splice(0,scores.length,'24 - 13');}
+  const rescheduledHouston=String(year)==='2019'&&p.home==='houston_sabercats'&&p.away==='colorado_raptors';
+  if(rescheduledHouston){dates.splice(0,dates.length,'May 29, 2019');scores.splice(0,scores.length,'32 - 17');}
   check(dates.length===1&&scores.length===1,'Missing/conflicting score or date '+titles[0]);
   const date=new Date(dates[0]+' UTC').toISOString().slice(0,10);check(date.startsWith(year+'-'),'Wrong year');
   const [hs,as]=scores[0].split(/\s*[-–—]\s*/).map(Number),stage=date===c[4]?'final':date>c[3]?'playoff':'regular',home='pro_mlr_'+p.home,away='pro_mlr_'+p.away;
-  rows.push({match_id:league+'-'+date+'-'+home+'-'+away,season:String(year),date_utc:date,date_source:dates[0],date_basis:'Source displayed local date; UTC conversion pending',competition_id:league,home_team_id:home,away_team_id:away,home_team_source:p.homeName,away_team_source:p.awayName,home_score:hs,away_score:as,source_round:p.round||stage,stage,is_grand_final:stage==='final',...(stage==='final'&&['2023','2024'].includes(String(year))?{neutral_venue:true}:{}),source:'North American Rugby Database',source_url:rescheduled?'https://www.americasrugbynews.com/competitions/2019-major-league-rugby/2019-major-league-rugby-toronto-arrows/':'https://narugbydb.com'+key+'/',verification_status:'Season counts and championship checked; individual venue and score cross-check pending'});
+  rows.push({match_id:league+'-'+date+'-'+home+'-'+away,season:String(year),date_utc:date,date_source:dates[0],date_basis:'Source displayed local date; UTC conversion pending',competition_id:league,home_team_id:home,away_team_id:away,home_team_source:p.homeName,away_team_source:p.awayName,home_score:hs,away_score:as,source_round:p.round||stage,stage,is_grand_final:stage==='final',...(stage==='final'&&['2023','2024'].includes(String(year))?{neutral_venue:true}:{}),source:'North American Rugby Database',source_url:rescheduled?'https://www.americasrugbynews.com/competitions/2019-major-league-rugby/2019-major-league-rugby-toronto-arrows/':rescheduledHouston?'https://www.americasrugbynews.com/event/46842/':'https://narugbydb.com'+key+'/',verification_status:'Season counts and championship checked; individual venue and score cross-check pending'});
  }return rows;
 }
 function validateSeason(rows,year,ids){
