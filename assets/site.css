@@ -195,3 +195,6 @@
 .profile-record-breakdown dd{order:1;margin:0;font-size:23px;font-weight:850;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .profile-coverage-note{margin:10px 0}
 @media(max-width:700px){.profile-ranking-summary .club-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.profile-performance-grid{grid-template-columns:1fr}}
+
+/* Professional competition cards reuse the club competition layout. */
+.pro-competition-logo-area{position:relative}.pro-competition-placeholder{font-size:clamp(40px,6vw,68px);font-weight:850;color:var(--muted);opacity:.65}.pro-competition-logo-area .competition-logo{position:absolute;inset:0;margin:auto;background:var(--card,#fff)}

@@ -23,6 +23,16 @@ const competitionUrl=id=>'pro-competition.html?competition='+encodeURIComponent(
 const inCompetition=(d,t,id)=>sameCompetition(t.competition_id,id)||d.matches.some(m=>sameCompetition(m.competition_id,id)&&(m.home_team_id===t.team_id||m.away_team_id===t.team_id));
 const teamLeague=(d,t)=>({...t,competition_name:compName(d,t.competition_id)});
 function bind(ids,draw){ids.forEach(id=>$(id)?.addEventListener('input',draw));draw();}
+function proCompetitionCard(d,c,i,ranked){
+ const ms=d.matches.filter(m=>sameCompetition(m.competition_id,c.competition_id));
+ const season=ms.map(m=>String(m.season||m.date_utc.slice(0,4))).sort().at(-1);
+ const ids=new Set(ms.filter(m=>String(m.season||m.date_utc.slice(0,4))===season).flatMap(m=>[m.home_team_id,m.away_team_id]));
+ const leader=ranked.find(t=>ids.has(t.team_id));
+ const path=String(c.logo||'').trim();
+ const mark='<span class="pro-competition-placeholder" aria-hidden="true">'+esc(initials(c.name))+'</span>'+(path&&!path.endsWith('/')?'<img class="competition-logo" src="'+esc(path)+'" alt="'+esc(c.name)+' logo" loading="lazy" decoding="async" onerror="this.remove()">':'');
+ const status=ms.length?'Results available':c.status==='planned'?'Planned coverage':'Historical competition';
+ return '<a class="card competition-feature-card" href="'+competitionUrl(c.competition_id)+'"><div class="competition-card-top"><span class="competition-number">'+String(i+1).padStart(2,'0')+'</span><span class="competition-country">'+esc(c.region||'International')+'</span></div><div class="competition-card-main"><div class="competition-logo-area pro-competition-logo-area">'+mark+'</div><div class="competition-title-row"><div><h3>'+esc(c.name)+'</h3><div class="competition-card-union">'+esc(status)+'</div></div></div><div class="competition-card-rule"></div><div class="competition-card-stats"><span><strong>'+(season?ids.size:'—')+'</strong> clubs</span><span><strong>'+esc(season||'—')+'</strong> season</span></div></div><div class="competition-card-bottom"><div><span class="competition-leading-label">CURRENT WCR RANKING LEADER</span><strong>'+esc(leader?.name||'No ranked club yet')+'</strong></div><span class="competition-card-arrow" aria-hidden="true">↗</span></div></a>';
+}
 function proPages(d){
  if($('homeProCompetitionGrid')&&window.WCRHomeCompetitions){
   window.WCRHomeCompetitions.render('homeProCompetitionGrid',publicCompetitions(d).map(c=>({name:c.name,logo:c.logo,subtitle:[c.region,c.status==='planned'?'Planned coverage':c.status==='historical'?'Historical':'Professional'].filter(Boolean).join(' · '),href:competitionUrl(c.competition_id)})));
@@ -33,7 +43,7 @@ function proPages(d){
  if($('proCompetitionGrid')){
  const old=new URLSearchParams(location.search).get('competition');
  if(old&&publicCompetitions(d).some(c=>c.competition_id===family(old))){location.replace(competitionUrl(old));return;}
- $('proCompetitionGrid').innerHTML=publicCompetitions(d).map(c=>'<a class="card wcr-pro-card" href="'+competitionUrl(c.competition_id)+'"><div class="eyebrow">'+esc(c.region)+'</div><h3>'+esc(c.name)+'</h3><p>'+esc(d.matches.some(m=>sameCompetition(m.competition_id,c.competition_id))?'Results available':c.status==='planned'?'Planned coverage':'Historical competition')+'</p><span class="text-link">Explore competition →</span></a>').join('');
+ $('proCompetitionGrid').innerHTML=publicCompetitions(d).map((c,i)=>proCompetitionCard(d,c,i,ranked)).join('')||'<p class="empty">No professional competitions available.</p>';
  }
  if($('proCompetitionHome')){
  const id=family(new URLSearchParams(location.search).get('competition')||''),c=publicCompetitions(d).find(c=>c.competition_id===id),el=$('proCompetitionHome');
