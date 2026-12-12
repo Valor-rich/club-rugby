@@ -1,5 +1,5 @@
 {
-  "source": "User-supplied Rugby Xplorer screenshots, ARU Men's Premier Div 1, 2022, PS1–PS2 and rounds 1–6",
+  "source": "User-supplied Rugby Xplorer screenshots, ARU Men's Premier Div 1, 2022, PS1–PS2, rounds 1–13, semifinals and finals",
   "competition_id": "aru-gallaher-shield",
   "season": 2022,
   "rounds": {
@@ -38,7 +38,47 @@
     "AKL-D1-2022-RX-041": 6,
     "AKL-D1-2022-RX-042": 6,
     "AKL-D1-2022-RX-043": 6,
-    "AKL-D1-2022-RX-044": 6
+    "AKL-D1-2022-RX-044": 6,
+    "AKL-D1-2022-RX-045": 7,
+    "AKL-D1-2022-RX-046": 7,
+    "AKL-D1-2022-RX-047": 7,
+    "AKL-D1-2022-RX-048": 7,
+    "AKL-D1-2022-RX-049": 7,
+    "AKL-D1-2022-RX-050": 7,
+    "AKL-D1-2022-RX-052": 8,
+    "AKL-D1-2022-RX-053": 8,
+    "AKL-D1-2022-RX-054": 8,
+    "AKL-D1-2022-RX-055": 8,
+    "AKL-D1-2022-RX-056": 8,
+    "AKL-D1-2022-RX-057": 9,
+    "AKL-D1-2022-RX-058": 9,
+    "AKL-D1-2022-RX-059": 9,
+    "AKL-D1-2022-RX-060": 9,
+    "AKL-D1-2022-RX-061": 9,
+    "AKL-D1-2022-RX-062": 9,
+    "AKL-D1-2022-RX-064": 10,
+    "AKL-D1-2022-RX-065": 10,
+    "AKL-D1-2022-RX-066": 10,
+    "AKL-D1-2022-RX-067": 10,
+    "AKL-D1-2022-RX-068": 10,
+    "AKL-D1-2022-RX-069": 11,
+    "AKL-D1-2022-RX-070": 11,
+    "AKL-D1-2022-RX-071": 11,
+    "AKL-D1-2022-RX-072": 11,
+    "AKL-D1-2022-RX-073": 11,
+    "AKL-D1-2022-RX-074": 11,
+    "AKL-D1-2022-RX-075": 12,
+    "AKL-D1-2022-RX-076": 12,
+    "AKL-D1-2022-RX-077": 12,
+    "AKL-D1-2022-RX-078": 12,
+    "AKL-D1-2022-RX-079": 12,
+    "AKL-D1-2022-RX-080": 12,
+    "AKL-D1-2022-RX-081": 13,
+    "AKL-D1-2022-RX-082": 13,
+    "AKL-D1-2022-RX-083": 13,
+    "AKL-D1-2022-RX-084": 13,
+    "AKL-D1-2022-RX-085": 13,
+    "AKL-D1-2022-RX-086": 13
   },
   "defaults": [
     {
@@ -76,6 +116,30 @@
       "away_outcome": "WBD",
       "forfeit": "HOME",
       "match_type": "AKL_KNOCKOUT_POLLARD_SEMI_FINAL"
+    },
+    {
+      "match_id": "AKL-D1-2022-RX-DEFAULT-004",
+      "date_utc": "2022-07-30",
+      "season": 2022,
+      "level": "D1",
+      "home_team_id": "college_rifles_prem",
+      "away_team_id": "eden_prem",
+      "home_outcome": "LBD",
+      "away_outcome": "WBD",
+      "forfeit": "HOME",
+      "match_type": "PORTOLA_SEMI_FINAL"
     }
-  ]
+  ],
+  "stages": {
+    "AKL-D1-2022-RX-051": "AKL_KNOCKOUT_POLLARD_FINAL",
+    "AKL-D1-2022-RX-063": "AKL_KNOCKOUT_WAKA_NATHAN_FINAL",
+    "AKL-D1-2022-RX-087": "CONFERENCE_PLAYOFF",
+    "AKL-D1-2022-RX-088": "CONFERENCE_PLAYOFF",
+    "AKL-D1-2022-RX-089": "JUBILEE_SEMI_FINAL",
+    "AKL-D1-2022-RX-090": "JUBILEE_SEMI_FINAL",
+    "AKL-D1-2022-RX-091": "PORTOLA_SEMI_FINAL",
+    "AKL-D1-2022-RX-092": "JUBILEE_FINAL",
+    "AKL-D1-2022-RX-093": "PORTOLA_FINAL",
+    "AKL-D1-2022-RX-094": "CONFERENCE_FINAL"
+  }
 }
