@@ -77,7 +77,7 @@ def select_latest_pool(table, rating_matches, parse_date):
     if not lower.any():
         return table
     ids = set(rating_matches.loc[lower, "home_team_id"]) | set(rating_matches.loc[lower, "away_team_id"])
-    nz = rating_matches.loc[rating_matches.country.eq("New Zealand"), ["season", "date_utc", "league_id", "home_team_id", "away_team_id"]]
+    nz = rating_matches.loc[rating_matches.country.isin(COUNTRIES), ["season", "date_utc", "league_id", "home_team_id", "away_team_id"]]
     appearances = pd.concat([nz.rename(columns={side:"team_id"})[["season","date_utc","league_id","team_id"]] for side in ("home_team_id","away_team_id")], ignore_index=True)
     appearances = appearances.loc[appearances.team_id.isin(ids)].copy()
     appearances["year"] = appearances.season.astype(int)
