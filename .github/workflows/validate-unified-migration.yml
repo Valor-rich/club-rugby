@@ -1,11 +1,13 @@
-name: Validate unified WCR match migration
+name: Complete and validate unified WCR cutover
 on:
   push:
     branches: [wcr-unified-match-architecture]
     paths:
-      - scripts/migrate-unified-matches.cjs
-      - assets/match-store.js
+      - scripts/complete-unified-migration.cjs
+      - scripts/patch-unified-runtime.cjs
+      - scripts/verify-unified-cutover.cjs
       - .github/workflows/validate-unified-migration.yml
+      - wcr_store.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,20 +15,39 @@ jobs:
   migrate:
     if: github.ref == 'refs/heads/wcr-unified-match-architecture'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check assets/match-store.js
-      - run: node --check scripts/migrate-unified-matches.cjs
-      - run: node scripts/migrate-unified-matches.cjs --write
-      - name: Commit validated candidate data on migration branch
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4
+      - run: node scripts/patch-unified-runtime.cjs
+      - run: node scripts/complete-unified-migration.cjs
+      - run: python -m unittest test_championship_bonus
+      - run: python publish_wcr.py
+      - run: node scripts/verify-unified-cutover.cjs
+      - run: python maintain_site.py
+      - name: Verify JS syntax and remove superseded match databases
+        run: |
+          for f in assets/*.js scripts/import-mlr-history.cjs; do node --check "$f" || exit 1; done
+          git rm matches.csv match_competitions.csv pro_teams_meta.csv pro_competitions_meta.csv data/teams.json data/pro.json data/pro-history.json data/pro-history-france.json data/pro-history-mlr.json data/pro-summary.json data/unified-matches.json data/unified-competition-catalog.json scripts/build-pro-summary.cjs import_mlr_history.cjs
+          git rm data/auckland-*-d1-source.json data/pro-*-fixtures.json data/pro-*-administrative.json administrative_results/*.csv
+          git rm scripts/migrate-unified-matches.cjs
+          if git grep -n -E 'data/(pro(-history[^ /]*|-summary)?|teams|unified-matches|auckland-.*-d1-source)\.json|matches\.csv|match_competitions\.csv|pro_teams_meta\.csv|pro_competitions_meta\.csv' -- assets '*.py' scripts/import-mlr-history.cjs .github/workflows/publish-wcr.yml .github/workflows/import-mlr-history.yml; then
+            echo "Legacy runtime references remain"; exit 1
+          fi
+      - name: Commit tested replacement and deletions on migration branch
         run: |
           git config user.name "WCR publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/unified-matches.json data/unified-competition-catalog.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Generate and validate unified match database candidate"
-            git push
-          fi
+          git add -A
+          git commit -m "Cut over to one WCR match database and shared rankings publisher; delete superseded data"
+          git push
