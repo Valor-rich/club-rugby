@@ -1,4 +1,8 @@
-"""Publish WCR data without running the legacy HTML generator."""
+"""Publish WCR data without running the legacy HTML generator.
+
+Scoreless Auckland 2022 defaults remain in data/auckland-2022-d1-source.json;
+only numeric scored fixtures in matches.csv enter the existing rating pipeline.
+"""
 from pathlib import Path
 import json, re, html
 import pandas as pd
