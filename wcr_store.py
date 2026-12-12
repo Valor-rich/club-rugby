@@ -15,34 +15,8 @@ def read_csv(path):
         return [{k:(v or "").strip() for k,v in row.items()} for row in csv.DictReader(handle)]
 
 def database(root):
-    table=read_json(Path(root)/"data/matches.json")
-    assert table["format"]=="wcr-columnar-v1" and table["schema_version"]==1
-    rows=[{} for _ in range(table["count"])]
-    for name,column in table["columns"].items():
-        values=column["values"]
-        indices=column.get("indices",range(len(rows)))
-        assert len(indices)==len(values)
-        previous=-1
-        for i,value in zip(indices,values):
-            assert type(i) is int and previous<i<len(rows)
-            previous=i
-            if "dictionary" in column and value is not None:
-                assert type(value) is int and 0<=value<len(column["dictionary"])
-                value=column["dictionary"][value]
-            rows[i][name]=value
-    ids=set()
-    for m in rows:
-        assert m["match_id"] and m["match_id"] not in ids
-        ids.add(m["match_id"])
-        assert m["rugby_category"] in ("club","collegiate","professional")
-        assert type(m["rating_eligible"]) is bool and m["match_status"] and m["competition_id"]
-        if m["rating_eligible"]:
-            assert m["home_team_id"] and m["away_team_id"] and m["home_team_id"]!=m["away_team_id"]
-            assert all(type(m[k]) is int and m[k]>=0 for k in ("home_score","away_score"))
-            assert pd.notna(pd.to_datetime(m["date_utc"],format="%Y-%m-%d",errors="coerce"))
-        if m.get("attendance") is not None:
-            assert type(m["attendance"]) is int and m["attendance"]>=0
-    return rows,table.get("context",{})
+    from wcr_season_store import database as load
+    return load(root)
 
 CLUB_COLUMNS=["match_id","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type"]
 

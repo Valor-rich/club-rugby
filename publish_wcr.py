@@ -7,6 +7,8 @@ import nz_divisions as nz
 import wcr_store as store
 
 root = Path(__file__).resolve().parent
+import wcr_season_store as season_store
+season_store.build(root)
 m = e._clean_team_columns(e.load_matches_any(str(root)).fillna(""))
 meta = e.load_teams_meta(str(root))
 assert not meta.team_id.duplicated().any(), "Duplicate team metadata"
@@ -138,4 +140,5 @@ for c in comps.to_dict("records"):
 ranked.to_csv(root/"global_rankings.csv",index=False)
 league.to_csv(root/"league_team_ratings.csv",index=False)
 store.publish(root, teams)
+season_store.publish_rankings(root)
 print(f"Published unified WCR rankings for {len(teams)} club/collegiate teams and {len(m)} club/collegiate results")

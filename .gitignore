@@ -1,0 +1,5 @@
+
+/data/wcr.sqlite
+/data/wcr-*.sqlite
+/data/wcr.sqlite-*
+__pycache__/

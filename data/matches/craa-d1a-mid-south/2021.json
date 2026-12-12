@@ -1,0 +1,3 @@
+[
+  {"match_id":"RH-2021-0023","date_utc":"2021-11-20","season":2021,"league_id":"CRAA D1A Mid-South","level":"D1A","home_team_id":"davenport_uni","home_team_name":"Davenport University Panthers","away_team_id":"lindenwood_uni","away_team_name":"Lindenwood University Lions","venue_name":"","city":"","country":"USA","home_score":15,"away_score":40,"is_neutral":false,"is_grand_final":false,"forfeit":"NONE","match_type":"CONFERENCE","rugby_category":"collegiate","source_values":{"date_utc":"20/11/2021","is_neutral":"FALSE","is_grand_final":"FALSE"},"competition_id":"craa-d1a-mid-south","rating_eligible":true,"match_status":"played","stage":"regular","competition_associations":[{"match_id":"RH-2021-0023","competition_id":"craa-d1a-mid-south","match_type":"CONFERENCE"}]}
+]
