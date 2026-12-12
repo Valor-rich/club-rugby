@@ -29,7 +29,7 @@ XVN.load('../').then(async data=>{
   document.getElementById('aucklandPreseasonResults')?.remove();
   if(id==='aru-gallaher-shield'){
    const played=data.matches.filter(m=>String(m.season)===String(season)&&String(m.match_type||'').startsWith('AKL_KNOCKOUT_')&&(m.league_id==='ARU Gallaher Shield'||XVN.sourceLeagueIds[m.league_id]===id));
-   const defaults=String(season)==='2022'?(aucklandArchive?.defaults||[]):[];
+   const defaults=String(season)==='2022'?(aucklandArchive?.defaults||[]).filter(m=>m.match_type.startsWith('AKL_KNOCKOUT_')):[];
    const entries=[...played,...defaults].sort((a,b)=>String(a.date_utc).localeCompare(String(b.date_utc))||String(a.match_id).localeCompare(String(b.match_id)));
    if(entries.length){
     const label=m=>String(m.match_type).slice('AKL_KNOCKOUT_'.length).replace('WAKA_NATHAN','Waka Nathan').replace('POLLARD','Pollard').replace('QUARTER_FINAL','quarterfinal').replace('SEMI_FINAL','semifinal').replaceAll('_',' ');
@@ -38,6 +38,12 @@ XVN.load('../').then(async data=>{
     section.innerHTML='<h2>Preseason knockout results</h2><p>Separate from Gallaher Shield league standings. LBD / WBD = loss / win by default; no numerical score recorded.</p><div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Event</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+entries.map(m=>'<tr><td>'+esc(m.date_utc)+'</td><td>'+esc(label(m))+'</td><td>'+resultTeamLink(data,m.home_team_id)+'</td><td>'+esc(m.home_outcome?m.home_outcome+' – '+m.away_outcome:m.home_score+'–'+m.away_score)+'</td><td>'+resultTeamLink(data,m.away_team_id)+'</td></tr>').join('')+'</tbody></table></div>';
     (document.getElementById('conferenceResults')||body.closest('table').parentElement).after(section);
    }
+  }
+  document.getElementById('aucklandTrophyResults')?.remove();
+  if(id==='aru-gallaher-shield'&&String(season)==='2022'){
+   const trophy=m=>/^(JUBILEE|PORTOLA)_/.test(m.match_type||'')||['CONFERENCE_PLAYOFF','CONFERENCE_FINAL'].includes(m.match_type);
+   const games=[...data.matches.filter(m=>String(m.season)==='2022'&&aucklandArchive?.stages?.[m.match_id]&&trophy(m)),...(aucklandArchive?.defaults||[]).filter(trophy)].sort((a,b)=>String(a.date_utc).localeCompare(String(b.date_utc)));
+   if(games.length){const section=document.createElement('section');section.id='aucklandTrophyResults';section.className='section panel';const label=m=>m.match_type.startsWith('CONFERENCE')?'Gallaher Shield · '+(m.match_type==='CONFERENCE_FINAL'?'final':'semifinal'):m.match_type.replace('JUBILEE','Jubilee Trophy').replace('PORTOLA','Portola Trophy').replace('_SEMI_FINAL',' · semifinal').replace('_FINAL',' · final');section.innerHTML='<h2>2022 trophy playoffs</h2><p>Gallaher Shield champion: Manukau Rovers. Jubilee Trophy: Auckland Marist. Portola Trophy: Eden Eagles.</p><div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Event</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+games.map(m=>'<tr><td>'+esc(m.date_utc)+'</td><td>'+esc(label(m))+'</td><td>'+resultTeamLink(data,m.home_team_id)+'</td><td>'+esc(m.home_outcome?m.home_outcome+' – '+m.away_outcome:m.home_score+'–'+m.away_score)+'</td><td>'+resultTeamLink(data,m.away_team_id)+'</td></tr>').join('')+'</tbody></table></div>'; (document.getElementById('conferenceResults')||body.closest('table').parentElement).after(section);}
   }
   const note=document.getElementById('seasonNote');if(note)note.textContent='Showing '+rows.length+' club memberships for the '+season+' season.';
  }
