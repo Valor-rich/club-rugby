@@ -2001,7 +2001,7 @@
       },
       {
         "year": 2023,
-        "rank": 47
+        "rank": 46
       },
       {
         "year": 2024,
@@ -2595,8 +2595,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1761.443367073433,
-    "wcr_rating": 81.83173891292941,
+    "global_rating": 1761.5542739314933,
+    "wcr_rating": 81.84122879852801,
     "played": 15,
     "won": 13,
     "drawn": 0,
@@ -2758,7 +2758,7 @@
       }
     ],
     "replayed_elo_current": 1651.6,
-    "league_rating": 1819.8723392909978,
+    "league_rating": 1833.8330338418916,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -2859,6 +2859,10 @@
       {
         "year": 2019,
         "rank": 5
+      },
+      {
+        "year": 2020,
+        "rank": 3
       },
       {
         "year": 2021,
@@ -3332,8 +3336,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1743.2093625137888,
-    "wcr_rating": 80.21879558593601,
+    "global_rating": 1742.9699356389578,
+    "wcr_rating": 80.19691603969571,
     "played": 13,
     "won": 10,
     "drawn": 0,
@@ -3487,7 +3491,7 @@
       }
     ],
     "replayed_elo_current": 1676.0,
-    "league_rating": 1803.277431678976,
+    "league_rating": 1816.921418005086,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -3578,6 +3582,10 @@
         "rank": 1
       },
       {
+        "year": 2020,
+        "rank": 1
+      },
+      {
         "year": 2021,
         "rank": 4
       },
@@ -3587,7 +3595,7 @@
       },
       {
         "year": 2023,
-        "rank": 8
+        "rank": 9
       },
       {
         "year": 2024,
@@ -3859,7 +3867,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 39
+        "rank": 38
       },
       {
         "year": 2023,
@@ -5101,7 +5109,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 23
+        "rank": 22
       },
       {
         "year": 2023,
@@ -5617,7 +5625,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 30
+        "rank": 29
       },
       {
         "year": 2026,
@@ -5912,7 +5920,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 16
+        "rank": 17
       },
       {
         "year": 2025,
@@ -6019,7 +6027,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 27
+        "rank": 26
       },
       {
         "year": 2022,
@@ -9487,8 +9495,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1611.642605384906,
-    "wcr_rating": 65.53559769693804,
+    "global_rating": 1611.6725559017048,
+    "wcr_rating": 65.53949170100127,
     "played": 14,
     "won": 9,
     "drawn": 0,
@@ -9646,7 +9654,7 @@
       }
     ],
     "replayed_elo_current": 1605.9,
-    "league_rating": 1683.5375154019264,
+    "league_rating": 1697.4417350837168,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -9743,6 +9751,10 @@
         "rank": 4
       },
       {
+        "year": 2020,
+        "rank": 4
+      },
+      {
         "year": 2021,
         "rank": 14
       },
@@ -9752,7 +9764,7 @@
       },
       {
         "year": 2023,
-        "rank": 46
+        "rank": 47
       },
       {
         "year": 2024,
@@ -10253,8 +10265,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1606.0192323589838,
-    "wcr_rating": 64.80082659829473,
+    "global_rating": 1606.1263039760397,
+    "wcr_rating": 64.81488394767946,
     "played": 14,
     "won": 10,
     "drawn": 0,
@@ -10408,7 +10420,7 @@
       }
     ],
     "replayed_elo_current": 1562.8,
-    "league_rating": 1678.4196404157783,
+    "league_rating": 1692.3946852278355,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -10503,6 +10515,10 @@
       {
         "year": 2019,
         "rank": 7
+      },
+      {
+        "year": 2020,
+        "rank": 6
       },
       {
         "year": 2021,
@@ -12156,8 +12172,12 @@
         "rank": 10
       },
       {
+        "year": 2020,
+        "rank": 10
+      },
+      {
         "year": 2021,
-        "rank": 9
+        "rank": 13
       },
       {
         "year": 2022,
@@ -12165,11 +12185,11 @@
       },
       {
         "year": 2023,
-        "rank": 37
+        "rank": 38
       },
       {
         "year": 2024,
-        "rank": 47
+        "rank": 48
       },
       {
         "year": 2025,
@@ -14115,7 +14135,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 11
+        "rank": 10
       },
       {
         "year": 2022,
@@ -14795,7 +14815,7 @@
       },
       {
         "year": 2022,
-        "rank": 38
+        "rank": 37
       },
       {
         "year": 2023,
@@ -15363,8 +15383,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1540.2775252503238,
-    "wcr_rating": 55.77057411393474,
+    "global_rating": 1540.4098598281264,
+    "wcr_rating": 55.78936409485541,
     "played": 13,
     "won": 8,
     "drawn": 0,
@@ -15518,7 +15538,7 @@
       }
     ],
     "replayed_elo_current": 1540.5,
-    "league_rating": 1618.5876077892544,
+    "league_rating": 1632.5931878542763,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -15607,6 +15627,10 @@
       {
         "year": 2019,
         "rank": 6
+      },
+      {
+        "year": 2020,
+        "rank": 5
       },
       {
         "year": 2021,
@@ -19679,8 +19703,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1490.0129648298853,
-    "wcr_rating": 48.56314582959604,
+    "global_rating": 1490.080960205729,
+    "wcr_rating": 48.572923124721115,
     "played": 13,
     "won": 5,
     "drawn": 0,
@@ -19830,7 +19854,7 @@
       }
     ],
     "replayed_elo_current": 1478.5,
-    "league_rating": 1572.841445249502,
+    "league_rating": 1586.7942466971947,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -19921,8 +19945,12 @@
         "rank": 9
       },
       {
+        "year": 2020,
+        "rank": 7
+      },
+      {
         "year": 2021,
-        "rank": 19
+        "rank": 18
       },
       {
         "year": 2022,
@@ -19934,7 +19962,7 @@
       },
       {
         "year": 2024,
-        "rank": 17
+        "rank": 16
       },
       {
         "year": 2025,
@@ -21169,7 +21197,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 72
+        "rank": 71
       },
       {
         "year": 2026,
@@ -21579,7 +21607,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 26
+        "rank": 25
       },
       {
         "year": 2022,
@@ -23354,11 +23382,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 25
+        "rank": 24
       },
       {
         "year": 2022,
-        "rank": 37
+        "rank": 36
       },
       {
         "year": 2023,
@@ -23889,7 +23917,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 51
+        "rank": 52
       },
       {
         "year": 2024,
@@ -24804,8 +24832,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1435.5770112970395,
-    "wcr_rating": 40.83360018611374,
+    "global_rating": 1435.5284622604945,
+    "wcr_rating": 40.826848410494264,
     "played": 14,
     "won": 4,
     "drawn": 0,
@@ -24963,7 +24991,7 @@
       }
     ],
     "replayed_elo_current": 1448.6,
-    "league_rating": 1523.2988657960984,
+    "league_rating": 1537.1518610676517,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -25060,16 +25088,20 @@
         "rank": 2
       },
       {
+        "year": 2020,
+        "rank": 2
+      },
+      {
         "year": 2021,
         "rank": 3
       },
       {
         "year": 2022,
-        "rank": 22
+        "rank": 23
       },
       {
         "year": 2023,
-        "rank": 61
+        "rank": 62
       },
       {
         "year": 2024,
@@ -25309,7 +25341,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 12
+        "rank": 11
       },
       {
         "year": 2022,
@@ -25746,7 +25778,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 48
+        "rank": 47
       },
       {
         "year": 2025,
@@ -26192,7 +26224,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 28
+        "rank": 27
       },
       {
         "year": 2022,
@@ -26431,8 +26463,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1410.4732944801426,
-    "wcr_rating": 37.393852804818785,
+    "global_rating": 1410.245360341742,
+    "wcr_rating": 37.363140643906036,
     "played": 11,
     "won": 4,
     "drawn": 0,
@@ -26590,7 +26622,7 @@
       }
     ],
     "replayed_elo_current": 1416.5,
-    "league_rating": 1500.4517802898913,
+    "league_rating": 1514.1444179140537,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -26669,16 +26701,20 @@
         "rank": 3
       },
       {
+        "year": 2020,
+        "rank": 9
+      },
+      {
         "year": 2021,
-        "rank": 17
+        "rank": 19
       },
       {
         "year": 2022,
-        "rank": 36
+        "rank": 39
       },
       {
         "year": 2023,
-        "rank": 29
+        "rank": 30
       },
       {
         "year": 2024,
@@ -26686,7 +26722,7 @@
       },
       {
         "year": 2025,
-        "rank": 117
+        "rank": 118
       },
       {
         "year": 2026,
@@ -29133,15 +29169,112 @@
     ]
   },
   {
+    "team_id": "old_aztecs_prem",
+    "name": "Old Aztecs",
+    "slug": "old-aztecs",
+    "rank": 192,
+    "league": "SCRFU SoCal D1",
+    "city": "San Diego",
+    "country": "USA",
+    "global_rating": 1380.7230863031593,
+    "league_rating": 1406.2972466325782,
+    "wcr_rating": 33.47869271468442,
+    "played": 11,
+    "won": 3,
+    "drawn": 0,
+    "lost": 8,
+    "form": "LWLLL",
+    "logo": "assets/logos/old_aztecslogo.png",
+    "recent_matches": [
+      {
+        "date": "2026-01-11",
+        "opponent": "Santa Monica",
+        "score": "29–68",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-18",
+        "opponent": "Eagle Rock",
+        "score": "12–47",
+        "result": "L"
+      },
+      {
+        "date": "2026-01-25",
+        "opponent": "Oceanside Chiefs",
+        "score": "31–30",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-01",
+        "opponent": "Old Mission Beach",
+        "score": "0–84",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-08",
+        "opponent": "Belmont Shore",
+        "score": "0–79",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-22",
+        "opponent": "Santa Monica",
+        "score": "28–0",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-01",
+        "opponent": "Eagle Rock",
+        "score": "25–57",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-08",
+        "opponent": "Oceanside Chiefs",
+        "score": "47–39",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-15",
+        "opponent": "Old Mission Beach",
+        "score": "17–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-22",
+        "opponent": "Belmont Shore",
+        "score": "0–109",
+        "result": "L"
+      },
+      {
+        "date": "2026-03-29",
+        "opponent": "Belmont Shore",
+        "score": "0–73",
+        "result": "L"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2025,
+        "rank": 128
+      },
+      {
+        "year": 2026,
+        "rank": 192
+      }
+    ]
+  },
+  {
     "team_id": "manukau_prem",
     "name": "Manukau Rovers",
     "slug": "manukau",
-    "rank": 192,
+    "rank": 193,
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1380.735064993144,
-    "wcr_rating": 33.48022838941037,
+    "global_rating": 1380.708564545382,
+    "wcr_rating": 33.47683106417161,
     "played": 11,
     "won": 2,
     "drawn": 0,
@@ -29255,7 +29388,7 @@
       }
     ],
     "replayed_elo_current": 1381.5,
-    "league_rating": 1473.3867892031788,
+    "league_rating": 1487.26614354693,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -29334,8 +29467,12 @@
         "rank": 11
       },
       {
+        "year": 2020,
+        "rank": 11
+      },
+      {
         "year": 2021,
-        "rank": 24
+        "rank": 28
       },
       {
         "year": 2022,
@@ -29347,104 +29484,7 @@
       },
       {
         "year": 2024,
-        "rank": 71
-      },
-      {
-        "year": 2026,
-        "rank": 192
-      }
-    ]
-  },
-  {
-    "team_id": "old_aztecs_prem",
-    "name": "Old Aztecs",
-    "slug": "old-aztecs",
-    "rank": 193,
-    "league": "SCRFU SoCal D1",
-    "city": "San Diego",
-    "country": "USA",
-    "global_rating": 1380.7230863031593,
-    "league_rating": 1406.2972466325782,
-    "wcr_rating": 33.47869271468442,
-    "played": 11,
-    "won": 3,
-    "drawn": 0,
-    "lost": 8,
-    "form": "LWLLL",
-    "logo": "assets/logos/old_aztecslogo.png",
-    "recent_matches": [
-      {
-        "date": "2026-01-11",
-        "opponent": "Santa Monica",
-        "score": "29–68",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-18",
-        "opponent": "Eagle Rock",
-        "score": "12–47",
-        "result": "L"
-      },
-      {
-        "date": "2026-01-25",
-        "opponent": "Oceanside Chiefs",
-        "score": "31–30",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-01",
-        "opponent": "Old Mission Beach",
-        "score": "0–84",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-08",
-        "opponent": "Belmont Shore",
-        "score": "0–79",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-22",
-        "opponent": "Santa Monica",
-        "score": "28–0",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-01",
-        "opponent": "Eagle Rock",
-        "score": "25–57",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-08",
-        "opponent": "Oceanside Chiefs",
-        "score": "47–39",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-15",
-        "opponent": "Old Mission Beach",
-        "score": "17–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-22",
-        "opponent": "Belmont Shore",
-        "score": "0–109",
-        "result": "L"
-      },
-      {
-        "date": "2026-03-29",
-        "opponent": "Belmont Shore",
-        "score": "0–73",
-        "result": "L"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2025,
-        "rank": 128
+        "rank": 73
       },
       {
         "year": 2026,
@@ -31201,7 +31241,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 38
+        "rank": 37
       },
       {
         "year": 2024,
@@ -33180,7 +33220,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 52
+        "rank": 51
       },
       {
         "year": 2026,
@@ -34180,7 +34220,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 118
+        "rank": 117
       },
       {
         "year": 2026,
@@ -34197,8 +34237,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1320.6095718183533,
-    "wcr_rating": 26.256983365773394,
+    "global_rating": 1320.7037233703302,
+    "wcr_rating": 26.267478905773732,
     "played": 14,
     "won": 1,
     "drawn": 0,
@@ -34356,7 +34396,7 @@
       }
     ],
     "replayed_elo_current": 1357.1,
-    "league_rating": 1418.6661160181338,
+    "league_rating": 1432.6621643076692,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -34453,8 +34493,12 @@
         "rank": 8
       },
       {
+        "year": 2020,
+        "rank": 8
+      },
+      {
         "year": 2021,
-        "rank": 18
+        "rank": 17
       },
       {
         "year": 2022,
@@ -36715,7 +36759,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 10
+        "rank": 9
       },
       {
         "year": 2022,
@@ -37764,6 +37808,10 @@
         "rank": 13
       },
       {
+        "year": 2020,
+        "rank": 12
+      },
+      {
         "year": 2022,
         "rank": 17
       },
@@ -37993,7 +38041,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 13
+        "rank": 12
       },
       {
         "year": 2024,
@@ -42912,6 +42960,10 @@
         "rank": 15
       },
       {
+        "year": 2020,
+        "rank": 14
+      },
+      {
         "year": 2021,
         "rank": 30
       },
@@ -43363,7 +43415,7 @@
       },
       {
         "year": 2024,
-        "rank": 73
+        "rank": 72
       },
       {
         "year": 2025,
@@ -46397,7 +46449,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 62
+        "rank": 61
       },
       {
         "year": 2024,
