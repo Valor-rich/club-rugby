@@ -9,4 +9,4 @@ WCR is hosted on GitHub Pages. Start with [WCR current state and new-chat handov
 - `publish_wcr.py`: unified build; run `python -m unittest test_championship_bonus` before publishing.
 - `data/summary.json`, `data/ranking-history.json`: generated snapshots for the website, not match sources.
 
-Historical project decisions are documented in [WCR_PROJECT_CONTEXT.md](WCR_PROJECT_CONTEXT.md); later architecture instructions supersede historical storage notes.
+Historical project decisions and source evidence are retained in the [archived project history](audits/WCR_PROJECT_HISTORY.md). This archive is not an active technical guide.

@@ -60,8 +60,15 @@ The code is authoritative; these are the reviewed constants and policies.
 2. Preserve stable IDs, original source identities, explicit nulls, score/date evidence, competition associations, and rating eligibility. Avoid duplicate fixtures and self-matches. A first XV competing in multiple competitions keeps one identity; additional teams have distinct IDs. Preserve legacy `queanbeyan_Prem` spelling in original payloads; relational alias resolves to `queanbeyan_prem`.
 3. Preserve original season values/types (e.g. `1997/98` inside a `1997-98.json` file). New IDs append deterministically by file path/record order; retain legacy order list. Do not rewrite generated files manually or use retired master-writing scripts.
 4. Professional eligible results require source URL. Capture actual attendance as a nonnegative integer with provenance when available; never substitute capacity or an estimate. Preserve local source dates and UTC uncertainty; do not silently assert converted times.
-5. Historical source precedence: Rugby Xplorer completed scores normally override conflicting existing scores as documented in `WCR_PROJECT_CONTEXT.md`. Independently verify collegiate XVs against official team/governing-body reports when possible; corroborated corrections and unresolved conflicts must be documented. Other source precedence is user-directed. Exclude tour, sevens, women's fixtures and unconfirmed 0–0 placeholders under the established import policy. Flag uncertain evidence rather than inventing details.
+5. Historical source precedence: Rugby Xplorer completed scores normally override conflicting existing scores as documented in [archived source-precedence decisions](audits/WCR_PROJECT_HISTORY.md). Independently verify collegiate XVs against official team/governing-body reports when possible; corroborated corrections and unresolved conflicts must be documented. Other source precedence is user-directed. Exclude tour, sevens, women's fixtures and unconfirmed 0–0 placeholders under the established import policy. Flag uncertain evidence rather than inventing details.
 6. Check season completeness, team appearances, unique fixtures, scores, sources, and finals where appropriate; an imported season is not necessarily a complete or independently verified season. Update catalog coverage honestly.
+
+### Standing identity and presentation decisions
+
+- Distinct eligible senior first XV programmes at one institution retain independent IDs and ratings (including Life University's varsity `life_uni` and senior club `life_university_prem`). Grand Valley State's canonical ID is `grand_valley_state_uni`; do not recreate the old development ID.
+- NZ and Australian senior men's D2/D3 sides are explicitly approved for the relevant ranking pools. A flagship keeps its ID and unsuffixed name even when changing division. Additional sides require their own permanent IDs, verified parent flagship, and season/division membership; do not merge histories. Other reserve/development eligibility follows existing approved policies.
+- Established public competition lineage aliases consolidate predecessor pages without changing historical results, memberships or rating pools. Pending collegiate affiliations are internal placeholders. See current `assets/team-data.js` for the actual mappings.
+- Stadium photo entries require verified venue identity, source URL, credit and licence; missing photos use placeholders. Do not invent photographs, locations or personal biography. Preserve current WCR Pro and Club/Collegiate site structure (no provincial section).
 
 ## 5. Build, test and publish
 
@@ -108,4 +115,4 @@ Update this file in the same change set, or a follow-up documentation commit, af
 
 **New-chat starter:** Read `WCR_CURRENT_STATE.md` from the current GitHub main branch, inspect relevant current code/data, and continue the requested WCR task. Treat GitHub as the single source of truth.
 
-Further references: [Season storage contract](WCR-SEASON-STORAGE.md) · [Project history and user decisions](WCR_PROJECT_CONTEXT.md) · [Historical unified migration](WCR-UNIFIED-MIGRATION.md) · [Branding](WCR-BRANDING.md) · [Audits](audits/).
+Further references: [Season storage contract](WCR-SEASON-STORAGE.md) · [Archived project history and user decisions](audits/WCR_PROJECT_HISTORY.md) · [Historical unified migration](WCR-UNIFIED-MIGRATION.md) · [Branding](WCR-BRANDING.md) · [Audits](audits/).

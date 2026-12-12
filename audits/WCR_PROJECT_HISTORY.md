@@ -1,3 +1,5 @@
+> **Archived historical record — superseded 13 December 2026.** This document contains historical decisions, source evidence and obsolete implementation notes. For current instructions, use [WCR_CURRENT_STATE.md](../WCR_CURRENT_STATE.md) and inspect the latest repository code. Do not follow old import paths or ranking/publication assumptions.
+
 # WCR — Project Context & Technical Source of Truth
 
 > **Current as reviewed from GitHub `main`: 28 November 2026.**
@@ -56,10 +58,10 @@ WCR rating = 100 / (1 + 10 ^ ((1500 - global_elo) / 400))
 6. Prefer the current repository and project instructions to older conversations, pasted scripts, or historical assumptions.
 
 ## Related documentation
-- [README.md](README.md) — historical team-metadata integration notes; verify details against current code.
-- [WCR-BRANDING.md](WCR-BRANDING.md) — approved crest and assets.
-- [CLUB-LOCATIONS.md](CLUB-LOCATIONS.md) and [CLUB-LOCATION-RESEARCH.md](CLUB-LOCATION-RESEARCH.md) — location research.
-- [XV-NATION-COMPETITION-NAMING.md](XV-NATION-COMPETITION-NAMING.md) — **historical**, not the current naming authority.
+- [README.md](../README.md) — historical team-metadata integration notes; verify details against current code.
+- [WCR-BRANDING.md](../WCR-BRANDING.md) — approved crest and assets.
+- [CLUB-LOCATIONS.md](../CLUB-LOCATIONS.md) and [CLUB-LOCATION-RESEARCH.md](../CLUB-LOCATION-RESEARCH.md) — location research.
+- [XV-NATION-COMPETITION-NAMING.md](../XV-NATION-COMPETITION-NAMING.md) — **historical**, not the current naming authority.
 
 ## Changes made 28 November 2026
 - Introduced WCR public ratings out of 100 while preserving underlying Elo and ranking positions.
@@ -170,4 +172,4 @@ Professional source files retain the same paths; match_table contains shared col
 
 
 ## Unified architecture (supersedes earlier storage instructions)
-See [WCR-UNIFIED-MIGRATION.md](WCR-UNIFIED-MIGRATION.md) for the current data contract. One canonical match table across all categories, one shared publisher and browser match loader; no legacy match archive should be used for future imports. Historical notes above are retained as provenance.
+See [WCR-UNIFIED-MIGRATION.md](../WCR-UNIFIED-MIGRATION.md) for the current data contract. One canonical match table across all categories, one shared publisher and browser match loader; no legacy match archive should be used for future imports. Historical notes above are retained as provenance.
