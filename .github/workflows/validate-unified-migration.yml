@@ -1,0 +1,32 @@
+name: Validate unified WCR match migration
+on:
+  push:
+    branches: [wcr-unified-match-architecture]
+    paths:
+      - scripts/migrate-unified-matches.cjs
+      - assets/match-store.js
+      - .github/workflows/validate-unified-migration.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/wcr-unified-match-architecture'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/match-store.js
+      - run: node --check scripts/migrate-unified-matches.cjs
+      - run: node scripts/migrate-unified-matches.cjs --write
+      - name: Commit validated candidate data on migration branch
+        run: |
+          git config user.name "WCR publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/unified-matches.json data/unified-competition-catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate and validate unified match database candidate"
+            git push
+          fi
