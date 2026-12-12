@@ -145,21 +145,22 @@ def _clean_team_columns(df: pd.DataFrame) -> pd.DataFrame:
 
 def load_matches_any(base_dir):
     """Read the single authoritative WCR match database."""
-    csv = os.path.join(base_dir, "matches.csv")
-    if not os.path.isfile(csv):
-        raise FileNotFoundError("Master matches.csv not found.")
-    return pd.read_csv(csv, dtype=str)
+    from wcr_store import club_rating_frame
+    return club_rating_frame(base_dir)
+
+def _club_metadata(frame):
+    return frame.loc[frame["rugby_category"].ne("professional")].copy() if "rugby_category" in frame else frame
 
 def load_teams_meta(base_dir):
     p = os.path.join(base_dir, TEAMS_META_CSV)
     if not os.path.exists(p):
         return pd.DataFrame(columns=["team_id","team_name","league_id","logo","primary_color","text_color"])
     try:
-        return pd.read_csv(p, dtype=str).fillna("")
+        return _club_metadata(pd.read_csv(p, dtype=str).fillna(""))
     except UnicodeDecodeError:
         for enc in ("utf-8-sig", "cp1252", "latin-1"):
             try:
-                return pd.read_csv(p, dtype=str, encoding=enc).fillna("")
+                return _club_metadata(pd.read_csv(p, dtype=str, encoding=enc).fillna(""))
             except Exception:
                 continue
         print(f"⚠️ Could not decode {p}; continuing with empty teams meta.")

@@ -1,6 +1,6 @@
 // Run from repository root. Only publish seasons passing completeness checks.
 const fs=require('node:fs');
-const path='data/pro-history-mlr.json',league='major-league-rugby';
+const path='data/matches.json',league='major-league-rugby';
 const config={
 2019:[9,72,3,'2019-06-02','2019-06-16','seattle_seawolves','san_diego_legion',26,23],
 2021:[12,96,3,'2021-07-18','2021-08-01','la_giltinis','rugby_atl',31,17],
@@ -83,12 +83,15 @@ function validateSeason(rows,year,ids){
 }
 async function get(url){const r=await fetch(url,{headers:{'User-Agent':'Mozilla/5.0 WCR historical results research'},signal:AbortSignal.timeout(35000)});if(!r.ok)throw Error('HTTP '+r.status);return r.text();}
 async function main(){
- require('../assets/pro-data.js');const a=globalThis.WCRPro.unpackArchive(JSON.parse(fs.readFileSync(path,'utf8'))),c=a.competitions.find(x=>x.competition_id===league),ids=new Set(a.teams.map(t=>t.team_id));
+ const store=require('../assets/match-store.js'),table=JSON.parse(fs.readFileSync(path,'utf8')),records=store.validate(store.unpack(table)),catalog=table.context.professional_catalog;
+ const c=catalog.competitions.find(x=>x.competition_id===league),ids=new Set(catalog.teams.map(t=>t.team_id));
+ const a={matches:records.filter(m=>m.rugby_category==='professional'&&m.competition_id===league&&m.rating_eligible)};
+ if(!c.missing_seasons.length){console.log('MLR archive already complete');return;}
  const failures=[];
  for(const y of c.missing_seasons.filter(y=>config[y])){
   let ok=false;
   for(const url of ['https://narugbydb.com/calendar/'+y+'-mlr-results/','https://narugbydb.com/calendar/all-results/']){
-   try{const rows=parseCalendar(await get(url),y);validateSeason(rows,y,ids);a.matches=a.matches.filter(m=>m.season!==y).concat(rows);console.log('Imported '+y+' '+rows.length);ok=true;break;}catch(e){console.error(y+' '+url+' '+e.message);}
+   try{const rows=parseCalendar(await get(url),y);validateSeason(rows,y,ids);a.matches=a.matches.filter(m=>String(m.season)!==String(y)).concat(rows.map(r=>({...r,rugby_category:'professional',rating_eligible:true,match_status:'played',...(typeof r.neutral_venue==='boolean'?{is_neutral:r.neutral_venue}:{})})));console.log('Imported '+y+' '+rows.length);ok=true;break;}catch(e){console.error(y+' '+url+' '+e.message);}
   }if(!ok)failures.push(y);
  }
  const counts={};for(const m of a.matches)counts[m.season]=(counts[m.season]||0)+1;
@@ -96,11 +99,10 @@ async function main(){
  c.imported_seasons=Object.keys(expected).filter(y=>counts[y]===expected[y]);c.missing_seasons=Object.keys(expected).filter(y=>counts[y]!==expected[y]);c.season_match_counts=counts;
  c.coverage_status=c.missing_seasons.length?'Partial: missing seasons '+c.missing_seasons.join(', '):'All nine season archives imported (2018–2026); 2020 shortened by COVID-19. Individual match and venue checks remain provisional.';
  a.matches.sort((a,b)=>b.date_utc.localeCompare(a.date_utc)||a.match_id.localeCompare(b.match_id));
- require('../assets/pro-data.js');const p=globalThis.WCRPro;
- let data=p.unpackArchive(JSON.parse(fs.readFileSync('data/pro.json','utf8')));
- for(const file of ['data/pro-history.json','data/pro-history-france.json'])data=p.mergeArchive(data,JSON.parse(fs.readFileSync(file,'utf8')));
- data=p.mergeArchive(data,a);data=p.applyMetadata(data,fs.readFileSync('pro_teams_meta.csv','utf8'));data=p.applyCompetitionMetadata(data,fs.readFileSync('pro_competitions_meta.csv','utf8'));p.validate(p.calculate(data));
- fs.writeFileSync(path,JSON.stringify(p.packArchive(a))+'\n');console.log(JSON.stringify({counts,missing:c.missing_seasons,failures}));
+ const prior=new Map(records.filter(m=>m.rugby_category==='professional'&&m.competition_id===league&&m.rating_eligible).map(m=>[m.match_id,m]));
+ a.matches=a.matches.map(m=>({...prior.get(m.match_id),...m}));
+ const combined=store.validate(records.filter(m=>!(m.rugby_category==='professional'&&m.competition_id===league&&m.rating_eligible)).concat(a.matches));
+ fs.writeFileSync(path,JSON.stringify({...store.pack(combined),context:table.context})+'\n');console.log(JSON.stringify({counts,missing:c.missing_seasons,failures}));
  if(failures.length)console.warn('Some seasons could not be validated; existing matches retained.');
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1;});

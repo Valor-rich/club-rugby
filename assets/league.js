@@ -6,7 +6,7 @@ const safeUrl=v=>{const s=String(v||'').trim();if(!s)return '';try{const u=new U
 const divisionLabel=v=>{const n=String(v||'').replace(/^D/i,'');return n?'Division '+n:'—';};
 XVN.load('../').then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
- const archives=id==='aru-gallaher-shield'?Object.fromEntries(await Promise.all([2018,2019,2020,2021,2022].map(async y=>[y,await fetch('../data/auckland-'+y+'-d1-source.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]))):{};
+ const archives=id==='aru-gallaher-shield'?data.seasonArchives:{};
  const comp=data.competitionsById.get(id);if(!comp)throw Error('Competition not found in competitions_meta.csv');
  document.title=comp.competition_name+' | World Club Rugby';
  const heading=document.getElementById('competitionName');

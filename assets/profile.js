@@ -73,7 +73,7 @@ if(host?.dataset.level==='pro'){
  const league=data.competitions.find(c=>c.competition_id===base.competition_id)?.name;
  render({...base,level:'pro',club_type:'Professional',league,wcr_rating:base.rank==null?null:WCRPro.rating(base.global_rating)},matches);
  }).catch(e=>{host.textContent=e.message;});
-}else XVN.load('../').then(data=>{
+}else XVN.load('../',{includeHistory:true}).then(data=>{
  const requested=new URLSearchParams(window.location.search).get('team');
  const resolved=XVN.clubProfileSelection(data.teams,slug,requested);
  if(!resolved)throw Error('Club not found');

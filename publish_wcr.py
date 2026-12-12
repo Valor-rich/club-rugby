@@ -1,13 +1,10 @@
-"""Publish WCR data without running the legacy HTML generator.
-
-Scoreless Auckland 2022 defaults remain in data/auckland-2022-d1-source.json;
-only numeric scored fixtures in matches.csv enter the existing rating pipeline.
-"""
+"""One WCR publisher; explicit eligibility gates every ranking calculation."""
 from pathlib import Path
 import json, re, html
 import pandas as pd
 import rugby_rankings as e
 import nz_divisions as nz
+import wcr_store as store
 
 root = Path(__file__).resolve().parent
 m = e._clean_team_columns(e.load_matches_any(str(root)).fillna(""))
@@ -58,9 +55,10 @@ g = enrich(global_table).sort_values("global_rating", ascending=False).drop_dupl
 g["rank"] = g.index + 1
 for frame, col in ((league,"league_rating"),(g,"global_rating")):
     frame["wcr_rating"] = frame[col].map(e.elo_to_wcr)
-old = {t["team_id"]:t for t in json.loads((root/"data/teams.json").read_text())}
+old = store.previous_club_teams(root)
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
+comps = comps.loc[comps.rugby_category.ne("professional")].copy()
 assert not comps.competition_id.duplicated().any()
 # Pending is a placeholder, never a second affiliation for the same season.
 confirmed_keys = set(zip(members.loc[members.competition_id.ne("usa-collegiate-pending"), "season"], members.loc[members.competition_id.ne("usa-collegiate-pending"), "team_id"]))
@@ -146,6 +144,5 @@ for c in comps.to_dict("records"):
     if not p.exists(): p.write_text(league_template.replace("aru-gallaher-shield",cid).replace("ARU Gallaher Shield",html.escape(c["competition_name"])))
 ranked.to_csv(root/"global_rankings.csv",index=False)
 league.to_csv(root/"league_team_ratings.csv",index=False)
-(root/"data/teams.json").write_text(json.dumps(teams,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
-(root/"data/matches.json").write_text(m.to_json(orient="records",force_ascii=False)+"\n")
-print(f"Published {len(teams)} clubs and {len(m)} matches")
+store.publish(root, teams)
+print(f"Published unified WCR rankings for {len(teams)} club/collegiate teams and {len(m)} club/collegiate results")

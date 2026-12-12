@@ -49,10 +49,51 @@
   for(const r of records){
    if(typeof r.match_id!=='string'||!r.match_id.trim()||ids.has(r.match_id))throw Error('Missing or duplicate match ID '+r.match_id);
    ids.add(r.match_id);
-   if(!['club_collegiate','professional'].includes(r.rugby_category)||!r.home_team_id||!r.away_team_id||r.home_team_id===r.away_team_id||!/^\d{4}-\d{2}-\d{2}$/.test(r.date_utc)||!Number.isInteger(r.home_score)||r.home_score<0||!Number.isInteger(r.away_score)||r.away_score<0)throw Error('Invalid match '+r.match_id);
+   if(!['club','collegiate','professional'].includes(r.rugby_category)||!r.competition_id||typeof r.rating_eligible!=='boolean'||!r.match_status)throw Error('Invalid match identity/status '+r.match_id);
+   if(r.rating_eligible&&(!r.home_team_id||!r.away_team_id||r.home_team_id===r.away_team_id||!/^\d{4}-\d{2}-\d{2}$/.test(r.date_utc)||!Number.isInteger(r.home_score)||r.home_score<0||!Number.isInteger(r.away_score)||r.away_score<0))throw Error('Invalid scored match '+r.match_id);
+   if(r.attendance!=null&&(!Number.isInteger(r.attendance)||r.attendance<0))throw Error('Invalid attendance '+r.match_id);
   }
   return records;
  }
- root.WCRMatchStore={pack,unpack,validate};
+ const cache=new Map();
+ const belongs=(record,category)=>category==='club_collegiate'?record.rugby_category!=='professional':record.rugby_category===category;
+ const order=(a,b)=>String(b.date_utc||b.date_source||'').localeCompare(String(a.date_utc||a.date_source||''))||a.match_id.localeCompare(b.match_id);
+ function get(rootPath,file){
+  const path=rootPath+file,key=typeof document!=='undefined'?new URL(path,document.baseURI).href:path;
+  if(!cache.has(key))cache.set(key,fetch(path,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Could not load '+path);return r.json();}).catch(e=>{cache.delete(key);throw e;}));
+  return cache.get(key);
+ }
+ async function database(rootPath=''){
+  const data=await get(rootPath,'data/matches.json');
+  if(!data.decoded)Object.defineProperty(data,'decoded',{value:validate(unpack(data))});
+  return {records:data.decoded,context:data.context||{}};
+ }
+ function seasonArchives(db){
+  const out={};
+  for(const [year,meta] of Object.entries(db.context.season_archives||{})){
+   const {fields_present,...rest}=meta;
+   const a=out[year]={...rest};
+   for(const field of fields_present)a[field]=['defaults','cancelled'].includes(field)?[]:{};
+  }
+  for(const r of db.records){
+   for(const [year,fields] of Object.entries(r.source_season_fields||{})){
+    const a=out[year];if(!a)throw Error('Unknown season archive');
+    for(const [field,value] of Object.entries(fields))a[field][r.match_id]=value;
+   }
+   if(r.season_archive_role){
+    const a=out[String(r.season_archive_year)],role=r.season_archive_role;
+    a[role].push(r.season_archive_record);
+   }
+  }
+  return out;
+ }
+ async function view(rootPath='',{category='club_collegiate',includeMatches=false,includeHistory=false}={}){
+  const [summary,db,history]=await Promise.all([get(rootPath,'data/summary.json'),includeMatches?database(rootPath):null,includeHistory?get(rootPath,'data/ranking-history.json'):null]);
+  if(summary.schema_version!==1||!Array.isArray(summary.teams)||!summary.metadata)throw Error('Invalid WCR summary');
+  const teams=summary.teams.filter(t=>belongs(t,category)).map(t=>history?{...t,...history.by_team[t.team_id]}:t);
+  const matches=db?db.records.filter(r=>belongs(r,category)&&r.rating_eligible).slice().sort(order):[];
+  return {summary,teams,matches,seasonArchives:db?seasonArchives(db):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
+ }
+ root.WCRMatchStore={pack,unpack,validate,belongs,database,view,seasonArchives};
  if(typeof module!=='undefined'&&module.exports)module.exports=root.WCRMatchStore;
 })(typeof window==='undefined'?globalThis:window);

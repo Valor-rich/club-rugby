@@ -28,9 +28,9 @@ const formDots = value => `<span class="form" role="img" aria-label="Recent form
  window.WCRHomeCompetitions={render,error};
 })();
 
-XVN.load('').then(data=>{
+XVN.load('',{includeMatches:false}).then(data=>{
  const teams=data.teams.filter(t=>t.rank!=null);
- for(const [id,value] of Object.entries({rankedClubCount:teams.length,competitionCount:data.competitions.length,matchCount:data.matches.length})){
+ for(const [id,value] of Object.entries({rankedClubCount:teams.length,competitionCount:data.competitions.length,matchCount:data.matchCount})){
   const el=document.getElementById(id);if(el)el.textContent=value.toLocaleString('en-US');
  }
  const ranked=[...teams].sort((a,b)=>a.rank-b.rank);
