@@ -1,6 +1,6 @@
 # World Club Rugby (WCR)
 
-WCR is hosted on GitHub Pages. [Unified architecture and import contract](WCR-UNIFIED-MIGRATION.md) is the technical reference.
+WCR is hosted on GitHub Pages. Start with [WCR current state and new-chat handover](WCR_CURRENT_STATE.md), then inspect the latest code and data. [Season storage and import contract](WCR-SEASON-STORAGE.md) is the current technical reference; [unified migration](WCR-UNIFIED-MIGRATION.md) is historical.
 
 - `data/matches/<competition>/<season>.json`: authoritative match results. `data/match-context.json` preserves archive metadata; `data/match-order.json` preserves legacy input order. `data/wcr.sqlite` and `data/matches.json` are generated. See [season storage contract](WCR-SEASON-STORAGE.md).
 - `teams_meta.csv`, `competitions_meta.csv`: shared authoritative metadata, with category tags.

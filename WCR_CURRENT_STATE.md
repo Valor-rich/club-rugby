@@ -1,0 +1,111 @@
+# WCR — Current State and New-Chat Handover
+
+**Reviewed:** 13 December 2026 (New Zealand)  
+**Verified repository baseline:** [1e5c50ae7d5a082d26e05a538f495068ca1fe84e](https://github.com/Valor-rich/club-rugby/commit/1e5c50ae7d5a082d26e05a538f495068ca1fe84e)
+
+This is the short, living entry point for new WCR work sessions. It supersedes outdated architecture descriptions in older chats, uploads and historical documentation. The latest committed code and data on `main` take precedence over this snapshot. Inspect them before making changes; do not treat snapshot counts as permanently current.
+
+## 1. Project identity and operating rules
+
+- WCR = World Club Rugby, a global rugby XVs ranking, results, competition and team-profile platform covering club, collegiate and professional rugby. XV Nation is obsolete as public branding; legacy internal names such as `XVN` remain for compatibility.
+- Repository: [Valor-rich/club-rugby](https://github.com/Valor-rich/club-rugby), branch `main`. Site: [worldclubrugby.com](https://www.worldclubrugby.com), hosted on GitHub Pages, not Wix. Verify deployment separately from repository changes.
+- GitHub is the single source of truth. Inspect relevant live files first; preserve existing functionality, IDs, ranking rules, assets and data unless explicitly instructed otherwise. Test, commit directly when permitted, and report actual commit and workflow status. Never claim a deployment or import succeeded without evidence.
+- Keep old project documents and audit records as provenance, not current implementation instructions.
+
+## 2. Current architecture (implemented and tested)
+
+```text
+Canonical season JSON + metadata CSV + archive context
+        -> generated SQLite (wcr_season_store.py)
+        -> existing Python ranking engine (publish_wcr.py)
+        -> summary, historical rankings, browser feeds, compatibility master
+        -> static GitHub Pages website
+```
+
+| Path | Role |
+|---|---|
+| `data/matches/<competition_id>/<season>.json` | Authoritative match facts, one JSON array per season/competition, full records |
+| `data/match-context.json` | Professional catalog, archive coverage, season evidence, fixture and administrative batch metadata |
+| `data/match-order.json` | Preserves original input order for exact ranking reproducibility; do not reorder or append new IDs |
+| `teams_meta.csv`, `competitions_meta.csv` | Authoritative team and competition metadata |
+| `team_competitions.csv` | Club/collegiate season memberships; publisher can remove stale pending affiliations |
+| `league_strengths.csv` | Competition strength offsets; inspect actual values before changes |
+| `data/wcr.sqlite` | Disposable relational database, rebuilt from sources; ignored by Git |
+| `wcr_season_store.py` | Validation, SQLite build, lossless exports, browser feed generation and parity checks |
+| `rugby_rankings.py`, `nz_divisions.py`, `wcr_store.py`, `publish_wcr.py` | Current rating calculations, eligibility and publication |
+| `data/matches.json` | Generated columnar compatibility master; NEVER edit directly |
+| `data/browser-matches/club-collegiate.json`, `professional.json` | Generated browser feeds; revision/count checked against summary, fallback to master |
+| `data/summary.json`, `data/ranking-history.json` | Generated team, rankings, coverage and history snapshots |
+| `global_rankings.csv`, `league_team_ratings.csv` | Generated club/collegiate reports, not inputs |
+| `assets/match-store.js`, `assets/team-data.js`, `assets/pro-data.js` | Shared cached browser loader and compatibility adapters |
+| `.github/workflows/publish-wcr.yml` | Automatic publication on relevant pushes to main; manual dispatch also supported |
+
+SQLite contains match, team, alias, competition, family, season, venue, source, association, membership, Elo-history and snapshot tables, plus a grand-final winners view. Original row payloads are retained losslessly. Venue labels are not a fully reconciled global venue registry. SQLite is not a separately editable source or a database server. The website stays static; summary-only pages do not request match results.
+
+## 3. Rating methodology (do not change without instruction)
+
+The code is authoritative; these are the reviewed constants and policies.
+
+- Public scale: `100 / (1 + 10 ** ((1500 - elo) / 400))`. Display to one decimal where applicable; preserve full precision for ordering. 100 is theoretical, not automatically assigned to the top team; this is not a win probability.
+- Elo centre 1500; home advantage 50 (zero for explicitly neutral matches); K regular 20, playoff 30, final 35; margin multiplier `min(ln(abs(score_difference)+1), 1.8)`. A draw therefore has zero rating movement under the current formula.
+- Preseason blend: 70% prior rating, 30% prior pool mean. Global rating: `1500 + LSI + 150 * z`, with pool standard-deviation floor 60.
+- Championship bonus to the winner only: D1/D1A +20, D1AA/D1-AA +15, D2 +10, D2/D3/D3 +5, developmental 0. Preserve existing stage policy: club/collegiate engine uses the grand-final flag (other matches regular); professional engine distinguishes explicit playoff stage and final flag.
+- Club/collegiate: shared collegiate Elo pool; latest-season highest applicable competition LSI, division adjustments D1/D1A 0, D1AA/D1-AA -100, D2 -200, D2/D3 -250, D3 -300, developmental -400. NZ/Australian lower grades have distinct pools, latest-pool selection; Auckland knockout pools do not replace regular-season ratings. Membership eligibility and flagship/additional-team identities remain important.
+- Professional: separate competition-family pools; Super Rugby eras grouped into the Super Rugby Pacific family for rating continuity, original competition IDs retained. Current ranks exclude historical-status teams; professional ratings are provisional tiered competition offsets. Club/collegiate and professional rankings are not cross-calibrated into a single global leaderboard.
+- Only explicitly eligible played/scored-forfeit records enter Elo. Unknown scores are not zero; scheduled, administrative and cancelled records are retained as appropriate but excluded from rating calculations.
+
+## 4. Import contract
+
+1. Inspect the relevant season, source labels, metadata, aliases, existing match IDs and current coverage before writing. Add or edit only the correct canonical season files and relevant metadata/context.
+2. Preserve stable IDs, original source identities, explicit nulls, score/date evidence, competition associations, and rating eligibility. Avoid duplicate fixtures and self-matches. A first XV competing in multiple competitions keeps one identity; additional teams have distinct IDs. Preserve legacy `queanbeyan_Prem` spelling in original payloads; relational alias resolves to `queanbeyan_prem`.
+3. Preserve original season values/types (e.g. `1997/98` inside a `1997-98.json` file). New IDs append deterministically by file path/record order; retain legacy order list. Do not rewrite generated files manually or use retired master-writing scripts.
+4. Professional eligible results require source URL. Capture actual attendance as a nonnegative integer with provenance when available; never substitute capacity or an estimate. Preserve local source dates and UTC uncertainty; do not silently assert converted times.
+5. Historical source precedence: Rugby Xplorer completed scores normally override conflicting existing scores as documented in `WCR_PROJECT_CONTEXT.md`. Independently verify collegiate XVs against official team/governing-body reports when possible; corroborated corrections and unresolved conflicts must be documented. Other source precedence is user-directed. Exclude tour, sevens, women's fixtures and unconfirmed 0–0 placeholders under the established import policy. Flag uncertain evidence rather than inventing details.
+6. Check season completeness, team appearances, unique fixtures, scores, sources, and finals where appropriate; an imported season is not necessarily a complete or independently verified season. Update catalog coverage honestly.
+
+## 5. Build, test and publish
+
+From the repository root using Python 3.11 and Node 22 (publisher pins pandas 2.2.3, numpy 1.26.4, Pillow 11.3.0):
+
+```sh
+python scripts/test-season-store.py
+python -m unittest test_championship_bonus
+python publish_wcr.py
+python wcr_season_store.py verify
+node scripts/test-unified-data.cjs
+```
+
+The workflow also optimises logos and maintains site metadata. Commit canonical changes; the publisher commits generated outputs after tests, requests a Pages rebuild if generated changes were pushed. For local match-only SQL inspection use `python wcr_season_store.py build`; full publication includes ranking histories. Do not run legacy migration/activation commands on the already migrated repository. The historical one-off migration workflow and retired import scripts are not routine import tools. GitHub Actions' default token cannot update workflow files; use authorised direct repository changes for workflows. Avoid giant connector uploads: small season updates are preferred.
+
+## 6. Verified baseline and completed work
+
+Snapshot as of the baseline commit above (re-read `data/summary.json` for current numbers):
+
+| Category | Rating-eligible matches | Published team entries | Ranked teams |
+|---|---:|---:|---:|
+| Club | 2,799 | 155 | 155 |
+| Collegiate | 1,619 | 238 | 238 |
+| Professional | 11,866 | 118 | 69 |
+| Total | 16,284 | 511 | 462 |
+
+Total records: **16,667**, including 383 non-eligible records; 534 team metadata entries; 233 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
+
+- 1998 Super 12: 69 results (66 regular, 2 semifinals, 1 final) committed; [import run](https://github.com/Valor-rich/club-rugby/actions/runs/49034180242) successful.
+- Season JSON/SQLite migration: [cutover commit](https://github.com/Valor-rich/club-rugby/commit/e477d8a9be5745c39391432b39e2edef581b6f7f), [successful migration run](https://github.com/Valor-rich/club-rugby/actions/runs/49035619503). Exact match, ranking, history and coverage parity passed.
+- Category browser feeds: [successful publication run](https://github.com/Valor-rich/club-rugby/actions/runs/49036210425). Master, history and ranking CSV blob SHAs unchanged from cutover; raw JSON sizes approximately 1.42 MB club/collegiate and 2.53 MB professional versus 4.18 MB master. Not measured page-loading times. Live Pages deployment was not independently verified.
+
+## 7. Outstanding work / known limitations
+
+- Continue historical coverage according to user priorities. At this baseline Super 12 complete supplied seasons 1996, 1997, 1998, 2001; missing 1999, 2000, 2002–2005. Super 15 2011 partial (70/120 regular, all five playoffs), 2012 complete; other eras still require coverage review.
+- PREM historical omissions and separate early Championship playoffs; Top 14 2019/20 truncated; current seasons partial; Japan historical evidence and promotion/relegation scope vary. Major League Rugby 2018–2026 archives imported, individual match/venue verification provisional. Consult catalog and season files rather than assume completeness.
+- Individual historical score, venue and date/UTC checks remain incomplete; historical team predecessor mappings and professional rating offsets remain provisional. Attendance missing where no verified counts supplied.
+- Confirm live Pages deployment and exercise actual browser pages when access allows; automated data/loader tests are not a full browser end-to-end audit.
+- Further competition/season-specific browser pagination or feed partitioning is optional future work, not needed for the current architecture. Keep compatibility master until all consumers are deliberately migrated. Do not remove it merely because SQLite exists.
+
+## 8. Maintain this handover
+
+Update this file in the same change set, or a follow-up documentation commit, after major imports, methodology changes, architecture changes or publication milestones. Refresh reviewed date, verified baseline, counts, open items and links using actual repository state. Keep it concise and link detailed audits rather than reproducing all past chats. Do not overwrite historical evidence. A documentation-only edit does not require a ranking rebuild.
+
+**New-chat starter:** Read `WCR_CURRENT_STATE.md` from the current GitHub main branch, inspect relevant current code/data, and continue the requested WCR task. Treat GitHub as the single source of truth.
+
+Further references: [Season storage contract](WCR-SEASON-STORAGE.md) · [Project history and user decisions](WCR_PROJECT_CONTEXT.md) · [Historical unified migration](WCR-UNIFIED-MIGRATION.md) · [Branding](WCR-BRANDING.md) · [Audits](audits/).
