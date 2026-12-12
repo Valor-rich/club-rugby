@@ -93,7 +93,28 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
   }
   function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>data.teamCompetitions.some(m=>key(m.team_id)===key(t.team_id)&&m.competition_id===competitionId&&m.season===data.currentMembershipByTeam.get(key(t.team_id))?.season)).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}
   function membershipsForCompetition(data,competitionId){return data.teamCompetitions.filter(m=>m.competition_id===competitionId).map(m=>({...m,team_name:data.metaById.get(key(m.team_id))?.team_name || m.team_id}));}
-  window.XVN={load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
+function clubGroups(teams){
+ const byId=new Map(teams.map(t=>[key(t.team_id),t])), groups=new Map();
+ for(const t of teams){
+  const id=key(t.team_id),parent=byId.get(key(t.parent_team_id));
+  const anchor=t.team_role==="additional"&&parent&&parent.team_role==="flagship"&&key(parent.parent_team_id)===key(parent.team_id)&&parent.country===t.country?parent:t;
+  const groupId=key(anchor.team_id);
+  if(!groups.has(groupId))groups.set(groupId,{club:anchor,teams:[]});
+  groups.get(groupId).teams.push(t);
+ }
+ return [...groups.values()].map(g=>({...g,teams:g.teams.slice().sort((a,b)=>Number(b===g.club)-Number(a===g.club)||String(a.name).localeCompare(String(b.name),"en",{numeric:true}))})).sort((a,b)=>String(a.club.name).localeCompare(String(b.club.name),"en",{numeric:true}));
+}
+function clubProfilePath(group,team=group.club){
+ return encodeURIComponent(group.club.slug)+".html"+(key(team.team_id)===key(group.club.team_id)?"":"?team="+encodeURIComponent(team.team_id));
+}
+function clubProfileSelection(teams,slug,requestedId){
+ const base=teams.find(t=>t.slug===slug);
+ if(!base)return null;
+ const group=clubGroups(teams).find(g=>g.teams.includes(base));
+ const selected=group.teams.find(t=>key(t.team_id)===key(requestedId))||base;
+ return {group,selected,path:clubProfilePath(group,selected),redirect:base!==group.club};
+}
+  window.XVN={clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
 })();
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */
