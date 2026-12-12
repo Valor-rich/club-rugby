@@ -27,6 +27,7 @@ jobs:
       - run: node scripts/import-mlr-history.cjs
       - run: python -m unittest test_championship_bonus
       - run: python publish_wcr.py
+      - run: node scripts/test-unified-data.cjs
       - name: Commit validated unified data
         id: commit
         run: |

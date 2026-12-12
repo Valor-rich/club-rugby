@@ -1,0 +1,38 @@
+/* Permanent WCR data contract and browser loader smoke tests. */
+const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),store=require('../assets/match-store.js');
+const summary=read('data/summary.json'),history=read('data/ranking-history.json'),table=read('data/matches.json');
+const records=store.validate(store.unpack(table)),eligible=records.filter(r=>r.rating_eligible);
+const categories=['club','collegiate','professional'];
+assert.equal(summary.record_count,records.length);
+assert.deepEqual(store.unpack(store.pack(records)),records,'Lossless codec');
+for(const category of categories)assert.equal(summary.match_counts[category],eligible.filter(r=>r.rugby_category===category).length);
+assert.equal(new Set(summary.teams.map(t=>t.team_id)).size,summary.teams.length);
+assert.deepEqual(Object.keys(history.by_team).sort(),summary.teams.map(t=>t.team_id).sort());
+assert(eligible.every(r=>['played','scored-forfeit'].includes(r.match_status)),'Only completed eligible matches may enter Elo');
+assert.equal(summary.professional.match_count,summary.match_counts.professional);
+const calls=[];
+const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},fetch:async url=>{
+ const p=String(url).replace(/^\.\.\//,'');
+ assert(['data/summary.json','data/matches.json','data/ranking-history.json'].includes(p),'Unexpected fetch '+p);
+ calls.push(p);return {ok:true,json:async()=>read(p)};
+}};
+for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),sandbox);
+(async()=>{
+ const {XVN,WCRPro}=sandbox.window;
+ const [c,p]=await Promise.all([XVN.load('',{includeMatches:false}),WCRPro.loadSummary()]);
+ const n=summary.match_counts.club+summary.match_counts.collegiate;
+ assert.equal(c.teams.length,summary.teams.filter(t=>t.rugby_category!=='professional').length);
+ assert.equal(p.teams.length,summary.teams.filter(t=>t.rugby_category==='professional').length);
+ assert.equal(c.matchCount,n);assert.equal(p.match_count,summary.match_counts.professional);
+ assert.deepEqual(calls,['data/summary.json']);
+ const [full,fullPro]=await Promise.all([XVN.load('',{includeHistory:true}),WCRPro.load()]);
+ assert.equal(full.matches.length,n);assert.equal(fullPro.matches.length,summary.match_counts.professional);
+ assert.equal(full.matchCompetitions.length,eligible.filter(r=>r.rugby_category!=='professional').reduce((n,r)=>n+(r.competition_associations||[]).length,0));
+ assert.equal(full.seasonArchives['2020'].status,'abandoned');
+ assert.equal(full.seasonArchives['2022'].defaults.length,4);
+ assert(fullPro.teams.some(t=>t.history?.length));
+ assert.equal(calls.filter(p=>p==='data/matches.json').length,1);
+ assert.equal(calls.filter(p=>p==='data/ranking-history.json').length,1);
+ console.log('PASS: unified record schema, ranking snapshots, eligibility, source season data and one-fetch browser loader');
+})().catch(e=>{console.error(e);process.exitCode=1;});

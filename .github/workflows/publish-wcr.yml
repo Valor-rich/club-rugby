@@ -13,6 +13,7 @@ on:
       - nz_divisions.py
       - wcr_store.py
       - test_championship_bonus.py
+      - scripts/test-unified-data.cjs
       - publish_wcr.py
       - maintain_site.py
       - optimize_logos.py
@@ -35,12 +36,16 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - run: pip install pandas==2.2.3 numpy==1.26.4 Pillow==11.3.0
       - run: python -m unittest test_championship_bonus
       - run: python publish_wcr.py
+      - run: node scripts/test-unified-data.cjs
       - run: python optimize_logos.py
       - run: python maintain_site.py
       - name: Commit validated website changes

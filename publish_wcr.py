@@ -119,14 +119,7 @@ for r in g.to_dict("records"):
             suffix += 1
         slug = candidate
         used_slugs.add(slug)
-    fixtures = m[(m.home_team_id==tid)|(m.away_team_id==tid)].sort_values(["date_utc","match_id"])
-    recent = []
-    for f in fixtures[fixtures.season==fixtures.season.max()].to_dict("records"):
-        home = f["home_team_id"]==tid
-        a,b = (f["home_score"],f["away_score"]) if home else (f["away_score"],f["home_score"])
-        opp = f["away_team_id"] if home else f["home_team_id"]
-        recent.append(dict(date=f["date_utc"],opponent=names.get(opp,opp),score=f"{a}–{b}",result="W" if a>b else "L" if a<b else "D"))
-    t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(rank_map[tid]) if tid in rank_map else None,league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"],recent_matches=recent)
+    t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(rank_map[tid]) if tid in rank_map else None,league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"])
     t["rank_history"] = rank_history.get(tid, [])
     t.setdefault("history", [])
     teams.append(t)
