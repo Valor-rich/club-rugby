@@ -11,10 +11,19 @@ assert.equal(new Set(summary.teams.map(t=>t.team_id)).size,summary.teams.length)
 assert.deepEqual(Object.keys(history.by_team).sort(),summary.teams.map(t=>t.team_id).sort());
 assert(eligible.every(r=>['played','scored-forfeit'].includes(r.match_status)),'Only completed eligible matches may enter Elo');
 assert.equal(summary.professional.match_count,summary.match_counts.professional);
+const feeds={'club_collegiate':'data/browser-matches/club-collegiate.json','professional':'data/browser-matches/professional.json'};
+const archives=store.seasonArchives({records,context:table.context});
+for(const [category,path] of Object.entries(feeds)){
+ const feed=read(path), info=summary.match_views[category], expected=records.filter(r=>store.belongs(r,category));
+ assert.equal(feed.revision,info.revision);assert.equal(feed.count,info.count);
+ assert.deepEqual(store.validate(store.unpack(feed)),expected,'Lossless '+category+' feed');
+ assert.deepEqual(feed.season_archives,archives,'Source archive parity');
+ assert.equal(info.eligible_count,expected.filter(r=>r.rating_eligible).length);
+}
 const calls=[];
 const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},fetch:async url=>{
  const p=String(url).replace(/^\.\.\//,'');
- assert(['data/summary.json','data/matches.json','data/ranking-history.json'].includes(p),'Unexpected fetch '+p);
+ assert(['data/summary.json','data/matches.json','data/ranking-history.json',...Object.values(feeds)].includes(p),'Unexpected fetch '+p);
  calls.push(p);return {ok:true,json:async()=>read(p)};
 }};
 for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),sandbox);
@@ -32,7 +41,31 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert.equal(full.seasonArchives['2020'].status,'abandoned');
  assert.equal(full.seasonArchives['2022'].defaults.length,4);
  assert(fullPro.teams.some(t=>t.history?.length));
- assert.equal(calls.filter(p=>p==='data/matches.json').length,1);
+ assert.equal(calls.filter(p=>p==='data/matches.json').length,0,'Normal pages must not fetch full master');
+ for(const path of Object.values(feeds))assert.equal(calls.filter(p=>p===path).length,1);
+ const plain=x=>JSON.parse(JSON.stringify(x));
+ const order=(a,b)=>String(b.date_utc||b.date_source||'').localeCompare(String(a.date_utc||a.date_source||''))||a.match_id.localeCompare(b.match_id);
+ assert.deepEqual(plain(full.matches),eligible.filter(r=>r.rugby_category!=='professional').sort(order));
+ assert.deepEqual(plain(fullPro.matches),eligible.filter(r=>r.rugby_category==='professional').sort(order));
+ assert.deepEqual(plain(full.seasonArchives),archives);
+ // Check fallback against an older summary, an absent feed, and a mismatched revision.
+ for(const mode of ['old-summary','missing-feed','stale-feed']){
+  const seen=[],fallback={window:{},console:{warn(){}},URL,document:{baseURI:'https://test.invalid/'},fetch:async p=>{
+   seen.push(p);
+   if(p===feeds.professional&&mode==='missing-feed')return {ok:false};
+   return {ok:true,json:async()=>{
+    const data=read(p);
+    if(p==='data/summary.json'&&mode==='old-summary')delete data.match_views;
+    if(p===feeds.professional&&mode==='stale-feed')data.revision='stale';
+    return data;
+   }};
+  }};
+  vm.runInNewContext(fs.readFileSync('assets/match-store.js','utf8'),fallback);
+  const result=await fallback.window.WCRMatchStore.view('',{category:'professional',includeMatches:true});
+  assert.deepEqual(plain(result.matches),plain(fullPro.matches));
+  assert.deepEqual(plain(result.seasonArchives),archives);
+  assert.equal(seen.filter(p=>p==='data/matches.json').length,1,'Fallback '+mode);
+ }
  assert.equal(calls.filter(p=>p==='data/ranking-history.json').length,1);
- console.log('PASS: unified record schema, ranking snapshots, eligibility, source season data and one-fetch browser loader');
+ console.log('PASS: unified record schema, ranking snapshots, eligibility, source season data and category feeds, cache and compatibility fallback');
 })().catch(e=>{console.error(e);process.exitCode=1;});

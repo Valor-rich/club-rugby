@@ -68,6 +68,20 @@
   if(!data.decoded)Object.defineProperty(data,'decoded',{value:validate(unpack(data))});
   return {records:data.decoded,context:data.context||{}};
  }
+ const categoryFiles={club_collegiate:'club-collegiate.json',professional:'professional.json'};
+ async function categoryDatabase(rootPath,category,summary){
+  const filename=categoryFiles[category],info=summary.match_views?.[category];
+  if(filename&&info&&typeof info.revision==='string'){
+   try{
+    const data=await get(rootPath,'data/browser-matches/'+filename);
+    if(data.revision!==info.revision||data.count!==info.count||!data.season_archives)throw Error('Stale match view');
+    if(!data.decoded)Object.defineProperty(data,'decoded',{value:validate(unpack(data))});
+    if(!data.decoded.every(r=>belongs(r,category))||data.decoded.filter(r=>r.rating_eligible).length!==info.eligible_count)throw Error('Invalid match view');
+    return {records:data.decoded,archives:data.season_archives};
+   }catch(error){console.warn('WCR category feed unavailable; using compatibility master',error.message);}
+  }
+  return database(rootPath);
+ }
  function seasonArchives(db){
   const out={};
   for(const [year,meta] of Object.entries(db.context.season_archives||{})){
@@ -88,11 +102,12 @@
   return out;
  }
  async function view(rootPath='',{category='club_collegiate',includeMatches=false,includeHistory=false}={}){
-  const [summary,db,history]=await Promise.all([get(rootPath,'data/summary.json'),includeMatches?database(rootPath):null,includeHistory?get(rootPath,'data/ranking-history.json'):null]);
+  const [summary,history]=await Promise.all([get(rootPath,'data/summary.json'),includeHistory?get(rootPath,'data/ranking-history.json'):null]);
   if(summary.schema_version!==1||!Array.isArray(summary.teams)||!summary.metadata)throw Error('Invalid WCR summary');
+  const db=includeMatches?await categoryDatabase(rootPath,category,summary):null;
   const teams=summary.teams.filter(t=>belongs(t,category)).map(t=>history?{...t,...history.by_team[t.team_id]}:t);
   const matches=db?db.records.filter(r=>belongs(r,category)&&r.rating_eligible).slice().sort(order):[];
-  return {summary,teams,matches,seasonArchives:db?seasonArchives(db):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
+  return {summary,teams,matches,seasonArchives:db?(db.archives||seasonArchives(db)):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
  }
  root.WCRMatchStore={pack,unpack,validate,belongs,database,view,seasonArchives};
  if(typeof module!=='undefined'&&module.exports)module.exports=root.WCRMatchStore;

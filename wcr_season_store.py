@@ -201,11 +201,47 @@ def publish_rankings(root):
             for i,r in enumerate(h.get("rank_history",[])):
                 db.execute("INSERT INTO ranking_snapshots VALUES (?,?,?,?,?)",(tid,i,r.get("year"),r.get("rank"),dumps(r)))
         require(db.execute("PRAGMA foreign_key_check").fetchone() is None,"Ranking foreign-key error")
+# Generated category feeds are website read models, never editable match sources.
+BROWSER_FEEDS={"club_collegiate":"club-collegiate.json","professional":"professional.json"}
+def browser_archives(rows,context):
+    out={}
+    for year,meta in context.get("season_archives",{}).items():
+        out[year]={k:v for k,v in meta.items() if k!="fields_present"}
+        for field in meta["fields_present"]:
+            out[year][field]=[] if field in ("defaults","cancelled") else {}
+    for r in rows:
+        for year,fields in (r.get("source_season_fields") or {}).items():
+            for field,value in fields.items(): out[year][field][r["match_id"]]=value
+        if r.get("season_archive_role"):
+            out[str(r["season_archive_year"])][r["season_archive_role"]].append(r["season_archive_record"])
+    return out
+def browser_views(rows,context):
+    archives=browser_archives(rows,context)
+    for category,filename in BROWSER_FEEDS.items():
+        selected=[r for r in rows if (r["rugby_category"]=="professional")== (category=="professional")]
+        payload={**pack(selected,{}),"season_archives":archives}
+        revision=hashlib.sha256(dumps(payload).encode("utf-8")).hexdigest()
+        payload["revision"]=revision
+        yield category,filename,payload,{"revision":revision,"count":len(selected),"eligible_count":sum(r["rating_eligible"] for r in selected)}
+def publish_browser_views(root):
+    root=Path(root); rows,context=database(root)
+    summary=read(root/"data/summary.json"); manifest={}
+    for category,filename,payload,info in browser_views(rows,context):
+        write(root/"data/browser-matches"/filename,payload); manifest[category]=info
+    summary["match_views"]=manifest
+    write(root/"data/summary.json",summary)
+def verify_browser_views(root,rows,context,summary):
+    manifest={}
+    for category,filename,payload,info in browser_views(rows,context):
+        require(read(root/"data/browser-matches"/filename)==payload,"Stale category feed "+category)
+        manifest[category]=info
+    require(summary.get("match_views")==manifest,"Stale browser feed manifest")
 def verify(root):
     root=Path(root); rows,ctx=load_sources(root); table=read(root/"data/matches.json")
     require(unpack(table)==rows and table["context"]==ctx,"Generated compatibility export differs from sources")
     summary=read(root/"data/summary.json"); hist=read(root/"data/ranking-history.json")["by_team"]
     require(summary["record_count"]==len(rows),"Stale summary")
+    verify_browser_views(root,rows,ctx,summary)
     with sqlite3.connect(root/"data/wcr.sqlite") as db:
         require(db.execute("PRAGMA integrity_check").fetchone()[0]=="ok","SQLite integrity")
         require(db.execute("PRAGMA foreign_key_check").fetchone() is None,"SQLite foreign keys")
