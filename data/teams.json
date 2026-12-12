@@ -281,7 +281,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 5
+        "rank": 4
       },
       {
         "year": 2022,
@@ -478,7 +478,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 16
+        "rank": 14
       },
       {
         "year": 2022,
@@ -951,7 +951,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 29
+        "rank": 30
       },
       {
         "year": 2023,
@@ -1114,7 +1114,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 2
+        "rank": 3
       },
       {
         "year": 2022,
@@ -1997,11 +1997,11 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 28
+        "rank": 29
       },
       {
         "year": 2023,
-        "rank": 47
+        "rank": 46
       },
       {
         "year": 2024,
@@ -2595,8 +2595,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1761.440758908511,
-    "wcr_rating": 81.83151569557074,
+    "global_rating": 1761.723562593395,
+    "wcr_rating": 81.85570675928793,
     "played": 15,
     "won": 13,
     "drawn": 0,
@@ -2758,7 +2758,7 @@
       }
     ],
     "replayed_elo_current": 1651.6,
-    "league_rating": 1785.319641778754,
+    "league_rating": 1789.0431818488066,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -2854,11 +2854,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 8
+        "rank": 7
       },
       {
         "year": 2022,
-        "rank": 8
+        "rank": 7
       },
       {
         "year": 2023,
@@ -2870,7 +2870,7 @@
       },
       {
         "year": 2025,
-        "rank": 50
+        "rank": 49
       },
       {
         "year": 2026,
@@ -2961,7 +2961,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 14
+        "rank": 13
       },
       {
         "year": 2023,
@@ -3442,166 +3442,15 @@
     ]
   },
   {
-    "team_id": "arkansas_state_uni",
-    "name": "Arkansas State Red Wolves",
-    "slug": "arkansas-state",
-    "rank": 19,
-    "league": "CRAA D1A Midwest",
-    "city": "Jonesboro",
-    "country": "USA",
-    "global_rating": 1742.5410363210142,
-    "league_rating": 1620.4110599869368,
-    "wcr_rating": 80.15767637971011,
-    "played": 18,
-    "won": 13,
-    "drawn": 0,
-    "lost": 5,
-    "form": "WWWWL",
-    "logo": "assets/logos/arkansas_state_red_wolves.png",
-    "recent_matches": [
-      {
-        "date": "2025-10-11",
-        "opponent": "St. Thomas University Bobcats",
-        "score": "45–14",
-        "result": "W"
-      },
-      {
-        "date": "2025-10-31",
-        "opponent": "Davenport University Panthers",
-        "score": "41–26",
-        "result": "W"
-      },
-      {
-        "date": "2025-11-08",
-        "opponent": "McKendree University Bearcats",
-        "score": "64–26",
-        "result": "W"
-      },
-      {
-        "date": "2025-11-22",
-        "opponent": "Lindenwood University Lions",
-        "score": "17–33",
-        "result": "L"
-      },
-      {
-        "date": "2025-12-07",
-        "opponent": "Mount St. Mary's University Mountaineers",
-        "score": "33–27",
-        "result": "W"
-      },
-      {
-        "date": "2026-02-14",
-        "opponent": "Lindenwood University Lions",
-        "score": "25–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-02-28",
-        "opponent": "Davenport University Panthers",
-        "score": "51–29",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-07",
-        "opponent": "McKendree University Bearcats",
-        "score": "66–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-14",
-        "opponent": "Penn State University Nittany Lions",
-        "score": "32–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-03-21",
-        "opponent": "Life U Running Eagles (Varsity)",
-        "score": "14–31",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-10",
-        "opponent": "Army West Point Black Knights",
-        "score": "17–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Indiana University Hoosiers",
-        "score": "38–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Loyola University New Orleans Wolf Pack",
-        "score": "48–10",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Loyola University New Orleans Wolf Pack",
-        "score": "41–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-23",
-        "opponent": "McKendree University Bearcats",
-        "score": "36–12",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Ohio State University Buckeyes",
-        "score": "44–42",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-06",
-        "opponent": "Davenport University Panthers",
-        "score": "35–30",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-20",
-        "opponent": "Lindenwood University Lions",
-        "score": "24–46",
-        "result": "L"
-      }
-    ],
-    "history": [],
-    "rank_history": [
-      {
-        "year": 2022,
-        "rank": 39
-      },
-      {
-        "year": 2023,
-        "rank": 74
-      },
-      {
-        "year": 2024,
-        "rank": 56
-      },
-      {
-        "year": 2025,
-        "rank": 83
-      },
-      {
-        "year": 2026,
-        "rank": 19
-      }
-    ]
-  },
-  {
     "team_id": "ponsonby_prem",
     "name": "Ponsonby",
     "slug": "ponsonby",
-    "rank": 20,
+    "rank": 19,
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1742.467452103863,
-    "wcr_rating": 80.15093834111366,
+    "global_rating": 1742.5900954470135,
+    "wcr_rating": 80.16216772208989,
     "played": 13,
     "won": 10,
     "drawn": 0,
@@ -3755,7 +3604,7 @@
       }
     ],
     "replayed_elo_current": 1676.0,
-    "league_rating": 1768.0771260418885,
+    "league_rating": 1771.6551526401843,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -3839,11 +3688,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 4
+        "rank": 5
       },
       {
         "year": 2022,
-        "rank": 7
+        "rank": 8
       },
       {
         "year": 2023,
@@ -3856,6 +3705,157 @@
       {
         "year": 2025,
         "rank": 4
+      },
+      {
+        "year": 2026,
+        "rank": 19
+      }
+    ]
+  },
+  {
+    "team_id": "arkansas_state_uni",
+    "name": "Arkansas State Red Wolves",
+    "slug": "arkansas-state",
+    "rank": 20,
+    "league": "CRAA D1A Midwest",
+    "city": "Jonesboro",
+    "country": "USA",
+    "global_rating": 1742.5410363210142,
+    "league_rating": 1620.4110599869368,
+    "wcr_rating": 80.15767637971011,
+    "played": 18,
+    "won": 13,
+    "drawn": 0,
+    "lost": 5,
+    "form": "WWWWL",
+    "logo": "assets/logos/arkansas_state_red_wolves.png",
+    "recent_matches": [
+      {
+        "date": "2025-10-11",
+        "opponent": "St. Thomas University Bobcats",
+        "score": "45–14",
+        "result": "W"
+      },
+      {
+        "date": "2025-10-31",
+        "opponent": "Davenport University Panthers",
+        "score": "41–26",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-08",
+        "opponent": "McKendree University Bearcats",
+        "score": "64–26",
+        "result": "W"
+      },
+      {
+        "date": "2025-11-22",
+        "opponent": "Lindenwood University Lions",
+        "score": "17–33",
+        "result": "L"
+      },
+      {
+        "date": "2025-12-07",
+        "opponent": "Mount St. Mary's University Mountaineers",
+        "score": "33–27",
+        "result": "W"
+      },
+      {
+        "date": "2026-02-14",
+        "opponent": "Lindenwood University Lions",
+        "score": "25–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-02-28",
+        "opponent": "Davenport University Panthers",
+        "score": "51–29",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-07",
+        "opponent": "McKendree University Bearcats",
+        "score": "66–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-14",
+        "opponent": "Penn State University Nittany Lions",
+        "score": "32–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-03-21",
+        "opponent": "Life U Running Eagles (Varsity)",
+        "score": "14–31",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-10",
+        "opponent": "Army West Point Black Knights",
+        "score": "17–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Indiana University Hoosiers",
+        "score": "38–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Loyola University New Orleans Wolf Pack",
+        "score": "48–10",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Loyola University New Orleans Wolf Pack",
+        "score": "41–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-23",
+        "opponent": "McKendree University Bearcats",
+        "score": "36–12",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Ohio State University Buckeyes",
+        "score": "44–42",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-06",
+        "opponent": "Davenport University Panthers",
+        "score": "35–30",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-20",
+        "opponent": "Lindenwood University Lions",
+        "score": "24–46",
+        "result": "L"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2022,
+        "rank": 38
+      },
+      {
+        "year": 2023,
+        "rank": 74
+      },
+      {
+        "year": 2024,
+        "rank": 56
+      },
+      {
+        "year": 2025,
+        "rank": 83
       },
       {
         "year": 2026,
@@ -4295,7 +4295,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 31
+        "rank": 32
       },
       {
         "year": 2023,
@@ -4303,7 +4303,7 @@
       },
       {
         "year": 2024,
-        "rank": 24
+        "rank": 23
       },
       {
         "year": 2025,
@@ -5085,7 +5085,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 23
+        "rank": 22
       },
       {
         "year": 2023,
@@ -5601,7 +5601,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 30
+        "rank": 29
       },
       {
         "year": 2026,
@@ -6003,7 +6003,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 27
+        "rank": 26
       },
       {
         "year": 2022,
@@ -6413,7 +6413,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 28
+        "rank": 29
       },
       {
         "year": 2025,
@@ -9223,291 +9223,10 @@
     ]
   },
   {
-    "team_id": "marist_prem",
-    "name": "Auckland Marist",
-    "slug": "marist",
-    "rank": 52,
-    "league": "Auckland Club Rugby",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "global_rating": 1612.207008355188,
-    "wcr_rating": 65.60894319614826,
-    "played": 14,
-    "won": 9,
-    "drawn": 0,
-    "lost": 5,
-    "form": "WWWWL",
-    "logo": "assets/logos/marist.png",
-    "stadium": "Mount Wellington War Memorial Park",
-    "website": "",
-    "instagram": "",
-    "facebook": "",
-    "x": "",
-    "youtube": "",
-    "history": [
-      {
-        "date": "2025-04-19",
-        "elo": 1500.0
-      },
-      {
-        "date": "2025-04-19",
-        "elo": 1487.4
-      },
-      {
-        "date": "2025-04-26",
-        "elo": 1468.0
-      },
-      {
-        "date": "2025-05-03",
-        "elo": 1490.5
-      },
-      {
-        "date": "2025-05-10",
-        "elo": 1507.1
-      },
-      {
-        "date": "2025-05-17",
-        "elo": 1491.5
-      },
-      {
-        "date": "2025-05-19",
-        "elo": 1507.3
-      },
-      {
-        "date": "2025-05-19",
-        "elo": 1492.9
-      },
-      {
-        "date": "2025-06-14",
-        "elo": 1508.1
-      },
-      {
-        "date": "2025-06-21",
-        "elo": 1525.7
-      },
-      {
-        "date": "2025-06-28",
-        "elo": 1544.0
-      },
-      {
-        "date": "2025-07-05",
-        "elo": 1552.5
-      },
-      {
-        "date": "2026-04-18",
-        "elo": 1567.2
-      },
-      {
-        "date": "2026-04-25",
-        "elo": 1585.6
-      },
-      {
-        "date": "2026-05-02",
-        "elo": 1593.3
-      },
-      {
-        "date": "2026-05-09",
-        "elo": 1608.3
-      },
-      {
-        "date": "2026-05-16",
-        "elo": 1584.5
-      },
-      {
-        "date": "2026-05-23",
-        "elo": 1574.4
-      },
-      {
-        "date": "2026-06-06",
-        "elo": 1585.0
-      },
-      {
-        "date": "2026-06-13",
-        "elo": 1605.3
-      },
-      {
-        "date": "2026-06-20",
-        "elo": 1614.0
-      },
-      {
-        "date": "2026-06-27",
-        "elo": 1623.6
-      },
-      {
-        "date": "2026-07-04",
-        "elo": 1605.9
-      }
-    ],
-    "matches": [
-      {
-        "date": "2026-05-09",
-        "opponent": "Pakuranga United",
-        "score": "27–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Auckland University",
-        "score": "19–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Ponsonby",
-        "score": "26–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Manukau",
-        "score": "31–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Grammar TEC",
-        "score": "31–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Eden",
-        "score": "34–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Pakuranga United",
-        "score": "36–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Grammar TEC",
-        "score": "21–27",
-        "result": "L"
-      }
-    ],
-    "replayed_elo_current": 1605.9,
-    "league_rating": 1649.699355927647,
-    "recent_matches": [
-      {
-        "date": "2026-03-28",
-        "opponent": "Grammar TEC",
-        "score": "31–45",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-02",
-        "opponent": "Ponsonby",
-        "score": "14–42",
-        "result": "L"
-      },
-      {
-        "date": "2026-04-11",
-        "opponent": "Waitemata",
-        "score": "19–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-18",
-        "opponent": "Suburbs",
-        "score": "85–5",
-        "result": "W"
-      },
-      {
-        "date": "2026-04-25",
-        "opponent": "College Rifles",
-        "score": "40–18",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-02",
-        "opponent": "Waitemata",
-        "score": "47–19",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-09",
-        "opponent": "Pakuranga United",
-        "score": "27–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-05-16",
-        "opponent": "Auckland University Vipers",
-        "score": "19–29",
-        "result": "L"
-      },
-      {
-        "date": "2026-05-23",
-        "opponent": "Ponsonby",
-        "score": "26–41",
-        "result": "L"
-      },
-      {
-        "date": "2026-06-06",
-        "opponent": "Manukau Rovers",
-        "score": "31–22",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-13",
-        "opponent": "Grammar TEC",
-        "score": "31–26",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-20",
-        "opponent": "Eden Eagles",
-        "score": "34–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-06-27",
-        "opponent": "Pakuranga United",
-        "score": "36–24",
-        "result": "W"
-      },
-      {
-        "date": "2026-07-04",
-        "opponent": "Grammar TEC",
-        "score": "21–27",
-        "result": "L"
-      }
-    ],
-    "rank_history": [
-      {
-        "year": 2021,
-        "rank": 14
-      },
-      {
-        "year": 2022,
-        "rank": 12
-      },
-      {
-        "year": 2023,
-        "rank": 46
-      },
-      {
-        "year": 2024,
-        "rank": 23
-      },
-      {
-        "year": 2025,
-        "rank": 40
-      },
-      {
-        "year": 2026,
-        "rank": 52
-      }
-    ]
-  },
-  {
     "team_id": "kaikorai_prem",
     "name": "Kaikorai Demons",
     "slug": "kaikorai-demons",
-    "rank": 53,
+    "rank": 52,
     "league": "Otago Club Rugby",
     "city": "Dunedin",
     "country": "New Zealand",
@@ -9740,6 +9459,287 @@
       },
       {
         "year": 2026,
+        "rank": 52
+      }
+    ]
+  },
+  {
+    "team_id": "marist_prem",
+    "name": "Auckland Marist",
+    "slug": "marist",
+    "rank": 53,
+    "league": "Auckland Club Rugby",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "global_rating": 1611.7879955915569,
+    "wcr_rating": 65.55449859227544,
+    "played": 14,
+    "won": 9,
+    "drawn": 0,
+    "lost": 5,
+    "form": "WWWWL",
+    "logo": "assets/logos/marist.png",
+    "stadium": "Mount Wellington War Memorial Park",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "history": [
+      {
+        "date": "2025-04-19",
+        "elo": 1500.0
+      },
+      {
+        "date": "2025-04-19",
+        "elo": 1487.4
+      },
+      {
+        "date": "2025-04-26",
+        "elo": 1468.0
+      },
+      {
+        "date": "2025-05-03",
+        "elo": 1490.5
+      },
+      {
+        "date": "2025-05-10",
+        "elo": 1507.1
+      },
+      {
+        "date": "2025-05-17",
+        "elo": 1491.5
+      },
+      {
+        "date": "2025-05-19",
+        "elo": 1507.3
+      },
+      {
+        "date": "2025-05-19",
+        "elo": 1492.9
+      },
+      {
+        "date": "2025-06-14",
+        "elo": 1508.1
+      },
+      {
+        "date": "2025-06-21",
+        "elo": 1525.7
+      },
+      {
+        "date": "2025-06-28",
+        "elo": 1544.0
+      },
+      {
+        "date": "2025-07-05",
+        "elo": 1552.5
+      },
+      {
+        "date": "2026-04-18",
+        "elo": 1567.2
+      },
+      {
+        "date": "2026-04-25",
+        "elo": 1585.6
+      },
+      {
+        "date": "2026-05-02",
+        "elo": 1593.3
+      },
+      {
+        "date": "2026-05-09",
+        "elo": 1608.3
+      },
+      {
+        "date": "2026-05-16",
+        "elo": 1584.5
+      },
+      {
+        "date": "2026-05-23",
+        "elo": 1574.4
+      },
+      {
+        "date": "2026-06-06",
+        "elo": 1585.0
+      },
+      {
+        "date": "2026-06-13",
+        "elo": 1605.3
+      },
+      {
+        "date": "2026-06-20",
+        "elo": 1614.0
+      },
+      {
+        "date": "2026-06-27",
+        "elo": 1623.6
+      },
+      {
+        "date": "2026-07-04",
+        "elo": 1605.9
+      }
+    ],
+    "matches": [
+      {
+        "date": "2026-05-09",
+        "opponent": "Pakuranga United",
+        "score": "27–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Auckland University",
+        "score": "19–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Ponsonby",
+        "score": "26–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Manukau",
+        "score": "31–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Grammar TEC",
+        "score": "31–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Eden",
+        "score": "34–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Pakuranga United",
+        "score": "36–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Grammar TEC",
+        "score": "21–27",
+        "result": "L"
+      }
+    ],
+    "replayed_elo_current": 1605.9,
+    "league_rating": 1652.7853881884264,
+    "recent_matches": [
+      {
+        "date": "2026-03-28",
+        "opponent": "Grammar TEC",
+        "score": "31–45",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-02",
+        "opponent": "Ponsonby",
+        "score": "14–42",
+        "result": "L"
+      },
+      {
+        "date": "2026-04-11",
+        "opponent": "Waitemata",
+        "score": "19–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-18",
+        "opponent": "Suburbs",
+        "score": "85–5",
+        "result": "W"
+      },
+      {
+        "date": "2026-04-25",
+        "opponent": "College Rifles",
+        "score": "40–18",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-02",
+        "opponent": "Waitemata",
+        "score": "47–19",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-09",
+        "opponent": "Pakuranga United",
+        "score": "27–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-05-16",
+        "opponent": "Auckland University Vipers",
+        "score": "19–29",
+        "result": "L"
+      },
+      {
+        "date": "2026-05-23",
+        "opponent": "Ponsonby",
+        "score": "26–41",
+        "result": "L"
+      },
+      {
+        "date": "2026-06-06",
+        "opponent": "Manukau Rovers",
+        "score": "31–22",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-13",
+        "opponent": "Grammar TEC",
+        "score": "31–26",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-20",
+        "opponent": "Eden Eagles",
+        "score": "34–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-06-27",
+        "opponent": "Pakuranga United",
+        "score": "36–24",
+        "result": "W"
+      },
+      {
+        "date": "2026-07-04",
+        "opponent": "Grammar TEC",
+        "score": "21–27",
+        "result": "L"
+      }
+    ],
+    "rank_history": [
+      {
+        "year": 2021,
+        "rank": 16
+      },
+      {
+        "year": 2022,
+        "rank": 14
+      },
+      {
+        "year": 2023,
+        "rank": 47
+      },
+      {
+        "year": 2024,
+        "rank": 24
+      },
+      {
+        "year": 2025,
+        "rank": 40
+      },
+      {
+        "year": 2026,
         "rank": 53
       }
     ]
@@ -9847,7 +9847,7 @@
       },
       {
         "year": 2024,
-        "rank": 31
+        "rank": 32
       },
       {
         "year": 2025,
@@ -10213,7 +10213,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 54
+        "rank": 53
       },
       {
         "year": 2026,
@@ -10229,8 +10229,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1606.2943196653816,
-    "wcr_rating": 64.83693742175087,
+    "global_rating": 1606.252802723967,
+    "wcr_rating": 64.83148856196229,
     "played": 14,
     "won": 10,
     "drawn": 0,
@@ -10384,7 +10384,7 @@
       }
     ],
     "replayed_elo_current": 1562.8,
-    "league_rating": 1644.3260370417586,
+    "league_rating": 1647.7551396443087,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -10474,7 +10474,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 6
+        "rank": 8
       },
       {
         "year": 2022,
@@ -12117,11 +12117,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 15
+        "rank": 9
       },
       {
         "year": 2022,
-        "rank": 45
+        "rank": 44
       },
       {
         "year": 2023,
@@ -12129,7 +12129,7 @@
       },
       {
         "year": 2024,
-        "rank": 48
+        "rank": 47
       },
       {
         "year": 2025,
@@ -12894,7 +12894,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 57
+        "rank": 58
       },
       {
         "year": 2026,
@@ -13941,7 +13941,7 @@
       },
       {
         "year": 2025,
-        "rank": 49
+        "rank": 50
       },
       {
         "year": 2026,
@@ -14087,7 +14087,7 @@
       },
       {
         "year": 2024,
-        "rank": 32
+        "rank": 33
       },
       {
         "year": 2025,
@@ -14751,7 +14751,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 20
+        "rank": 19
       },
       {
         "year": 2022,
@@ -14858,7 +14858,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 26
+        "rank": 27
       },
       {
         "year": 2023,
@@ -15030,7 +15030,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 69
+        "rank": 70
       },
       {
         "year": 2025,
@@ -15229,15 +15229,102 @@
     "history": []
   },
   {
+    "team_id": "indiana_tech_uni",
+    "name": "Indiana Tech Warriors",
+    "slug": "indiana-tech",
+    "rank": 86,
+    "league": "NCR Big Rivers Rugby Conference D1",
+    "city": "Fort Wayne",
+    "country": "USA",
+    "global_rating": 1540.541992256936,
+    "league_rating": 1529.7671222246847,
+    "wcr_rating": 55.808123719468576,
+    "played": 10,
+    "won": 6,
+    "drawn": 1,
+    "lost": 3,
+    "form": "LWWLW",
+    "logo": "assets/logos/",
+    "recent_matches": [
+      {
+        "date": "2026-08-29",
+        "opponent": "University of Notre Dame Fighting Irish",
+        "score": "0–0",
+        "result": "D"
+      },
+      {
+        "date": "2026-09-05",
+        "opponent": "Iowa Central Community College Tritons",
+        "score": "27–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-12",
+        "opponent": "Trine University Thunder",
+        "score": "32–15",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-19",
+        "opponent": "Thomas More University Saints",
+        "score": "22–7",
+        "result": "W"
+      },
+      {
+        "date": "2026-09-26",
+        "opponent": "Aquinas College Saints",
+        "score": "29–32",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-10",
+        "opponent": "Marian University Knights",
+        "score": "0–61",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "University of Rio Grande RedStorm",
+        "score": "34–17",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-24",
+        "opponent": "Michigan State University Spartans",
+        "score": "25–21",
+        "result": "W"
+      },
+      {
+        "date": "2026-10-31",
+        "opponent": "Aquinas College Saints",
+        "score": "13–50",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-07",
+        "opponent": "Iowa Central Community College Tritons",
+        "score": "25–22",
+        "result": "W"
+      }
+    ],
+    "history": [],
+    "rank_history": [
+      {
+        "year": 2026,
+        "rank": 86
+      }
+    ]
+  },
+  {
     "team_id": "college_rifles_prem",
     "name": "College Rifles",
     "slug": "college-rifles",
-    "rank": 86,
+    "rank": 87,
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1540.6405971989232,
-    "wcr_rating": 55.82212216825836,
+    "global_rating": 1540.4590054072257,
+    "wcr_rating": 55.796341777468136,
     "played": 13,
     "won": 8,
     "drawn": 0,
@@ -15391,7 +15478,7 @@
       }
     ],
     "replayed_elo_current": 1540.5,
-    "league_rating": 1584.6614063863167,
+    "league_rating": 1587.9633381512879,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -15475,11 +15562,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 3
+        "rank": 6
       },
       {
         "year": 2022,
-        "rank": 18
+        "rank": 20
       },
       {
         "year": 2023,
@@ -15493,93 +15580,6 @@
         "year": 2025,
         "rank": 78
       },
-      {
-        "year": 2026,
-        "rank": 86
-      }
-    ]
-  },
-  {
-    "team_id": "indiana_tech_uni",
-    "name": "Indiana Tech Warriors",
-    "slug": "indiana-tech",
-    "rank": 87,
-    "league": "NCR Big Rivers Rugby Conference D1",
-    "city": "Fort Wayne",
-    "country": "USA",
-    "global_rating": 1540.541992256936,
-    "league_rating": 1529.7671222246847,
-    "wcr_rating": 55.808123719468576,
-    "played": 10,
-    "won": 6,
-    "drawn": 1,
-    "lost": 3,
-    "form": "LWWLW",
-    "logo": "assets/logos/",
-    "recent_matches": [
-      {
-        "date": "2026-08-29",
-        "opponent": "University of Notre Dame Fighting Irish",
-        "score": "0–0",
-        "result": "D"
-      },
-      {
-        "date": "2026-09-05",
-        "opponent": "Iowa Central Community College Tritons",
-        "score": "27–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-12",
-        "opponent": "Trine University Thunder",
-        "score": "32–15",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-19",
-        "opponent": "Thomas More University Saints",
-        "score": "22–7",
-        "result": "W"
-      },
-      {
-        "date": "2026-09-26",
-        "opponent": "Aquinas College Saints",
-        "score": "29–32",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-10",
-        "opponent": "Marian University Knights",
-        "score": "0–61",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-17",
-        "opponent": "University of Rio Grande RedStorm",
-        "score": "34–17",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Michigan State University Spartans",
-        "score": "25–21",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "Aquinas College Saints",
-        "score": "13–50",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Iowa Central Community College Tritons",
-        "score": "25–22",
-        "result": "W"
-      }
-    ],
-    "history": [],
-    "rank_history": [
       {
         "year": 2026,
         "rank": 87
@@ -15669,7 +15669,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 13
+        "rank": 12
       },
       {
         "year": 2023,
@@ -15977,7 +15977,7 @@
       },
       {
         "year": 2025,
-        "rank": 58
+        "rank": 59
       },
       {
         "year": 2026,
@@ -19631,8 +19631,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1490.7354306210314,
-    "wcr_rating": 48.667037211622265,
+    "global_rating": 1490.188959223682,
+    "wcr_rating": 48.5884529089863,
     "played": 13,
     "won": 5,
     "drawn": 0,
@@ -19782,7 +19782,7 @@
       }
     ],
     "replayed_elo_current": 1478.5,
-    "league_rating": 1539.3087101520796,
+    "league_rating": 1542.2791438193913,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -19866,15 +19866,15 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 9
+        "rank": 18
       },
       {
         "year": 2022,
-        "rank": 21
+        "rank": 24
       },
       {
         "year": 2023,
-        "rank": 24
+        "rank": 25
       },
       {
         "year": 2024,
@@ -19882,7 +19882,7 @@
       },
       {
         "year": 2025,
-        "rank": 53
+        "rank": 55
       },
       {
         "year": 2026,
@@ -19954,7 +19954,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 69
+        "rank": 70
       },
       {
         "year": 2026,
@@ -20604,7 +20604,7 @@
     "rank_history": [
       {
         "year": 2025,
-        "rank": 59
+        "rank": 60
       },
       {
         "year": 2026,
@@ -20737,7 +20737,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 32
+        "rank": 33
       },
       {
         "year": 2023,
@@ -21523,7 +21523,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 26
+        "rank": 25
       },
       {
         "year": 2022,
@@ -23129,7 +23129,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 17
+        "rank": 15
       },
       {
         "year": 2022,
@@ -23298,7 +23298,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 25
+        "rank": 24
       },
       {
         "year": 2022,
@@ -23637,7 +23637,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 25
+        "rank": 26
       },
       {
         "year": 2023,
@@ -24262,7 +24262,7 @@
       },
       {
         "year": 2022,
-        "rank": 24
+        "rank": 23
       },
       {
         "year": 2023,
@@ -24270,7 +24270,7 @@
       },
       {
         "year": 2024,
-        "rank": 30
+        "rank": 31
       },
       {
         "year": 2025,
@@ -24748,8 +24748,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1434.4964800408832,
-    "wcr_rating": 40.68341160853017,
+    "global_rating": 1435.3339542801934,
+    "wcr_rating": 40.79980141496573,
     "played": 14,
     "won": 4,
     "drawn": 0,
@@ -24907,7 +24907,7 @@
       }
     ],
     "replayed_elo_current": 1448.6,
-    "league_rating": 1488.200013055301,
+    "league_rating": 1492.4282505704439,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -24997,11 +24997,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 7
+        "rank": 2
       },
       {
         "year": 2022,
-        "rank": 33
+        "rank": 25
       },
       {
         "year": 2023,
@@ -25009,11 +25009,11 @@
       },
       {
         "year": 2024,
-        "rank": 33
+        "rank": 28
       },
       {
         "year": 2025,
-        "rank": 60
+        "rank": 57
       },
       {
         "year": 2026,
@@ -25142,7 +25142,7 @@
       },
       {
         "year": 2025,
-        "rank": 55
+        "rank": 54
       },
       {
         "year": 2026,
@@ -25249,7 +25249,7 @@
       },
       {
         "year": 2022,
-        "rank": 19
+        "rank": 18
       },
       {
         "year": 2025,
@@ -25682,7 +25682,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 47
+        "rank": 48
       },
       {
         "year": 2025,
@@ -26132,7 +26132,7 @@
       },
       {
         "year": 2022,
-        "rank": 40
+        "rank": 39
       },
       {
         "year": 2023,
@@ -26367,8 +26367,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1410.5432106219835,
-    "wcr_rating": 37.40327543992518,
+    "global_rating": 1410.4368138326818,
+    "wcr_rating": 37.38893666836642,
     "played": 11,
     "won": 4,
     "drawn": 0,
@@ -26526,7 +26526,7 @@
       }
     ],
     "replayed_elo_current": 1416.5,
-    "league_rating": 1466.4318189730984,
+    "league_rating": 1469.8023353612195,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -26598,15 +26598,15 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 19
+        "rank": 20
       },
       {
         "year": 2022,
-        "rank": 38
+        "rank": 40
       },
       {
         "year": 2023,
-        "rank": 29
+        "rank": 30
       },
       {
         "year": 2024,
@@ -26686,11 +26686,11 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 30
+        "rank": 31
       },
       {
         "year": 2023,
-        "rank": 25
+        "rank": 24
       },
       {
         "year": 2024,
@@ -28018,7 +28018,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 44
+        "rank": 45
       },
       {
         "year": 2023,
@@ -29165,8 +29165,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1380.5071238351272,
-    "wcr_rating": 33.45101221028425,
+    "global_rating": 1380.5754618032445,
+    "wcr_rating": 33.459770045022076,
     "played": 11,
     "won": 2,
     "drawn": 0,
@@ -29280,7 +29280,7 @@
       }
     ],
     "replayed_elo_current": 1381.5,
-    "league_rating": 1439.1356968775367,
+    "league_rating": 1442.6650655018461,
     "recent_matches": [
       {
         "date": "2026-04-18",
@@ -29352,7 +29352,7 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 24
+        "rank": 27
       },
       {
         "year": 2022,
@@ -32263,7 +32263,7 @@
     "rank_history": [
       {
         "year": 2022,
-        "rank": 27
+        "rank": 28
       },
       {
         "year": 2023,
@@ -34109,8 +34109,8 @@
     "league": "Auckland Club Rugby",
     "city": "Auckland",
     "country": "New Zealand",
-    "global_rating": 1320.667618649109,
-    "wcr_rating": 26.263453814371463,
+    "global_rating": 1320.6513490970415,
+    "wcr_rating": 26.261640152728653,
     "played": 14,
     "won": 1,
     "drawn": 0,
@@ -34268,7 +34268,7 @@
       }
     ],
     "replayed_elo_current": 1357.1,
-    "league_rating": 1384.754896499429,
+    "league_rating": 1388.2074905069612,
     "recent_matches": [
       {
         "date": "2026-03-28",
@@ -34358,11 +34358,11 @@
     "rank_history": [
       {
         "year": 2021,
-        "rank": 18
+        "rank": 17
       },
       {
         "year": 2022,
-        "rank": 20
+        "rank": 19
       },
       {
         "year": 2023,
@@ -36631,7 +36631,7 @@
       },
       {
         "year": 2024,
-        "rank": 29
+        "rank": 30
       },
       {
         "year": 2025,
@@ -40430,7 +40430,7 @@
     "rank_history": [
       {
         "year": 2023,
-        "rank": 70
+        "rank": 69
       },
       {
         "year": 2026,
@@ -45262,7 +45262,7 @@
     "rank_history": [
       {
         "year": 2024,
-        "rank": 70
+        "rank": 69
       },
       {
         "year": 2026,
