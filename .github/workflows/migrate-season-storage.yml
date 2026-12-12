@@ -1,0 +1,68 @@
+name: Migrate WCR to season JSON and SQLite
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/migrate-season-storage.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: wcr-publish
+  cancel-in-progress: false
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 Pillow==11.3.0
+      - run: python scripts/test-season-store.py
+      - name: Preserve baseline and split master losslessly
+        run: |
+          mkdir -p /tmp/wcr-baseline
+          cp data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv /tmp/wcr-baseline/
+          python wcr_season_store.py migrate
+          python wcr_season_store.py activate
+      - run: python -m unittest test_championship_bonus
+      - run: python publish_wcr.py
+      - run: python wcr_season_store.py verify
+      - run: node scripts/test-unified-data.cjs
+      - name: Require exact record, ranking and coverage parity
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import wcr_season_store as s
+          old=Path('/tmp/wcr-baseline')
+          before=s.read(old/'matches.json'); after=s.read('data/matches.json')
+          assert s.unpack(before)==s.unpack(after) and before['context']==after['context']
+          for filename in ('summary.json','ranking-history.json'):
+              assert s.read(old/filename)==s.read(Path('data')/filename), filename+' changed'
+          for filename in ('global_rankings.csv','league_team_ratings.csv'):
+              assert (old/filename).read_bytes()==Path(filename).read_bytes(),filename+' changed'
+          print('PASS: all existing records, ranks, ratings, form, histories and coverage unchanged')
+          PY
+      - name: Commit tested cutover
+        run: |
+          git config user.name "WCR publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches data/match-context.json data/match-order.json data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv wcr_store.py publish_wcr.py .gitignore README.md WCR-UNIFIED-MIGRATION.md .github/workflows audits/retired-workflows
+          git diff --cached --stat
+          git commit -m "Cut over WCR to lossless season sources and generated SQLite"
+          git push
+      - name: Request GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/${{ github.repository }}/pages/builds
