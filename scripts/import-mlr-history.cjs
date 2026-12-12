@@ -83,7 +83,7 @@ function validateSeason(rows,year,ids){
 }
 async function get(url){const r=await fetch(url,{headers:{'User-Agent':'Mozilla/5.0 WCR historical results research'},signal:AbortSignal.timeout(35000)});if(!r.ok)throw Error('HTTP '+r.status);return r.text();}
 async function main(){
- const a=JSON.parse(fs.readFileSync(path,'utf8')),c=a.competitions.find(x=>x.competition_id===league),ids=new Set(a.teams.map(t=>t.team_id));
+ require('../assets/pro-data.js');const a=globalThis.WCRPro.unpackArchive(JSON.parse(fs.readFileSync(path,'utf8'))),c=a.competitions.find(x=>x.competition_id===league),ids=new Set(a.teams.map(t=>t.team_id));
  const failures=[];
  for(const y of c.missing_seasons.filter(y=>config[y])){
   let ok=false;
@@ -97,10 +97,10 @@ async function main(){
  c.coverage_status=c.missing_seasons.length?'Partial: missing seasons '+c.missing_seasons.join(', '):'All nine season archives imported (2018–2026); 2020 shortened by COVID-19. Individual match and venue checks remain provisional.';
  a.matches.sort((a,b)=>b.date_utc.localeCompare(a.date_utc)||a.match_id.localeCompare(b.match_id));
  require('../assets/pro-data.js');const p=globalThis.WCRPro;
- let data=JSON.parse(fs.readFileSync('data/pro.json','utf8'));
+ let data=p.unpackArchive(JSON.parse(fs.readFileSync('data/pro.json','utf8')));
  for(const file of ['data/pro-history.json','data/pro-history-france.json'])data=p.mergeArchive(data,JSON.parse(fs.readFileSync(file,'utf8')));
  data=p.mergeArchive(data,a);data=p.applyMetadata(data,fs.readFileSync('pro_teams_meta.csv','utf8'));data=p.applyCompetitionMetadata(data,fs.readFileSync('pro_competitions_meta.csv','utf8'));p.validate(p.calculate(data));
- fs.writeFileSync(path,JSON.stringify(a,null,2)+'\n');console.log(JSON.stringify({counts,missing:c.missing_seasons,failures}));
+ fs.writeFileSync(path,JSON.stringify(p.packArchive(a))+'\n');console.log(JSON.stringify({counts,missing:c.missing_seasons,failures}));
  if(failures.length)console.warn('Some seasons could not be validated; existing matches retained.');
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1;});

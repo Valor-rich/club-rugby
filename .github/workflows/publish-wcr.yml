@@ -9,6 +9,8 @@ on:
       - teams_meta.csv
       - competitions_meta.csv
       - pro_competitions_meta.csv
+      - pro_teams_meta.csv
+      - scripts/build-pro-summary.cjs
       - 'assets/competitions/**'
       - team_competitions.csv
       - rugby_rankings.py
@@ -55,6 +57,11 @@ jobs:
         run: python -m unittest test_championship_bonus
       - if: steps.data.outputs.rebuild == 'true'
         run: python publish_wcr.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build professional directory and rankings summary
+        run: node scripts/build-pro-summary.cjs
       - name: Generate lossless logo thumbnails
         run: |
           pip install Pillow==11.3.0

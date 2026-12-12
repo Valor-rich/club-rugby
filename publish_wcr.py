@@ -147,5 +147,5 @@ for c in comps.to_dict("records"):
 ranked.to_csv(root/"global_rankings.csv",index=False)
 league.to_csv(root/"league_team_ratings.csv",index=False)
 (root/"data/teams.json").write_text(json.dumps(teams,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
-(root/"data/matches.json").write_text(m.to_json(orient="records",force_ascii=False,indent=2)+"\n")
+(root/"data/matches.json").write_text(m.to_json(orient="records",force_ascii=False)+"\n")
 print(f"Published {len(teams)} clubs and {len(m)} matches")

@@ -1,5 +1,30 @@
 /* Isolated professional feed. Provisional Elo uses repository-supplied sourced results. */
 (function(root){
+
+ // Compact lossless match tables: shared columns, optional repeated-string dictionaries, one row per match.
+ function unpackTable(t){
+  if(Array.isArray(t))return t;
+  if(!t||!Array.isArray(t.columns)||!Array.isArray(t.rows)||new Set(t.columns).size!==t.columns.length)throw Error('Invalid match table');
+  const n=new Set((t.null_cells||[]).map(x=>x.join(':'))),d=t.dictionaries||{};
+  return t.rows.map((r,i)=>{if(!Array.isArray(r)||r.length>t.columns.length)throw Error('Invalid match row');return Object.fromEntries(t.columns.flatMap((k,j)=>{const v=r[j];if(v==null)return n.has(i+':'+j)?[[k,null]]:[];if(d[k]&&(!Number.isInteger(v)||v<0||v>=d[k].length))throw Error('Invalid dictionary index');return [[k,d[k]?d[k][v]:v]];}));});
+ }
+ function unpackArchive(a){if(Array.isArray(a.matches))return a;const {match_table,...rest}=a;return {...rest,matches:unpackTable(match_table)};}
+ function packTable(matches){
+  const columns=[...new Set(matches.flatMap(Object.keys))],dictionaries={},null_cells=[],indexes=new Map();
+  const readable=new Set(['match_id','home_team_id','away_team_id','date_utc','season','competition_id','home_score','away_score','source_round','stage','attendance']);
+  for(const k of columns){if(readable.has(k))continue;const vals=matches.filter(m=>Object.hasOwn(m,k)&&m[k]!=null).map(m=>m[k]);if(!vals.length||!vals.every(v=>typeof v==='string'))continue;const uniq=[...new Set(vals)],map=new Map(uniq.map((v,i)=>[v,i]));if(JSON.stringify(uniq).length+JSON.stringify(vals.map(v=>map.get(v))).length+20<JSON.stringify(vals).length*.85){dictionaries[k]=uniq;indexes.set(k,map);}}
+  const rows=matches.map((m,i)=>{const row=columns.map((k,j)=>{if(!Object.hasOwn(m,k))return null;if(m[k]===null){null_cells.push([i,j]);return null;}return indexes.has(k)?indexes.get(k).get(m[k]):m[k];});while(row.length&&row.at(-1)===null)row.pop();return row;});
+  return {columns,dictionaries,rows,...(null_cells.length?{null_cells}:{})};
+ }
+ function packArchive(a){const {matches,...rest}=unpackArchive(a);return {...rest,match_table:packTable(matches)};}
+ function summarize(data){
+  const coverage={},membership={};
+  for(const m of data.matches){const id=family(m.competition_id),s=season(m),c=coverage[id]||(coverage[id]={matches:0,seasons:{},teams:[]}),ss=c.seasons[s]||(c.seasons[s]={matches:0,teams:[]});c.matches++;ss.matches++;
+   for(const t of [m.home_team_id,m.away_team_id]){if(!c.teams.includes(t))c.teams.push(t);if(!ss.teams.includes(t))ss.teams.push(t);if(!membership[t])membership[t]=[];if(!membership[t].includes(id))membership[t].push(id);}
+  }
+  return {schema_version:1,ranking_status:data.ranking_status,ranking_method:data.ranking_method,competitions:data.competitions,teams:data.teams.map(({history,rank_history,...t})=>t),coverage,membership,match_count:data.matches.length};
+ }
+
  function validate(data){
   if(!data||data.schema_version!==1||!['pre-launch','published'].includes(data.ranking_status)||!['teams','matches','competitions'].every(k=>Array.isArray(data[k])))throw Error('Invalid professional data schema');
   const unique=(rows,key)=>{const ids=new Set();for(const row of rows){if(typeof row[key]!=='string'||!row[key].trim()||ids.has(row[key]))throw Error('Invalid or duplicate '+key);ids.add(row[key]);}return ids;};
@@ -13,6 +38,7 @@
  const rating=elo=>100/(1+10**((1500-elo)/400));
  const ranked=data=>data.teams.filter(t=>t.rank!=null).sort((a,b)=>a.rank-b.rank);
  function mergeArchive(base,archive){
+ base=unpackArchive(base);archive=unpackArchive(archive);
  if(!archive||archive.schema_version!==1||!['teams','matches','competitions'].every(k=>Array.isArray(archive[k])))throw Error('Invalid professional history schema');
  const competitions=new Map(base.competitions.map(c=>[c.competition_id,c]));
  const seen=new Set();for(const c of archive.competitions){if(!c.competition_id||seen.has(c.competition_id))throw Error('Duplicate history competition');seen.add(c.competition_id);competitions.set(c.competition_id,{...competitions.get(c.competition_id),...c});}
@@ -130,15 +156,18 @@
   // Presentation metadata only; archive coverage status remains authoritative.
   return {...data,competitions:data.competitions.map(c=>{const m=byId.get(c.competition_id);return m?{...c,name:c.competition_id==='super-rugby-pacific'?c.name:(m.name||c.name),region:c.competition_id==='super-rugby-pacific'?c.region:(m.region||c.region),logo:m.logo}:c;})};
  }
- async function load(){
- const [r,a,f,m,c,l]=await Promise.all([fetch('data/pro.json',{cache:'no-store'}),fetch('data/pro-history.json',{cache:'no-store'}),fetch('data/pro-history-france.json',{cache:'no-store'}),fetch('pro_teams_meta.csv',{cache:'no-store'}),fetch('pro_competitions_meta.csv',{cache:'no-store'}),fetch('data/pro-history-mlr.json',{cache:'no-store'})]);
+ let fullPromise,summaryPromise;
+ async function loadFull(){
+ const [r,a,f,m,c,l]=await Promise.all([fetch('data/pro.json',{cache:'no-cache'}),fetch('data/pro-history.json',{cache:'no-cache'}),fetch('data/pro-history-france.json',{cache:'no-cache'}),fetch('pro_teams_meta.csv',{cache:'no-cache'}),fetch('pro_competitions_meta.csv',{cache:'no-cache'}),fetch('data/pro-history-mlr.json',{cache:'no-cache'})]);
  if(!r.ok||!a.ok||!f.ok||!m.ok||!l.ok)throw Error('Professional data unavailable');
  const data=applyMetadata(mergeArchive(mergeArchive(mergeArchive(await r.json(),await a.json()),await f.json()),await l.json()),await m.text());
  let decorated=data;
  if(c.ok){try{decorated=applyCompetitionMetadata(data,await c.text());}catch(e){console.warn('Competition metadata ignored:',e.message);}}
  return validate(calculate(decorated));
  }
- root.WCRPro={validate,rating,ranked,load,mergeArchive,calculate,lsi,parseMetadata,applyMetadata,applyCompetitionMetadata};
+ function load(){return fullPromise||(fullPromise=loadFull().catch(e=>{fullPromise=null;throw e;}));}
+ function loadSummary(){return summaryPromise||(summaryPromise=fetch('data/pro-summary.json',{cache:'no-cache'}).then(async r=>{if(!r.ok)throw Error('Summary unavailable');const d=await r.json();if(d.schema_version!==1||!Array.isArray(d.teams)||!Array.isArray(d.competitions)||!d.coverage||!d.membership||!Number.isInteger(d.match_count))throw Error('Invalid professional summary');return d;}).catch(async()=>summarize(await load())));}
+ root.WCRPro={validate,rating,ranked,load,loadSummary,mergeArchive,calculate,lsi,parseMetadata,applyMetadata,applyCompetitionMetadata,packTable,unpackTable,packArchive,unpackArchive,summarize};
 })(typeof window==='undefined'?globalThis:window);
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */

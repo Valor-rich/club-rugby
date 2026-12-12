@@ -35,13 +35,13 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     }
     return [...out.values()];
   }
-  async function get(url) { const r=await fetch(url,{cache:'no-store'}); if(!r.ok) throw new Error(`Could not load ${url} (${r.status})`); return r; }
-  async function load(root='') {
+  async function get(url) { const r=await fetch(url,{cache:'no-cache'}); if(!r.ok) throw new Error(`Could not load ${url} (${r.status})`); return r; }
+  async function load(root='', {includeMatches=true}={}) {
     const [teamRes, metaRes, matchRes, compRes, membershipRes, associationRes] = await Promise.all([
-      get(`${root}data/teams.json`), get(`${root}teams_meta.csv`), get(`${root}data/matches.json`),
-      get(`${root}competitions_meta.csv`), get(`${root}team_competitions.csv`), get(`${root}match_competitions.csv`)
+      get(`${root}data/teams.json`), get(`${root}teams_meta.csv`), includeMatches?get(`${root}data/matches.json`):Promise.resolve(null),
+      get(`${root}competitions_meta.csv`), get(`${root}team_competitions.csv`), includeMatches?get(`${root}match_competitions.csv`):Promise.resolve(null)
     ]);
-    const [baseTeams,csv,matches,compCsv,membershipCsv, associationCsv] = await Promise.all([teamRes.json(),metaRes.text(),matchRes.json(),compRes.text(),membershipRes.text(),associationRes.text()]);
+    const [baseTeams,csv,matches,compCsv,membershipCsv, associationCsv] = await Promise.all([teamRes.json(),metaRes.text(),matchRes?matchRes.json():[],compRes.text(),membershipRes.text(),associationRes?associationRes.text():'']);
     const metaRows=parseCSV(csv), sourceCompetitions=parseCSV(compCsv), sourceMemberships=cleanMemberships(parseCSV(membershipCsv));
     const competitions=sourceCompetitions.filter(c=>!competitionAliases[c.competition_id]&&!archiveCompetitionIds.has(c.competition_id)).map(c=>{
       if(c.competition_id==='craa-d1aa-florida')return {...c,competition_name:'Florida Rugby',description:"Men's CRAA Florida collegiate rugby across D1AA and D2.",format:"Men's Division 1AA and Division 2 university rugby"};
@@ -51,7 +51,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       return c;
     });
     const teamCompetitions=consolidatedMemberships(sourceMemberships);
-    const matchCompetitions=parseCSV(associationCsv).map(a=>({...a,source_competition_id:a.competition_id,competition_id:competitionKey(a.competition_id)}));
+    const matchCompetitions=(associationCsv?parseCSV(associationCsv):[]).map(a=>({...a,source_competition_id:a.competition_id,competition_id:competitionKey(a.competition_id)}));
     const meta=new Map();
     for(const row of metaRows){ const k=key(row.team_id); if(!k) continue; if(meta.has(k)) throw new Error(`Duplicate team_id in teams_meta.csv: ${row.team_id}`); meta.set(k,row); }
     const competitionsById=new Map([...sourceCompetitions,...competitions].map(c=>[c.competition_id,c]));

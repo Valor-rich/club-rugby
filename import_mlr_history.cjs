@@ -62,7 +62,7 @@ function selfTest(){
 }
 async function main(){
  selfTest();
- const archive=JSON.parse(fs.readFileSync(path,'utf8'));
+ require('./assets/pro-data.js');const archive=globalThis.WCRPro.unpackArchive(JSON.parse(fs.readFileSync(path,'utf8')));
  const imported=[];
  await Promise.all(Object.keys(years).filter(y=>!archive.matches.some(m=>m.season===y)).map(async s=>{
   const y=+s,slug=y===2025?'2025-mlr-fixtures-results':y+'-mlr-results';
@@ -79,9 +79,9 @@ async function main(){
  c.season_match_counts=counts;c.imported_seasons=Object.keys(counts).sort();c.missing_seasons=Array.from({length:9},(_,i)=>String(2018+i)).filter(y=>!counts[y]);
  c.coverage_status=c.missing_seasons.length?'Partial: '+c.imported_seasons.join(', ')+' imported; missing '+c.missing_seasons.join(', '):'2018–2026 regular season and playoffs imported; individual results cross-check pending';
  require('./assets/pro-data.js');const p=globalThis.WCRPro,read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
- let merged=read('data/pro.json');for(const f of ['data/pro-history.json','data/pro-history-france.json'])merged=p.mergeArchive(merged,read(f));
+ let merged=p.unpackArchive(read('data/pro.json'));for(const f of ['data/pro-history.json','data/pro-history-france.json'])merged=p.mergeArchive(merged,read(f));
  merged=p.mergeArchive(merged,archive);merged=p.applyMetadata(merged,fs.readFileSync('pro_teams_meta.csv','utf8'));merged=p.applyCompetitionMetadata(merged,fs.readFileSync('pro_competitions_meta.csv','utf8'));p.validate(p.calculate(merged));
- fs.writeFileSync(path,JSON.stringify(archive,null,2)+'\n');console.log('Validated full professional dataset; MLR coverage '+JSON.stringify(counts));
+ fs.writeFileSync(path,JSON.stringify(p.packArchive(archive))+'\n');console.log('Validated full professional dataset; MLR coverage '+JSON.stringify(counts));
 }
 if(require.main===module){if(process.argv.includes('--self-test'))selfTest();else main().catch(e=>{console.error(e);process.exitCode=1;});}
 module.exports={parse,validateSeason,selfTest};

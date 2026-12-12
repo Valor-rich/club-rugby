@@ -4,7 +4,7 @@ const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loadin
 const badge = t => `<span class="badge">${t.logo ? `<img ${smallLogoAttrs(t.logo)} alt="${esc(t.name)} badge" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove();this.parentElement.textContent='${initials(t.name)}'">` : initials(t.name)}</span>`;
 const profile = t => `clubs/${encodeURIComponent(t.slug)}.html`;
 const formDots = value => `<span class="form" role="img" aria-label="Recent form: ${esc(value || 'not available')}">${[...(value || '')].map(v=>`<i class="${v}" title="${v==='W'?'Win':v==='L'?'Loss':'Draw'}"></i>`).join('')}</span>`;
-XVN.load('').then(data=>{
+XVN.load('',{includeMatches:false}).then(data=>{
  const teams=data.teams.filter(t=>t.rank!=null);
  const divisionGroup = value => {const v=String(value||'').trim().toUpperCase(); return ['D1','D1A'].includes(v)?'D1 / D1A':v==='D1-AA'?'D1AA':v==='DEVELOPMENTAL'?'Developmental':v;};
  const divisionOrder=['D1 / D1A','D1AA','D2','D2/D3','D3','Developmental'];

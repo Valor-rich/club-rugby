@@ -9,7 +9,7 @@ function clubCard(group){
  const teams=multi?'<div class="club-card-teams"><span class="eyebrow">'+group.teams.length+' teams</span>'+group.teams.map(team=>'<div class="club-card-team"><strong>'+esc(team.name)+'</strong><span>'+competition(team)+'</span><small>'+rank(team)+'</small></div>').join('')+'</div>':'<p style="margin-top:12px">'+competition(t)+'</p><div class="eyebrow" style="margin-top:10px">'+rank(t)+'</div>';
  return '<a class="card" href="clubs/'+XVN.clubProfilePath(group)+'"><div style="display:flex;align-items:center;gap:12px">'+badge(t)+'<div><h3>'+esc(t.name)+'</h3><p>'+esc([t.city,t.state,t.country].filter(Boolean).join(', '))+'</p></div></div>'+teams+'</a>';
 }
-XVN.load('').then(({teams})=>{
+XVN.load('',{includeMatches:false}).then(({teams})=>{
  const grid=document.getElementById('clubGrid'),search=document.getElementById('clubSearch');
  const groups=XVN.clubGroups(teams);
  const summary=document.getElementById('clubDirectorySummary');
