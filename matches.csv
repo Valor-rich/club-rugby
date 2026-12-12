@@ -4075,3 +4075,65 @@ AKL-D1-2021-RX-091,10/07/2021,2021,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,m
 AKL-D1-2021-RX-092,17/07/2021,2021,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,eden_prem,Eden Eagles,,Auckland,New Zealand,10,19,FALSE,TRUE,NONE,CONFERENCE_FINAL
 AKL-D1-2021-RX-093,17/07/2021,2021,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,papatoetoe_prem,Papatoetoe,,Auckland,New Zealand,33,7,FALSE,FALSE,NONE,JUBILEE_FINAL
 AKL-D1-2021-RX-094,17/07/2021,2021,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,suburbs_prem,Suburbs,,Auckland,New Zealand,36,12,FALSE,FALSE,NONE,PORTOLA_FINAL
+AKL-D1-2019-RX-001,16/03/2019,2019,ARU Gallaher Shield,D1,mt_wellington_prem,Mt Wellington,te_papapa_onehunga_prem,Te Papapa Onehunga,,Auckland,New Zealand,31,15,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_QUARTER_FINAL
+AKL-D1-2019-RX-002,16/03/2019,2019,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,marist_prem,Auckland Marist,,Auckland,New Zealand,7,66,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_QUARTER_FINAL
+AKL-D1-2019-RX-003,16/03/2019,2019,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,papatoetoe_prem,Papatoetoe,,Auckland,New Zealand,17,14,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_QUARTER_FINAL
+AKL-D1-2019-RX-004,16/03/2019,2019,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,otahuhu_prem,Otahuhu,,Auckland,New Zealand,33,19,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_QUARTER_FINAL
+AKL-D1-2019-RX-005,16/03/2019,2019,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,eden_prem,Eden Eagles,,Auckland,New Zealand,35,43,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_QUARTER_FINAL
+AKL-D1-2019-RX-006,16/03/2019,2019,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,suburbs_prem,Suburbs,,Auckland,New Zealand,17,10,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_QUARTER_FINAL
+AKL-D1-2019-RX-007,16/03/2019,2019,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,waitemata_prem,Waitemata,,Auckland,New Zealand,26,14,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_QUARTER_FINAL
+AKL-D1-2019-RX-008,16/03/2019,2019,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,ponsonby_prem,Ponsonby,,Auckland,New Zealand,15,52,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_QUARTER_FINAL
+AKL-D1-2019-RX-009,20/03/2019,2019,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,eden_prem,Eden Eagles,,Auckland,New Zealand,26,21,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_SEMI_FINAL
+AKL-D1-2019-RX-010,20/03/2019,2019,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,college_rifles_prem,College Rifles,,Auckland,New Zealand,20,22,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_SEMI_FINAL
+AKL-D1-2019-RX-011,20/03/2019,2019,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,mt_wellington_prem,Mt Wellington,,Auckland,New Zealand,26,21,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_SEMI_FINAL
+AKL-D1-2019-RX-012,20/03/2019,2019,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,east_tamaki_prem,East Tamaki,,Auckland,New Zealand,12,22,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_SEMI_FINAL
+AKL-D1-2019-RX-013,23/03/2019,2019,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,ponsonby_prem,Ponsonby,,Auckland,New Zealand,26,36,FALSE,FALSE,NONE,AKL_KNOCKOUT_WAKA_NATHAN_FINAL
+AKL-D1-2019-RX-014,23/03/2019,2019,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,marist_prem,Auckland Marist,,Auckland,New Zealand,10,53,FALSE,FALSE,NONE,AKL_KNOCKOUT_POLLARD_FINAL
+AKL-D1-2019-RX-015,30/03/2019,2019,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,ponsonby_prem,Ponsonby,,Auckland,New Zealand,33,26,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-016,30/03/2019,2019,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,otahuhu_prem,Otahuhu,,Auckland,New Zealand,15,18,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-017,30/03/2019,2019,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,waitemata_prem,Waitemata,,Auckland,New Zealand,3,63,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-018,30/03/2019,2019,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,papatoetoe_prem,Papatoetoe,,Auckland,New Zealand,43,40,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-019,30/03/2019,2019,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,te_papapa_onehunga_prem,Te Papapa Onehunga,,Auckland,New Zealand,36,10,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-020,30/03/2019,2019,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,mt_wellington_prem,Mt Wellington,,Auckland,New Zealand,43,0,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-021,30/03/2019,2019,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,auckland_university_prem,Auckland University Vipers,,Auckland,New Zealand,10,20,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-022,30/03/2019,2019,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,eden_prem,Eden Eagles,,Auckland,New Zealand,25,34,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-023,06/04/2019,2019,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,east_tamaki_prem,East Tamaki,,Auckland,New Zealand,67,7,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-024,06/04/2019,2019,ARU Gallaher Shield,D1,otahuhu_prem,Otahuhu,college_rifles_prem,College Rifles,,Auckland,New Zealand,0,85,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-025,06/04/2019,2019,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,pakuranga_united_prem,Pakuranga United,,Auckland,New Zealand,21,26,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-026,06/04/2019,2019,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,waitakere_city_prem,Waitakere City,,Auckland,New Zealand,50,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-027,06/04/2019,2019,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,grammar_tec_prem,Grammar TEC,,Auckland,New Zealand,12,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-028,06/04/2019,2019,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,manukau_prem,Manukau Rovers,,Auckland,New Zealand,34,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-029,06/04/2019,2019,ARU Gallaher Shield,D1,te_papapa_onehunga_prem,Te Papapa Onehunga,marist_prem,Auckland Marist,,Auckland,New Zealand,7,32,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-030,06/04/2019,2019,ARU Gallaher Shield,D1,mt_wellington_prem,Mt Wellington,suburbs_prem,Suburbs,,Auckland,New Zealand,17,29,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-031,13/04/2019,2019,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,otahuhu_prem,Otahuhu,,Auckland,New Zealand,97,3,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-032,13/04/2019,2019,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,east_tamaki_prem,East Tamaki,,Auckland,New Zealand,72,8,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-033,13/04/2019,2019,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,college_rifles_prem,College Rifles,,Auckland,New Zealand,23,72,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-034,13/04/2019,2019,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,papatoetoe_prem,Papatoetoe,,Auckland,New Zealand,15,32,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-035,13/04/2019,2019,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,mt_wellington_prem,Mt Wellington,,Auckland,New Zealand,50,10,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-036,13/04/2019,2019,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,te_papapa_onehunga_prem,Te Papapa Onehunga,,Auckland,New Zealand,83,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-037,13/04/2019,2019,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,marist_prem,Auckland Marist,,Auckland,New Zealand,33,30,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-038,13/04/2019,2019,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,auckland_university_prem,Auckland University Vipers,,Auckland,New Zealand,19,10,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-039,27/04/2019,2019,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,ponsonby_prem,Ponsonby,,Auckland,New Zealand,20,40,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-040,27/04/2019,2019,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,papatoetoe_prem,Papatoetoe,,Auckland,New Zealand,13,69,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-041,27/04/2019,2019,ARU Gallaher Shield,D1,waitemata_prem,Waitemata,otahuhu_prem,Otahuhu,,Auckland,New Zealand,71,8,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-042,27/04/2019,2019,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,waitakere_city_prem,Waitakere City,,Auckland,New Zealand,55,7,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-043,27/04/2019,2019,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,grammar_tec_prem,Grammar TEC,,Auckland,New Zealand,17,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-044,27/04/2019,2019,ARU Gallaher Shield,D1,suburbs_prem,Suburbs,eden_prem,Eden Eagles,,Auckland,New Zealand,16,14,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-045,27/04/2019,2019,ARU Gallaher Shield,D1,mt_wellington_prem,Mt Wellington,auckland_university_prem,Auckland University Vipers,,Auckland,New Zealand,17,53,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-046,27/04/2019,2019,ARU Gallaher Shield,D1,te_papapa_onehunga_prem,Te Papapa Onehunga,manukau_prem,Manukau Rovers,,Auckland,New Zealand,17,27,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-047,04/05/2019,2019,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,ponsonby_prem,Ponsonby,,Auckland,New Zealand,24,62,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-048,04/05/2019,2019,ARU Gallaher Shield,D1,college_rifles_prem,College Rifles,waitemata_prem,Waitemata,,Auckland,New Zealand,25,32,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-049,04/05/2019,2019,ARU Gallaher Shield,D1,waitakere_city_prem,Waitakere City,east_tamaki_prem,East Tamaki,,Auckland,New Zealand,21,11,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-050,04/05/2019,2019,ARU Gallaher Shield,D1,otahuhu_prem,Otahuhu,pakuranga_united_prem,Pakuranga United,,Auckland,New Zealand,7,77,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-051,04/05/2019,2019,ARU Gallaher Shield,D1,grammar_tec_prem,Grammar TEC,eden_prem,Eden Eagles,,Auckland,New Zealand,24,29,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-052,04/05/2019,2019,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,marist_prem,Auckland Marist,,Auckland,New Zealand,12,19,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-053,04/05/2019,2019,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,suburbs_prem,Suburbs,,Auckland,New Zealand,24,30,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-054,04/05/2019,2019,ARU Gallaher Shield,D1,mt_wellington_prem,Mt Wellington,te_papapa_onehunga_prem,Te Papapa Onehunga,,Auckland,New Zealand,14,15,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-055,11/05/2019,2019,ARU Gallaher Shield,D1,ponsonby_prem,Ponsonby,waitemata_prem,Waitemata,,Auckland,New Zealand,31,10,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-056,11/05/2019,2019,ARU Gallaher Shield,D1,papatoetoe_prem,Papatoetoe,waitakere_city_prem,Waitakere City,,Auckland,New Zealand,86,10,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-057,11/05/2019,2019,ARU Gallaher Shield,D1,pakuranga_united_prem,Pakuranga United,college_rifles_prem,College Rifles,,Auckland,New Zealand,19,29,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-058,11/05/2019,2019,ARU Gallaher Shield,D1,east_tamaki_prem,East Tamaki,otahuhu_prem,Otahuhu,,Auckland,New Zealand,26,24,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-059,11/05/2019,2019,ARU Gallaher Shield,D1,manukau_prem,Manukau Rovers,grammar_tec_prem,Grammar TEC,,Auckland,New Zealand,24,40,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-060,11/05/2019,2019,ARU Gallaher Shield,D1,auckland_university_prem,Auckland University Vipers,te_papapa_onehunga_prem,Te Papapa Onehunga,,Auckland,New Zealand,60,7,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-061,11/05/2019,2019,ARU Gallaher Shield,D1,eden_prem,Eden Eagles,mt_wellington_prem,Mt Wellington,,Auckland,New Zealand,52,8,FALSE,FALSE,NONE,CONFERENCE
+AKL-D1-2019-RX-062,11/05/2019,2019,ARU Gallaher Shield,D1,marist_prem,Auckland Marist,suburbs_prem,Suburbs,,Auckland,New Zealand,45,10,FALSE,FALSE,NONE,CONFERENCE
