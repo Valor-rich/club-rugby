@@ -223,14 +223,6 @@ def activate(root):
     p.write_text(s[:start]+"def database(root):\n    from wcr_season_store import database as load\n    return load(root)\n"+s[end:],encoding="utf-8")
     edit("publish_wcr.py","root = Path(__file__).resolve().parent\n","root = Path(__file__).resolve().parent\nimport wcr_season_store as season_store\nseason_store.build(root)\n")
     edit("publish_wcr.py","store.publish(root, teams)\n","store.publish(root, teams)\nseason_store.publish_rankings(root)\n")
-    edit(".github/workflows/publish-wcr.yml","      - data/matches.json\n","      - 'data/matches/**'\n      - data/match-context.json\n      - data/match-order.json\n      - wcr_season_store.py\n      - scripts/test-season-store.py\n")
-    edit(".github/workflows/publish-wcr.yml","      - run: python publish_wcr.py\n","      - run: python scripts/test-season-store.py\n      - run: python publish_wcr.py\n      - run: python wcr_season_store.py verify\n")
-    edit(".github/workflows/publish-wcr.yml","git add data/summary.json","git add data/matches.json data/summary.json")
-    # These historical import workflows modify the old master directly; retire rather than allow a second writer.
-    archive=root/"audits/retired-workflows"; archive.mkdir(parents=True,exist_ok=True)
-    for name in ("import-mlr-history.yml","import-super12-1998.yml"):
-        p=root/".github/workflows"/name
-        if p.exists(): p.replace(archive/(name+".txt"))
     p=root/".gitignore"; current=p.read_text() if p.exists() else ""
     p.write_text(current.rstrip()+"\n/data/wcr.sqlite\n/data/wcr-*.sqlite\n/data/wcr.sqlite-*\n__pycache__/\n",encoding="utf-8")
     edit("README.md","- `data/matches.json`: single authoritative match database, all categories and match statuses. Use the shared columnar codec in `assets/match-store.js`; preserve `context` and stable IDs.","- `data/matches/<competition>/<season>.json`: authoritative match results. `data/match-context.json` preserves archive metadata; `data/match-order.json` preserves legacy input order. `data/wcr.sqlite` and `data/matches.json` are generated. See [season storage contract](WCR-SEASON-STORAGE.md).")

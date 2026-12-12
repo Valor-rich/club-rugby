@@ -58,7 +58,7 @@ jobs:
         run: |
           git config user.name "WCR publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/matches data/match-context.json data/match-order.json data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv wcr_store.py publish_wcr.py .gitignore README.md WCR-UNIFIED-MIGRATION.md .github/workflows audits/retired-workflows
+          git add data/matches data/match-context.json data/match-order.json data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv wcr_store.py publish_wcr.py .gitignore README.md WCR-UNIFIED-MIGRATION.md
           git diff --cached --stat
           git commit -m "Cut over WCR to lossless season sources and generated SQLite"
           git push

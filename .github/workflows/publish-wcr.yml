@@ -4,7 +4,11 @@ on:
   push:
     branches: [main]
     paths:
-      - data/matches.json
+      - 'data/matches/**'
+      - data/match-context.json
+      - data/match-order.json
+      - wcr_season_store.py
+      - scripts/test-season-store.py
       - league_strengths.csv
       - teams_meta.csv
       - competitions_meta.csv
@@ -28,6 +32,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message != 'Prepare workflow permissions for tested storage cutover'
     runs-on: ubuntu-latest
     env:
       PYTHONDONTWRITEBYTECODE: "1"
@@ -44,7 +49,9 @@ jobs:
           python-version: '3.11'
       - run: pip install pandas==2.2.3 numpy==1.26.4 Pillow==11.3.0
       - run: python -m unittest test_championship_bonus
+      - run: python scripts/test-season-store.py
       - run: python publish_wcr.py
+      - run: python wcr_season_store.py verify
       - run: node scripts/test-unified-data.cjs
       - run: python optimize_logos.py
       - run: python maintain_site.py
@@ -53,7 +60,7 @@ jobs:
         run: |
           git config user.name "WCR publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv clubs leagues sitemap.xml robots.txt assets/logo-thumbnails
+          git add data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv clubs leagues sitemap.xml robots.txt assets/logo-thumbnails
           git add -- '*.html'
           if ! git diff --cached --quiet; then
             git commit -m "Publish unified WCR data and rankings"
