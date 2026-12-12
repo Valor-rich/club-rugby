@@ -1,5 +1,5 @@
 {
-  "source": "User supplied Rugby Xplorer 2021 PS1–PS2 and rounds 1–9",
+  "source": "User supplied Rugby Xplorer 2021 PS1–PS2, rounds 1–13 and trophy playoffs",
   "season": 2021,
   "competition_id": "aru-gallaher-shield",
   "rounds": {
@@ -55,7 +55,29 @@
     "AKL-D1-2021-RX-059": 9,
     "AKL-D1-2021-RX-060": 9,
     "AKL-D1-2021-RX-061": 9,
-    "AKL-D1-2021-RX-062": 9
+    "AKL-D1-2021-RX-062": 9,
+    "AKL-D1-2021-RX-063": 10,
+    "AKL-D1-2021-RX-064": 10,
+    "AKL-D1-2021-RX-065": 10,
+    "AKL-D1-2021-RX-066": 10,
+    "AKL-D1-2021-RX-067": 10,
+    "AKL-D1-2021-RX-068": 10,
+    "AKL-D1-2021-RX-069": 11,
+    "AKL-D1-2021-RX-070": 11,
+    "AKL-D1-2021-RX-071": 11,
+    "AKL-D1-2021-RX-072": 11,
+    "AKL-D1-2021-RX-073": 11,
+    "AKL-D1-2021-RX-074": 11,
+    "AKL-D1-2021-RX-075": 12,
+    "AKL-D1-2021-RX-076": 12,
+    "AKL-D1-2021-RX-077": 12,
+    "AKL-D1-2021-RX-078": 12,
+    "AKL-D1-2021-RX-079": 12,
+    "AKL-D1-2021-RX-081": 13,
+    "AKL-D1-2021-RX-082": 13,
+    "AKL-D1-2021-RX-083": 13,
+    "AKL-D1-2021-RX-084": 13,
+    "AKL-D1-2021-RX-085": 13
   },
   "defaults": [
     {
@@ -109,6 +131,28 @@
       "away_outcome": "WBD",
       "forfeit": "HOME",
       "match_type": "AKL_KNOCKOUT_POLLARD_SEMI_FINAL"
+    }
+  ],
+  "stages": {
+    "AKL-D1-2021-RX-080": "AKL_KNOCKOUT_WAKA_NATHAN_FINAL",
+    "AKL-D1-2021-RX-086": "CONFERENCE_PLAYOFF",
+    "AKL-D1-2021-RX-087": "CONFERENCE_PLAYOFF",
+    "AKL-D1-2021-RX-088": "JUBILEE_SEMI_FINAL",
+    "AKL-D1-2021-RX-089": "JUBILEE_SEMI_FINAL",
+    "AKL-D1-2021-RX-090": "PORTOLA_SEMI_FINAL",
+    "AKL-D1-2021-RX-091": "PORTOLA_SEMI_FINAL",
+    "AKL-D1-2021-RX-092": "CONFERENCE_FINAL",
+    "AKL-D1-2021-RX-093": "JUBILEE_FINAL",
+    "AKL-D1-2021-RX-094": "PORTOLA_FINAL"
+  },
+  "cancelled": [
+    {
+      "date_utc": "2021-06-26",
+      "season": 2021,
+      "round": 12,
+      "home_team_id": "auckland_university_prem",
+      "away_team_id": "otahuhu_prem",
+      "status": "Cancelled"
     }
   ]
 }
