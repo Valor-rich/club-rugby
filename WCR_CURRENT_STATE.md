@@ -97,13 +97,14 @@ Snapshot as of the baseline commit above (re-read `data/summary.json` for curren
 
 Total records: **16,667**, including 383 non-eligible records; 534 team metadata entries; 233 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
 
+- Super 12 archive completed through 2005 after the baseline; see [canonical season archive](data/matches/super-rugby-12) and [coverage catalog](data/match-context.json). Publication is validated separately by workflow.
 - 1998 Super 12: 69 results (66 regular, 2 semifinals, 1 final) committed; [import run](https://github.com/Valor-rich/club-rugby/actions/runs/49034180242) successful.
 - Season JSON/SQLite migration: [cutover commit](https://github.com/Valor-rich/club-rugby/commit/e477d8a9be5745c39391432b39e2edef581b6f7f), [successful migration run](https://github.com/Valor-rich/club-rugby/actions/runs/49035619503). Exact match, ranking, history and coverage parity passed.
 - Category browser feeds: [successful publication run](https://github.com/Valor-rich/club-rugby/actions/runs/49036210425). Master, history and ranking CSV blob SHAs unchanged from cutover; raw JSON sizes approximately 1.42 MB club/collegiate and 2.53 MB professional versus 4.18 MB master. Not measured page-loading times. Live Pages deployment was not independently verified.
 
 ## 7. Outstanding work / known limitations
 
-- Continue historical coverage according to user priorities. At this baseline Super 12 complete supplied seasons 1996, 1997, 1998, 2001; missing 1999, 2000, 2002–2005. Super 15 2011 partial (70/120 regular, all five playoffs), 2012 complete; other eras still require coverage review.
+- Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011 partial (70/120 regular, all five playoffs), 2012 complete; other eras still require coverage review.
 - PREM historical omissions and separate early Championship playoffs; Top 14 2019/20 truncated; current seasons partial; Japan historical evidence and promotion/relegation scope vary. Major League Rugby 2018–2026 archives imported, individual match/venue verification provisional. Consult catalog and season files rather than assume completeness.
 - Individual historical score, venue and date/UTC checks remain incomplete; historical team predecessor mappings and professional rating offsets remain provisional. Attendance missing where no verified counts supplied.
 - Confirm live Pages deployment and exercise actual browser pages when access allows; automated data/loader tests are not a full browser end-to-end audit.
