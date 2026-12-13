@@ -97,6 +97,7 @@ Snapshot as of the baseline commit above (re-read `data/summary.json` for curren
 
 Total records: **16,667**, including 383 non-eligible records; 534 team metadata entries; 233 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
 
+- Super 14 archive completed for 2006–2010: 470 eligible matches, all five seasons, 91 unique regular-season pairings and three finals per season. See [canonical season archive](data/matches/super-rugby-14); individual historical verification remains pending.
 - Super 12 archive completed through 2005 after the baseline; see [canonical season archive](data/matches/super-rugby-12) and [coverage catalog](data/match-context.json). Publication is validated separately by workflow.
 - 1998 Super 12: 69 results (66 regular, 2 semifinals, 1 final) committed; [import run](https://github.com/Valor-rich/club-rugby/actions/runs/49034180242) successful.
 - Season JSON/SQLite migration: [cutover commit](https://github.com/Valor-rich/club-rugby/commit/e477d8a9be5745c39391432b39e2edef581b6f7f), [successful migration run](https://github.com/Valor-rich/club-rugby/actions/runs/49035619503). Exact match, ranking, history and coverage parity passed.
