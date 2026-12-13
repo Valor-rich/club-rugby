@@ -65,6 +65,8 @@ The code is authoritative; these are the reviewed constants and policies.
 
 ### Standing identity and presentation decisions
 
+- User-approved Welsh professional lineage: pre-2003 Cardiff RFC results use `pro_cardiff_rugby`; pre-2003 Llanelli RFC / Llanelli Scarlets results use `pro_scarlets`. Preserve historical source labels and stable match IDs. Newport, Swansea, Bridgend and other constituent clubs remain separate from multi-club regions; later domestic Cardiff RFC and Llanelli RFC remain distinct from professional regional histories.
+
 - Distinct eligible senior first XV programmes at one institution retain independent IDs and ratings (including Life University's varsity `life_uni` and senior club `life_university_prem`). Grand Valley State's canonical ID is `grand_valley_state_uni`; do not recreate the old development ID.
 - NZ and Australian senior men's D2/D3 sides are explicitly approved for the relevant ranking pools. A flagship keeps its ID and unsuffixed name even when changing division. Additional sides require their own permanent IDs, verified parent flagship, and season/division membership; do not merge histories. Other reserve/development eligibility follows existing approved policies.
 - Established public competition lineage aliases consolidate predecessor pages without changing historical results, memberships or rating pools. Pending collegiate affiliations are internal placeholders. See current `assets/team-data.js` for the actual mappings.
