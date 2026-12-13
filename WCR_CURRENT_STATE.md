@@ -107,6 +107,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - Champions Cup historical archive: 1995/96–2025/26 supplied championship schedules complete (31 seasons, 2,160 fixtures, 2,120 ranking-eligible matches). Unscored walkovers and cancellations excluded from ratings; see [season files](data/matches/champions-cup) and catalog. Separate qualification playoffs and other seasons require coverage review.
 
+- Professional competition profiles reuse club competition hero, facts, map, participating-club table and history styling; season filtering uses summary coverage and current rankings. Multi-region competitions show a geography note rather than a misleading city map. Existing professional links and season archives retained.
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.
