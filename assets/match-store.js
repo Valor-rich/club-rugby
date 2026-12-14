@@ -2,6 +2,16 @@
 (function(root){
  'use strict';
  const own=(o,k)=>Object.hasOwn(o,k);
+ function formatResultDate(value){
+  const raw=String(value??'').trim();
+  const iso=/^(\d{4})-(\d{2})-(\d{2})$/.exec(raw), legacy=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(raw);
+  if(!iso&&!legacy)return raw;
+  const [year,month,day]=iso?iso.slice(1):[legacy[3],legacy[2],legacy[1]];
+  const date=new Date(year+'-'+month+'-'+day+'T00:00:00Z');
+  if(!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==year+'-'+month+'-'+day)return raw;
+  const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  return Number(day)+' '+months[Number(month)-1]+' '+year;
+ }
  function pack(records){
   if(!Array.isArray(records))throw Error('Expected match records');
   const keys=[...new Set(records.flatMap(Object.keys))],columns={};
@@ -109,6 +119,6 @@
   const matches=db?db.records.filter(r=>belongs(r,category)&&r.rating_eligible).slice().sort(order):[];
   return {summary,teams,matches,seasonArchives:db?(db.archives||seasonArchives(db)):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
  }
- root.WCRMatchStore={pack,unpack,validate,belongs,database,view,seasonArchives};
+ root.WCRMatchStore={formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
  if(typeof module!=='undefined'&&module.exports)module.exports=root.WCRMatchStore;
 })(typeof window==='undefined'?globalThis:window);

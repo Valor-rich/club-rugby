@@ -1,6 +1,9 @@
 /* Permanent WCR data contract and browser loader smoke tests. */
 const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),store=require('../assets/match-store.js');
+// Results dates are presentation-only: full English month names, timezone-independent.
+for(const [input,expected] of [['2026-05-20','20 May 2026'],['2026-06-20','20 June 2026'],['2026-01-05','5 January 2026'],['2000-02-29','29 February 2000'],['1997-12-06','6 December 1997'],['06/12/1997','6 December 1997'],['2026-02-30','2026-02-30'],['2026-13-01','2026-13-01'],[null,''],['unknown','unknown']])assert.equal(store.formatResultDate(input),expected);
+
 const summary=read('data/summary.json'),history=read('data/ranking-history.json'),table=read('data/matches.json');
 const records=store.validate(store.unpack(table)),eligible=records.filter(r=>r.rating_eligible);
 const categories=['club','collegiate','professional'];

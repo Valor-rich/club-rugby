@@ -33,7 +33,7 @@ function runChampionship(){
   function card(m,final=false){
    const h=Number(m.home_score),a=Number(m.away_score);
    const line=(id,s,win)=>'<div class="nat-team'+(win?' nat-winner':'')+'"><span>'+team(id)+'</span><strong>'+esc(String(s))+'</strong></div>';
-   return '<article class="nat-match'+(final?' nat-final':'')+'"><time>'+esc(m.date_utc)+'</time>'+line(m.home_team_id,m.home_score,h>a)+line(m.away_team_id,m.away_score,a>h)+'</article>';
+   return '<article class="nat-match'+(final?' nat-final':'')+'"><time>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'</time>'+line(m.home_team_id,m.home_score,h>a)+line(m.away_team_id,m.away_score,a>h)+'</article>';
   }
   function draw(){
    const rows=matches.filter(m=>String(m.season)===select.value),b=championshipBracket(rows,select.value);
