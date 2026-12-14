@@ -65,6 +65,8 @@ The code is authoritative; these are the reviewed constants and policies.
 
 ### Standing identity and presentation decisions
 
+- User-approved Super Rugby identity: historical Free State Cheetahs results use `pro_cheetahs` (Cheetahs). The 11 Super 12 matches from 1997 retain original match IDs, scores, venue and source names; separate `pro_free_state_cheetahs` metadata is retired. Keep existing historical status and `assets/logos/Cheetahs.png` pathway. This applies to WCR's team identity, not an assertion that all provincial or franchise programmes are legally identical.
+
 - User-approved Welsh professional lineage: pre-2003 Cardiff RFC results use `pro_cardiff_rugby`; pre-2003 Llanelli RFC / Llanelli Scarlets results use `pro_scarlets`. Preserve historical source labels and stable match IDs. Newport, Swansea, Bridgend and other constituent clubs remain separate from multi-club regions; later domestic Cardiff RFC and Llanelli RFC remain distinct from professional regional histories.
 
 - Distinct eligible senior first XV programmes at one institution retain independent IDs and ratings (including Life University's varsity `life_uni` and senior club `life_university_prem`). Grand Valley State's canonical ID is `grand_valley_state_uni`; do not recreate the old development ID.
