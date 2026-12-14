@@ -7,7 +7,7 @@ const formDots = value => `<span class="form" role="img" aria-label="Recent form
 
 
 (function(){
- const PAGE_SIZE=6;
+ const pageSize=()=>window.matchMedia('(max-width: 850px)').matches?6:9;
  function card(c){
   const path=String(c.logo||'').trim(),hasLogo=path&&!path.endsWith('/');
   const logo='<div class="home-competition-logo" aria-hidden="true"><span>'+esc(initials(c.name))+'</span>'+(hasLogo?'<img src="'+esc(path)+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'')+'</div>';
@@ -17,6 +17,7 @@ const formDots = value => `<span class="form" role="img" aria-label="Recent form
   const grid=document.getElementById(id),more=document.getElementById(id+'More');if(!grid)return;
   let count=0;grid.innerHTML='';
   function next(){
+   const PAGE_SIZE=pageSize();
    grid.insertAdjacentHTML('beforeend',items.slice(count,count+PAGE_SIZE).map(card).join(''));
    count=Math.min(count+PAGE_SIZE,items.length);
    if(more){more.hidden=count>=items.length;more.textContent='Show more ('+(items.length-count)+' remaining)';}
