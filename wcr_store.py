@@ -34,6 +34,8 @@ def previous_club_teams(root):
     return {t["team_id"]:{**t,**history.get(t["team_id"],{})} for t in summary["teams"] if t["rugby_category"]!="professional"}
 
 def family(cid):
+    if cid in ("french-first-division", "top-16"):
+        return "top-14"
     return "super-rugby-pacific" if cid=="super-rugby" or cid.startswith("super-rugby-") else cid
 
 def professional_rankings(rows,context,metadata,root):

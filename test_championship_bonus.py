@@ -109,5 +109,43 @@ class AustralianDivisionTests(NZDivisionTests):
         self.assertEqual(selected.loc[selected.team_id.eq("waitakere_city_prem"),"league_id"].iat[0],"SRU Shute Shield D2")
         self.pd.testing.assert_frame_equal(nz.select_latest_pool(table,self.matches.iloc[[0,3]],self.pd.Timestamp),table)
 
+class ProfessionalCompetitionFamilyTests(unittest.TestCase):
+    def test_french_lineage_and_existing_families(self):
+        from wcr_store import family
+        for cid in ("french-first-division", "top-16", "top-14"):
+            self.assertEqual(family(cid), "top-14")
+        for cid in ("super-rugby-12", "super-rugby-14", "super-rugby-pacific"):
+            self.assertEqual(family(cid), "super-rugby-pacific")
+        self.assertEqual(family("prem-rugby"), "prem-rugby")
+        self.assertEqual(family("champions-cup"), "champions-cup")
+
+    def test_french_history_continuity(self):
+        from wcr_store import professional_rankings
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        ids = ["french-first-division", "top-16", "top-14"]
+        comps = [dict(competition_id=cid, name=cid, region="France") for cid in ids]
+        teams = [dict(team_id=tid, team_name=tid, competition_id="top-14",
+                      rugby_category="professional", status="active") for tid in ("a", "b")]
+        rows = [dict(match_id=str(i), date_utc=date, season=season, competition_id=cid,
+                     rugby_category="professional", rating_eligible=True,
+                     home_team_id="a", away_team_id="b", home_score=30, away_score=10,
+                     source_url="https://example.invalid")
+                for i, (cid, date, season) in enumerate(zip(ids,
+                    ["2001-06-01", "2005-06-01", "2006-06-01"],
+                    ["2000/01", "2004/05", "2005/06"]))]
+        with TemporaryDirectory() as tmp, patch.object(e, "load_league_strengths", return_value={"top-14":30}):
+            pro, out = professional_rankings(rows, {"professional_catalog":{"teams":teams,"competitions":comps}},
+                {"teams":teams,"competitions":[]}, Path(tmp))
+        self.assertEqual(set(out["coverage"]), {"top-14"})
+        self.assertEqual(out["coverage"]["top-14"]["matches"], 3)
+        self.assertEqual(set(out["coverage"]["top-14"]["seasons"]), {"2000/01","2004/05","2005/06"})
+        self.assertEqual(out["membership"]["a"], ["top-14"])
+        for team in pro:
+            self.assertEqual(len(team["history"]), 3)
+            self.assertTrue(all(h["competition_id"]=="top-14" for h in team["history"]))
+        self.assertEqual([m["competition_id"] for m in rows], ids)
+
 if __name__=="__main__":
     unittest.main()

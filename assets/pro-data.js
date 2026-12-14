@@ -1,6 +1,8 @@
 /* Compatibility view for professional URLs; no separate data or ranking engine. */
 (function(root){
  const rating=elo=>100/(1+10**((1500-elo)/400));
+ // Public competition families; preserve original competition IDs on match rows.
+ const family=id=>['french-first-division','top-16'].includes(id)?'top-14':/^super-rugby(?:-|$)/.test(id||'')?'super-rugby-pacific':id;
  const ranked=data=>data.teams.filter(t=>t.rank!=null).sort((a,b)=>a.rank-b.rank);
  async function load({includeHistory=true}={}){
   const {summary,teams,matches,matchCount}=await root.WCRMatchStore.view('',{category:'professional',includeMatches:true,includeHistory});
@@ -10,7 +12,7 @@
   const {summary,teams,matchCount}=await root.WCRMatchStore.view('',{category:'professional'});
   return {...summary.professional,teams,match_count:matchCount};
  }
- root.WCRPro={rating,ranked,load,loadSummary};
+ root.WCRPro={rating,ranked,load,loadSummary,family};
 })(typeof window==='undefined'?globalThis:window);
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */

@@ -32,6 +32,15 @@ const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},
 for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),sandbox);
 (async()=>{
  const {XVN,WCRPro}=sandbox.window;
+ for(const id of ['french-first-division','top-16','top-14'])assert.equal(WCRPro.family(id),'top-14');
+ assert.equal(WCRPro.family('super-rugby-12'),'super-rugby-pacific');
+ assert.equal(WCRPro.family('prem-rugby'),'prem-rugby');
+ const french=eligible.filter(r=>r.rugby_category==='professional'&&WCRPro.family(r.competition_id)==='top-14');
+ const fc=summary.professional.coverage['top-14'];
+ assert.equal(fc.matches,french.length,'French lineage coverage');
+ for(const season of new Set(french.map(r=>String(r.season))))assert.equal(fc.seasons[season].matches,french.filter(r=>String(r.season)===season).length);
+ assert(!summary.professional.coverage['top-16']&&!summary.professional.coverage['french-first-division'],'No separate historical French pools');
+ for(const id of ['top-16','french-first-division'])assert(french.some(r=>r.competition_id===id),'Historical source IDs preserved');
  const [c,p]=await Promise.all([XVN.load('',{includeMatches:false}),WCRPro.loadSummary()]);
  const n=summary.match_counts.club+summary.match_counts.collegiate;
  assert.equal(c.teams.length,summary.teams.filter(t=>t.rugby_category!=='professional').length);

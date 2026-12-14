@@ -51,7 +51,7 @@ The code is authoritative; these are the reviewed constants and policies.
 - Preseason blend: 70% prior rating, 30% prior pool mean. Global rating: `1500 + LSI + 150 * z`, with pool standard-deviation floor 60.
 - Championship bonus to the winner only: D1/D1A +20, D1AA/D1-AA +15, D2 +10, D2/D3/D3 +5, developmental 0. Preserve existing stage policy: club/collegiate engine uses the grand-final flag (other matches regular); professional engine distinguishes explicit playoff stage and final flag.
 - Club/collegiate: shared collegiate Elo pool; latest-season highest applicable competition LSI, division adjustments D1/D1A 0, D1AA/D1-AA -100, D2 -200, D2/D3 -250, D3 -300, developmental -400. NZ/Australian lower grades have distinct pools, latest-pool selection; Auckland knockout pools do not replace regular-season ratings. Membership eligibility and flagship/additional-team identities remain important.
-- Professional: separate competition-family pools; Super Rugby eras grouped into the Super Rugby Pacific family for rating continuity, original competition IDs retained. Current ranks exclude historical-status teams; professional ratings are provisional tiered competition offsets. Club/collegiate and professional rankings are not cross-calibrated into a single global leaderboard.
+- Professional: separate competition-family pools; Super Rugby eras grouped into the Super Rugby Pacific family, and French First Division and Top 16 grouped into the Top 14 family, for rating continuity; original competition IDs retained. Current ranks exclude historical-status teams; professional ratings are provisional tiered competition offsets. Club/collegiate and professional rankings are not cross-calibrated into a single global leaderboard.
 - Only explicitly eligible played/scored-forfeit records enter Elo. Unknown scores are not zero; scheduled, administrative and cancelled records are retained as appropriate but excluded from rating calculations.
 
 ## 4. Import contract
@@ -122,6 +122,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 - Wellington 2024: 110 played matches added, all 91 Swindale Shield, nine Jubilee Cup and ten Hardham Cup; all first-round standings reconciled (5,496 points vs 5,506 in summary article). See [2024 audit](audits/WRFU-premier-2024-import.md). Same 14 club identities and D1 pool; no LSI change.
 
 - Wellington: 2020–2023 historical premier coverage added (2020: 100 scored matches including placement playoffs; 2021–2023: 110 scored matches each). 2020 Wellington–Avalon wooden-spoon playoff awarded to Wellington by default without verified score, not rating eligible and documented in audit. Existing 14 identities and D1 pool retained. See [historical import audit](audits/WRFU-premier-2020-2023-import.md).
+
+- French professional top-flight lineage: French First Division and Top 16 share the Top 14 public competition and Elo pool; original match and competition IDs, season provenance, historical labels and incomplete coverage are retained. See [lineage audit](audits/TOP-14-lineage.md).
 
 ## 7. Outstanding work / known limitations
 
