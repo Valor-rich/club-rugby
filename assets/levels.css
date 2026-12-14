@@ -4,3 +4,6 @@
 
 /* Professional profiles reuse the club competition hero, facts, map and history styles. */
 .pro-profile-hero{display:flex;align-items:center;justify-content:space-between;gap:24px}.pro-profile-hero>div{min-width:0}.pro-profile-logo{width:112px;height:112px;object-fit:contain;flex:none;background:#fff;border-radius:12px;padding:8px}.pro-profile-hero .eyebrow{color:#63e6dc}.pro-competition-profile>.text-link{display:inline-block;margin-bottom:6px}.pro-competition-profile .table-wrap table{min-width:520px}.pro-competition-profile a.competition-history-item:hover{border-color:var(--cyan)}@media(max-width:540px){.pro-profile-hero{gap:12px}.pro-profile-logo{width:64px;height:64px;padding:4px}.pro-competition-profile .grid{grid-template-columns:1fr}}
+
+/* Season-aware professional home-ground maps. */
+.wcr-interactive-map{height:400px;z-index:0}.wcr-map-popup+.wcr-map-popup{border-top:1px solid #ddd;margin-top:8px;padding-top:8px}.wcr-map-popup a{color:#007f7f;text-decoration:underline}.wcr-interactive-map .leaflet-control-attribution{font-size:10px}@media(max-width:540px){.wcr-interactive-map{height:300px}}
