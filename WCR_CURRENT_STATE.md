@@ -121,7 +121,7 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - Wellington 2024: 110 played matches added, all 91 Swindale Shield, nine Jubilee Cup and ten Hardham Cup; all first-round standings reconciled (5,496 points vs 5,506 in summary article). See [2024 audit](audits/WRFU-premier-2024-import.md). Same 14 club identities and D1 pool; no LSI change.
 
-- Wellington 2023 partial: 66 played Swindale Shield matches from user-supplied Tribe screenshots, rounds 1–9 complete and three round 10 fixtures; 25 first-round fixtures and second-round cups not supplied. Existing 14 identities and D1 pool retained.
+- Wellington: 2020–2023 historical premier coverage added (2020: 100 scored matches including placement playoffs; 2021–2023: 110 scored matches each). 2020 Wellington–Avalon wooden-spoon playoff awarded to Wellington by default without verified score, not rating eligible and documented in audit. Existing 14 identities and D1 pool retained. See [historical import audit](audits/WRFU-premier-2020-2023-import.md).
 
 ## 7. Outstanding work / known limitations
 
