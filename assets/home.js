@@ -7,7 +7,7 @@ const formDots = value => `<span class="form" role="img" aria-label="Recent form
 
 
 (function(){
- const pageSize=()=>window.matchMedia('(max-width: 850px)').matches?6:9;
+ const pageSize=()=>window.matchMedia('(max-width: 850px)').matches?8:9;
  function card(c){
   const path=String(c.logo||'').trim(),hasLogo=path&&!path.endsWith('/');
   const logo='<div class="home-competition-logo" aria-hidden="true"><span>'+esc(initials(c.name))+'</span>'+(hasLogo?'<img src="'+esc(path)+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'')+'</div>';
