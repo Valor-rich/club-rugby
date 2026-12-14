@@ -119,6 +119,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - Wellington Club Rugby (WRFU Swindale Shield, Jubilee and Hardham cups): 2025 and 2026 supplied premier men's schedules, 14 flagship clubs, 214 played and six cancelled fixtures. Complete 91-match first rounds in each season; trophy labels retained in same rating pool. See [import audit](audits/WRFU-premier-2025-2026-import.md). Provisional LSI +30, club logos and coordinates not yet verified.
 
+- Wellington 2024: 110 played matches added, all 91 Swindale Shield, nine Jubilee Cup and ten Hardham Cup; all first-round standings reconciled (5,496 points vs 5,506 in summary article). See [2024 audit](audits/WRFU-premier-2024-import.md). Same 14 club identities and D1 pool; no LSI change.
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.
