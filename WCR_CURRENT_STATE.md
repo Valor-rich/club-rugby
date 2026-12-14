@@ -111,7 +111,7 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - PREM 1996/97 Courage League: 132 regular-season results and four promotion/relegation playoff matches imported. All win/draw/loss counts agree with supplied table; Bath points for total 863 from individual scores versus 836 in supplied standings; individual scores retained. Wasps won on standings; no grand final invented.
 
-- Professional home-ground coordinate audit: 145 of 151 professional teams have sourced stadium coordinates. All national unions populated. Professional competition and team-directory pages use Leaflet/OpenStreetMap with season/search filters, shared-ground popups, missing-coordinate notices and Google Maps links; historical season-specific venue changes are not inferred. Remaining venues require research.
+- Professional home-ground coordinate audit: 151 of 151 professional teams have sourced representative stadium coordinates; all national unions populated. Historical teams IBM Big Blue, NTT East, World Fighting Bull and Osaka Prefectural Police use documented match venues rather than confirmed dedicated home grounds. Miami Sharks and Osaka use approximate sports-complex reference points. Professional competition and team-directory pages use Leaflet/OpenStreetMap with season/search filters, shared-ground popups, missing-coordinate notices and Google Maps links; historical season-specific venue changes are not inferred.
 
 ## 7. Outstanding work / known limitations
 

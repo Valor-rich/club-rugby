@@ -20,7 +20,7 @@ const popup=g=>g.teams.map(t=>'<div class="wcr-map-popup"><strong><a href="'+pro
 function render(el,teams,note,list){
  if(!el||!note||!list)return;
  const {groups,missing}=locations(teams),mapped=teams.length-missing.length;
- note.textContent=mapped+' of '+teams.length+' teams mapped · '+groups.length+' distinct recorded grounds. Locations refer to recorded home grounds, not necessarily the selected historical season.';
+ note.textContent=mapped+' of '+teams.length+' teams mapped · '+groups.length+' distinct recorded grounds. Locations are representative grounds; some historical entries use documented match venues or approximate sports-complex points, not necessarily the selected season.';
  list.innerHTML=(missing.length?'<details><summary>'+missing.length+' teams without mapped grounds</summary><ul>'+missing.map(t=>'<li><a href="'+profile(t)+'">'+escape(t.name)+'</a>'+ (t.stadium?' · '+escape(t.stadium):' · home ground not recorded')+'</li>').join('')+'</ul></details>':'');
  if(!root.L){
   el.innerHTML='<p class="empty">Interactive map unavailable. Use the stadium links below.</p>';
