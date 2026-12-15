@@ -1,0 +1,1702 @@
+{
+  "status": "STAGING_ONLY",
+  "official_structure_source": "https://usaclub.rugby/xvs/",
+  "regions": {
+    "Pacific": [
+      "Pacific Northwest",
+      "Northern California",
+      "Southern California",
+      "Southwest"
+    ],
+    "Atlantic": [
+      "New England",
+      "Capital",
+      "Eastern Pennsylvania",
+      "Empire"
+    ],
+    "Gulf Coast": [
+      "Texas",
+      "Florida",
+      "True South",
+      "Georgia",
+      "Carolinas"
+    ],
+    "Northern": [
+      "Mid-America",
+      "Rocky Mountain",
+      "Midwest"
+    ]
+  },
+  "midwest_local_area_unions": [
+    "Allegheny",
+    "Chicago Area",
+    "Indiana",
+    "Iowa",
+    "Michigan",
+    "Minnesota",
+    "Ohio",
+    "Wisconsin"
+  ],
+  "men_national_divisions": [
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "regional_only": "D4",
+  "counts": [
+    {
+      "season": "2022-2023",
+      "source": 2800,
+      "staged": 1464,
+      "forfeits": 215,
+      "knownBothCandidates": 74,
+      "ignored": 947,
+      "ambiguous": 36,
+      "unscored": 352,
+      "duplicates": 1,
+      "sha": "b1e36a8f45e263d407b90aa0f7453595675ce131"
+    },
+    {
+      "season": "2023-2024",
+      "source": 2657,
+      "staged": 1575,
+      "forfeits": 127,
+      "knownBothCandidates": 66,
+      "ignored": 830,
+      "ambiguous": 75,
+      "unscored": 176,
+      "duplicates": 1,
+      "sha": "6683cc25fca70f20d4870d955aa467e3bc037e51"
+    },
+    {
+      "season": "2024-2025",
+      "source": 2790,
+      "staged": 1698,
+      "forfeits": 152,
+      "knownBothCandidates": 129,
+      "ignored": 997,
+      "ambiguous": 24,
+      "unscored": 71,
+      "duplicates": 0,
+      "sha": "1cffe9c9f79929f2f0035571d494d6021e4a435c"
+    },
+    {
+      "season": "2025-2026",
+      "source": 3094,
+      "staged": 1759,
+      "forfeits": 215,
+      "knownBothCandidates": 155,
+      "ignored": 1130,
+      "ambiguous": 21,
+      "unscored": 182,
+      "duplicates": 2,
+      "sha": "99b46559d61e9278543c12bdbd5683af683f82ac"
+    },
+    {
+      "season": "2026-2027",
+      "source": 2003,
+      "staged": 905,
+      "forfeits": 113,
+      "knownBothCandidates": 58,
+      "ignored": 647,
+      "ambiguous": 0,
+      "unscored": 451,
+      "duplicates": 0,
+      "sha": "604d84196a1d425536e5356b45d3d8a5e83826d4"
+    }
+  ],
+  "competition_labels": [
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Eastern Conference - Southern League",
+      7
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Western Conference - Iowa League",
+      10
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Eastern Conference - Northern League",
+      14
+    ],
+    [
+      "Carolinas",
+      "CGRU Men's D3 Silver",
+      31
+    ],
+    [
+      "Mid-America",
+      "MARFU Men's Division 3",
+      21
+    ],
+    [
+      "Capital",
+      "Capital D3 Challenger Men",
+      21
+    ],
+    [
+      "Florida",
+      "Florida Men's Division 2",
+      42
+    ],
+    [
+      "Mid-America",
+      "MARFU Men's Division 2",
+      9
+    ],
+    [
+      "Pacific Northwest",
+      "PNRFU Men's Division III",
+      70
+    ],
+    [
+      "Capital",
+      "Capital D3 Central Men",
+      18
+    ],
+    [
+      "True South",
+      "True South Men's D2",
+      33
+    ],
+    [
+      "Mid-Atlantic Conference",
+      "MAC D1 Men",
+      39
+    ],
+    [
+      "Southern California",
+      "SCRFU - Men D2",
+      39
+    ],
+    [
+      "Florida",
+      "Florida Men's Division 3",
+      20
+    ],
+    [
+      "Southern California",
+      "SCRFU - Men D1",
+      31
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D2 - Eastern Conference - Central League",
+      18
+    ],
+    [
+      "Empire",
+      "Empire Men's D1",
+      15
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Upstate East",
+      12
+    ],
+    [
+      "Carolinas",
+      "CGRU Men's D3 Gold",
+      39
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D2 - Western Conference - Great Lakes League",
+      14
+    ],
+    [
+      "True South",
+      "True South Men's D3",
+      26
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D2 - Western Conference - Northern League",
+      7
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Upstate",
+      60
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 CT",
+      59
+    ],
+    [
+      "Capital",
+      "Capital D2 Men",
+      23
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Western Conference - Wisconsin League",
+      7
+    ],
+    [
+      "Capital",
+      "Capital D4 Men",
+      31
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D2 - Eastern Conference - Eastern League",
+      18
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D4 - Eastern Conference - Michigan League",
+      1
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Metro",
+      85
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D1 - Western Conference",
+      13
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Western Conference - CARFU League",
+      6
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 NY-NJ",
+      6
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D4 - Western Conference - Minnesota League",
+      9
+    ],
+    [
+      "Capital",
+      "Capital D3 South Men",
+      21
+    ],
+    [
+      "Rocky Mountain",
+      "RMR Championship",
+      11
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Upstate West",
+      11
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Eastern Conference - Central League",
+      14
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D4 - Eastern Conference - Buckeye League",
+      11
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 NJ",
+      62
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D4 - Western Conference - CARFU League",
+      3
+    ],
+    [
+      "Texas",
+      "TRU Men's D3",
+      97
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Metro",
+      30
+    ],
+    [
+      "Southern California",
+      "SCRFU - Men D3",
+      39
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU D3 Men",
+      68
+    ],
+    [
+      "Georgia",
+      "Georgia Rugby Union",
+      20
+    ],
+    [
+      "Atlantic Super Regional",
+      "2023 Atlantic Super Regional",
+      4
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU D2 Men",
+      72
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Eastern Conference - Eastern League",
+      14
+    ],
+    [
+      "New England",
+      "NERFU Men D2",
+      29
+    ],
+    [
+      "New England",
+      "NERFU Men D4 ",
+      34
+    ],
+    [
+      "Florida",
+      "Florida Men's Division 4",
+      58
+    ],
+    [
+      "Empire",
+      "Empire Men's D2",
+      76
+    ],
+    [
+      "Texas",
+      "TRU Men's D2",
+      43
+    ],
+    [
+      "Northern California",
+      "NorCal Mens D4",
+      19
+    ],
+    [
+      "Pacific Northwest",
+      "PNRFU Men's Division II",
+      56
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU D4 Men",
+      23
+    ],
+    [
+      "Northern California",
+      "NorCal Mens D2",
+      68
+    ],
+    [
+      "Northern California",
+      "NorCal Mens D3",
+      68
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D3 - Playoffs",
+      10
+    ],
+    [
+      "New England",
+      "NERFU Men D3",
+      31
+    ],
+    [
+      "Texas",
+      "TRU Men's D1",
+      31
+    ],
+    [
+      "Midwest",
+      "2022-23 MWRU Men's D1 - Eastern Conference",
+      20
+    ],
+    [
+      "Texas",
+      "TRU Men's D4",
+      6
+    ],
+    [
+      "Carolinas",
+      "CGRU Men's D2",
+      12
+    ],
+    [
+      "Northern California",
+      "NorCal Mens D1",
+      22
+    ],
+    [
+      "Capital",
+      "Capital D3 Men Playoffs",
+      2
+    ],
+    [
+      "Northern California",
+      "NorCal Mens Cross Division",
+      3
+    ],
+    [
+      "Carolinas",
+      "CGRU 2023 Playoffs",
+      5
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Playoffs",
+      12
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Playoffs",
+      27
+    ],
+    [
+      "Gulf Coast Super Regional",
+      "Gulf Coast Super Regional",
+      2
+    ],
+    [
+      "Northern California",
+      "NorCal Challenge Cup",
+      4
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 CT/NJ",
+      18
+    ],
+    [
+      "Midwest",
+      "Midwest Premiership Men - Eastern Conference",
+      20
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Eastern Conference - Southern League",
+      15
+    ],
+    [
+      "Midwest",
+      "MW Men's D4 - Western Conference - CARFU League",
+      15
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Western Conference - Iowa League",
+      21
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Eastern Conference - Central League",
+      15
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Western Conference - CARFU League",
+      21
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 2",
+      45
+    ],
+    [
+      "Mid-America",
+      "MARFU Men D3",
+      24
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 NJ",
+      24
+    ],
+    [
+      "Carolinas",
+      "Carolinas Men's D3",
+      154
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Western Conference - Minnesota League",
+      12
+    ],
+    [
+      "Capital",
+      "Capital Men D4",
+      96
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 1",
+      20
+    ],
+    [
+      "Carolinas",
+      "Carolinas Men's D4",
+      74
+    ],
+    [
+      "Midwest",
+      "MW Men's D2 - Western Conference - Northern League",
+      20
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Upstate",
+      65
+    ],
+    [
+      "Midwest",
+      "MW Men's D2 - Western Conference - Great Lakes League",
+      19
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 3 South",
+      12
+    ],
+    [
+      "Midwest",
+      "Midwest Premiership Men - Western Conference",
+      20
+    ],
+    [
+      "Pacific Northwest",
+      "PNRFU Championship",
+      30
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Eastern Conference - Eastern League",
+      21
+    ],
+    [
+      "Mid-Atlantic Conference",
+      "MAC Men D1",
+      114
+    ],
+    [
+      "Mid-America",
+      "MARFU Mens D2",
+      21
+    ],
+    [
+      "Southern California",
+      "SoCal Men's D2",
+      45
+    ],
+    [
+      "Empire",
+      "Empire Men's D2 / D3 South",
+      12
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 3 Central",
+      20
+    ],
+    [
+      "Capital",
+      "Capital Men D3 South",
+      42
+    ],
+    [
+      "Midwest",
+      "MW Men's D4 - Eastern Conference",
+      32
+    ],
+    [
+      "Capital",
+      "Capital Men D3 Challenger ",
+      15
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Metro West",
+      12
+    ],
+    [
+      "Capital",
+      "Capital Men D3 Central",
+      52
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Metro West",
+      12
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Western Conference - Wisconsin League",
+      21
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Eastern Conference - Northern League",
+      15
+    ],
+    [
+      "Capital",
+      "Capital Men D2",
+      46
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 4 North",
+      17
+    ],
+    [
+      "Pacific Northwest",
+      "PNRFU Challenger Series",
+      16
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Metro East",
+      5
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 3 North",
+      11
+    ],
+    [
+      "Midwest",
+      "MW Men's D2 - Eastern Conference - Central League",
+      20
+    ],
+    [
+      "Midwest",
+      "MW Men's D2 - Eastern Conference - Eastern League",
+      20
+    ],
+    [
+      "Southern California",
+      "SoCal Men's D3",
+      28
+    ],
+    [
+      "New England",
+      "NERFU Men Division 2",
+      28
+    ],
+    [
+      "True South",
+      "True South D3 Men 2024",
+      29
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU Division 2 Men",
+      31
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 4 South",
+      6
+    ],
+    [
+      "New England",
+      "NERFU Men Division 3",
+      36
+    ],
+    [
+      "New England",
+      "NERFU Men Division 4",
+      24
+    ],
+    [
+      "Empire",
+      "Empire Men's D2 / D3 North",
+      12
+    ],
+    [
+      "Southern California",
+      "SoCal Men's D1 - B Side",
+      9
+    ],
+    [
+      "Midwest",
+      "MW Men's D4 - Western Conference - Minnesota League",
+      9
+    ],
+    [
+      "True South",
+      "True South D2 Men 2024",
+      17
+    ],
+    [
+      "Southern California",
+      "SoCal Men's D1",
+      20
+    ],
+    [
+      "Pacific Northwest",
+      "PNRFU Premiership",
+      33
+    ],
+    [
+      "Texas",
+      "TRU Men's Division 3 1C",
+      12
+    ],
+    [
+      "Empire",
+      "Empire Men's D3 Metro East",
+      12
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's Fall 2023 - D3",
+      17
+    ],
+    [
+      "Eastern Pennsylvania",
+      "B-League - EPRU D2M B-Side League",
+      14
+    ],
+    [
+      "Florida",
+      "Florida Rugby Union Men's Division 2",
+      81
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU Division 3 Men",
+      41
+    ],
+    [
+      "Midwest",
+      "MW Men's D2 - Playoffs",
+      3
+    ],
+    [
+      "Midwest",
+      "MW Men's D3 - Playoffs",
+      15
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's Fall 2023 - D1/D2 Hybrid",
+      13
+    ],
+    [
+      "Nationals",
+      "2024 National Championships",
+      4
+    ],
+    [
+      "Carolinas",
+      "CGRU playoffs",
+      4
+    ],
+    [
+      "Florida",
+      "Florida Rugby Union Men's Division 3",
+      75
+    ],
+    [
+      "Midwest",
+      "Midwest Premiership Men - Playoffs",
+      3
+    ],
+    [
+      "Texas",
+      "TRU Playoff Matches",
+      19
+    ],
+    [
+      "Northern California",
+      "NorCal 2024 Post Season",
+      10
+    ],
+    [
+      "Carolinas",
+      "Carolinas Men's D2",
+      6
+    ],
+    [
+      "Southern California",
+      "SoCal Playoffs",
+      9
+    ],
+    [
+      "Gulf Coast Super Regional",
+      "Gulf Coast Super Regionals",
+      2
+    ],
+    [
+      "Southwest",
+      "SWRU Men's Division 3 Regular Season",
+      18
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's Fall 2023 - D4",
+      7
+    ],
+    [
+      "Georgia",
+      "2024 GRU Matrix",
+      5
+    ],
+    [
+      "New England",
+      "NERFU Playoffs",
+      3
+    ],
+    [
+      "Atlantic Super Regional",
+      "ASR Semi-Final NERFU/EPRU",
+      3
+    ],
+    [
+      "Capital",
+      "Capital Men D3 Playoffs",
+      4
+    ],
+    [
+      "Pacific Super Regional",
+      "Soutwest Regionals - MD3",
+      3
+    ],
+    [
+      "Pacific Super Regional",
+      "Soutwest Regionals - MD1",
+      3
+    ],
+    [
+      "Atlantic Super Regional",
+      "ASR Final 2024",
+      3
+    ],
+    [
+      "Midwest",
+      "MW Men's D4 - Playoffs",
+      2
+    ],
+    [
+      "Pacific Super Regional",
+      "Soutwest Regionals - MD2",
+      3
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D1 Eastern",
+      12
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D4 CARFU",
+      17
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Wisconsin",
+      21
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Championship (D3)",
+      28
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Central",
+      15
+    ],
+    [
+      "Texas",
+      "Texas Men's D2",
+      36
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Southern",
+      20
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 CARFU",
+      28
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Eastern",
+      21
+    ],
+    [
+      "Texas",
+      "Texas Men's Premiership",
+      38
+    ],
+    [
+      "Capital",
+      "Capital Men D3 Challenger",
+      16
+    ],
+    [
+      "Northern California",
+      "2025 NorCal Mens D3",
+      55
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Iowa",
+      15
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D4 Playoffs",
+      12
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D4 Eastern",
+      22
+    ],
+    [
+      "Texas",
+      "Texas Men's D4",
+      28
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Minnesota",
+      12
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D2 Central",
+      21
+    ],
+    [
+      "Northern California",
+      "2025 NorCal Mens D2",
+      45
+    ],
+    [
+      "New England",
+      "NERFU Men's D2",
+      81
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Northern",
+      15
+    ],
+    [
+      "Northern California",
+      "2025 NorCal Mens D1",
+      10
+    ],
+    [
+      "New England",
+      "NERFU Men's D4",
+      104
+    ],
+    [
+      "Texas",
+      "Texas Men's D3",
+      77
+    ],
+    [
+      "Midwest",
+      "2025 Midwest Spring NCS Pathway",
+      9
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D4 Iowa",
+      4
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D2 Western",
+      21
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D1 Western",
+      12
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D2 Eastern",
+      21
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D3 Playoffs",
+      14
+    ],
+    [
+      "American Rugby Premiership",
+      "2024 American Rugby Premiership",
+      21
+    ],
+    [
+      "Mid-America",
+      "MARFU MD2",
+      21
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Premiership (D1/D2)",
+      49
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D4 Minnesota",
+      13
+    ],
+    [
+      "New England",
+      "NERFU Men's D3",
+      97
+    ],
+    [
+      "True South",
+      "True South MD3 2025",
+      21
+    ],
+    [
+      "Southern California",
+      "SCRFU Men's D2",
+      48
+    ],
+    [
+      "Southwest",
+      "SWRU Men D2 & D3",
+      31
+    ],
+    [
+      "Mid-America",
+      "MARFU MD3",
+      23
+    ],
+    [
+      "Southern California",
+      "SCRFU Men's D3",
+      39
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2025 - D3",
+      30
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2025 - D4",
+      21
+    ],
+    [
+      "Nationals",
+      "2025 National Championships",
+      9
+    ],
+    [
+      "Northern Super Regional",
+      "2025 Super Regional Northern",
+      6
+    ],
+    [
+      "True South",
+      "True South MD2 2025",
+      16
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2025 - D2",
+      22
+    ],
+    [
+      "Georgia",
+      "Georgia Rugby Union Matrix 2025",
+      26
+    ],
+    [
+      "Gulf Coast Super Regional",
+      "2025 Super Regional Gulf Coast",
+      8
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's D2 Playoffs",
+      5
+    ],
+    [
+      "Empire",
+      "Empire Men's D1 Spring",
+      9
+    ],
+    [
+      "Southern California",
+      "SCRFU Men's D1",
+      23
+    ],
+    [
+      "Atlantic Super Regional",
+      "2025 Super Regional Atlantic",
+      13
+    ],
+    [
+      "Pacific Super Regional",
+      "2025 Super Regional Pacific",
+      9
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Men's Premiership Playoffs",
+      6
+    ],
+    [
+      "Northern California",
+      "2025 NorCal Mens D2 Post Season",
+      5
+    ],
+    [
+      "Northern California",
+      "2025 NorCal Mens D3 Post Season",
+      5
+    ],
+    [
+      "Empire",
+      "Empire Men's D1 Spring Qualifying",
+      2
+    ],
+    [
+      "Midwest",
+      "2024 Midwest Championships",
+      4
+    ],
+    [
+      "Capital",
+      "Capital Men Extra Competition",
+      1
+    ],
+    [
+      "Northern California",
+      "2026 NCRFU MD3",
+      41
+    ],
+    [
+      "Capital",
+      "Capital Men D3",
+      99
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D4 - Eastern League",
+      15
+    ],
+    [
+      "Northern California",
+      "2026 NCRFU MD1-MD2",
+      26
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Ohio League",
+      21
+    ],
+    [
+      "Texas",
+      "Texas Men's Division 4",
+      49
+    ],
+    [
+      "Northern California",
+      "2026 NCRFU MD4",
+      42
+    ],
+    [
+      "Texas",
+      "Texas Men's Division 3",
+      95
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D2 - Western League",
+      21
+    ],
+    [
+      "Nationals",
+      "2026 National Championships XVs",
+      9
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D1 - Eastern Conference",
+      20
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Iowa League",
+      12
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D2 - Central League",
+      21
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D4 - Minnesota League",
+      12
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Indiana League",
+      21
+    ],
+    [
+      "Gulf Coast Super Regional",
+      "2026 Super Regional Gulf Coast",
+      7
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D4 - Iowa League",
+      13
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Michigan League",
+      21
+    ],
+    [
+      "Texas",
+      "Texas Men's Division 2",
+      28
+    ],
+    [
+      "Northern Super Regional",
+      "2026 Super Regional Northern ",
+      6
+    ],
+    [
+      "Pacific Super Regional",
+      "2026 Super Regional Pacific",
+      9
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Downstate",
+      12
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D4 - CARFU League",
+      17
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D1 - Western Conference",
+      19
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - CARFU League",
+      15
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D2 - Eastern League",
+      21
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Wisconsin League",
+      21
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D4 - Central League",
+      8
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Minnesota League",
+      12
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Eastern League",
+      15
+    ],
+    [
+      "Atlantic North",
+      "Atlantic North Men's D1 Spring",
+      12
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Premiership (Men's D2)",
+      40
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D4 - Playoffs",
+      13
+    ],
+    [
+      "Southwest",
+      "SWRU Men's D2 & D3",
+      63
+    ],
+    [
+      "Atlantic Super Regional",
+      "2026 Super Regional Atlantic",
+      13
+    ],
+    [
+      "Mid-America",
+      "Mid-America Men's D2",
+      22
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2026 - D4",
+      15
+    ],
+    [
+      "Georgia",
+      "GRU Matrix 2025-26",
+      37
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D3 - Playoffs",
+      15
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU Men's D2",
+      62
+    ],
+    [
+      "True South",
+      "True South MD3 2026",
+      37
+    ],
+    [
+      "Southern California",
+      "SCRFU Men's D2 (2026)",
+      48
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Championship (Men's D3)",
+      31
+    ],
+    [
+      "Southern California",
+      "SCRFU Men's D1 (2026)",
+      33
+    ],
+    [
+      "Carolinas",
+      "Carolinas Championships",
+      4
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU Men's D3",
+      71
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Challenger (Men's D4)",
+      9
+    ],
+    [
+      "Southern California",
+      "SCRFU Men's D3 (2026)",
+      24
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Upstate Challenger",
+      3
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2026 - D3",
+      31
+    ],
+    [
+      "Mid-America",
+      "Mid-America Men's D3",
+      24
+    ],
+    [
+      "Florida",
+      "FRU D2 Men",
+      26
+    ],
+    [
+      "True South",
+      "True South MD4 2026",
+      2
+    ],
+    [
+      "Florida",
+      "FRU D3 Men",
+      45
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2026 - D2",
+      13
+    ],
+    [
+      "True South",
+      "True South MD2 2026",
+      12
+    ],
+    [
+      "American Rugby Premiership",
+      "2025 American Rugby Premiership",
+      18
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Premiership (Men's D1)",
+      5
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D1 - Playoffs",
+      3
+    ],
+    [
+      "Eastern Pennsylvania",
+      "EPRU Men's D4",
+      27
+    ],
+    [
+      "New England",
+      "NERFU Open",
+      1
+    ],
+    [
+      "Texas",
+      "Texas RRRC Championships",
+      8
+    ],
+    [
+      "Midwest",
+      "2025-26 MW Men's D2 - Playoffs",
+      7
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Rugby Premiership (Interdivisional)",
+      15
+    ],
+    [
+      "Carolinas",
+      "CGRU Championships Beta",
+      2
+    ],
+    [
+      "Empire",
+      "Empire Men's Spring Cup",
+      2
+    ],
+    [
+      "Empire",
+      "Empire Men's D2 Playoffs",
+      2
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Michigan",
+      15
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D4 - Minnesota",
+      15
+    ],
+    [
+      "Carolinas",
+      "Carolinas Men's D1/D2",
+      16
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Eastern",
+      15
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D2 - Eastern",
+      21
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D2 - Western",
+      28
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D1 - Eastern",
+      19
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Ohio",
+      15
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D4 - Iowa",
+      10
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D1 - Western",
+      20
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - CARFU",
+      15
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D4 - Central",
+      23
+    ],
+    [
+      "Empire",
+      "Empire Men's D4 Upstate West",
+      12
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D4 - CARFU",
+      14
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Central",
+      10
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D2 - Central",
+      28
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Wisconsin",
+      15
+    ],
+    [
+      "Texas",
+      "Texas Men's Premiership and Division 2",
+      10
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Playoffs",
+      14
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2027 - D3",
+      21
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Iowa",
+      12
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D3 - Minnesota",
+      13
+    ],
+    [
+      "Georgia",
+      "Georgia Rugby Union Matrix 2026 - 2027",
+      2
+    ],
+    [
+      "Mid-America",
+      "MARFU D2 Mens",
+      13
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Men's Championship (D3)",
+      31
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2027 - D4",
+      12
+    ],
+    [
+      "American Rugby Premiership",
+      "2026 American Rugby Premiership",
+      7
+    ],
+    [
+      "Mid-America",
+      "MARFU D3 Mens",
+      23
+    ],
+    [
+      "Midwest",
+      "2026 Midwest Championships",
+      5
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D1 - Playoffs",
+      4
+    ],
+    [
+      "Rocky Mountain",
+      "RMRU Men's 2027 - D2",
+      12
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D4 - Playoffs",
+      10
+    ],
+    [
+      "Midwest",
+      "2027 Midwest Men's D2 - Playoffs",
+      6
+    ],
+    [
+      "Pacific Northwest",
+      "PNW Men's Challenger (D4)",
+      2
+    ]
+  ],
+  "limitations": [
+    "Source archive is Rugby Xplorer-derived, not independently corroborated. Conservative name-based filter is not proof of eligibility; ambiguous mixed divisions, social/crossover/eligibility matches and unlabeled competitions are excluded from this extract for review.",
+    "Candidates for existing team IDs are name-based suggestions only; reserve/first XV identities must be verified, not inferred from division or suffix.",
+    "No canonical match files or rankings altered. Source scores, dates, match status and labels remain unchanged; no finals inferred from generic Finals round. Forfeits retained as source evidence only.",
+    "Deduplication by fixture ID and exact date + normalized labels/scores within source season; cross-archive or existing WCR fixture reconciliation remains outstanding.",
+    "Full WCR validation/build unavailable in current environment. Do not publish before identity, competition pool, eligibility and duplicate review."
+  ]
+}
