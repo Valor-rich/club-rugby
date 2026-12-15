@@ -83,6 +83,14 @@ function generate(d,read,listRoot) {
   s=s.replace(/<!-- WCR SEO COMPETITION -->[\s\S]*?<!-- \/WCR SEO COMPETITION -->/g,'').replace(/(<main\b[^>]*>)/i,(_,tag)=>tag+'<!-- WCR SEO COMPETITION -->'+fallback+'<!-- /WCR SEO COMPETITION -->');
   add(path,head(s,a.title,a.desc,a.url,a.graph));
  }
+ // Keep internal/archive-only league pages accessible but never index them.
+ for(const x of archives){
+  const path=cl(x),page=read(path);
+  if(page){
+  if(/<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(page))add(path,page,false);
+  else add(path,page.replace(robots,'').replace(/<\/head>/i,'<meta name="robots" content="noindex,follow"></head>'),false);
+  }
+ }
  for(const t of pt){const a=team(t,true),s=host(proT.replace(robots,''),'clubProfile',a.body,' data-team="'+esc(t.team_id)+'"');add(pp(t),marker(head(s,a.title,a.desc,a.url,a.graph)));}
  for(const c of pc.values()){const a=comp(c,true),s=host(proC.replace(robots,''),'proCompetitionHome',a.body,' data-competition="'+esc(c.competition_id)+'"');add(pl(c.competition_id),marker(head(s,a.title,a.desc,a.url,a.graph)));}
  for(const [path,template,h,dir,label] of [['pro-club.html',proT,'clubProfile','pro-clubs.html','Professional teams'],['pro-competition.html',proC,'proCompetitionHome','pro-competitions.html','Professional competitions']]){
