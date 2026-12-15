@@ -12,7 +12,10 @@
   const {summary,teams,matchCount}=await root.WCRMatchStore.view('',{category:'professional'});
   return {...summary.professional,teams,match_count:matchCount};
  }
- root.WCRPro={rating,ranked,load,loadSummary,family};
+ const routes=()=>root.document?.documentElement?.dataset?.wcrSeoRoutes==='true';
+ const teamPath=id=>routes()?'pro-team-'+encodeURIComponent(id)+'.html':'pro-club.html?team='+encodeURIComponent(id);
+ const competitionPath=id=>routes()?'pro-league-'+encodeURIComponent(family(id))+'.html':'pro-competition.html?competition='+encodeURIComponent(family(id));
+ root.WCRPro={rating,ranked,load,loadSummary,family,teamPath,competitionPath,routes};
 })(typeof window==='undefined'?globalThis:window);
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */

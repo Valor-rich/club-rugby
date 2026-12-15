@@ -1,0 +1,132 @@
+'use strict';
+function generate(d,read,listRoot) {
+ const root='https://www.worldclubrugby.com/',out=new Map(),publicPaths=new Set(),redirects=new Map();
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const id=v=>{if(!/^[a-zA-Z0-9_-]+$/.test(v))throw Error('Unsafe ID '+v);return v;};
+ const key=v=>{const k=String(v??'').trim().toLowerCase();return {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'}[k]||k;};
+ const alias={'craa-d1aa-independent':'craa-d1a-independent','craa-florida-d2':'craa-d1aa-florida','craa-california-d1aa':'craa-d1a-california','craa-d1a-big-ten':'ncr-big-ten-d1','craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
+ const archives=new Set(['craa-d1a-pac','usa-collegiate-pending']);
+ const ck=x=>alias[x]||x, family=x=>['french-first-division','top-16'].includes(x)?'top-14':/^super-rugby(?:-|$)/.test(x||'')?'super-rugby-pacific':x;
+ const names={'craa-d1a-independent':'Independent Rugby','craa-d1aa-florida':'Florida Rugby','craa-d1a-california':'California'};
+ const ct=d.teams.filter(t=>t.rugby_category!=='professional'),pt=d.teams.filter(t=>t.rugby_category==='professional');
+ const tm=new Map(d.metadata.teams.map(t=>[key(t.team_id),t])),ci=new Map(ct.map(t=>[key(t.team_id),t]));
+ const cc=new Map(d.metadata.competitions.filter(c=>c.rugby_category!=='professional'&&!alias[c.competition_id]&&!archives.has(c.competition_id)).map(c=>[c.competition_id,{...c,name:names[c.competition_id]||c.competition_name}]));
+ const pc=new Map(d.professional.competitions.filter(c=>family(c.competition_id)===c.competition_id).map(c=>[c.competition_id,c.competition_id==='super-rugby-pacific'?{...c,name:'Super Rugby',region:'International'}:c]));
+ const memberships=d.metadata.memberships, recent=new Map();
+ const confirmed=new Set(memberships.filter(m=>m.competition_id!=='usa-collegiate-pending').map(m=>m.season+'|'+key(m.team_id)));
+ for(const m of [...memberships].filter(m=>m.competition_id!=='usa-collegiate-pending'||!confirmed.has(m.season+'|'+key(m.team_id))).sort((a,b)=>Number(a.season)-Number(b.season))){const prev=recent.get(key(m.team_id));if(!prev||Number(m.season)>Number(prev.season)||prev.competition_id==='usa-collegiate-pending')recent.set(key(m.team_id),m);}
+ const parent=t=>{const m=tm.get(key(t.team_id))||{},p=ci.get(key(m.parent_team_id)),pm=p&&tm.get(key(p.team_id));return m.team_role==='additional'&&p&&pm?.team_role==='flagship'&&key(pm.parent_team_id)===key(p.team_id)&&pm.country===m.country?p:t;};
+ const cp=t=>'clubs/'+id(t.slug)+'.html',pp=t=>'pro-team-'+id(t.team_id)+'.html',cl=x=>'leagues/'+id(x)+'.html',pl=x=>'pro-league-'+id(x)+'.html';
+ const loc=(...a)=>[...new Set(a.map(x=>String(x??'').trim()).filter(Boolean))].join(', ');
+ const link=(p,n)=>'<a href="'+esc(p)+'">'+esc(n)+'</a>';
+ const links=a=>a.length?'<ul>'+a.map(([p,n])=>'<li>'+link(p,n)+'</li>').join('')+'</ul>':'';
+ const section=(n,b)=>'<section class="section" data-wcr-seo="true"><h1>'+esc(n)+'</h1>'+b+'</section>';
+ const json=v=>JSON.stringify(v).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');
+ const robots=/<meta\b(?=[^>]*name=["']robots["'])[^>]*>/gi,canonical=/<link\b(?=[^>]*rel=["']canonical["'])[^>]*>/gi;
+ const refresh=/<meta\b(?=[^>]*http-equiv=["']refresh["'])[^>]*>/gi;
+ const excluded=s=>/<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(s)||/<meta\b(?=[^>]*http-equiv=["']refresh["'])[^>]*>/i.test(s);
+ const marker=s=>s.replace(/<html\b([^>]*)>/i,(_,a)=>'<html'+a.replace(/\sdata-wcr-seo-routes="[^"]*"/g,'')+' data-wcr-seo-routes="true">');
+ const heading=(n,k,l='')=>n+' — '+k+(l?' · '+l:'')+' | WCR';
+ const breadcrumb=(n,url,dir,label)=>({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'WCR',item:root},{'@type':'ListItem',position:2,name:label,item:root+dir},{'@type':'ListItem',position:3,name:n,item:url}]});
+ function head(s,title,desc,url,graph){
+  if(!/<title>[\s\S]*?<\/title>/i.test(s)||!/<\/head>/i.test(s))throw Error('Invalid template '+url);
+  return s.replace(/<title>[\s\S]*?<\/title>/i,()=>'<title>'+esc(title)+'</title>').replace(/<meta\b(?=[^>]*name=["']description["'])[^>]*>/gi,'').replace(canonical,'').replace(/<script\b[^>]*id="wcr-seo-jsonld"[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<\/head>/i,()=>'<meta name="description" content="'+esc(desc)+'">'+(graph?'<script type="application/ld+json" id="wcr-seo-jsonld">'+json({'@context':'https://schema.org','@graph':graph})+'</script>':'')+'<link rel="canonical" href="'+esc(url)+'"></head>');
+ }
+ function host(s,name,body,attrs=''){
+  const re=new RegExp('(<div\\b[^>]*\\bid="'+name+'"[^>]*>)[\\s\\S]*?(</div>)','i');
+  if(!re.test(s))throw Error('Missing host '+name);
+  return s.replace(re,(_,a,b)=>a.replace(/\sdata-(?:team|competition)="[^"]*"/g,'').replace(/>$/,attrs+'>')+body+b);
+ }
+ function add(path,s,visible=true){out.set(path,s);if(visible)publicPaths.add(path);}
+ function team(t,pro){
+  const m=pro?t:(tm.get(key(t.team_id))||t),n=m.team_name||t.name,location=loc(m.city,m.state,m.country),member=recent.get(key(t.team_id)),cid=pro?family(t.competition_id):ck(member?.competition_id),c=pro?pc.get(cid):cc.get(cid),comp=c?.name||t.league||'',kind=pro?'Professional rugby team':t.rugby_category==='collegiate'?'Collegiate rugby team':'Rugby club';
+  const title=heading(n,kind,location),desc=[n+' is a '+kind.toLowerCase()+(location?' based in '+location:'')+'.',comp?'Competition: '+comp+(!pro&&member?.division?' ('+member.division+')':'')+'.':'',m.stadium?'Recorded ground: '+m.stadium+'.':'','Explore WCR rankings and recorded results.'].filter(Boolean).join(' ');
+  const path=pro?pp(t):cp(t),url=root+path,dir=pro?'pro-clubs.html':'club-directory.html',pre=pro?'':'../';
+  const related=pro?[...new Set([...(d.professional.membership[t.team_id]||[]),cid])].filter(x=>pc.has(x)).map(x=>[pl(x),pc.get(x).name]):[...new Set(memberships.filter(x=>key(x.team_id)===key(t.team_id)).map(x=>ck(x.competition_id)))].filter(x=>cc.has(x)).map(x=>['../'+cl(x),cc.get(x).name]);
+  const extra=pro?[]:ct.filter(x=>x!==t&&parent(x)===t).map(x=>[id(t.slug)+'.html?team='+encodeURIComponent(x.team_id),x.name]);
+  const stats=t.played!=null?'Published team record: '+t.played+' played, '+(t.won??0)+' won, '+(t.drawn??0)+' drawn, '+(t.lost??0)+' lost.':'';
+  const body='<p>'+esc(desc)+'</p>'+(stats?'<p>'+esc(stats)+'</p>':'')+(t.rank!=null?'<p>Current published '+(pro?'professional':'club/collegiate')+' WCR rank: '+esc(t.rank)+'.</p>':'')+(m.status==='historical'?'<p>Historical team; not in current rankings.</p>':'')+(related.length?'<h2>Recorded competitions</h2>'+links(related):'')+(extra.length?'<h2>Additional teams</h2>'+links(extra):'')+'<p>'+link(pre+dir,'Browse teams')+' · '+link(pre+(pro?'pro-results.html':'club-results.html'),'Results')+' · '+link(pre+'stadiums.html','Stadiums')+'</p>';
+  const entity={'@type':'SportsTeam',name:n,url,sport:'Rugby union',description:desc};
+  if(location)entity.location={'@type':'Place',name:location};
+  if(/^https?:\/\//i.test(m.website||''))entity.sameAs=[m.website];
+  return {title,desc,url,body:section(n,body),graph:[entity,breadcrumb(n,url,dir,pro?'Professional teams':'Club and collegiate teams')]};
+ }
+ function comp(c,pro){
+  const x=c.competition_id,n=c.name,region=pro?c.region:loc(c.city,c.state,c.country),cv=pro?d.professional.coverage[x]:null,url=root+(pro?pl(x):cl(x)),dir=pro?'pro-competitions.html':'club-competitions.html',pre=pro?'':'../';
+  const title=heading(n,pro?'Professional rugby competition':'Rugby competition',region),desc=n+' rugby competition'+(region?' in '+region:'')+'. '+(pro?(cv?.matches?cv.matches+' recorded matches.':'Results coverage is not yet available.'):'Explore participating clubs and recorded competition history.')+' WCR rankings, teams and results.';
+  const members=pro?pt.filter(t=>family(t.competition_id)===x||(d.professional.membership[t.team_id]||[]).includes(x)):ct.filter(t=>memberships.some(m=>key(m.team_id)===key(t.team_id)&&ck(m.competition_id)===x));
+  const related=[...new Map(members.map(t=>pro?[pp(t),t.name]:['../'+cp(parent(t)),parent(t).name])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'en'));
+  const body='<p>'+esc(desc)+'</p>'+(c.description?'<p>'+esc(c.description)+'</p>':'')+(related.length?'<h2>Recorded teams</h2>'+links(related):'')+'<p>'+link(pre+dir,'Browse competitions')+' · '+link(pre+(pro?'pro-results.html?competition='+encodeURIComponent(x):'club-results.html'),'Results')+'</p>';
+  return {title,desc,url,body:section(n,body),graph:[{'@type':'CollectionPage',name:n,url,description:desc,about:{'@type':'Thing',name:n}},breadcrumb(n,url,dir,pro?'Professional competitions':'Club and collegiate competitions')]};
+ }
+ const base=read('clubs/brothers.html'),league=read('leagues/aru-gallaher-shield.html'),proT=read('pro-club.html'),proC=read('pro-competition.html');
+ for(const t of ct){
+  const path=cp(t),p=parent(t);let s=read(path)||base.replace('data-slug="brothers"','data-slug="'+esc(t.slug)+'"');
+  s=s.replace(refresh,'').replace(/<script\b[^>]*id="wcr-seo-redirect"[^>]*>[\s\S]*?<\/script>/gi,'');
+  if(p!==t){
+   const dest=id(p.slug)+'.html?team='+encodeURIComponent(t.team_id),allowed=ct.filter(x=>parent(x)===p).map(x=>x.team_id);
+   const script='<script id="wcr-seo-redirect">(function(){const allowed='+json(allowed)+',requested=new URLSearchParams(location.search).get("team"),selected=allowed.includes(requested)?requested:'+json(t.team_id)+',target='+json(id(p.slug)+'.html')+'+(selected==='+json(p.team_id)+'?"":"?team="+encodeURIComponent(selected));location.replace(target+location.hash);})();</script>';
+   s=host(s,'clubProfile',section(t.name,'<p>'+esc(t.name)+' is part of '+esc(p.name)+'. '+link(dest,'Open team profile')+'.</p>'));
+   s=head(s,heading(t.name,'Rugby team profile'),t.name+' is available within the '+p.name+' WCR club profile.',root+cp(p));
+   s=s.replace(/<\/head>/i,()=>script+'<meta http-equiv="refresh" content="0; url='+esc(dest)+'"></head>');
+   add(path,s,false);redirects.set(path,cp(p));continue;
+  }
+  if(excluded(s))throw Error('Unexpected exclusion of flagship '+path);
+  const a=team(t,false);add(path,head(host(s,'clubProfile',a.body),a.title,a.desc,a.url,a.graph));
+ }
+ for(const c of cc.values()){
+  const path=cl(c.competition_id),a=comp(c,false);let s=read(path)||league.replaceAll('aru-gallaher-shield',c.competition_id);
+  if(excluded(s))throw Error('Unexpected public competition exclusion '+path);
+  // Static content remains accessible even when the interactive league UI fails.
+  // Native disclosure limits duplication of the interactive team table.
+  const fallback=a.body.replace('<h2>Recorded teams</h2>','<details><summary>Recorded teams</summary>').replace('</ul>','</ul></details>');
+  s=s.replace(/<!-- WCR SEO COMPETITION -->[\s\S]*?<!-- \/WCR SEO COMPETITION -->/g,'').replace(/(<main\b[^>]*>)/i,(_,tag)=>tag+'<!-- WCR SEO COMPETITION -->'+fallback+'<!-- /WCR SEO COMPETITION -->');
+  add(path,head(s,a.title,a.desc,a.url,a.graph));
+ }
+ for(const t of pt){const a=team(t,true),s=host(proT.replace(robots,''),'clubProfile',a.body,' data-team="'+esc(t.team_id)+'"');add(pp(t),marker(head(s,a.title,a.desc,a.url,a.graph)));}
+ for(const c of pc.values()){const a=comp(c,true),s=host(proC.replace(robots,''),'proCompetitionHome',a.body,' data-competition="'+esc(c.competition_id)+'"');add(pl(c.competition_id),marker(head(s,a.title,a.desc,a.url,a.graph)));}
+ for(const [path,template,h,dir,label] of [['pro-club.html',proT,'clubProfile','pro-clubs.html','Professional teams'],['pro-competition.html',proC,'proCompetitionHome','pro-competitions.html','Professional competitions']]){
+  let s=host(template,h,section(label,'<p>'+link(dir,'Browse '+label.toLowerCase())+'</p>'));
+  s=s.replace(robots,'').replace(/<\/head>/i,'<meta name="robots" content="noindex,follow"></head>');
+  add(path,marker(head(s,label+' lookup | WCR','Legacy WCR profile lookup. Browse '+label.toLowerCase()+'.',root+path)),false);
+ }
+ const directories=[['club-directory.html',ct.filter(t=>parent(t)===t).map(t=>[cp(t),t.name]),'Club and collegiate teams'],['club-competitions.html',[...cc.values()].map(c=>[cl(c.competition_id),c.name]),'Club and collegiate competitions'],['pro-clubs.html',pt.map(t=>[pp(t),t.name]),'Professional teams'],['pro-competitions.html',[...pc.values()].map(c=>[pl(c.competition_id),c.name]),'Professional competitions']];
+ for(const [path,items,label] of directories){
+  const s=read(path);if(!s)continue;
+  const block='<!-- WCR SEO DIRECTORY --><details class="section"><summary>Browse all '+esc(label.toLowerCase())+'</summary>'+links(items.sort((a,b)=>a[1].localeCompare(b[1],'en')))+'</details><!-- /WCR SEO DIRECTORY -->';
+  add(path,marker(s.replace(/<!-- WCR SEO DIRECTORY -->[\s\S]*?<!-- \/WCR SEO DIRECTORY -->/g,'').replace(/<\/main>/i,()=>block+'</main>')));
+ }
+ for(const path of listRoot.filter(x=>x.endsWith('.html')&&!out.has(x)&&!x.startsWith('pro-team-')&&!x.startsWith('pro-league-'))){const s=read(path);if(s&&/assets\/(?:levels|profile|pro-competition-map|pro-data)\.js/.test(s))out.set(path,marker(s));}
+ // Validate the exact generated HTML, not only the data used to construct it.
+ const titles=new Set(),descs=new Set();
+ for(const path of publicPaths){
+  if(!/^(clubs\/|leagues\/|pro-team-|pro-league-)/.test(path))continue;
+  const s=out.get(path),title=s.match(/<title>([\s\S]*?)<\/title>/i)?.[1],desc=s.match(/<meta name="description" content="([^"]*)">/)?.[1];
+  if(!title||!desc||titles.has(title)||descs.has(desc)||excluded(s)||!s.includes('<link rel="canonical" href="'+root+path+'">')||!s.includes('data-wcr-seo="true"'))throw Error('Invalid/duplicate SEO profile '+path);
+  titles.add(title);descs.add(desc);
+  const graph=JSON.parse(s.match(/<script type="application\/ld\+json" id="wcr-seo-jsonld">([\s\S]*?)<\/script>/)[1]);
+  if(graph['@graph'].length!==2)throw Error('Invalid structured data '+path);
+ }
+ for(const [path,target] of redirects)if(!publicPaths.has(target)||!excluded(out.get(path)))throw Error('Broken team redirect '+path);
+ return {out,publicPaths,redirects};
+}
+
+if(require.main===module){
+ const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+ const base=path.resolve(__dirname,'..'),read=p=>{try{return fs.readFileSync(path.join(base,p),'utf8');}catch(e){if(e.code==='ENOENT')return null;throw e;}};
+ const summary=JSON.parse(read('data/summary.json'));
+ const rootFiles=fs.readdirSync(base);
+ const result=generate(summary,read,rootFiles);
+ if(process.argv.includes('--verify')){
+  for(const [p,s] of result.out)assert.equal(read(p),s,'SEO generator not idempotent: '+p);
+  const xml=read('sitemap.xml'),urls=new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]));
+  for(const p of result.publicPaths)assert(urls.has('https://www.worldclubrugby.com/'+p),'Missing public URL: '+p);
+  for(const p of [...result.redirects.keys(),'pro-club.html','pro-competition.html','leagues/craa-d1a-pac.html','leagues/usa-collegiate-pending.html'])assert(!urls.has('https://www.worldclubrugby.com/'+p),'Excluded URL in sitemap: '+p);
+  for(const url of urls){const p=url.replace('https://www.worldclubrugby.com/','')||'index.html',s=read(decodeURIComponent(p));assert(s,'Missing sitemap page '+p);assert(!/<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(s)&&!/<meta\b(?=[^>]*http-equiv=["']refresh["'])[^>]*>/i.test(s),'Non-indexable sitemap URL '+p);assert(s.includes('<link rel="canonical" href="'+url+'">'),'Canonical mismatch '+p);}
+  console.log('PASS SEO: '+result.publicPaths.size+' public profiles/directories, '+result.redirects.size+' legacy team redirects, '+urls.size+' sitemap URLs');
+ }else{
+  for(const [p,s] of result.out){const target=path.join(base,p);fs.mkdirSync(path.dirname(target),{recursive:true});if(read(p)!==s)fs.writeFileSync(target,s,'utf8');}
+  console.log('Generated SEO for '+result.publicPaths.size+' public profiles/directories and '+result.redirects.size+' redirects');
+ }
+}
+module.exports={generate};

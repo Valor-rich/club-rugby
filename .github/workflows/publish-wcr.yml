@@ -20,6 +20,7 @@ on:
       - scripts/test-unified-data.cjs
       - publish_wcr.py
       - maintain_site.py
+      - scripts/seo.cjs
       - optimize_logos.py
       - 'assets/**'
       - '**/*.html'
@@ -53,7 +54,9 @@ jobs:
       - run: python wcr_season_store.py verify
       - run: node scripts/test-unified-data.cjs
       - run: python optimize_logos.py
+      - run: node scripts/seo.cjs
       - run: python maintain_site.py
+      - run: node scripts/seo.cjs --verify
       - name: Commit validated website changes
         id: commit
         run: |

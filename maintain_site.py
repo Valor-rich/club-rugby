@@ -47,6 +47,8 @@ def build(root=ROOT):
         source = p.read_text(encoding="utf-8")
         if re.search(r'<meta\b(?=[^>]*name=["\x27]robots["\x27])(?=[^>]*content=["\x27][^"\x27]*noindex)[^>]*>', source, re.I):
             continue
+        if re.search(r'<meta\b(?=[^>]*http-equiv=["\x27]refresh["\x27])[^>]*>', source, re.I):
+            continue
         url = url_for(rel)
         updated = decorate(source, url)
         assert decorate(updated, url) == updated, rel

@@ -14,7 +14,7 @@ function locations(teams){
  }
  return {groups:[...groups.values()],missing};
 }
-const profile=t=>'pro-club.html?team='+encodeURIComponent(t.team_id);
+const profile=t=>root.WCRPro?.teamPath(t.team_id)||'pro-club.html?team='+encodeURIComponent(t.team_id);
 const google=(lat,lon)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(lat+','+lon);
 const popup=g=>g.teams.map(t=>'<div class="wcr-map-popup"><strong><a href="'+profile(t)+'">'+escape(t.name)+'</a></strong><br>'+escape(t.stadium)+'<br>'+escape([t.city,t.country].filter(Boolean).join(', '))+(t.status==='historical'?'<br><small>Historical team</small>':'')+'<br><a href="'+google(g.lat,g.lon)+'" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></div>').join('');
 function render(el,teams,note,list){
