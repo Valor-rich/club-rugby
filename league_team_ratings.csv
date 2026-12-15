@@ -392,9 +392,9 @@ SRU Shute Shield,westharbour_prem,1318.1746514391702,Sydney,Australia,West Harbo
 SRU Shute Shield,southern_districts_prem,1228.3499522766044,Sydney,Australia,Southern Districts,assets/logos/southern_districts.png,,,Forshaw Rugby Park,,,,,,18,0,0,18,LLLLL,Traditional,,,17.311015297805753
 USA Collegiate Rugby,montana_uni,1560.7196958288432,Missoula,USA,University of Montana Grizzlies,assets/logos/university_of_montana_grizzlies.png,,,,,,,,,1,1,0,0,W,University,NCR,University of Montana Grizzlies,58.650376206046936
 USA Collegiate Rugby,montana_state_uni,1519.5743513754396,Bozeman,USA,Montana State University Bobcats,assets/logos/montana_state_university_bobcats.png,,,,,,,,,1,0,0,1,L,University,NCR,Montana State University Bobcats,52.81399889224219
-Wellington Club Rugby,petone_prem,1741.097107744183,Lower Hutt,New Zealand,Petone,,,,Petone Recreation Ground,,,,,,16,14,0,2,WWLWW,Traditional,,,80.02514260871268
-Wellington Club Rugby,hutt_old_boys_marist_prem,1663.6457155619476,Lower Hutt,New Zealand,Hutt Old Boys Marist,,,,Hutt Recreation Ground,,,,,,16,11,0,5,WWWWL,Traditional,,,71.95076007915672
-Wellington Club Rugby,upper_hutt_rams_prem,1643.6282842131022,Upper Hutt,New Zealand,Upper Hutt Rams,,,,Maidstone Park,,,,,,15,12,0,3,WWWWL,Traditional,,,69.56759479247852
+Wellington Club Rugby,petone_prem,1741.097107744183,Lower Hutt,New Zealand,Petone,assets/logos/petone.png,,,Petone Recreation Ground,,,,,,16,14,0,2,WWLWW,Traditional,,,80.02514260871268
+Wellington Club Rugby,hutt_old_boys_marist_prem,1663.6457155619476,Lower Hutt,New Zealand,Hutt Old Boys Marist,assets/logos/hutt_old_boys_marist.png,,,Hutt Recreation Ground,,,,,,16,11,0,5,WWWWL,Traditional,,,71.95076007915672
+Wellington Club Rugby,upper_hutt_rams_prem,1643.6282842131022,Upper Hutt,New Zealand,Upper Hutt Rams,assets/logos/upper_hutt_rams.png,,,Maidstone Park,,,,,,15,12,0,3,WWWWL,Traditional,,,69.56759479247852
 Wellington Club Rugby,oriental_rongotai_prem,1624.6173577173297,Wellington,New Zealand,Oriental-Rongotai,,,,Polo Ground,,,,,,14,8,1,5,WDWLW,Traditional,,,67.20243430259406
 Wellington Club Rugby,paremata_plimmerton_prem,1580.435580201633,Porirua,New Zealand,Paremata-Plimmerton,,,,Ngāti Toa Domain,,,,,,16,10,0,6,LWLWW,Traditional,,,61.37314068839742
 Wellington Club Rugby,tawa_prem,1579.315154728089,Wellington,New Zealand,Tawa,,,,Lyndhurst Park,,,,,,15,9,0,6,WLWLL,Traditional,,,61.22012935602135
