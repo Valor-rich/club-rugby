@@ -1344,3 +1344,268 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2018,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
 2018,suny_oswego_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
 2018,arizona_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2018,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2018,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,california_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2018,california_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,penn_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,byu_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2018,byu_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,navy_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2018,navy_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,army_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2018,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,arkansas_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,grand_canyon_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2018,grand_canyon_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,indiana_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,central_washington_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2018,central_washington_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,arizona_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2018,cal_poly_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,texas_am_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,colorado_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2018,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2018,houston_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2018,utah_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2018,arizona_state_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2018,usc_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2018,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2018,uc_davis_uni,craa-d1a-california,D1A,,CRAA,California
+2018,ucla_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2018,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
+2018,tcu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,baylor_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,oklahoma_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,houston_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,texas_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,texas_tech_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,arkansas_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,binghamton_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,uconn_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,fairfield_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,albany_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,lsu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,northeastern_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,suny_cortland_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2017,iona_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,syracuse_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,rhode_island_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,tcu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,texas_am_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2017,tufts_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,delaware_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,umass_amherst_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,stony_brook_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2017,arkansas_state_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2017,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2017,michigan_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,minnesota_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,purdue_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,navy_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2017,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2017,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,indiana_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,fordham_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,rutgers_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,michigan_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,illinois_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,new_mexico_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,colorado_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,colgate_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,buffalo_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,kutztown_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,notre_dame_college_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,wyoming_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,utah_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2017,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,wheeling_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,iowa_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,st_bonaventure_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,utah_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,suny_brockport_uni,ncr-liberty-d1,D1,,NCR,Liberty Rugby Conference
+2017,clemson_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2017,grand_canyon_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2017,utah_valley_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2016,new_mexico_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2016,wyoming_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2016,utah_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2016,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2016,colorado_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2016,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2017,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
+2017,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2017,sacramento_state_uni,craa-d1a-california,D1A,,CRAA,California
+2017,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2017,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2017,byu_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2016,illinois_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,iowa_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,michigan_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,indiana_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,michigan_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,minnesota_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,purdue_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2016,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2017,arizona_state_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2017,ucla_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2017,california_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2017,arizona_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2017,usc_uni,craa-d1a-pac,D1A,,CRAA,PAC
+2017,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,arizona_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,byu_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,san_diego_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,baylor_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,indiana_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,utah_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,air_force_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,davenport_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,colorado_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2017,iona_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,west_virginia_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2017,delaware_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2016,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2016,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2016,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2016,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,utah_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2016,utah_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,air_force_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2016,cal_poly_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,indiana_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2016,davenport_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,arizona_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2016,arizona_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,wheeling_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2016,wheeling_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,lsu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,lsu_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2016,san_diego_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2016,baylor_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,oregon_state_uni,craa-d1a-independent,D1A,,CRAA,Independent
+2016,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2016,texas_am_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,tcu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,texas_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,oklahoma_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,texas_tech_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2016,notre_dame_uni,usa-collegiate-pending,,,,
+2016,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
+2016,arizona_state_uni,usa-collegiate-pending,,,,
+2016,ucla_uni,usa-collegiate-pending,,,,
+2016,california_uni,usa-collegiate-pending,,,,
+2015,oklahoma_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2015,tcu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2015,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2015,new_mexico_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2015,illinois_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,michigan_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,indiana_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,purdue_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,iowa_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,michigan_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,buffalo_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,st_bonaventure_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,minnesota_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2015,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,kutztown_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,colorado_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2015,wheeling_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,west_virginia_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,utah_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2015,wyoming_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2015,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2015,iona_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2015,texas_tech_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2015,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2015,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2015,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2015,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2015,davenport_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,air_force_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,army_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,penn_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,utah_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,wheeling_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,colorado_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2015,cal_poly_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2015,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2015,wisconsin_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2015,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
+2015,baylor_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2015,texas_am_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,iona_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,texas_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,texas_am_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,iowa_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,nebraska_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,michigan_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,illinois_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,minnesota_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,wisconsin_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,ohio_state_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,michigan_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,oklahoma_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,tcu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,purdue_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,indiana_uni,ncr-big-ten-d1,D1,,NCR,Big Ten
+2014,wheeling_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,st_bonaventure_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,kutztown_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,buffalo_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2014,wyoming_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2014,baylor_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,texas_tech_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,new_mexico_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2014,colorado_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2014,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain
+2014,sam_houston_state_uni,craa-d1a-red-river,D1A,,CRAA,Red River
+2014,cal_poly_uni,craa-d1a-california,D1A,,CRAA,California
+2014,sacramento_state_uni,craa-d1a-california,D1A,,CRAA,California
+2014,san_diego_state_uni,craa-d1a-california,D1A,,CRAA,California
+2014,santa_clara_uni,craa-d1a-california,D1A,,CRAA,California
+2014,saint_marys_uni,craa-d1a-california,D1A,,CRAA,California
+2014,uc_davis_uni,craa-d1a-california,D1A,,CRAA,California
+2014,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
+2014,delaware_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
+2014,arkansas_state_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2014,davenport_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2014,life_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2014,lindenwood_uni,craa-d1a-mid-south,D1A,,CRAA,Mid-South
+2014,saint_marys_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,life_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,lindenwood_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,arkansas_state_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,santa_clara_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,davenport_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,cal_poly_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship
+2014,colorado_uni,craa-d1a-national-championship,D1A,,CRAA,National Championship

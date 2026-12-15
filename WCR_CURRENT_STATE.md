@@ -127,6 +127,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - US collegiate historical import: supplied D1A 2018/19, 2019/20 and 2021/22 schedules mapped to existing calendar-year rating seasons, original academic season retained. 579 newly eligible results, 37 noneligible fixtures; 23 existing matches preserved, four source duplicates excluded. Historical Red River D1A registered. See [audit](audits/US-D1A-2018-2022-import.md).
 
+- US D1A historical extension: supplied 2013/14–2017/18, 616 new scored results and 22 non-rating fixtures. 2013/14 playoff-only; 2016/17 dated fixtures and reconstructed playoff bracket only (undated East and Red River matrices preserved as source evidence). See [audit](audits/US-D1A-2013-2018-import.md).
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.
