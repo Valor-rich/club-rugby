@@ -129,6 +129,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - US D1A historical extension: supplied 2013/14–2017/18, 616 new scored results and 22 non-rating fixtures. 2013/14 playoff-only; 2016/17 dated fixtures and reconstructed playoff bracket only (undated East and Red River matrices preserved as source evidence). See [audit](audits/US-D1A-2013-2018-import.md).
 
+- US National Collegiate Rugby Championship historical lineage (1980–2013): 165 tournament records, 81 rating eligible, 84 incomplete/disputed evidence retained without Elo. All 34 finals recorded. Source academic seasons preserved; original National Collegiate Rugby Championship mapped to existing CRAA D1A national championship ID, not NCR's separate modern championship. See [audit](audits/US-national-collegiate-1980-2013-import.md).
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.
