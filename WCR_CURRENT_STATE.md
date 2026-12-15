@@ -125,6 +125,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - French professional top-flight lineage: French First Division and Top 16 share the Top 14 public competition and Elo pool; original match and competition IDs, season provenance, historical labels and incomplete coverage are retained. See [lineage audit](audits/TOP-14-lineage.md).
 
+- US collegiate historical import: supplied D1A 2018/19, 2019/20 and 2021/22 schedules mapped to existing calendar-year rating seasons, original academic season retained. 579 newly eligible results, 37 noneligible fixtures; 23 existing matches preserved, four source duplicates excluded. Historical Red River D1A registered. See [audit](audits/US-D1A-2018-2022-import.md).
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.
