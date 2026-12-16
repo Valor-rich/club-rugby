@@ -5,10 +5,14 @@ ACT John I Dent Cup,queanbeyan_prem,1528.2259572271655,Queanbeyan,Australia,Quea
 ACT John I Dent Cup,uni_north_prem,1488.2371715534543,Canberra,Australia,Uni-North Owls,assets/logos/uni_north_owls.png,,,ANU North Oval,,,,,,15,5,0,10,LLLWL,Traditional,,,48.307839400854256
 ACT John I Dent Cup,gungahlin_prem,1479.1560513488507,Canberra,Australia,Gungahlin Eagles,assets/logos/gungahlin_eagles.png,,,Nicholls Enclosed,https://www.gungahlineagles.com.au/,,,,,16,7,0,9,WLLWL,Traditional,,,47.00390835339457
 ACT John I Dent Cup,western_districts_prem,1323.6202906750557,Canberra,Australia,Western Districts Lions,assets/logos/western_district.png,,,Jamison Oval,,,,,,15,1,0,14,LLLLL,Traditional,,,26.593938042783893
-American Rugby Premiership,life_university_prem,1605.2333891216194,Marietta,USA,Life U Running Eagles (Club),assets/logos/life_university_eagles.png,,,Lupo Family Field,https://liferunningeagles.com/sports/mcrg,,,,,6,5,0,1,WWWWL,Traditional,,Life University,64.69757548034211
-American Rugby Premiership,white_plains_prem,1552.0280072016003,White Plains,USA,White Plains RFC,assets/logos/white_plains_rfc.png,,,,https://www.whiteplainsrugby.club/,,,,,6,3,0,3,LLWWW,Traditional,,,57.431961923297195
-American Rugby Premiership,nyac_prem,1508.1923544259232,New York,USA,New York Athletic Club,assets/logos/new_york_athletic_club.png,,,Travers Island,https://www.nyac.org/Athletics/Athletic_Teams/Rugby,,,,,6,4,0,2,WWLWL,Traditional,,,51.17875612187827
-American Rugby Premiership,mystic_river_prem,1480.5916493460156,Malden,USA,Mystic River Rugby Club,assets/logos/mystic_river_rugby_club.png,,,Pine Banks Park,https://www.mysticrugby.com/,,,,,6,0,0,6,LLLLL,Traditional,,,47.20981550225866
+American Rugby Premiership,life_university_prem,1619.5726767586298,Marietta,USA,Life U Running Eagles (Club),assets/logos/life_university_eagles.png,,,Lupo Family Field,https://liferunningeagles.com/sports/mcrg,,,,,1,0,0,1,L,Traditional,USA Club Rugby,Life University,66.55921317112605
+American Rugby Premiership,miami_tridents_prem,1606.7265030032866,Miami,USA,Miami Tridents RFC,assets/logos/miami_tridents_rfc.png,,,Athalie Range Park,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,64.8936360304107
+American Rugby Premiership,old_blue_prem,1594.8075667694402,New York,USA,Old Blue RFC,assets/logos/old_blue_rfc.png,,,Baker Athletic Complex,https://www.oldbluerugby.com/,,,,,5,4,0,1,LWWWW,Traditional,USA Club Rugby,,63.31504434353982
+American Rugby Premiership,charlotte_prem,1578.601379444378,Charlotte,USA,Charlotte Rugby Club,assets/logos/charlotte_rugby_club.png,,,Skillbeck Athletic Grounds,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,61.12253662916667
+American Rugby Premiership,white_plains_prem,1553.5819571779712,White Plains,USA,White Plains RFC,assets/logos/white_plains_rfc.png,,,,https://www.whiteplainsrugby.club/,,,,,12,6,0,6,LLWWW,Traditional,USA Club Rugby,,57.65050572713115
+American Rugby Premiership,miami_tridents_xv2,1515.4273277732982,,USA,Miami Tridents RFC XV 2,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,52.21871294117909
+American Rugby Premiership,nyac_prem,1509.4620798806122,New York,USA,New York Athletic Club,assets/logos/new_york_athletic_club.png,,,Travers Island,https://www.nyac.org/Athletics/Athletic_Teams/Rugby,,,,,12,6,0,6,WWLWL,Traditional,USA Club Rugby,,51.361366199484074
+American Rugby Premiership,mystic_river_prem,1482.0678439064743,Malden,USA,Mystic River Rugby Club,assets/logos/mystic_river_rugby_club.png,,,Pine Banks Park,https://www.mysticrugby.com/,,,,,12,1,0,11,LLLLL,Traditional,USA Club Rugby,,47.421644372849705
 Auckland Club Rugby,auckland_university_prem,1833.8330338418916,Auckland,New Zealand,Auckland University Vipers,assets/logos/uoa.png,,,Colin Maiden Park,https://www.aurfc.co.nz/,https://www.instagram.com/aurfc,https://www.facebook.com/aurfc1/,,,15,13,0,2,WWWWW,Traditional,,,87.23275983154264
 Auckland Club Rugby,ponsonby_prem,1816.921418005086,Auckland,New Zealand,Ponsonby,assets/logos/ponsonby.png,,,Western Springs Stadium,https://www.ponsonbyrugby.co.nz/,,,,,13,10,0,3,WLWWL,Traditional,,,86.10868355452375
 Auckland Club Rugby,marist_prem,1697.4417350837168,Auckland,New Zealand,Auckland Marist,assets/logos/marist.png,,,Mount Wellington War Memorial Park,https://aucklandmarist.co.nz/,,,,,14,9,0,5,WWWWL,Traditional,,,75.7048592829686
@@ -115,6 +119,53 @@ Canterbury Metro Club Rugby,sumner_prem,1456.96442772039,Christchurch,New Zealan
 Canterbury Metro Club Rugby,belfast_prem,1384.6660786283278,Christchurch,New Zealand,Belfast Cobras,assets/logos/belfast rugby club logo.png,,,Sheldon Park (The Snake Pit),https://www.belfastrugby.co.nz/,https://www.instagram.com/belfast_rfc,https://www.facebook.com/belfast.rfc/,,,13,4,0,9,LLLLW,Traditional,,,33.98606159595012
 Canterbury Metro Club Rugby,christchurch_prem,1365.2103860721406,Christchurch,New Zealand,Christchurch,assets/logos/christchurch.png,,,Christchurch Park,https://www.christchurchfootballclub.co.nz/,,,,,13,4,0,9,LLWWL,Traditional,,,31.5201743531649
 Canterbury Metro Club Rugby,shirley_prem,1237.788759172421,Christchurch,New Zealand,Shirley,assets/logos/shirley.png,,,Burwood Park,,,,,,13,0,0,13,LLLLL,Traditional,,,18.1026360868651
+Capital Club Rugby D2,usa_rx_91269_prem,1644.4315072664908,,USA,Raleigh Vipers,,,,,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,69.66539541169792
+Capital Club Rugby D2,usa_rx_91268_prem,1541.716165679375,,USA,Riverlands,,,,,,,,,,6,3,0,3,LLWLW,Traditional,USA Club Rugby,,55.974754678184674
+Capital Club Rugby D2,usa_rx_91254_prem,1479.4273277732982,,USA,James River,,,,,,,,,,6,3,0,3,WWLLW,Traditional,USA Club Rugby,,47.04280980387021
+Capital Club Rugby D2,usa_rx_91259_prem,1449.4568169900222,,USA,Norfolk Blues,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,42.77713196545857
+Capital Club Rugby D3,usa_rx_91275_prem,1667.733006313219,,USA,Severn River,,,,,,,,,,4,4,0,0,WWWW,Traditional,USA Club Rugby,,72.42313907192238
+Capital Club Rugby D3,usa_rx_91273_xv2,1637.5936159413118,,USA,Rocky Gorge XV 2,,,,,,,,,,5,4,0,1,WLWWW,Traditional,USA Club Rugby,,68.82718769441908
+Capital Club Rugby D3,usa_rx_91277_prem,1615.2063684876202,,USA,Virginia,,,,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,65.99746309716247
+Capital Club Rugby D3,usa_rx_91378_xv2,1593.4831884965276,,USA,Schuylkill River XV 2,,,,,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,63.13778806354657
+Capital Club Rugby D3,usa_rx_91267_xv2,1554.437910040479,,USA,Potomac Exiles XV 2,,,,,,,,,,5,3,0,2,WLLWW,Traditional,USA Club Rugby,,57.77075773500604
+Capital Club Rugby D3,usa_rx_91285_prem,1536.395588451849,,USA,Western Suburbs,,,,,,,,,,4,3,0,1,WWLW,Traditional,USA Club Rugby,,55.218670971873
+Capital Club Rugby D3,usa_rx_91278_prem,1524.0749784700017,,USA,Washington Renegades,,,,,,,,,,5,2,0,3,LWLWL,Traditional,USA Club Rugby,,53.45913325722343
+Capital Club Rugby D3,usa_rx_91276_prem,1523.6585295929772,,USA,Virginia Beach,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,53.39948337641904
+Capital Club Rugby D3,usa_rx_91268_xv2,1507.7638093169287,,USA,Riverlands XV 2,,,,,,,,,,4,4,0,0,WWWW,Traditional,USA Club Rugby,,51.1171160387832
+Capital Club Rugby D3,usa_rx_91258_prem,1484.5726722267018,,USA,Newport News,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,47.781287058820915
+Capital Club Rugby D3,usa_rx_91269_xv2,1481.7831192233546,,USA,Raleigh Vipers XV 2,,,,,,,,,,3,1,0,2,LWL,Traditional,USA Club Rugby,,47.38077989306134
+Capital Club Rugby D3,usa_rx_91262_xv2,1468.6873470849312,,USA,NOVA XV 2,,,,,,,,,,5,2,0,3,LWLWL,Traditional,USA Club Rugby,,45.50590822023299
+Capital Club Rugby D3,usa_rx_91254_xv2,1466.2442618623434,,USA,James River XV 2,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,45.15738640552642
+Capital Club Rugby D3,usa_rx_91272_prem,1465.0829213025656,,USA,Roanoke,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,44.99187800536606
+Capital Club Rugby D3,usa_rx_91256_prem,1464.5386763679228,,USA,Loudoun,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,44.914352868485736
+Capital Club Rugby D3,usa_rx_91252_prem,1451.4088972442812,,USA,Frederick,,,,,,,,,,6,2,0,4,LLLWL,Traditional,USA Club Rugby,,43.05241706852864
+Capital Club Rugby D3,usa_rx_91280_xv2,1431.2075099687916,,USA,Washington Irish XV 2,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,40.22734232451023
+Capital Club Rugby D3,usa_rx_91282_xv2,1371.8544848042388,,USA,Washington XV 2,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,32.35149805524759
+Capital Club Rugby D4,usa_rx_91264_prem,1544.9804676371987,,USA,Patuxent River,,,,,,,,,,3,2,0,1,WLW,Traditional,USA Club Rugby,,56.43728470357867
+Capital Club Rugby D4,usa_rx_91247_prem,1483.0654375268423,,USA,Baltimore Flamingos,,,,,,,,,,4,3,0,1,WWWL,Traditional,USA Club Rugby,,47.56484868126359
+Capital Club Rugby D4,usa_rx_91275_xv2,1462.9053900664812,,USA,Severn River XV 2,,,,,,,,,,4,2,0,2,WLLW,Traditional,USA Club Rugby,,44.6818486625883
+Capital Club Rugby D4,usa_rx_91284_prem,1432.7705911719825,,USA,West Potomac,,,,,,,,,,3,0,1,2,DLL,Traditional,USA Club Rugby,,40.44388338893998
+Capital Club Rugby D4,usa_rx_91278_xv2,1389.3140714164306,,USA,Washington Renegades XV 2,,,,,,,,,,4,1,1,2,LLDW,Traditional,USA Club Rugby,,34.5888937687532
+Carolinas Club Rugby D1,usa_rx_91334_prem,1618.5559512719383,,USA,Atlanta Old White,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,66.42881726940216
+Carolinas Club Rugby D2,usa_rx_91352_prem,1553.9053413650581,,USA,Southern Pines Big Cones,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,57.69594839861832
+Carolinas Club Rugby D2,usa_rx_93112_prem,1529.4218846840115,,USA,Columbia Rhinos,,,,,,,,,,5,3,0,2,WWWLL,Traditional,USA Club Rugby,,54.22405719253578
+Carolinas Club Rugby D2,usa_rx_91332_prem,1492.2144500741308,,USA,Asheville Iguanas,,,,,,,,,,3,1,0,2,LWL,Traditional,USA Club Rugby,,48.87975680225897
+Carolinas Club Rugby D2,usa_rx_91336_prem,1489.27498709728,,USA,Cape Fear,,,,,,,,,,4,1,0,3,LLLW,Traditional,USA Club Rugby,,48.457036638153824
+Carolinas Club Rugby D2,usa_rx_91348_prem,1473.0588761730835,,USA,Greenville Griffins,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,46.13061290275109
+Carolinas Club Rugby D3,usa_rx_91354_prem,1550.56283762473,,USA,Tobacco Road,,,,,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,57.22563751285082
+Carolinas Club Rugby D3,charlotte_xv2,1548.6200459076747,,USA,Charlotte Rugby Club XV 2,,,,,,,,,,5,3,0,2,LLWWW,Traditional,USA Club Rugby,,56.951667717655475
+Carolinas Club Rugby D3,usa_rx_91343_prem,1514.366527583169,,USA,Clayton Bootleggers,,,,,,,,,,4,2,0,2,LLWW,Traditional,USA Club Rugby,,52.0663319521209
+Carolinas Club Rugby D3,usa_rx_91345_prem,1511.7218178699572,,USA,Fayetteville Dragons,,,,,,,,,,4,2,0,2,WWLL,Traditional,USA Club Rugby,,51.686265439042764
+Carolinas Club Rugby D3,usa_rx_91350_prem,1511.6521936922625,,USA,Onslow Misfits,,,,,,,,,,4,2,0,2,WLLW,Traditional,USA Club Rugby,,51.67625704333105
+Carolinas Club Rugby D3,usa_rx_91355_prem,1470.2923969722174,,USA,Triad,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,45.73512094081828
+Carolinas Club Rugby D3,usa_rx_105190_prem,1451.6838174906238,,USA,Hartsville Hydras,,,,,,,,,,5,1,0,4,LLLLW,Traditional,USA Club Rugby,,43.091221642438775
+Carolinas Club Rugby D3,usa_rx_91340_prem,1435.876757641548,,USA,Charlotte Barbarians,,,,,,,,,,6,3,0,3,WWLLL,Traditional,USA Club Rugby,,40.87529393980475
+Carolinas Club Rugby D3,usa_rx_105311_prem,1428.5148027157531,,USA,Myrtle Beach Man O' War,,,,,,,,,,5,2,0,3,LWLWL,Traditional,USA Club Rugby,,39.85520546520461
+Carolinas Club Rugby D4,usa_rx_93112_xv2,1501.5891304587064,,USA,Columbia Rhinos XV 2,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,50.22869266178466
+Carolinas Club Rugby D4,usa_rx_91347_prem,1493.9713226855906,,USA,Gaston Gargoyles,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,49.13249065704684
+Carolinas Club Rugby D4,usa_rx_91349_prem,1489.5164394543413,,USA,Johnson City,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,48.491752074321134
+Carolinas Club Rugby D4,usa_rx_105750_prem,1485.0196484488654,,USA,Boone Hellbender,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,47.84548907682903
+Carolinas Club Rugby D4,usa_rx_91342_prem,1474.3508314601174,,USA,Charlotte Royals IGR,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,46.315479068007924
 Counties Manukau Club Rugby,onewhero_prem,1704.9243237943147,Auckland,New Zealand,Onewhero,assets/logos/onewhero.png,,,Onewhero Domain,,,,,,15,14,0,1,WWWWW,Traditional,,,76.48829306792305
 Counties Manukau Club Rugby,karaka_d2,1699.9335528881677,Auckland,New Zealand,Karaka RFC D2,assets/logos/karaka.png,,,Karaka Sports Park,https://www.karakarugby.co.nz/,,,,,16,15,0,1,WWWWW,Traditional,,,75.96771013406962
 Counties Manukau Club Rugby,karaka_prem,1648.868096070994,Auckland,New Zealand,Karaka RFC,assets/logos/karaka.png,,,Karaka Sports Park,https://www.karakarugby.co.nz/,,,,,15,11,0,4,WWWWL,Traditional,,,70.20237912241764
@@ -141,6 +192,83 @@ Counties Manukau Club Rugby,papakura_prem,1332.7709181523824,Auckland,New Zealan
 Counties Manukau Club Rugby,papakura_d2,1319.1498849028549,Auckland,New Zealand,Papakura D2,assets/logos/papakura.png,,,Massey Park,,,,,,14,0,0,14,LLLLL,Traditional,,,26.09461066304393
 Counties Manukau Club Rugby,tuakau_prem,1317.7185067618711,Auckland,New Zealand,Tuakau,assets/logos/tuakau.png,,,Light Body Reserve,,,,,,13,0,0,13,LLLLL,Traditional,,,25.93601914486518
 Counties Manukau Club Rugby,weymouth_prem,1315.3497311150445,Auckland,New Zealand,Weymouth,assets/logos/weymouth.png,,,Laurie Gibbons,,,,,,14,0,0,14,LLLLL,Traditional,,,25.674946981701186
+Eastern Pennsylvania Club Rugby D2,usa_rx_91261_prem,1730.2109108319623,,USA,North Bay,,,,,,,,,,7,7,0,0,WWWWW,Traditional,USA Club Rugby,,79.00456377831416
+Eastern Pennsylvania Club Rugby D2,usa_rx_91369_prem,1636.9001304818566,,USA,Old Gaelic,,,,,,,,,,8,6,0,2,WWLWL,Traditional,USA Club Rugby,,68.74147305134304
+Eastern Pennsylvania Club Rugby D2,usa_rx_91372_prem,1554.9724730761156,,USA,Philadelphia Whitemarsh,,,,,,,,,,8,4,0,4,LWLWL,Traditional,USA Club Rugby,,57.845811381159095
+Eastern Pennsylvania Club Rugby D2,usa_rx_91383_prem,1541.3132295624125,,USA,Lancaster Roses,,,,,,,,,,7,4,0,3,WWLWW,Traditional,USA Club Rugby,,55.91758761613999
+Eastern Pennsylvania Club Rugby D2,usa_rx_91365_prem,1530.1379116546075,,USA,Media,,,,,,,,,,8,4,0,4,LWLWL,Traditional,USA Club Rugby,,54.32634836683919
+Eastern Pennsylvania Club Rugby D2,usa_rx_91304_prem,1520.5726722267018,,USA,Monmouth,,,,,,,,,,6,2,0,4,LLLWL,Traditional,USA Club Rugby,,52.95719019612979
+Eastern Pennsylvania Club Rugby D2,usa_rx_91359_prem,1384.4843285382588,,USA,Doylestown,,,,,,,,,,6,1,0,5,LWLLL,Traditional,USA Club Rugby,,33.9625926265322
+Eastern Pennsylvania Club Rugby D2,usa_rx_91379_prem,1350.2291482339344,,USA,South Jersey,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,29.68902766723949
+Eastern Pennsylvania Club Rugby D3,usa_rx_91363_prem,1664.1716770881067,,USA,Jersey Shore,,,,,,,,,,4,4,0,0,WWWW,Traditional,USA Club Rugby,,72.01182296011689
+Eastern Pennsylvania Club Rugby D3,usa_rx_91364_prem,1612.0419577932203,,USA,Lehigh Valley,,,,,,,,,,6,5,0,1,WWLWW,Traditional,USA Club Rugby,,65.58750216600917
+Eastern Pennsylvania Club Rugby D3,usa_rx_91381_prem,1606.788357808898,,USA,Wilkes-Barre,,,,,,,,,,6,4,0,2,WLWLW,Traditional,USA Club Rugby,,64.90174739772637
+Eastern Pennsylvania Club Rugby D3,usa_rx_91367_prem,1598.3853906392092,,USA,Northeast Philadelphia,,,,,,,,,,6,5,0,1,WLWWW,Traditional,USA Club Rugby,,63.79209546059136
+Eastern Pennsylvania Club Rugby D3,usa_rx_91382_prem,1527.313052821227,,USA,Wilmington,,,,,,,,,,6,4,0,2,WWWLW,Traditional,USA Club Rugby,,53.922587001356874
+Eastern Pennsylvania Club Rugby D3,usa_rx_91357_prem,1472.883960949297,,USA,Brandywine,,,,,,,,,,5,2,0,3,WWLLL,Traditional,USA Club Rugby,,46.105592309096124
+Eastern Pennsylvania Club Rugby D3,usa_rx_91373_prem,1470.2926107909952,,USA,Phoenixville White Horse,,,,,,,,,,6,3,0,3,LWWWL,Traditional,USA Club Rugby,,45.7351514879357
+Eastern Pennsylvania Club Rugby D3,usa_rx_91375_prem,1438.5663005028384,,USA,Reading,,,,,,,,,,5,1,0,4,LLWLL,Traditional,USA Club Rugby,,41.249981547208435
+Eastern Pennsylvania Club Rugby D3,usa_rx_91361_prem,1437.1048371396544,,USA,Harrisburg,,,,,,,,,,6,2,0,4,LLLWW,Traditional,USA Club Rugby,,41.046252357318686
+Eastern Pennsylvania Club Rugby D3,usa_rx_91356_prem,1385.1902513176128,,USA,Blackthorn,,,,,,,,,,6,1,0,5,LWLLL,Traditional,USA Club Rugby,,34.05379082674418
+Eastern Pennsylvania Club Rugby D3,usa_rx_91366_prem,1370.067624478677,,USA,Montgomery Bucks,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,32.1267958211874
+Eastern Pennsylvania Club Rugby D4,usa_rx_91261_xv2,1606.4112090264618,,USA,North Bay XV 2,,,,,,,,,,3,2,1,0,DWW,Traditional,USA Club Rugby,,64.85227640231689
+Eastern Pennsylvania Club Rugby D4,usa_rx_91360_prem,1555.601746538422,,USA,Happy Valley,,,,,,,,,,3,2,1,0,DWW,Traditional,USA Club Rugby,,57.934116093433424
+Eastern Pennsylvania Club Rugby D4,usa_rx_91362_prem,1521.3229315817666,,USA,Hibernian,,,,,,,,,,3,2,0,1,WWL,Traditional,USA Club Rugby,,53.06476960826408
+Eastern Pennsylvania Club Rugby D4,usa_rx_91365_xv2,1464.0521948915184,,USA,Media XV 2,,,,,,,,,,3,1,0,2,LWL,Traditional,USA Club Rugby,,44.84507676105023
+Eastern Pennsylvania Club Rugby D4,usa_rx_91370_prem,1385.9105847918747,,USA,Philadelphia Gryphons,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,34.14697265589602
+Empire Club Rugby D2,usa_rx_91308_prem,1582.780606158869,,USA,NYRC,,,,,,,,,,6,4,0,2,WLWWL,Traditional,USA Club Rugby,,61.69266084954943
+Empire Club Rugby D2,usa_rx_91305_prem,1455.1036682384713,,USA,Montclair,,,,,,,,,,5,2,0,3,LWLLW,Traditional,USA Club Rugby,,43.57462309558211
+Empire Club Rugby D2,nyac_xv2,1413.6561368972946,,USA,New York Athletic Club XV 2,,,,,,,,,,6,1,0,5,LLLLL,Traditional,USA Club Rugby,,37.82376532627819
+Empire Club Rugby D3,usa_rx_91323_prem,1700.5133429958457,,USA,Syracuse Chargers,,,,,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,76.02859005121155
+Empire Club Rugby D3,usa_rx_91324_prem,1639.2067247384052,,USA,Union,,,,,,,,,,6,6,0,0,WWWWW,Traditional,USA Club Rugby,,69.02606885987464
+Empire Club Rugby D3,usa_rx_91302_prem,1620.7039366482325,,USA,Long Island,,,,,,,,,,5,4,1,0,WDWWW,Traditional,USA Club Rugby,,66.70400136573681
+Empire Club Rugby D3,usa_rx_91298_prem,1609.9914328670593,,USA,Greenwich,,,,,,,,,,6,5,0,1,WWWWW,Traditional,USA Club Rugby,,65.3205995765815
+Empire Club Rugby D3,usa_rx_91308_xv2,1546.2489150576503,,USA,NYRC XV 2,,,,,,,,,,6,5,1,0,WDWWW,Traditional,USA Club Rugby,,56.61671806996449
+Empire Club Rugby D3,usa_rx_91292_xv2,1542.0982567896192,,USA,Buffalo XV 2,,,,,,,,,,6,3,0,3,LLWWW,Traditional,USA Club Rugby,,56.02894969689428
+Empire Club Rugby D3,usa_rx_91322_prem,1541.6128526428745,,USA,Suffolk,,,,,,,,,,6,4,0,2,WWWWL,Traditional,USA Club Rugby,,55.96009851721224
+Empire Club Rugby D3,usa_rx_91306_prem,1532.7251391365253,,USA,Morris Lions,,,,,,,,,,6,4,1,1,DLWWW,Traditional,USA Club Rugby,,54.69564793433051
+Empire Club Rugby D3,usa_rx_91290_prem,1520.5726722267018,,USA,Brooklyn,,,,,,,,,,5,2,0,3,WLWLL,Traditional,USA Club Rugby,,52.95719019612979
+Empire Club Rugby D3,usa_rx_91294_prem,1518.9761877782166,,USA,Fairfield Yankees,,,,,,,,,,6,2,0,4,WLLLL,Traditional,USA Club Rugby,,52.72818066163854
+Empire Club Rugby D3,usa_rx_91315_prem,1516.0319042136377,,USA,Rochester Aardvarks,,,,,,,,,,6,3,0,3,LWWLL,Traditional,USA Club Rugby,,52.30554037232972
+Empire Club Rugby D3,usa_rx_91318_prem,1499.524935456847,,USA,Rockaway,,,,,,,,,,5,1,0,4,LLWLL,Traditional,USA Club Rugby,,49.93163275915261
+Empire Club Rugby D3,usa_rx_91293_prem,1489.4064495325251,,USA,Danbury,,,,,,,,,,6,4,0,2,LLWWW,Traditional,USA Club Rugby,,48.475937806757535
+Empire Club Rugby D3,usa_rx_91328_prem,1479.4273277732982,,USA,Village Lions,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,47.04280980387021
+Empire Club Rugby D3,usa_rx_91287_prem,1477.139521170338,,USA,Bayonne,,,,,,,,,,6,2,1,3,DWWLL,Traditional,USA Club Rugby,,46.71485211609287
+Empire Club Rugby D3,usa_rx_91307_prem,1452.8777650047487,,USA,New Haven,,,,,,,,,,6,1,0,5,LWLLL,Traditional,USA Club Rugby,,43.25984337955167
+Empire Club Rugby D3,usa_rx_91313_prem,1447.2124480966356,,USA,Princeton,,,,,,,,,,6,1,1,4,DLLLW,Traditional,USA Club Rugby,,42.46118069430579
+Empire Club Rugby D3,usa_rx_91320_prem,1419.354914149932,,USA,South Buffalo,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,38.598272905251015
+Empire Club Rugby D3,usa_rx_91314_prem,1414.2398144707388,,USA,Queens,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,37.90281410873001
+Empire Club Rugby D3,usa_rx_105453_prem,1358.7202947619126,,USA,Central Jersey,,,,,,,,,,6,0,1,5,LLLLL,Traditional,USA Club Rugby,,30.719382757416493
+Empire Club Rugby D4,usa_rx_91300_prem,1547.4081986806355,,USA,KenTon,,,,,,,,,,6,5,0,1,WLWWW,Traditional,USA Club Rugby,,56.78055777483535
+Empire Club Rugby D4,usa_rx_91308_xv3,1536.3507618630024,,USA,NYRC XV 3,,,,,,,,,,6,4,0,2,LLWWW,Traditional,USA Club Rugby,,55.21229009795563
+Empire Club Rugby D4,usa_rx_91290_xv2,1535.6531571922608,,USA,Brooklyn XV 2,,,,,,,,,,6,5,0,1,WWWWW,Traditional,USA Club Rugby,,55.112967053400396
+Empire Club Rugby D4,usa_rx_91315_xv2,1509.4888709673432,,USA,Rochester Aardvarks XV 2,,,,,,,,,,6,4,0,2,WWWLL,Traditional,USA Club Rugby,,51.365218880473904
+Empire Club Rugby D4,usa_rx_91301_prem,1481.00677926593,,USA,Lansdowne,,,,,,,,,,6,3,0,3,WWLLL,Traditional,USA Club Rugby,,47.26937540331124
+Empire Club Rugby D4,usa_rx_91320_xv2,1460.4395217064082,,USA,South Buffalo XV 2,,,,,,,,,,5,2,0,3,LLLWW,Traditional,USA Club Rugby,,44.33126686177491
+Empire Club Rugby D4,usa_rx_91296_prem,1415.2059373076224,,USA,Genesee,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,38.03379941580217
+Empire Club Rugby D4,usa_rx_91297_prem,1353.7727800927223,,USA,Gotham,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,30.1166017320012
+Florida Club Rugby D2,usa_rx_91389_xv2,1550.0227034151203,,USA,Fort Lauderdale Knights XV 2,,,,,,,,,,9,6,0,3,WWLLL,Traditional,USA Club Rugby,,57.149512251237596
+Florida Club Rugby D2,usa_rx_91384_prem,1539.2797920521919,,USA,Pelicans,,,,,,,,,,5,2,0,3,WWLLL,Traditional,USA Club Rugby,,55.62885471404137
+Florida Club Rugby D2,usa_rx_91385_prem,1527.7249431124615,,USA,Boca Raton,,,,,,,,,,9,6,0,3,WLWWW,Traditional,USA Club Rugby,,53.98149244982084
+Florida Club Rugby D3,usa_rx_91386_prem,1660.0002955527543,,USA,Brevard Old Red Eye,,,,,,,,,,12,9,0,3,WWWWL,Traditional,USA Club Rugby,,71.52530975542922
+Florida Club Rugby D3,usa_rx_91403_prem,1571.6264272384437,,USA,Palm Beach,,,,,,,,,,7,6,0,1,WWWWL,Traditional,USA Club Rugby,,60.16428085220634
+Florida Club Rugby D3,usa_rx_91384_xv2,1553.5032085431042,,USA,Pelicans XV 2,,,,,,,,,,10,8,0,2,WWWWL,Traditional,USA Club Rugby,,57.63943782944899
+Florida Club Rugby D3,usa_rx_91405_prem,1543.8489918345442,,USA,Sarasota,,,,,,,,,,6,3,0,3,WLWWL,Traditional,USA Club Rugby,,56.277084665921656
+Florida Club Rugby D3,usa_rx_91389_prem,1524.3721948210812,,USA,Fort Lauderdale Knights,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,53.50169887762178
+Florida Club Rugby D3,usa_rx_91391_prem,1521.9833691325357,,USA,Gainesville,,,,,,,,,,5,2,0,3,WLWLL,Traditional,USA Club Rugby,,53.159445972162885
+Florida Club Rugby D3,usa_rx_91410_xv2,1521.2307719456558,,USA,Tampa Krewe XV 2,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,53.05155638611287
+Florida Club Rugby D3,usa_rx_91387_prem,1517.0908099553303,,USA,Claymores,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,52.45758331008738
+Florida Club Rugby D3,usa_rx_91401_prem,1514.263467809157,,USA,Orlando,,,,,,,,,,3,1,0,2,WLL,Traditional,USA Club Rugby,,52.051525607916446
+Florida Club Rugby D3,usa_rx_91392_prem,1509.764789488724,,USA,Jacksonville,,,,,,,,,,5,3,0,2,WLWWL,Traditional,USA Club Rugby,,51.40489627553941
+Florida Club Rugby D3,usa_rx_91395_prem,1500.3400331177927,,USA,Lakeland,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,50.048934683635714
+Florida Club Rugby D3,usa_rx_91410_prem,1487.5941851127861,,USA,Tampa Krewe,,,,,,,,,,9,2,0,7,LLWLL,Traditional,USA Club Rugby,,48.2154180919446
+Florida Club Rugby D3,usa_rx_91408_prem,1469.0505524877324,,USA,Hammerheads,,,,,,,,,,6,2,0,4,WWLLL,Traditional,USA Club Rugby,,45.557760260977645
+Florida Club Rugby D3,usa_rx_91411_prem,1451.1622501712623,,USA,Treasure Coast,,,,,,,,,,3,0,1,2,DLL,Traditional,USA Club Rugby,,43.0176104697504
+Florida Club Rugby D3,usa_rx_91401_xv2,1441.8304420528937,,USA,Orlando XV 2,,,,,,,,,,6,3,0,3,LWLWL,Traditional,USA Club Rugby,,41.70607965311356
+Florida Club Rugby D3,usa_rx_91388_prem,1412.5567447446517,,USA,Daytona Beach,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,37.67504801413862
+Florida Club Rugby D4,usa_rx_91399_prem,1506.000411374428,,USA,Okapi,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,50.863442765993895
+Florida Club Rugby D4,usa_rx_91408_xv2,1486.8587037069974,,USA,Hammerheads XV 2,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,48.109716787831516
+Florida Club Rugby D4,usa_rx_91396_xv2,1484.5726722267018,,USA,Miami XV 2,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,47.781287058820915
 Florida Collegiate Conference D2,north_florida_uni,2159.8022352104317,Jacksonville,USA,University of North Florida Ospreys,assets/logos/university_of_north_florida_ospreys.png,,,,,,,,,8,7,0,1,WWWWW,University,CRAA,University of North Florida,97.80786058222421
 Florida Collegiate Conference D2,st_thomas_fl_reserves_uni,2097.0044172302523,Miami Gardens,USA,St. Thomas University Bobcats (D2),assets/logos/st_thomas_university_bobcats_d2.png,,,,,,,,,8,6,0,2,WWLWL,University,CRAA,St. Thomas University,96.88300185657202
 Florida Collegiate Conference D2,ave_maria_uni,2087.4898827459583,Ave Maria,USA,Ave Maria University Gyrenes,assets/logos/ave_maria_university_gyrenes.png,,,,,,,,,6,5,0,1,WWWWL,University,CRAA,Ave Maria University,96.71328952891837
@@ -148,16 +276,126 @@ Florida Collegiate Conference D2,embry_riddle_uni,1983.7988093308682,Daytona Bea
 Florida Collegiate Conference D2,eckerd_uni,1980.4719510840218,St. Petersburg,USA,Eckerd College Tritons,assets/logos/eckerd_college_tritons.png,,,,,,,,,5,0,0,5,LLLLL,University,CRAA,Eckerd College,94.08005483276393
 Florida Collegiate Conference D2,miami_uni,1978.042269077599,Coral Gables,USA,University of Miami Hurricanes,assets/logos/university_of_miami_hurricanes.png,,,,,,,,,6,2,0,4,LWLLW,University,CRAA,University of Miami,94.00167595192273
 Florida Collegiate Conference D2,florida_international_uni,1852.2920658590144,Miami,USA,Florida International University Panthers,assets/logos/florida_international_university_panthers.png,,,,,,,,,6,0,0,6,LLLLL,University,CRAA,Florida International University,88.37011889977305
-MWRU Men's D1,chicago_lions_prem,1625.216638807565,Chicago,USA,Chicago Lions,assets/logos/chicago_lions.png,,,Lions for Hope Sports Complex,,,,,,9,7,0,2,WWWWW,Traditional,,,67.27842401586963
-MWRU Men's D1,st_louis_bombers_prem,1586.0177403471744,St. Louis,USA,St. Louis Bombers,assets/logos/st_louis_bombers.png,,,Emerson Central Fields,,,,,,9,8,0,1,WWWWL,Traditional,,,62.13207507315668
-MWRU Men's D1,detroit_tradesmen_prem,1577.6041290167607,Detroit,USA,Detroit Tradesmen,assets/logos/detroit_tradesmenlogo.png,,,Glenn W. Levey Middle School,,,,,,9,7,1,1,WWDWL,Traditional,,,60.986035761207795
-MWRU Men's D1,chicago_griffins_prem,1549.0886208255765,Chicago,USA,Chicago Griffins,assets/logos/chicago_griffinslogo.png,,,Schiller Playfield,,,,,,9,5,2,2,WWDWL,Traditional,,,57.0177851260879
-MWRU Men's D1,chicago_blaze_prem,1523.6830648863117,Lemont,USA,Chicago Blaze,assets/logos/chicago_blazelogo.png,,,Chicago Blaze Rugby Facility,,,,,,8,5,0,3,LLWWL,Traditional,,,53.40299795010313
-MWRU Men's D1,indianapolis_impalas_prem,1460.463525951188,Indianapolis,USA,Indianapolis Impalas,assets/logos/indianapolis_impalaslogo.png,,,Kuntz Stadium,,,,,,8,3,0,5,LLLWL,Traditional,,,44.33467697364007
-MWRU Men's D1,cincinnati_wolfhounds_prem,1457.7579373021285,Cincinnati,USA,Cincinnati Wolfhounds,assets/logos/cincinnati_wolfhoundslogo.png,,,Brimelow Rugby Grounds,,,,,,8,2,1,5,LLDLW,Traditional,,,43.95065688382295
-MWRU Men's D1,metropolis_prem,1442.2859428295762,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,8,2,0,6,WLLLW,Traditional,,,41.76984161323216
-MWRU Men's D1,pittsburgh_forge_prem,1418.692945516287,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,8,0,2,6,LLDLL,Traditional,,,38.50800104451939
-MWRU Men's D1,kansas_city_blues_prem,1379.1894545174318,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,8,0,0,8,LLLLL,Traditional,,,33.28237012691446
+Georgia Club Rugby D3,usa_rx_91339_prem,1557.9329616961566,,USA,Charleston Outlaws,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,58.260804552233154
+Georgia Club Rugby D3,usa_rx_91176_prem,1466.510290392218,,USA,Augusta Maddogs,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,45.195314670516595
+MWRU Men's D1,chicago_lions_prem,1663.6322246910356,Chicago,USA,Chicago Lions,assets/logos/chicago_lions.png,,,Lions for Hope Sports Complex,,,,,,9,7,0,2,WWWWL,Traditional,USA Club Rugby,,71.9491927523172
+MWRU Men's D1,st_louis_bombers_prem,1648.397450325761,St. Louis,USA,St. Louis Bombers,assets/logos/st_louis_bombers.png,,,Emerson Central Fields,,,,,,10,7,0,3,LWWWW,Traditional,USA Club Rugby,,70.1456742003033
+MWRU Men's D1,detroit_tradesmen_prem,1613.5477603830084,Detroit,USA,Detroit Tradesmen,assets/logos/detroit_tradesmenlogo.png,,,Glenn W. Levey Middle School,,,,,,10,7,0,3,WWLWL,Traditional,USA Club Rugby,,65.78287848081987
+MWRU Men's D1,chicago_blaze_prem,1612.1663866694369,Lemont,USA,Chicago Blaze,assets/logos/chicago_blazelogo.png,,,Chicago Blaze Rugby Facility,,,,,,10,8,0,2,WWLWW,Traditional,USA Club Rugby,,65.60366679199883
+MWRU Men's D1,indianapolis_impalas_prem,1533.1275875144818,Indianapolis,USA,Indianapolis Impalas,assets/logos/indianapolis_impalaslogo.png,,,Kuntz Stadium,,,,,,7,2,0,5,LLLWW,Traditional,USA Club Rugby,,54.75304783464631
+MWRU Men's D1,chicago_griffins_prem,1527.7615061424196,Chicago,USA,Chicago Griffins,assets/logos/chicago_griffinslogo.png,,,Schiller Playfield,,,,,,8,3,0,5,LLLWL,Traditional,USA Club Rugby,,53.98672088408301
+MWRU Men's D1,metropolis_prem,1497.4977526801983,Minneapolis,USA,Metropolis,assets/logos/metropolislogo.png,,,Columbia Park,,,,,,9,2,0,7,LLLWL,Traditional,USA Club Rugby,,49.63990388987996
+MWRU Men's D1,pittsburgh_forge_prem,1458.8078750922798,Pittsburgh,USA,Pittsburgh Forge,assets/logos/pittsburgh_forgelogo.png,,,Phillip Murray Field,,,,,,9,5,0,4,LWWLL,Traditional,USA Club Rugby,,44.099597331448564
+MWRU Men's D1,cincinnati_wolfhounds_prem,1453.5200483472975,Cincinnati,USA,Cincinnati Wolfhounds,assets/logos/cincinnati_wolfhoundslogo.png,,,Brimelow Rugby Grounds,,,,,,9,3,0,6,WLLLL,Traditional,USA Club Rugby,,43.35061823690503
+MWRU Men's D1,kansas_city_blues_prem,1333.2452143257337,Kansas City,USA,Kansas City Blues,assets/logos/kansas_city_blueslogo.png,,,Swope Soccer Village,,,,,,7,0,0,7,LLLLL,Traditional,USA Club Rugby,,27.68946711677604
+Mid-America Club Rugby D2,usa_rx_91422_prem,1709.2878959421048,,USA,Kansas City Rugby Football Club,,,,,,,,,,7,7,0,0,WWWWW,Traditional,USA Club Rugby,,76.9370118883122
+Mid-America Club Rugby D2,usa_rx_91428_prem,1510.065086396047,,USA,Omaha GOATS,,,,,,,,,,7,3,0,4,LWLLL,Traditional,USA Club Rugby,,51.4480772960923
+Mid-America Club Rugby D2,usa_rx_91440_prem,1480.9626111565765,,USA,Wichita,,,,,,,,,,5,1,0,4,WLLLL,Traditional,USA Club Rugby,,47.26303810328139
+Mid-America Club Rugby D2,st_louis_bombers_xv2,1466.0897717662083,,USA,St. Louis Bombers XV 2,,,,,,,,,,5,1,0,4,LLLLW,Traditional,USA Club Rugby,,45.135362996193884
+Mid-America Club Rugby D3,usa_rx_91438_prem,1587.5186138549777,,USA,Sunday Morning,,,,,,,,,,4,4,0,0,WWWW,Traditional,USA Club Rugby,,62.33513745548583
+Mid-America Club Rugby D3,usa_rx_91431_prem,1543.2359122410642,,USA,Springfield Mudpuppies,,,,,,,,,,4,2,0,2,LLWW,Traditional,USA Club Rugby,,56.19022682489954
+Mid-America Club Rugby D3,usa_rx_91436_prem,1520.3114738136558,,USA,St. Louis Hornets,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,52.91973055191535
+Mid-America Club Rugby D3,usa_rx_91437_prem,1499.4915242414602,,USA,Royal Ramblers,,,,,,,,,,4,2,0,2,WWLL,Traditional,USA Club Rugby,,49.92682450838382
+Mid-America Club Rugby D3,usa_rx_91422_xv2,1489.4053493728695,,USA,Kansas City Rugby Football Club XV 2,,,,,,,,,,4,2,0,2,LWWL,Traditional,USA Club Rugby,,48.47577962817276
+Mid-America Club Rugby D3,usa_rx_105315_prem,1480.6521337078584,,USA,Northlands,,,,,,,,,,4,2,0,2,WWLL,Traditional,USA Club Rugby,,47.21849287989008
+Mid-America Club Rugby D3,usa_rx_91432_prem,1446.9229012356573,,USA,Springfield Celts,,,,,,,,,,4,1,0,3,LLLW,Traditional,USA Club Rugby,,42.42046396334221
+Mid-Atlantic Conference Men's D1,usa_rx_91273_prem,1661.213224212877,,USA,Rocky Gorge,,,,,,,,,,6,5,1,0,WWWWD,Traditional,USA Club Rugby,,71.66729908964491
+Mid-Atlantic Conference Men's D1,usa_rx_91378_prem,1646.1860446049868,,USA,Schuylkill River,,,,,,,,,,6,5,0,1,LWWWW,Traditional,USA Club Rugby,,69.87840950421142
+Mid-Atlantic Conference Men's D1,usa_rx_91262_prem,1542.3683052284584,,USA,NOVA,,,,,,,,,,6,3,0,3,WWLLL,Traditional,USA Club Rugby,,56.06724415257806
+Mid-Atlantic Conference Men's D1,usa_rx_91267_prem,1531.2288922832743,,USA,Potomac Exiles,,,,,,,,,,6,2,1,3,LLLWD,Traditional,USA Club Rugby,,54.48213477920428
+Mid-Atlantic Conference Men's D1,usa_rx_91280_prem,1485.811078332877,,USA,Washington Irish,,,,,,,,,,5,1,1,3,LLLWD,Traditional,USA Club Rugby,,47.959184477710394
+Mid-Atlantic Conference Men's D1,usa_rx_91246_prem,1435.3714623285598,,USA,Baltimore Chesapeake,,,,,,,,,,6,2,1,3,WLWLD,Traditional,USA Club Rugby,,40.8050166033768
+Mid-Atlantic Conference Men's D1,usa_rx_91282_prem,1367.7856290572872,,USA,Washington,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,31.8410291790948
+Midwest Club Rugby D2,usa_rx_91160_prem,1661.3047665246118,,USA,Wisconsin,,,,,,,,,,8,7,0,1,WWWWW,Traditional,USA Club Rugby,,71.67799793705485
+Midwest Club Rugby D2,usa_rx_91075_prem,1614.9483656631676,,USA,Fort Wayne,,,,,,,,,,9,6,0,3,WWWWL,Traditional,USA Club Rugby,,65.9641264562234
+Midwest Club Rugby D2,usa_rx_91104_prem,1605.1537670687546,,USA,Grand Rapids Gazelles,,,,,,,,,,8,7,0,1,WWWWL,Traditional,USA Club Rugby,,64.68710634397651
+Midwest Club Rugby D2,usa_rx_91070_prem,1593.310271449032,,USA,South Side Irish,,,,,,,,,,7,4,0,3,WLLWW,Traditional,USA Club Rugby,,63.114618330762966
+Midwest Club Rugby D2,usa_rx_91086_prem,1593.1490578613334,,USA,Des Moines,,,,,,,,,,6,5,0,1,WWLWW,Traditional,USA Club Rugby,,63.09301133380812
+Midwest Club Rugby D2,usa_rx_91292_prem,1578.467918509716,,USA,Buffalo,,,,,,,,,,7,6,0,1,WWWWL,Traditional,USA Club Rugby,,61.104278921859475
+Midwest Club Rugby D2,usa_rx_91064_prem,1573.681429433432,,USA,Lincoln Park,,,,,,,,,,8,6,0,2,LWWWL,Traditional,USA Club Rugby,,60.447454244822616
+Midwest Club Rugby D2,usa_rx_91148_prem,1560.1191876631563,,USA,Green Bay,,,,,,,,,,6,5,0,1,WWWWL,Traditional,USA Club Rugby,,58.56651783309056
+Midwest Club Rugby D2,usa_rx_91113_prem,1542.2958171761097,,USA,Eastside Banshees,,,,,,,,,,6,3,0,3,LWLWW,Traditional,USA Club Rugby,,56.056965628108316
+Midwest Club Rugby D2,usa_rx_91136_prem,1533.273750791363,,USA,Columbus,,,,,,,,,,7,4,0,3,WWWLL,Traditional,USA Club Rugby,,54.77389150541733
+Midwest Club Rugby D2,chicago_blaze_xv2,1526.1531701331617,,USA,Chicago Blaze XV 2,,,,,,,,,,8,5,0,3,WWLLL,Traditional,USA Club Rugby,,53.75665096351654
+Midwest Club Rugby D2,usa_rx_91151_prem,1490.0282495436247,,USA,Milwaukee Barbarians,,,,,,,,,,6,2,0,4,LLWLL,Traditional,USA Club Rugby,,48.56534366298612
+Midwest Club Rugby D2,chicago_lions_xv2,1486.8203045383807,,USA,Chicago Lions XV 2,,,,,,,,,,7,3,0,4,LLLWW,Traditional,USA Club Rugby,,48.104198624590495
+Midwest Club Rugby D2,chicago_griffins_xv2,1484.5726722267018,,USA,Chicago Griffins XV 2,,,,,,,,,,7,1,0,6,LLLLW,Traditional,USA Club Rugby,,47.781287058820915
+Midwest Club Rugby D2,detroit_tradesmen_xv2,1479.9483080809152,,USA,Detroit Tradesmen XV 2,,,,,,,,,,5,2,0,3,WLLLW,Traditional,USA Club Rugby,,47.11752920548817
+Midwest Club Rugby D2,usa_rx_91052_prem,1464.90386482592,,USA,South Pittsburgh Hooligans,,,,,,,,,,6,2,0,4,LLWLL,Traditional,USA Club Rugby,,44.966369546832084
+Midwest Club Rugby D2,usa_rx_91131_prem,1438.1029850052057,,USA,Cleveland Crusaders,,,,,,,,,,6,3,0,3,LWLWW,Traditional,USA Club Rugby,,41.18536218092048
+Midwest Club Rugby D2,usa_rx_91057_prem,1397.0683426878213,,USA,Chicago Riot,,,,,,,,,,7,1,0,6,LWLLL,Traditional,USA Club Rugby,,35.605634269114816
+Midwest Club Rugby D2,usa_rx_91154_prem,1394.8106246550976,,USA,Milwaukee,,,,,,,,,,6,1,0,5,WLLLL,Traditional,USA Club Rugby,,35.308211513799954
+Midwest Club Rugby D2,usa_rx_91063_prem,1390.9606817573701,,USA,Lake County Coyotes,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,34.80366015621152
+Midwest Club Rugby D2,usa_rx_91099_prem,1371.3255667969522,,USA,Detroit,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,32.284899778473815
+Midwest Club Rugby D2,usa_rx_91061_prem,1365.5317275770378,,USA,Fox Valley Maori,,,,,,,,,,6,1,0,5,LWLLL,Traditional,USA Club Rugby,,31.56011564777983
+Midwest Club Rugby D3,usa_rx_91121_prem,1671.7205028946687,,USA,Red River Ruffians,,,,,,,,,,8,7,0,1,WWWWL,Traditional,USA Club Rugby,,72.87920712614387
+Midwest Club Rugby D3,usa_rx_91083_prem,1669.8230034828598,,USA,Bremer County Bucks,,,,,,,,,,6,6,0,0,WWWWW,Traditional,USA Club Rugby,,72.6627730044027
+Midwest Club Rugby D3,usa_rx_91146_prem,1629.6432637060811,,USA,Fox Cities Gargoyles,,,,,,,,,,6,5,0,1,WWWWL,Traditional,USA Club Rugby,,67.8369033612855
+Midwest Club Rugby D3,usa_rx_91133_prem,1627.5558923467506,,USA,Cleveland Rovers,,,,,,,,,,7,6,0,1,WWWWL,Traditional,USA Club Rugby,,67.57417566570616
+Midwest Club Rugby D3,usa_rx_91079_prem,1617.521204313401,,USA,Michiana Moose,,,,,,,,,,7,6,0,1,WWWWL,Traditional,USA Club Rugby,,66.29585239353241
+Midwest Club Rugby D3,pittsburgh_forge_xv2,1586.157659111473,,USA,Pittsburgh Forge XV 2,,,,,,,,,,9,6,1,2,DWWWL,Traditional,USA Club Rugby,,62.15102364859599
+Midwest Club Rugby D3,usa_rx_91069_prem,1583.0867327544356,,USA,Rockford Ravens,,,,,,,,,,6,5,0,1,WWWWL,Traditional,USA Club Rugby,,61.73429815906487
+Midwest Club Rugby D3,usa_rx_91102_prem,1579.4821900189843,,USA,Flint Rogues,,,,,,,,,,6,5,0,1,WWWWL,Traditional,USA Club Rugby,,61.242954716721854
+Midwest Club Rugby D3,usa_rx_91098_prem,1559.5336172194416,,USA,Capital Area Crisis,,,,,,,,,,6,4,0,2,WWWLL,Traditional,USA Club Rugby,,58.48469760297771
+Midwest Club Rugby D3,usa_rx_91134_prem,1550.2493956441238,,USA,Columbus Castaways,,,,,,,,,,6,4,0,2,LWWWL,Traditional,USA Club Rugby,,57.18146587003769
+Midwest Club Rugby D3,usa_rx_91141_prem,1546.7000524804246,,USA,Louisville,,,,,,,,,,5,3,0,2,LWWWL,Traditional,USA Club Rugby,,56.680493997221284
+Midwest Club Rugby D3,chicago_griffins_xv3,1543.477796486068,,USA,Chicago Griffins XV 3,,,,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,56.22450025472218
+Midwest Club Rugby D3,usa_rx_91138_prem,1542.1405120544102,,USA,Dayton,,,,,,,,,,5,3,0,2,LWWLW,Traditional,USA Club Rugby,,56.03494221665376
+Midwest Club Rugby D3,usa_rx_9900312_prem,1539.2208294352201,,USA,Canton-Akron,,,,,,,,,,5,3,1,1,LWWWD,Traditional,USA Club Rugby,,55.62047669199521
+Midwest Club Rugby D3,usa_rx_91107_prem,1537.3115723088142,,USA,Toledo Celtics,,,,,,,,,,5,3,0,2,WLLWW,Traditional,USA Club Rugby,,55.34901944563023
+Midwest Club Rugby D3,usa_rx_91105_prem,1520.5726722267018,,USA,Kalamazoo Dogs,,,,,,,,,,5,2,0,3,LWLWL,Traditional,USA Club Rugby,,52.95719019612979
+Midwest Club Rugby D3,usa_rx_91125_prem,1519.7563666903143,,USA,St. Paul Jazz Pigs,,,,,,,,,,7,4,0,3,WWWLL,Traditional,USA Club Rugby,,52.840109261271074
+Midwest Club Rugby D3,usa_rx_91129_prem,1516.6509350593738,,USA,Cincinnati Kelts,,,,,,,,,,6,3,0,3,WLWLL,Traditional,USA Club Rugby,,52.394429260734476
+Midwest Club Rugby D3,indianapolis_impalas_xv2,1515.4273277732982,,USA,Indianapolis Impalas XV 2,,,,,,,,,,4,2,0,2,WLLW,Traditional,USA Club Rugby,,52.21871294117909
+Midwest Club Rugby D3,usa_rx_91122_prem,1514.6634310656239,,USA,Rochester Rogues,,,,,,,,,,5,2,0,3,LWWLL,Traditional,USA Club Rugby,,52.108985306683806
+Midwest Club Rugby D3,usa_rx_91151_xv2,1511.33256251145,,USA,Milwaukee Barbarians XV 2,,,,,,,,,,4,2,0,2,WLLW,Traditional,USA Club Rugby,,51.630308714101034
+Midwest Club Rugby D3,usa_rx_91160_xv2,1511.2499491568365,,USA,Wisconsin XV 2,,,,,,,,,,6,2,0,4,WWLLL,Traditional,USA Club Rugby,,51.61843224477805
+Midwest Club Rugby D3,usa_rx_91148_xv2,1509.6058037645842,,USA,Green Bay XV 2,,,,,,,,,,5,2,0,3,LLWWL,Traditional,USA Club Rugby,,51.38203416180278
+Midwest Club Rugby D3,usa_rx_91097_prem,1490.7585539706047,,USA,West Des Moines Wombats,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,48.67036256995743
+Midwest Club Rugby D3,usa_rx_9900858_prem,1490.5918960067947,,USA,Waukesha,,,,,,,,,,5,2,0,3,LLWLW,Traditional,USA Club Rugby,,48.646395829446334
+Midwest Club Rugby D3,usa_rx_91064_xv2,1486.6278879885815,,USA,Lincoln Park XV 2,,,,,,,,,,5,2,0,3,LWLLW,Traditional,USA Club Rugby,,48.076548049821824
+Midwest Club Rugby D3,usa_rx_9900857_prem,1484.690875365254,,USA,Washtenaw,,,,,,,,,,5,2,0,3,LWLLW,Traditional,USA Club Rugby,,47.79826461798517
+Midwest Club Rugby D3,usa_rx_91066_prem,1484.554771304628,,USA,Northwest Woodsmen,,,,,,,,,,5,1,0,4,LLWLL,Traditional,USA Club Rugby,,47.77871598756326
+Midwest Club Rugby D3,usa_rx_91070_xv2,1461.9979912934552,,USA,South Side Irish XV 2,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,44.5527769525575
+Midwest Club Rugby D3,usa_rx_91157_prem,1455.0598262029453,,USA,Oshkosh Mighty Pigs,,,,,,,,,,5,2,0,3,WLWLL,Traditional,USA Club Rugby,,43.56841801436519
+Midwest Club Rugby D3,usa_rx_91068_prem,1450.8713557343997,,USA,Peoria Pigs,,,,,,,,,,5,2,0,3,LWWLL,Traditional,USA Club Rugby,,42.97656859638144
+Midwest Club Rugby D3,usa_rx_91101_prem,1448.7326853632442,,USA,Findlay Scars,,,,,,,,,,5,1,0,4,WLLLL,Traditional,USA Club Rugby,,42.67512657298587
+Midwest Club Rugby D3,usa_rx_91046_prem,1433.604367129823,,USA,Greensburg Maulers,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,40.559543256209864
+Midwest Club Rugby D3,usa_rx_91110_prem,1433.5763851547738,,USA,Tri City Barbarians,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,40.55565994093497
+Midwest Club Rugby D3,usa_rx_91049_prem,1432.3697285257322,,USA,Presque Isle Scallywags,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,40.388314136006436
+Midwest Club Rugby D3,metropolis_xv2,1427.4662415685189,,USA,Metropolis XV 2,,,,,,,,,,5,1,0,4,LWLLL,Traditional,USA Club Rugby,,39.71060643353831
+Midwest Club Rugby D3,usa_rx_91143_prem,1426.839232029394,,USA,Queen City,,,,,,,,,,5,1,0,4,WLLLL,Traditional,USA Club Rugby,,39.62422596602664
+Midwest Club Rugby D3,cincinnati_wolfhounds_xv2,1424.7967900239455,,USA,Cincinnati Wolfhounds XV 2,,,,,,,,,,5,1,0,4,LLLLW,Traditional,USA Club Rugby,,39.34329833134114
+Midwest Club Rugby D3,usa_rx_91075_xv2,1424.7783062539818,,USA,Fort Wayne XV 2,,,,,,,,,,4,2,0,2,WWLL,Traditional,USA Club Rugby,,39.340759166566635
+Midwest Club Rugby D3,usa_rx_91052_xv2,1419.3458600386632,,USA,South Pittsburgh Hooligans XV 2,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,38.59703767646689
+Midwest Club Rugby D3,usa_rx_91113_xv2,1392.2518975936675,,USA,Eastside Banshees XV 2,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,34.97250643546801
+Midwest Club Rugby D3,usa_rx_91082_prem,1383.450270115015,,USA,White River,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,33.82921716026675
+Midwest Club Rugby D4,usa_rx_105557_prem,1605.283883231764,,USA,Eau Claire Orcs,,,,,,,,,,6,4,0,2,WLWWW,Traditional,USA Club Rugby,,64.70421398712458
+Midwest Club Rugby D4,usa_rx_9900687_prem,1588.2239742962665,,USA,Northside Geese,,,,,,,,,,8,7,0,1,WWWWL,Traditional,USA Club Rugby,,62.43042103092083
+Midwest Club Rugby D4,usa_rx_91081_prem,1588.120172645981,,USA,Westside Outcasts,,,,,,,,,,6,4,0,2,WLWWL,Traditional,USA Club Rugby,,62.416405008188875
+Midwest Club Rugby D4,usa_rx_91114_prem,1559.4426521212306,,USA,Faribault Boksprings,,,,,,,,,,8,6,0,2,WWWWL,Traditional,USA Club Rugby,,58.471983075336716
+Midwest Club Rugby D4,pittsburgh_forge_xv3,1548.8757703140764,,USA,Pittsburgh Forge XV 3,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,56.98775433172021
+Midwest Club Rugby D4,usa_rx_91124_prem,1539.7515481166963,,USA,St. Cloud Feeders,,,,,,,,,,4,3,0,1,WWWL,Traditional,USA Club Rugby,,55.69587515773683
+Midwest Club Rugby D4,usa_rx_91131_xv2,1535.0218678800973,,USA,Cleveland Crusaders XV 2,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,55.0230506247253
+Midwest Club Rugby D4,usa_rx_91141_xv2,1521.200320922007,,USA,Louisville XV 2,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,53.04719043121569
+Midwest Club Rugby D4,usa_rx_91079_xv2,1517.1637400063225,,USA,Michiana Moose XV 2,,,,,,,,,,5,3,0,2,WWLWL,Traditional,USA Club Rugby,,52.46805332404416
+Midwest Club Rugby D4,usa_rx_91134_xv2,1512.4100411447066,,USA,Columbus Castaways XV 2,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,51.785189340344424
+Midwest Club Rugby D4,usa_rx_91095_prem,1511.1805878259556,,USA,Quad City Irish,,,,,,,,,,3,2,0,1,WWL,Traditional,USA Club Rugby,,51.608460740892916
+Midwest Club Rugby D4,usa_rx_91142_prem,1510.6417964082693,,USA,Marysville Rhinos,,,,,,,,,,5,3,0,2,LWWWL,Traditional,USA Club Rugby,,51.53099886191837
+Midwest Club Rugby D4,usa_rx_91090_prem,1481.2502820011568,,USA,Iowa Falls,,,,,,,,,,3,1,0,2,WLL,Traditional,USA Club Rugby,,47.3043150792587
+Midwest Club Rugby D4,usa_rx_91111_prem,1479.4273277732982,,USA,Ypsilanti,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,47.04280980387021
+Midwest Club Rugby D4,usa_rx_91265_prem,1475.7517388895446,,USA,Pittsburgh Harlequins,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,46.51604958089167
+Midwest Club Rugby D4,usa_rx_91089_prem,1474.6088898213486,,USA,Iowa City Ducks,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,46.35241699904997
+Midwest Club Rugby D4,usa_rx_91092_prem,1474.3150475139578,,USA,Northeast Iowa,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,46.31035734751704
+Midwest Club Rugby D4,usa_rx_91113_xv3,1472.03550018112,,USA,Eastside Banshees XV 3,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,45.98425305787356
+Midwest Club Rugby D4,usa_rx_91065_prem,1460.6619189464186,,USA,Northwest Indiana Reapers,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,44.36286329287788
+Midwest Club Rugby D4,usa_rx_91057_xv2,1452.6413239889332,,USA,Chicago Riot XV 2,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,43.226438179228246
+Midwest Club Rugby D4,usa_rx_105722_prem,1444.3707186575853,,USA,Twin Ports Ice Monkeys,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,42.062021156324754
+Midwest Club Rugby D4,usa_rx_91149_prem,1443.8276332006815,,USA,Kenosha Mammoths,,,,,,,,,,5,2,0,3,WWLLL,Traditional,USA Club Rugby,,41.985853738348275
+Midwest Club Rugby D4,usa_rx_91123_prem,1438.9832561857024,,USA,Sioux Falls Crow,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,41.30816083105309
+Midwest Club Rugby D4,usa_rx_91063_xv2,1438.9432311440198,,USA,Lake County Coyotes XV 2,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,41.30257494118099
+Midwest Club Rugby D4,usa_rx_91082_xv2,1425.3979092410648,,USA,White River XV 2,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,39.42590699775373
+Midwest Club Rugby D4,usa_rx_91138_xv2,1421.9586103781721,,USA,Dayton XV 2,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,38.95409189938563
 NCR Atlantic Rugby Conference D1,st_bonaventure_uni,2235.959670576936,St. Bonaventure,USA,St. Bonaventure University Bonnies,assets/logos/St Bonaventure University Bonnies.png,,,,,,,,,14,11,0,3,WWWWW,University,NCR,St. Bonaventure University,98.57482939022353
 NCR Atlantic Rugby Conference D1,walsh_uni,2126.2185846674784,North Canton,USA,Walsh University Cavaliers,assets/logos/Walsh University Cavaliers.png,,,,,,,,,12,9,0,3,WWLWW,University,NCR,Walsh University,97.35270961633671
 NCR Atlantic Rugby Conference D1,queens_charlotte_uni,2119.6911561694797,Charlotte,USA,Queens University of Charlotte Royals,assets/logos/queens_university_charlotte_royals.png,,,,,,,,,16,10,0,6,WWLWL,University,NCR,Queens University of Charlotte,97.25412882850227
@@ -296,13 +534,43 @@ NCR Southern Rugby Conference,furman_uni,1973.9245208006782,Greenville,USA,Furma
 NCR Southern Rugby Conference,unc_greensboro_uni,1972.9792782480426,Greensboro,USA,UNC Greensboro Spartans,assets/logos/unc_greensboro_spartans.png,,,,,,,,,6,1,0,5,LLLLL,University,NCR,,93.83521869178405
 NCR Southern Rugby Conference,christopher_newport_uni,1959.4139959840913,Newport News,USA,Christopher Newport University Captains,assets/logos/christopher_newport_university_captains.png,,,,,,,,,6,0,0,6,LLLLL,University,NCR,,93.36773553010087
 NCR Southern Rugby Conference,north_carolina_uni,1957.6959636104573,Chapel Hill,USA,UNC Chapel Hill Tar Heels,assets/logos/unc_chapel_hill_tar_heels.png,,,,,,,,,5,0,0,5,LLLLL,University,NCR,University of North Carolina at Chapel Hill,93.30623075530488
-NCRFU Men's D1/D2,life_west_prem,1685.3061335861173,Hayward,USA,Life West Gladiators,assets/logos/Life West Gladiators.png,,,,,,,,,8,8,0,0,WWWWW,Traditional,,,74.39703363400963
-NCRFU Men's D1/D2,silicon_valley_prem,1547.4649190468285,San Jose,USA,Silicon Valley,assets/logos/silicon_valley_rugby.png,,,,https://www.siliconvalleyrugby.org/,,https://www.facebook.com/siliconvalleyadultrugby/,,,8,6,0,2,WWLWL,Traditional,,,56.78857019872069
-NCRFU Men's D1/D2,olympic_club_prem,1523.511127322486,San Francisco,USA,Olympic Club,assets/logos/olympic_club.png,,,,,,,,,7,4,0,3,LWWWL,Traditional,,,53.378367935294506
-NCRFU Men's D1/D2,santa_rosa_prem,1449.4286438455295,Santa Rosa,USA,Santa Rosa,assets/logos/santa_rosa_rugby.png,,,For Pete's Sake Field,https://www.rosarugby.com/,,https://www.facebook.com/RosaRugby/,,,8,3,0,5,LLLWL,Traditional,,,42.77316217835632
-NCRFU Men's D1/D2,east_palo_alto_prem,1448.689364099408,East Palo Alto,USA,East Palo Alto Razorbacks,assets/logos/east_palo_alto.png,,,,https://www.eparazorbacksrugby.org/,,,,,8,3,0,5,LLWWL,Traditional,,,42.66902605372613
-NCRFU Men's D1/D2,san_jose_prem,1440.0121834002787,San Jose,USA,San Jose Seahawks,assets/logos/san_jose_seahawks.png,,,,https://www.sanjoserugby.com/,,,,,7,2,0,5,LLLWL,Traditional,,,41.45183420766254
-NCRFU Men's D1/D2,sacramento_prem,1405.5876286993525,Sacramento,USA,Sacramento,assets/logos/sacramento.png,,,,,,,,,6,0,0,6,LLLLL,Traditional,,,36.7378116147803
+NCRFU Men's D1/D2,life_west_prem,1701.3496098475139,Hayward,USA,Life West Gladiators,assets/logos/Life West Gladiators.png,,,,,,,,,10,9,0,1,WWWWL,Traditional,USA Club Rugby,,76.11621472763156
+NCRFU Men's D1/D2,silicon_valley_prem,1580.032802253956,San Jose,USA,Silicon Valley,assets/logos/silicon_valley_rugby.png,,,,https://www.siliconvalleyrugby.org/,,https://www.facebook.com/siliconvalleyadultrugby/,,,10,7,0,3,LWLWL,Traditional,USA Club Rugby,,61.31816084862286
+NCRFU Men's D1/D2,olympic_club_prem,1537.460282473674,San Francisco,USA,Olympic Club,assets/logos/olympic_club.png,,,,,,,,,7,4,0,3,LWWWL,Traditional,USA Club Rugby,,55.37017465715444
+NCRFU Men's D1/D2,olympic_club_xv2,1520.5726722267018,,USA,Olympic Club XV 2,,,,,,,,,,7,6,0,1,LWWWW,Traditional,USA Club Rugby,,52.95719019612979
+NCRFU Men's D1/D2,san_jose_xv2,1515.4273277732982,,USA,San Jose Seahawks XV 2,,,,,,,,,,9,6,0,3,LWLWL,Traditional,USA Club Rugby,,52.21871294117909
+NCRFU Men's D1/D2,santa_rosa_prem,1484.5726722267018,Santa Rosa,USA,Santa Rosa,assets/logos/santa_rosa_rugby.png,,,For Pete's Sake Field,https://www.rosarugby.com/,,https://www.facebook.com/RosaRugby/,,,8,3,0,5,LLLWL,Traditional,USA Club Rugby,,47.781287058820915
+NCRFU Men's D1/D2,san_jose_prem,1483.41784383768,San Jose,USA,San Jose Seahawks,assets/logos/san_jose_seahawks.png,,,,https://www.sanjoserugby.com/,,,,,7,2,0,5,LLLWL,Traditional,USA Club Rugby,,47.61544621227009
+NCRFU Men's D1/D2,east_palo_alto_prem,1449.6535901633447,East Palo Alto,USA,East Palo Alto Razorbacks,assets/logos/east_palo_alto.png,,,,https://www.eparazorbacksrugby.org/,,,,,8,3,0,5,LLWWL,Traditional,USA Club Rugby,,42.80486123045047
+NCRFU Men's D1/D2,sacramento_prem,1393.276294123434,Sacramento,USA,Sacramento,assets/logos/sacramento.png,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,35.106730792827705
+New England Club Rugby D2,usa_rx_91189_prem,1682.332078761152,,USA,Boston Irish Wolfhounds,,,,,,,,,,8,7,0,1,WWWWW,Traditional,USA Club Rugby,,74.06957407481514
+New England Club Rugby D2,usa_rx_91202_prem,1640.0236529779593,,USA,Portland Rugby,,,,,,,,,,7,6,0,1,WWWWW,Traditional,USA Club Rugby,,69.12652115779605
+New England Club Rugby D2,mystic_river_xv2,1530.7203478069862,,USA,Mystic River Rugby Club XV 2,,,,,,,,,,5,2,0,3,WWLLL,Traditional,USA Club Rugby,,54.40952797556673
+New England Club Rugby D2,usa_rx_91203_prem,1505.1407591670136,,USA,Worcester Rugby,,,,,,,,,,8,3,0,5,WWLWL,Traditional,USA Club Rugby,,50.73976072947561
+New England Club Rugby D2,usa_rx_91188_prem,1497.4086976674625,,USA,Boston,,,,,,,,,,7,2,0,5,LLWLL,Traditional,USA Club Rugby,,49.62708853200759
+New England Club Rugby D2,usa_rx_91187_prem,1387.346942459472,,USA,Newport,,,,,,,,,,7,1,0,6,WLLLL,Traditional,USA Club Rugby,,34.333144245716355
+New England Club Rugby D3,usa_rx_91205_prem,1577.5719747956045,,USA,Hartford Wanderers,,,,,,,,,,5,4,0,1,LWWWW,Traditional,USA Club Rugby,,60.98163170343392
+New England Club Rugby D3,usa_rx_91193_prem,1567.602244166042,,USA,New London County,,,,,,,,,,6,5,0,1,WWWWL,Traditional,USA Club Rugby,,59.60780140133844
+New England Club Rugby D3,usa_rx_91201_prem,1565.287910590543,,USA,Burlington Rugby,,,,,,,,,,5,4,0,1,WWWLW,Traditional,USA Club Rugby,,59.286633550382476
+New England Club Rugby D3,usa_rx_91200_prem,1554.1785005322924,,USA,Providence,,,,,,,,,,5,2,0,3,LWLLW,Traditional,USA Club Rugby,,57.73432319777216
+New England Club Rugby D3,usa_rx_91206_prem,1540.6032092352857,,USA,Albany Knickerbockers,,,,,,,,,,6,3,0,3,LWLWL,Traditional,USA Club Rugby,,55.8168144954607
+New England Club Rugby D3,usa_rx_91189_xv2,1526.0388988742336,,USA,Boston Irish Wolfhounds XV 2,,,,,,,,,,6,4,0,2,WLWWL,Traditional,USA Club Rugby,,53.74029843522387
+New England Club Rugby D3,usa_rx_91190_prem,1512.1878624453113,,USA,Boston Maccabi,,,,,,,,,,5,3,0,2,WLLWW,Traditional,USA Club Rugby,,51.7532552898035
+New England Club Rugby D3,usa_rx_91199_prem,1499.1923833500925,,USA,Charles River,,,,,,,,,,4,2,0,2,WWLL,Traditional,USA Club Rugby,,49.883774830651284
+New England Club Rugby D3,usa_rx_91204_prem,1484.5726722267018,,USA,South Shore Anchors,,,,,,,,,,5,1,0,4,LLLWL,Traditional,USA Club Rugby,,47.781287058820915
+New England Club Rugby D3,usa_rx_91208_prem,1381.4599900552955,,USA,North Shore,,,,,,,,,,6,1,0,5,LLLLW,Traditional,USA Club Rugby,,33.57322922180687
+New England Club Rugby D3,usa_rx_91207_prem,1344.6662063304225,,USA,Amoskeag,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,29.024937795213344
+New England Club Rugby D4,usa_rx_91184_prem,1636.65727889227,,USA,Springfield Rifles,,,,,,,,,,8,7,0,1,WWWWL,Traditional,USA Club Rugby,,68.71142628640624
+New England Club Rugby D4,usa_rx_91192_prem,1610.7569654218582,,USA,Seacoast,,,,,,,,,,7,6,0,1,WLWWW,Traditional,USA Club Rugby,,65.42035747477416
+New England Club Rugby D4,usa_rx_91195_prem,1559.537935971847,,USA,Mad River,,,,,,,,,,7,5,0,2,WWWWL,Traditional,USA Club Rugby,,58.48530122286826
+New England Club Rugby D4,usa_rx_91191_prem,1519.6031378397452,,USA,Old Gold,,,,,,,,,,7,5,0,2,WWWWL,Traditional,USA Club Rugby,,52.81812845644756
+New England Club Rugby D4,usa_rx_91188_xv2,1515.4273277732982,,USA,Boston XV 2,,,,,,,,,,5,3,0,2,LWWWL,Traditional,USA Club Rugby,,52.21871294117909
+New England Club Rugby D4,usa_rx_91209_prem,1502.136117120447,,USA,Upper Valley Rugby,,,,,,,,,,6,3,0,3,LLWLW,Traditional,USA Club Rugby,,50.30740809148297
+New England Club Rugby D4,usa_rx_91185_prem,1494.9736628244902,,USA,Cape Cod Cutthroats,,,,,,,,,,5,2,0,3,WWLLL,Traditional,USA Club Rugby,,49.27670239387077
+New England Club Rugby D4,usa_rx_91202_xv2,1470.562386836458,,USA,Portland Rugby XV 2,,,,,,,,,,6,2,0,4,WWLLL,Traditional,USA Club Rugby,,45.773695460720376
+New England Club Rugby D4,usa_rx_91194_prem,1404.0764228640705,,USA,Boston Ironsides,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,36.53586651523326
+New England Club Rugby D4,usa_rx_91203_xv2,1391.0283988650574,,USA,Worcester Rugby XV 2,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,34.812505769591596
+New England Club Rugby D4,usa_rx_91196_prem,1361.067136947114,,USA,Black River,,,,,,,,,,6,1,0,5,LLLWL,Traditional,USA Club Rugby,,31.00764640961172
 North Harbour Club Rugby,north_shore_prem,1712.158973386273,North Shore,New Zealand,North Shore,assets/logos/northshore_rugby.png,,,Vauxhall Sportsfields,https://www.northshorerugby.co.nz/,https://www.instagram.com/northshorerugbyclub/,https://www.facebook.com/northshorerugbyfootballclub/,,,13,12,0,1,WWWWL,,,,77.22896458295175
 North Harbour Club Rugby,massey_prem,1705.7824800289784,North Shore,New Zealand,Massey,assets/logos/massey_rugby.png,,,Moire Park,,,,,,14,12,0,2,WWWWW,,,,76.57701528798593
 North Harbour Club Rugby,north_shore_d2,1705.0415441738478,North Shore,New Zealand,North Shore D2,assets/logos/northshore_rugby.png,,,Vauxhall Sportsfields,https://www.northshorerugby.co.nz/,https://www.instagram.com/northshorerugbyclub/,https://www.facebook.com/northshorerugbyfootballclub/,,,15,15,0,0,WWWWW,,,,76.50042584772798
@@ -320,6 +588,24 @@ North Harbour Club Rugby,kumeu_prem,1375.2123971863589,North Shore,New Zealand,K
 North Harbour Club Rugby,silverdale_d2,1372.2474404097818,North Shore,New Zealand,Silverdale D2,assets/logos/silverdale_rugby.png,,,Silverdale WM Park,,,,,,14,2,0,12,LLLLL,,,,32.40102311310004
 North Harbour Club Rugby,glenfield_prem,1347.8956410170983,North Shore,New Zealand,Glenfield,assets/logos/glenfield.png,,,Kaipatiki Park,,,,,,14,2,0,12,LLWLL,Traditional,,,29.409390991940903
 North Harbour Club Rugby,helensville_prem,1287.6528881238237,North Shore,New Zealand,Helensville,assets/logos/helensville_rugby.png,,,Helensville RFC- Rugby Park,,,,,,12,0,0,12,LLLLL,,,,22.751995359869838
+Northern California Club Rugby D3,life_west_xv2,1617.3846289005876,,USA,Life West Gladiators XV 2,,,,,,,,,,12,11,0,1,WWWWL,Traditional,USA Club Rugby,,66.2782831303793
+Northern California Club Rugby D3,usa_rx_91223_prem,1575.810252327883,,USA,Marin,,,,,,,,,,10,6,0,4,WWLWL,Traditional,USA Club Rugby,,60.740062513560744
+Northern California Club Rugby D3,usa_rx_91210_prem,1565.4343672662824,,USA,BA Baracus,,,,,,,,,,9,5,0,4,LWWWL,Traditional,USA Club Rugby,,59.306981687146255
+Northern California Club Rugby D3,usa_rx_91227_prem,1538.8848856007191,,USA,Olde Gaels,,,,,,,,,,9,6,0,3,WWLWL,Traditional,USA Club Rugby,,55.57273621176156
+Northern California Club Rugby D3,usa_rx_91236_prem,1484.5726722267018,,USA,San Joaquin,,,,,,,,,,5,1,1,3,LDWLL,Traditional,USA Club Rugby,,47.781287058820915
+Northern California Club Rugby D3,silicon_valley_xv2,1478.4407473769304,,USA,Silicon Valley XV 2,,,,,,,,,,8,4,0,4,WLWLL,Traditional,USA Club Rugby,,46.90135025513653
+Northern California Club Rugby D3,usa_rx_91216_prem,1467.7856479016816,,USA,Colusa,,,,,,,,,,8,3,0,5,LLWWL,Traditional,USA Club Rugby,,45.377221922040626
+Northern California Club Rugby D3,usa_rx_91212_prem,1466.0601041862149,,USA,Berkeley,,,,,,,,,,10,4,0,6,LLLWW,Traditional,USA Club Rugby,,45.13113393801204
+Northern California Club Rugby D3,usa_rx_91235_prem,1418.9283892418528,,USA,SFGG,,,,,,,,,,8,2,0,6,LLLWL,Traditional,USA Club Rugby,,38.54009919334988
+Northern California Club Rugby D3,usa_rx_91231_prem,1414.5575634648667,,USA,Reno,,,,,,,,,,7,0,0,7,LLLLL,Traditional,USA Club Rugby,,37.945874626035746
+Northern California Club Rugby D4,usa_rx_91220_prem,1577.3160551755645,,USA,Fresno,,,,,,,,,,8,6,1,1,WDWWW,Traditional,USA Club Rugby,,60.94657285784474
+Northern California Club Rugby D4,usa_rx_91215_prem,1544.552794586611,,USA,Chico,,,,,,,,,,8,6,0,2,WWLWL,Traditional,USA Club Rugby,,56.37674821208754
+Northern California Club Rugby D4,sacramento_xv2,1536.7972273879468,,USA,Sacramento XV 2,,,,,,,,,,6,4,0,2,WLLWW,Traditional,USA Club Rugby,,55.275834870804424
+Northern California Club Rugby D4,usa_rx_105844_prem,1516.020873424144,,USA,Redding,,,,,,,,,,7,4,0,3,WLWWL,Traditional,USA Club Rugby,,52.30395628705949
+Northern California Club Rugby D4,usa_rx_91218_prem,1515.4273277732982,,USA,Fresno Golden Dogs,,,,,,,,,,6,2,1,3,WDLWL,Traditional,USA Club Rugby,,52.21871294117909
+Northern California Club Rugby D4,usa_rx_91234_prem,1483.7179538544967,,USA,SF Fog,,,,,,,,,,9,3,0,6,LLLWW,Traditional,USA Club Rugby,,47.658539048520424
+Northern California Club Rugby D4,usa_rx_91212_xv2,1434.153460756388,,USA,Berkeley XV 2,,,,,,,,,,7,2,0,5,LLWLL,Traditional,USA Club Rugby,,40.63576985530272
+Northern California Club Rugby D4,usa_rx_91225_prem,1393.7050964378207,,USA,Mendocino,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,35.16298594790772
 Otago Club Rugby,taieri_prem,1638.4741217634971,Dunedin,New Zealand,Taieri Eels,assets/logos/taieri.png,,,Peter Johnstone Park,,,,,,13,11,0,2,WWWWL,Traditional,,,68.93583245094369
 Otago Club Rugby,harbourhawks_prem,1629.2086586025403,Dunedin,New Zealand,Harbour Hawks,assets/logos/harbourhawks.png,,,Watson Park,https://harbourrugbyclub.co.nz/,,,,,15,9,0,6,LWWWW,Traditional,,,67.78229388561813
 Otago Club Rugby,kaikorai_prem,1594.6259798893743,Dunedin,New Zealand,Kaikorai Demons,assets/logos/Kaikourai Demons logo.png,,,Bishopscourt,https://xplorer.rugby/kaikorai-rugby-football-club,,,,,14,9,0,5,WWLWL,Traditional,,,63.29076172661262
@@ -329,14 +615,25 @@ Otago Club Rugby,dunedin_prem,1482.007674037941,Dunedin,New Zealand,Dunedin Shar
 Otago Club Rugby,green_island_prem,1468.6583203092719,Dunedin,New Zealand,Green Island Grizzlies,assets/logos/greenisland.png,,,Miller Park,https://girugby.co.nz/,,,,,13,6,0,7,LWLLL,Traditional,,,45.50176470979754
 Otago Club Rugby,alhambra_prem,1345.039545737579,Dunedin,New Zealand,Alhambra Union Broncos,assets/logos/alhambra.png,,,North Ground,https://www.sporty.co.nz/alhambraunion,https://www.instagram.com/alhambra_union,https://www.facebook.com/aubroncos/,,,11,2,0,9,LLWWL,Traditional,,,29.069230505700222
 Otago Club Rugby,zingari_prem,1295.4904942711821,Dunedin,New Zealand,Zingari Richmond Dragons,assets/logos/zingari.png,,,Montecillo Park,,,,,,12,1,0,11,LLLLL,Traditional,,,23.55467710131014
-PNW Rugby Premiership,seattle_orcas_prem,1667.290090482979,Seattle,USA,Seattle Orcas,assets/logos/seattle_orcas_rugby.png,,,Magnuson Park Field 5,,,,,,10,8,1,1,WWDWW,Traditional,,,72.37218871879138
-PNW Rugby Premiership,boise_united_prem,1598.504985659523,Boise,USA,Boise United,assets/logos/boise united rugby logo.png,,,Willow Lane Athletic Complex,,,,,,8,4,0,4,LWWLL,Traditional,,,63.80799548541189
-PNW Rugby Premiership,tsunami_prem,1545.6119334958523,Portland,USA,Eastside Tsunami,assets/logos/Eastside Tsunami Shield Logo.png,,,Lents Park,,,,,,2,1,0,1,LW,Traditional,,,56.526632641827206
-PNW Rugby Premiership,valley_kangaroos_prem,1523.2399410067023,Kent,USA,Valley Kangaroos,assets/logos/valley kangaroos.png,,,Pat Ryan Field,,,,,,1,0,0,1,L,Traditional,,,53.33951721737508
-PNW Rugby Premiership,chuckanut_bay_prem,1469.917797722383,Ferndale,USA,Chuckanut Bay Geoducks,assets/logos/Chuckanut Bay Geoducks.png,,,Chuckanut Bay Rugby Field,,,,,,2,0,0,2,LL,Traditional,,,45.68160894302385
-PNW Rugby Premiership,orsu_jesters_prem,1447.568803541925,West Linn,USA,Portland Jesters,assets/logos/Portland Jesters Rugby Club.png,,,Oregon Rugby Center,,,,,,1,0,1,0,D,Traditional,,,42.51130624122934
-PNW Rugby Premiership,tacoma_nomads_prem,1432.2848795246937,Tacoma,USA,Tacoma Nomads,assets/logos/Tacoma Nomads Rugby Crest.png,,,Portland Avenue Park,,,,,,2,0,0,2,LL,Traditional,,,40.37655516921412
-PNW Rugby Premiership,bend_roughriders_prem,1414.4085001406452,Bend,USA,Bend Roughriders,assets/logos/bend_roughriders_rugby.png,,,High Desert Middle School,,,,,,2,0,0,2,LL,Traditional,,,37.92567158338395
+PNW Rugby Premiership,seattle_orcas_prem,1715.2263484627488,Seattle,USA,Seattle Orcas,assets/logos/seattle_orcas_rugby.png,,,Magnuson Park Field 5,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,77.53798794326887
+PNW Rugby Premiership,usa_rx_91491_prem,1617.7310030213641,,USA,Portland Pigs,,,,,,,,,,6,6,0,0,WWWWW,Traditional,USA Club Rugby,,66.32283244029445
+PNW Rugby Premiership,clark_county_chiefs_prem,1601.1473594113368,Vancouver,USA,Clark County Chiefs,assets/logos/Clark County Chiefs Rugby Crest.png,,,Laurin Middle School,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,64.1585197902154
+PNW Rugby Premiership,boise_united_prem,1577.312406110649,Boise,USA,Boise United,assets/logos/boise united rugby logo.png,,,Willow Lane Athletic Complex,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,60.94607288464387
+PNW Rugby Premiership,bend_roughriders_prem,1556.3361733737072,Bend,USA,Bend Roughriders,assets/logos/bend_roughriders_rugby.png,,,High Desert Middle School,,,,,,5,4,0,1,WWWLW,Traditional,USA Club Rugby,,58.03711256355137
+PNW Rugby Premiership,valley_kangaroos_prem,1490.502455984374,Kent,USA,Valley Kangaroos,assets/logos/valley kangaroos.png,,,Pat Ryan Field,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,48.63353389892958
+PNW Rugby Premiership,chuckanut_bay_prem,1485.78347395344,Ferndale,USA,Chuckanut Bay Geoducks,assets/logos/Chuckanut Bay Geoducks.png,,,Chuckanut Bay Rugby Field,,,,,,3,1,0,2,LLW,Traditional,USA Club Rugby,,47.95521851926276
+PNW Rugby Premiership,usa_rx_105309_prem,1462.863178102541,,USA,Moscow,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,44.67584267496527
+PNW Rugby Premiership,tacoma_nomads_prem,1416.61502116772,Tacoma,USA,Tacoma Nomads,assets/logos/Tacoma Nomads Rugby Crest.png,,,Portland Avenue Park,,,,,,5,2,0,3,WLLWL,Traditional,USA Club Rugby,,38.22515294382939
+Pacific Northwest Club Rugby D3,usa_rx_91497_prem,1533.0255950140806,,USA,Spokane Razorbacks,,,,,,,,,,5,1,0,4,LLLLW,Traditional,USA Club Rugby,,54.73850216656965
+Pacific Northwest Club Rugby D3,usa_rx_91493_prem,1531.1519029944309,,USA,Salem\Eugene,,,,,,,,,,5,1,0,4,LWLLL,Traditional,USA Club Rugby,,54.47114394574792
+Pacific Northwest Club Rugby D3,usa_rx_91478_prem,1530.6094345604895,,USA,Budd Bay Buffaloes,,,,,,,,,,3,2,0,1,WWL,Traditional,USA Club Rugby,,54.3936899742705
+Pacific Northwest Club Rugby D3,usa_rx_105192_prem,1526.1812585390917,,USA,Snohomish Rhinos,,,,,,,,,,5,2,1,2,DLWWL,Traditional,USA Club Rugby,,53.760670367279346
+Pacific Northwest Club Rugby D3,usa_rx_91491_xv2,1482.482804969075,,USA,Portland Pigs XV 2,,,,,,,,,,7,3,1,3,WLWWL,Traditional,USA Club Rugby,,47.48120691091976
+Pacific Northwest Club Rugby D3,usa_rx_91494_prem,1361.5129019085923,,USA,Seattle Quake,,,,,,,,,,5,1,0,4,LWLLL,Traditional,USA Club Rugby,,31.062567968522888
+Pacific Northwest Club Rugby D4,usa_rx_91490_prem,1517.2507473078183,,USA,Portland Lumberjacks,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,52.48054401812084
+Pacific Northwest Club Rugby D4,usa_rx_105192_xv2,1517.039603322859,,USA,Snohomish Rhinos XV 2,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,52.4502318333121
+Pacific Northwest Club Rugby D4,usa_rx_91484_prem,1514.4052211454496,,USA,Eastside Axemen,,,,,,,,,,3,2,0,1,WWL,Traditional,USA Club Rugby,,52.071890867436075
+Pacific Northwest Club Rugby D4,usa_rx_91494_xv2,1407.6996024420635,,USA,Seattle Quake XV 2,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,37.020818595405586
 QPR Hospital Cup,brothersbrisbane_prem,1738.0212756354983,Brisbane,Australia,Brothers,assets/logos/Brothers Rugby.png,,,Brothers Rugby Club Crosby Park,https://brothersrugby.com/,,,,,18,16,1,1,WWLWW,Traditional,,,79.7406100117483
 QPR Hospital Cup,westbrisbane_prem,1582.1490121522609,Brisbane,Australia,Wests Bulldogs,assets/logos/west_brisbane.png,,,Sci-Fleet Stadium,,,,,,19,10,2,7,LWWWL,Traditional,,,61.606701450158006
 QPR Hospital Cup,bonduniversity_prem,1530.5593906113097,Gold Coast,Australia,Bond University Bullsharks,assets/logos/bond_university.png,,,Bond University,https://bond.edu.au/rugby,https://www.instagram.com/bonduniversityrugby,https://www.facebook.com/bonduniversityrugby/,,,16,7,0,9,LLWWL,Traditional,,,54.38654359234555
@@ -346,12 +643,31 @@ QPR Hospital Cup,northbrisbane_prem,1495.9923647415828,Brisbane,Australia,Norths
 QPR Hospital Cup,southbrisbane_prem,1479.8648611493188,Brisbane,Australia,Souths Magpies,assets/logos/south_brisbane.png,,,Souths Rugby Club,,,,,,16,7,0,9,LWLWW,Traditional,,,47.105560303947854
 QPR Hospital Cup,gps_prem,1354.8999111446517,Brisbane,Australia,GPS Gallopers,assets/logos/gps.png,,,GPS Rugby Union Club,https://gpsrugby.com.au/,,,,,16,4,0,12,LLLLL,Traditional,,,30.25333343070623
 QPR Hospital Cup,sunnybank_prem,1332.7597588215713,Brisbane,Australia,Sunnybank Dragons,assets/logos/sunnybank.png,,,Sunnybank Rugby Club,,,,,,16,3,0,13,LWLLL,Traditional,,,27.633549285488535
-SCRFU SoCal D1,ombac_prem,1692.2658093272655,San Diego,USA,Old Mission Beach,assets/logos/OMAC rugby logo.png,,,"Robb Field, Ocean Beach",https://ombacrugby.org/,,,,,12,9,1,2,LWWLW,Traditional,,,75.15266297347763
-SCRFU SoCal D1,belmont_shore_prem,1626.8085937430792,Long Beach,USA,Belmont Shore,assets/logos/belmontshorelogo.png,,,Long Beach State Rugby Field,https://www.belmontshorerfc.com/,,https://www.facebook.com/BelmontShoreRFC/,,,12,10,1,1,WWWWL,Traditional,,,67.47984575288564
-SCRFU SoCal D1,eagle_rock_prem,1512.9034277329956,Sun Valley,USA,Eagle Rock,assets/logos/eagle_rocklogo.png,,,Van Nuys/Sherman Oaks Recreation Center,,,,,,11,6,0,5,WWLWW,Traditional,,,51.8560992219567
-SCRFU SoCal D1,santa_monica_prem,1412.3534478636225,Santa Monica,USA,Santa Monica,assets/logos/santa_monicalogo.png,,,,,,,,,10,3,0,7,LLLWL,Traditional,,,37.64757290067786
-SCRFU SoCal D1,old_aztecs_prem,1406.2972466325782,San Diego,USA,Old Aztecs,assets/logos/old_aztecslogo.png,,,"Robb Field, Ocean Beach",,,,,,11,3,0,8,LWLLL,Traditional,,,36.832800438634614
-SCRFU SoCal D1,oceanside_prem,1393.3714747004597,San Diego,USA,Oceanside Chiefs,assets/logos/oceanside_chiefslogo.png,,,SoCal Sports Complex,https://xplorer.rugby/oceanside-rugby,,https://www.facebook.com/oceansiderugby/,,,10,1,0,9,LLLLL,Traditional,,,35.119214095561084
+Rocky Mountain Club Rugby D2,usa_rx_93063_prem,1591.2369710134358,,USA,Gentlemen of Aspen,,,,,,,,,,6,4,0,2,WWLWL,Traditional,USA Club Rugby,,62.83634133174384
+Rocky Mountain Club Rugby D2,usa_rx_93068_prem,1567.8943950089383,,USA,Park City Haggis,,,,,,,,,,6,4,0,2,WLWWW,Traditional,USA Club Rugby,,59.64828631035509
+Rocky Mountain Club Rugby D2,usa_rx_93059_prem,1567.497444414277,,USA,Denver Barbarians,,,,,,,,,,6,4,0,2,LWLWW,Traditional,USA Club Rugby,,59.593275546235695
+Rocky Mountain Club Rugby D2,usa_rx_93065_prem,1468.1723568174655,,USA,Denver Water Dogs,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,45.43240375033053
+Rocky Mountain Club Rugby D3,usa_rx_93051_prem,1587.8867195035234,,USA,Boulder RFC,,,,,,,,,,6,6,0,0,WWWWW,Traditional,USA Club Rugby,,62.38487494080049
+Rocky Mountain Club Rugby D3,usa_rx_93076_prem,1574.4431287525185,,USA,Queen City Rams RFC,,,,,,,,,,5,4,0,1,WLWWW,Traditional,USA Club Rugby,,60.552237557931576
+Rocky Mountain Club Rugby D3,usa_rx_93071_prem,1547.1385635838942,,USA,Littleton Scots,,,,,,,,,,5,2,0,3,WWLLL,Traditional,USA Club Rugby,,56.74246377701265
+Rocky Mountain Club Rugby D3,usa_rx_93061_prem,1542.9103354538793,,USA,Denver Highlanders,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,56.14408538096384
+Rocky Mountain Club Rugby D3,usa_rx_93056_prem,1527.1973867367506,,USA,Colorado Springs Grizzlies,,,,,,,,,,5,2,0,3,LWWLL,Traditional,USA Club Rugby,,53.90604333107449
+Rocky Mountain Club Rugby D3,usa_rx_93073_prem,1504.405709204622,,USA,Northern Colorado Flamingos RFC,,,,,,,,,,5,4,0,1,LWWWW,Traditional,USA Club Rugby,,50.633998539440405
+Rocky Mountain Club Rugby D3,usa_rx_9900821_prem,1457.557240758413,,USA,Scalliwags Rugby Club,,,,,,,,,,5,1,0,4,LLLLW,Traditional,USA Club Rugby,,43.92219909914699
+Rocky Mountain Club Rugby D3,usa_rx_93060_prem,1324.6587096596834,,USA,Denver Harlequins,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,26.710793677396815
+Rocky Mountain Club Rugby D4,usa_rx_93056_xv2,1593.9504889000264,,USA,Colorado Springs Grizzlies XV 2,,,,,,,,,,5,4,0,1,WLWWW,Traditional,USA Club Rugby,,63.20037286677127
+Rocky Mountain Club Rugby D4,usa_rx_93073_xv2,1544.9479788229692,,USA,Northern Colorado Flamingos RFC XV 2,,,,,,,,,,5,4,0,1,WWWWL,Traditional,USA Club Rugby,,56.4326866308299
+Rocky Mountain Club Rugby D4,usa_rx_93071_xv2,1510.3242019871716,,USA,Littleton Scots XV 2,,,,,,,,,,5,3,0,2,WLWLW,Traditional,USA Club Rugby,,51.48533493798572
+Rocky Mountain Club Rugby D4,usa_rx_93055_prem,1465.5817898156172,,USA,Colorado Rush RFC,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,45.06296086588335
+Rocky Mountain Club Rugby D4,usa_rx_93076_xv2,1448.8930633884393,,USA,Queen City Rams RFC XV 2,,,,,,,,,,4,1,0,3,LWLL,Traditional,USA Club Rugby,,42.697713014851374
+Rocky Mountain Club Rugby D4,usa_rx_93051_xv2,1447.842083226469,,USA,Boulder RFC XV 2,,,,,,,,,,5,4,0,1,WWWWL,Traditional,USA Club Rugby,,42.5497566544753
+Rocky Mountain Club Rugby D4,usa_rx_93065_xv2,1411.4949820809138,,USA,Denver Water Dogs XV 2,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,37.53164095431361
+SCRFU SoCal D1,ombac_prem,1704.506286139715,San Diego,USA,Old Mission Beach,assets/logos/OMAC rugby logo.png,,,"Robb Field, Ocean Beach",https://ombacrugby.org/,,,,,13,9,1,3,WWLWL,Traditional,USA Club Rugby,,76.4449891755283
+SCRFU SoCal D1,belmont_shore_prem,1668.503747628442,Long Beach,USA,Belmont Shore,assets/logos/belmontshorelogo.png,,,Long Beach State Rugby Field,https://www.belmontshorerfc.com/,,https://www.facebook.com/BelmontShoreRFC/,,,13,10,1,2,WWWLL,Traditional,USA Club Rugby,,72.5116616294784
+SCRFU SoCal D1,eagle_rock_prem,1502.9383411862104,Sun Valley,USA,Eagle Rock,assets/logos/eagle_rocklogo.png,,,Van Nuys/Sherman Oaks Recreation Center,,,,,,11,6,0,5,WWLWW,Traditional,USA Club Rugby,,50.422851206961056
+SCRFU SoCal D1,santa_monica_prem,1427.9897994571836,Santa Monica,USA,Santa Monica,assets/logos/santa_monicalogo.png,,,,,,,,,10,3,0,7,LLLWL,Traditional,USA Club Rugby,,39.78278399566812
+SCRFU SoCal D1,old_aztecs_prem,1415.0557658435205,San Diego,USA,Old Aztecs,assets/logos/old_aztecslogo.png,,,"Robb Field, Ocean Beach",,,,,,11,3,0,8,LWLLL,Traditional,USA Club Rugby,,38.01342792823042
+SCRFU SoCal D1,oceanside_prem,1406.9862421240828,San Diego,USA,Oceanside Chiefs,assets/logos/oceanside_chiefslogo.png,,,SoCal Sports Complex,https://xplorer.rugby/oceanside-rugby,,https://www.facebook.com/oceansiderugby/,,,10,1,0,9,LLLLL,Traditional,USA Club Rugby,,36.92512659037259
 SEC Rugby Conference,memphis_uni,2199.1321001158017,Memphis,USA,University of Memphis Tigers,assets/logos/university_of_memphis_tigers.png,,,,,,,,,8,8,0,0,WWWWW,University,,University of Memphis,98.24419354338951
 SEC Rugby Conference,south_carolina_uni,2125.6959474139207,Columbia,USA,University of South Carolina Gamecocks,assets/logos/university_of_south_carolina_gamecocks.png,,,,,,,,,9,7,0,2,WWWLW,University,NCR,University of South Carolina,97.34494491945335
 SEC Rugby Conference,georgia_tech_uni,2113.6763305284862,Atlanta,USA,Georgia Tech Yellow Jackets,assets/logos/georgia_tech_yellow_jackets.png,,,,,,,,,7,6,0,1,WWWWL,University,NCR,,97.16013761776087
@@ -390,6 +706,99 @@ SRU Shute Shield,two_blues_prem,1409.445955035203,Sydney,Australia,Two Blues,ass
 SRU Shute Shield,wildfires_prem,1379.0311379406583,Newcastle,Australia,Hunter Wildfires,assets/logos/wildfires.png,,,Newcastle No. 2 Sportsground,https://hunterwildfires.com/,,,,,18,5,0,13,LLLLL,Traditional,,,33.26213663911727
 SRU Shute Shield,westharbour_prem,1318.1746514391702,Sydney,Australia,West Harbour,assets/logos/west_harbour.png,,,Concord Oval,,,,,,18,4,0,14,WLLWL,Traditional,,,25.986490263629264
 SRU Shute Shield,southern_districts_prem,1228.3499522766044,Sydney,Australia,Southern Districts,assets/logos/southern_districts.png,,,Forshaw Rugby Park,,,,,,18,0,0,18,LLLLL,Traditional,,,17.311015297805753
+Southern California Club Rugby D2,belmont_shore_xv2,1697.39980175273,,USA,Belmont Shore XV 2,,,,,,,,,,14,13,0,1,WWWWL,Traditional,USA Club Rugby,,75.70041926036744
+Southern California Club Rugby D2,usa_rx_93103_prem,1621.8328470478812,,USA,SLO,,,,,,,,,,9,6,0,3,WWWLL,Traditional,USA Club Rugby,,66.84817518350648
+Southern California Club Rugby D2,usa_rx_93091_prem,1612.6212796956074,,USA,LARC,,,,,,,,,,11,9,0,2,LWWWL,Traditional,USA Club Rugby,,65.66273143399825
+Southern California Club Rugby D2,usa_rx_93110_prem,1519.9007466232606,,USA,Ventura County,,,,,,,,,,9,4,0,5,LWLWW,Traditional,USA Club Rugby,,52.86081967401244
+Southern California Club Rugby D2,usa_rx_93088_prem,1518.14084710418,,USA,Beach Cities,,,,,,,,,,10,5,0,5,LWWWL,Traditional,USA Club Rugby,,52.60830788353216
+Southern California Club Rugby D2,usa_rx_93104_prem,1493.6392182872225,,USA,Grunion Rugby,,,,,,,,,,9,4,1,4,WWDLL,Traditional,USA Club Rugby,,49.084712186450204
+Southern California Club Rugby D2,usa_rx_93102_prem,1459.272310914285,,USA,San Fernando,,,,,,,,,,9,4,1,4,LLDLW,Traditional,USA Club Rugby,,44.16551460301258
+Southern California Club Rugby D2,usa_rx_93098_prem,1385.2766334406917,,USA,Pasadena,,,,,,,,,,9,1,0,8,LLWLL,Traditional,USA Club Rugby,,34.06495866975041
+Southern California Club Rugby D2,usa_rx_93092_prem,1355.9776879351016,,USA,Gurkhas,,,,,,,,,,8,1,0,7,LWLLL,Traditional,USA Club Rugby,,30.384406119386522
+Southern California Club Rugby D2,usa_rx_93089_prem,1324.6347880784003,,USA,Kern County,,,,,,,,,,9,1,0,8,LLLLL,Traditional,USA Club Rugby,,26.70809805867082
+Southern California Club Rugby D3,usa_rx_105788_prem,1586.9229563433498,,USA,Fullerton Dead Elephants,,,,,,,,,,7,6,0,1,WWWWL,Traditional,USA Club Rugby,,62.25459869717444
+Southern California Club Rugby D3,usa_rx_93108_prem,1575.5816848794602,,USA,South LA Soul,,,,,,,,,,9,6,0,3,WWWWL,Traditional,USA Club Rugby,,60.70868227591648
+Southern California Club Rugby D3,usa_rx_93100_prem,1490.3111696156634,,USA,Riverside,,,,,,,,,,6,2,1,3,DWLLL,Traditional,USA Club Rugby,,48.606026554961915
+Southern California Club Rugby D3,usa_rx_93109_prem,1474.0244095172043,,USA,Temecula,,,,,,,,,,7,4,1,2,WWWWL,Traditional,USA Club Rugby,,46.26876151458855
+Southern California Club Rugby D3,usa_rx_105402_prem,1469.2702537775833,,USA,WC Marines,,,,,,,,,,4,1,0,3,LWLL,Traditional,USA Club Rugby,,45.589130006417385
+Southern California Club Rugby D3,usa_rx_93090_prem,1344.4587201139939,,USA,LA Rebellion,,,,,,,,,,5,1,0,4,LLWLL,Traditional,USA Club Rugby,,29.000339036689077
+Southern California Club Rugby D3,usa_rx_93101_prem,1322.0619190659672,,USA,SD Armada,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,26.419183904241393
+Southwest Club Rugby D2,usa_rx_93127_prem,1582.5358178588526,,USA,Red Mountain Warthogs,,,,,,,,,,9,6,0,3,WWLLL,Traditional,USA Club Rugby,,61.65935401711596
+Southwest Club Rugby D2,usa_rx_93130_prem,1581.0671920162813,,USA,Scottsdale Blues,,,,,,,,,,10,8,0,2,WWWWL,Traditional,USA Club Rugby,,61.45929830217349
+Southwest Club Rugby D2,usa_rx_93134_prem,1553.0413822937974,,USA,Las Vegas Irish,,,,,,,,,,8,4,1,3,WLWDW,Traditional,USA Club Rugby,,57.57451406132745
+Southwest Club Rugby D2,usa_rx_93131_prem,1499.3592857117558,,USA,Tempe Old Devils,,,,,,,,,,8,1,0,7,LLLLL,Traditional,USA Club Rugby,,49.90779390646338
+Southwest Club Rugby D3,usa_rx_93115_prem,1609.2254925776124,,USA,New Mexico Brujos,,,,,,,,,,11,9,0,2,WWWWL,Traditional,USA Club Rugby,,65.22065364590458
+Southwest Club Rugby D3,usa_rx_93130_xv2,1545.243930697283,,USA,Scottsdale Blues XV 2,,,,,,,,,,7,5,0,2,WWLWL,Traditional,USA Club Rugby,,56.47456797401555
+Southwest Club Rugby D3,usa_rx_93119_prem,1542.6958080624663,,USA,Landsharks,,,,,,,,,,6,5,0,1,WWWWW,Traditional,USA Club Rugby,,56.113676283454474
+Southwest Club Rugby D3,usa_rx_93116_prem,1530.2090954667744,,USA,Phoenix Camelback,,,,,,,,,,9,4,2,3,WDLWL,Traditional,USA Club Rugby,,54.33651566322766
+Southwest Club Rugby D3,usa_rx_93117_prem,1528.6260508685225,,USA,El Paso,,,,,,,,,,8,5,0,3,LWWWL,Traditional,USA Club Rugby,,54.11032309574283
+Southwest Club Rugby D3,usa_rx_93123_prem,1494.629628043311,,USA,Phoenix Rugby,,,,,,,,,,6,1,1,4,DLLWL,Traditional,USA Club Rugby,,49.227202894955845
+Southwest Club Rugby D3,usa_rx_93129_prem,1487.937156070726,,USA,Santa Fe Santos,,,,,,,,,,8,4,0,4,WLLWL,Traditional,USA Club Rugby,,48.264714425071304
+Southwest Club Rugby D3,usa_rx_93134_xv2,1466.3603950095617,,USA,Las Vegas Irish XV 2,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,45.173943071165745
+Southwest Club Rugby D3,usa_rx_93133_prem,1437.369690988792,,USA,Tucson Magpies Rugby Club,,,,,,,,,,7,1,0,6,LLLLL,Traditional,USA Club Rugby,,41.08315063722644
+Southwest Club Rugby D3,usa_rx_93113_prem,1410.201408546653,,USA,Albuquerque Aardvarks,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,37.35721968869557
+Southwest Club Rugby D3,usa_rx_93124_prem,1398.8606883966493,,USA,Phoenix Storm,,,,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,35.842545520817424
+Texas Club Rugby D1,usa_rx_93138_prem,1727.033220195365,,USA,Austin Blacks,,,,,,,,,,9,8,0,1,WWWWL,Traditional,USA Club Rugby,,78.69953378735724
+Texas Club Rugby D1,usa_rx_93145_prem,1594.6012752893491,,USA,Dallas Reds,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,63.28745759431873
+Texas Club Rugby D1,usa_rx_93144_prem,1520.5726722267018,,USA,Dallas Quins,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,52.95719019612979
+Texas Club Rugby D1,usa_rx_93139_prem,1520.5726722267018,,USA,Austin Huns,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,52.95719019612979
+Texas Club Rugby D2,usa_rx_93138_xv2,1637.1732775023165,,USA,Austin Blacks XV 2,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,68.7752493034306
+Texas Club Rugby D2,usa_rx_93154_prem,1634.0327530999937,,USA,HURT,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,68.38570777411233
+Texas Club Rugby D2,usa_rx_93168_prem,1599.7433231943608,,USA,San Antonio,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,63.97245286734926
+Texas Club Rugby D2,usa_rx_93145_xv2,1504.2957973422124,,USA,Dallas Reds XV 2,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,50.61818343121097
+Texas Club Rugby D2,usa_rx_93153_prem,1485.7491367413816,,USA,HARC,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,47.950285281639836
+Texas Club Rugby D2,usa_rx_93139_xv2,1479.4273277732982,,USA,Austin Huns XV 2,,,,,,,,,,3,1,0,2,LLW,Traditional,USA Club Rugby,,47.04280980387021
+Texas Club Rugby D2,usa_rx_93171_prem,1475.8284251678726,,USA,Woodlands,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,46.52703221040512
+Texas Club Rugby D2,usa_rx_93149_prem,1448.3627668532274,,USA,Fort Worth,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,42.62304167907355
+Texas Club Rugby D3,usa_rx_93138_xv3,1697.0086072459933,,USA,Austin Blacks XV 3,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,75.65897191251548
+Texas Club Rugby D3,usa_rx_93154_xv2,1579.9278703041612,,USA,HURT XV 2,,,,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,61.30383272387936
+Texas Club Rugby D3,usa_rx_93152_prem,1574.2986654007832,,USA,Houston Arrows,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,60.53237185021803
+Texas Club Rugby D3,usa_rx_93161_prem,1560.942587451088,,USA,OKC Legion,,,,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,58.68148932489809
+Texas Club Rugby D3,usa_rx_93169_prem,1550.8635386848048,,USA,Shreveport,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,57.26800282567975
+Texas Club Rugby D3,usa_rx_93141_prem,1529.5307258951495,,USA,BARC,,,,,,,,,,3,1,0,2,WLL,Traditional,USA Club Rugby,,54.239608498383255
+Texas Club Rugby D3,usa_rx_91413_prem,1528.5226389529546,,USA,Arkansas Gryphons,,,,,,,,,,3,1,0,2,LWL,Traditional,USA Club Rugby,,54.09554113579818
+Texas Club Rugby D3,usa_rx_93143_prem,1523.3779865234972,,USA,DARC,,,,,,,,,,3,2,0,1,WLW,Traditional,USA Club Rugby,,53.35929441553352
+Texas Club Rugby D3,usa_rx_93144_xv2,1519.6902277399265,,USA,Dallas Quins XV 2,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,52.830621708951135
+Texas Club Rugby D3,usa_rx_93168_xv2,1507.2124869874265,,USA,San Antonio XV 2,,,,,,,,,,4,2,0,2,WLWL,Traditional,USA Club Rugby,,51.03781123834223
+Texas Club Rugby D3,usa_rx_93139_xv3,1489.6214289767588,,USA,Austin Huns XV 3,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,48.50684767005024
+Texas Club Rugby D3,usa_rx_93150_prem,1459.6110653727014,,USA,Galveston,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,44.213606931696496
+Texas Club Rugby D3,usa_rx_93145_xv3,1446.375111938196,,USA,Dallas Reds XV 3,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,42.34346078194763
+Texas Club Rugby D3,usa_rx_93157_prem,1445.5629697190966,,USA,Little Rock,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,42.22936581455976
+Texas Club Rugby D4,usa_rx_105372_prem,1642.1483341071544,,USA,Collin County Copperheads,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,69.3869323041895
+Texas Club Rugby D4,usa_rx_93171_xv2,1609.8853458237788,,USA,Woodlands XV 2,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,65.30676453696896
+Texas Club Rugby D4,usa_rx_93142_prem,1592.1848370762586,,USA,Corpus Christi Crabs,,,,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,62.963670199068495
+Texas Club Rugby D4,usa_rx_93138_xv4,1548.7709630693819,,USA,Austin Blacks XV 4,,,,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,56.972965326620454
+Texas Club Rugby D4,usa_rx_93152_xv2,1525.1231756518312,,USA,Houston Arrows XV 2,,,,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,53.6092271809622
+Texas Club Rugby D4,usa_rx_93149_xv2,1512.8534782938905,,USA,Fort Worth XV 2,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,51.84892078735805
+Texas Club Rugby D4,usa_rx_9900264_prem,1508.16516405945,,USA,Laredo,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,51.17484528118542
+Texas Club Rugby D4,usa_rx_93160_prem,1503.5344788784214,,USA,McAllen,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,50.50863485232037
+Texas Club Rugby D4,usa_rx_93156_prem,1493.7574581156143,,USA,Las Colinas,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,49.101722668806715
+Texas Club Rugby D4,usa_rx_105718_prem,1488.1281429686371,,USA,Cy-Fair,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,48.29216706447111
+Texas Club Rugby D4,usa_rx_93141_xv2,1485.9662309979146,,USA,BARC XV 2,,,,,,,,,,3,1,0,2,LLW,Traditional,USA Club Rugby,,47.9814759476482
+Texas Club Rugby D4,usa_rx_93136_prem,1482.250770793901,,USA,Alamo City,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,47.44790037518136
+Texas Club Rugby D4,usa_rx_93148_prem,1470.1142856276283,,USA,Old Skool,,,,,,,,,,5,2,0,3,LWLWL,Traditional,USA Club Rugby,,45.709676264964195
+Texas Club Rugby D4,usa_rx_105717_prem,1439.3489564158115,,USA,Waco Wombats,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,41.3592082538593
+Texas Club Rugby D4,usa_rx_9900197_prem,1430.7894515751711,,USA,Spartans,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,40.16949087881822
+Texas Club Rugby D4,usa_rx_93147_prem,1429.0962781587777,,USA,Denton,,,,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,39.93546881235085
+True South Club Rugby D2,usa_rx_91471_prem,1589.664829247923,,USA,New Orleans Rugby,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,62.62475939174122
+True South Club Rugby D2,usa_rx_91468_prem,1560.7204429858793,,USA,Nashville,,,,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,58.650480512167064
+True South Club Rugby D2,usa_rx_91444_prem,1446.8294651159154,,USA,Birmingham Vulcans,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,42.40732695873971
+True South Club Rugby D3,usa_rx_91471_xv2,1638.6106565358623,,USA,New Orleans Rugby XV 2,,,,,,,,,,10,9,0,1,WWWWL,Traditional,USA Club Rugby,,68.95266070499407
+True South Club Rugby D3,usa_rx_91458_prem,1587.3513208158156,,USA,Knoxville Possums,,,,,,,,,,6,4,0,2,WWLLW,Traditional,USA Club Rugby,,62.31252465058773
+True South Club Rugby D3,usa_rx_91453_prem,1561.153441979886,,USA,Huntsville Rugby,,,,,,,,,,7,5,0,2,WWWWL,Traditional,USA Club Rugby,,58.71091582443426
+True South Club Rugby D3,usa_rx_91474_prem,1551.2029693898253,,USA,Pensacola Aviators,,,,,,,,,,4,2,0,2,LWWL,Traditional,USA Club Rugby,,57.31581188997815
+True South Club Rugby D3,usa_rx_91446_prem,1528.074190929074,,USA,Chattanooga Rugby,,,,,,,,,,6,4,0,2,WWWWL,Traditional,USA Club Rugby,,54.0314305373557
+True South Club Rugby D3,usa_rx_91462_prem,1525.2703081687316,,USA,Memphis Blues,,,,,,,,,,7,4,0,3,LWWLL,Traditional,USA Club Rugby,,53.63029027729384
+True South Club Rugby D3,usa_rx_91449_prem,1489.4480618451487,,USA,Crescent City Blues,,,,,,,,,,3,1,0,2,WLL,Traditional,USA Club Rugby,,48.481920757795535
+True South Club Rugby D3,usa_rx_105719_prem,1486.7647902992962,,USA,Wiregrass Flyers,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,48.09622101716932
+True South Club Rugby D3,usa_rx_91465_prem,1482.5073064276578,,USA,Montgomery Yellowhammers,,,,,,,,,,5,2,0,3,LWLLW,Traditional,USA Club Rugby,,47.48472401860226
+True South Club Rugby D3,usa_rx_91473_prem,1472.4741756652882,,USA,Panama City Hurricanes,,,,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,46.046982640155576
+True South Club Rugby D3,usa_rx_91447_prem,1443.8557668581057,,USA,Clarksville Headhunters,,,,,,,,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,41.98979853319405
+True South Club Rugby D3,usa_rx_91334_xv2,1438.3376633526273,,USA,Atlanta Old White XV 2,,,,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,41.218089368619836
+True South Club Rugby D3,usa_rx_91472_prem,1437.1287838037222,,USA,Okaloosa Rugby,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,41.04958808821731
+True South Club Rugby D4,usa_rx_91441_prem,1518.3946881342965,,USA,Baton Rouge,,,,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,52.64473773815521
+True South Club Rugby D4,usa_rx_91442_prem,1497.972400334957,,USA,Battleship,,,,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,49.708208264876006
+True South Club Rugby D4,usa_rx_9900253_prem,1483.6329115307465,,USA,Voodoo Rugby,,,,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,47.64632745345183
 USA Collegiate Rugby,montana_uni,2068.0787356467035,Missoula,USA,University of Montana Grizzlies,assets/logos/university_of_montana_grizzlies.png,,,,,,,,,1,1,0,0,W,University,NCR,University of Montana Grizzlies,96.33895479723417
 USA Collegiate Rugby,montana_state_uni,2026.9333911933,Bozeman,USA,Montana State University Bobcats,assets/logos/montana_state_university_bobcats.png,,,,,,,,,1,0,0,1,L,University,NCR,Montana State University Bobcats,95.40548306284569
 Wellington Club Rugby,petone_prem,1741.097107744183,Lower Hutt,New Zealand,Petone,assets/logos/petone.png,,,Petone Recreation Ground,,,,,,16,14,0,2,WWLWW,Traditional,,,80.02514260871268
