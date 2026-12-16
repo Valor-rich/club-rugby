@@ -1,0 +1,1773 @@
+{
+  "source": "Michigan rugby results archive, user supplied",
+  "new": [
+    {
+      "id": "MICH-2019-11-08-michigan_xv2_uni-usa_rx_91111_prem",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2019-11-02-michigan_xv2_uni-indiana_xv2_uni",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2019-10-11-ohio_state_xv2_uni-michigan_xv2_uni",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2019-10-04-michigan_xv2_uni-usa_rx_91111_prem",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2019-09-21-minnesota_xv2_uni-michigan_xv2_uni",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2019-09-07-michigan_uni-central_michigan_uni",
+      "year": 2019,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2019-09-07-michigan_xv2_uni-central_michigan_xv2_uni",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2019-09-07-michigan_xv2_uni-michigan_state_uni",
+      "year": 2019,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-11-16-michigan_uni-lindenwood_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-10-27-ohio_state_xv2_uni-michigan_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-10-13-michigan_xv2_uni-illinois_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-09-29-wisconsin_xv2_uni-michigan_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-09-22-michigan_xv2_uni-purdue_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-09-07-michigan_uni-bowling_green_uni",
+      "year": 2018,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2018-08-25-michigan_uni-wilfrid_laurier_uni",
+      "year": 2018,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2018-04-14-jackson_finians_prem-michigan_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-04-07-usa_rx_91099_prem-michigan_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-03-31-michigan_xv2_uni-oakland_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-03-24-eastside_michigan_prem-michigan_xv2_uni",
+      "year": 2018,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2018-03-17-michigan_uni-central_michigan_uni",
+      "year": 2018,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2018-03-17-michigan_uni-oakland_uni",
+      "year": 2018,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2018-03-17-michigan_uni-western_michigan_uni",
+      "year": 2018,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2018-03-17-michigan_uni-eastern_michigan_uni",
+      "year": 2018,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2017-11-04-michigan_xv2_uni-indiana_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-10-28-michigan_xv2_uni-ohio_state_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-10-21-illinois_xv2_uni-michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-10-14-minnesota_xv2_uni-michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-10-06-michigan_xv2_uni-michigan_state_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-09-30-purdue_xv2_uni-michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-09-15-michigan_uni-grand_valley_state_uni",
+      "year": 2017,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2017-09-08-davenport_uni-michigan_uni",
+      "year": 2017,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2017-09-08-davenport_xv2_uni-michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-09-02-michigan_uni-western_michigan_uni",
+      "year": 2017,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2017-09-02-michigan_xv2_uni-western_michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-04-22-michigan_xv2_uni-eastern_michigan_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-04-22-michigan_xv2_uni-oakland_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-04-22-michigan_xv2_uni-oakland_uni-15-35",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-04-15-oakland_uni-michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-04-01-usa_rx_91107_prem-michigan_xv2_uni",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-03-25-michigan_uni-jackson_finians_prem",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2017-03-18-michigan_uni-usa_rx_91099_prem",
+      "year": 2017,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-11-12-michigan_uni-wisconsin_uni",
+      "year": 2016,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2016-11-12-michigan_xv2_uni-wisconsin_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-29-ohio_state_xv2_uni-michigan_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-22-michigan_xv2_uni-illinois_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-22-michigan_xv3_uni-john_carroll_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-15-michigan_xv2_uni-michigan_state_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-15-michigan_xv3_uni-oakland_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-08-indiana_xv2_uni-michigan_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-10-01-iowa_uni-michigan_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-09-17-michigan_xv2_uni-minnesota_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-09-17-michigan_xv3_uni-eastern_michigan_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-09-02-michigan_uni-notre_dame_uni",
+      "year": 2016,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2016-09-02-michigan_xv2_uni-notre_dame_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-04-16-jackson_finians_prem-michigan_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-04-02-bowling_green_uni-michigan_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-03-26-michigan_uni-eastern_michigan_uni",
+      "year": 2016,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2016-03-26-michigan_uni-grand_valley_state_uni",
+      "year": 2016,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2016-03-26-michigan_uni-oakland_uni",
+      "year": 2016,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2016-03-26-michigan_uni-calvin_uni",
+      "year": 2016,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2016-03-19-wheeling_uni-michigan_xv2_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2016-03-12-michigan_xv2_uni-oakland_uni",
+      "year": 2016,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-11-07-michigan_xv2_uni-ohio_state_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-11-07-michigan_xv3_uni-eastern_michigan_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-10-31-illinois_xv2_uni-michigan_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-10-24-michigan_xv2_uni-iowa_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-10-10-minnesota_xv2_uni-michigan_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-10-03-michigan_xv2_uni-indiana_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-09-26-michigan_state_xv2_uni-michigan_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-09-12-notre_dame_uni-michigan_uni",
+      "year": 2015,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2015-09-12-notre_dame_xv2_uni-michigan_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-09-05-michigan_xv2_uni-capital_city_crisis_prem",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-09-04-michigan_uni-humber_uni",
+      "year": 2015,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2015-04-18-detroit_tradesmen_prem-michigan_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-04-04-michigan_xv2_uni-calvin_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-03-28-michigan_xv2_uni-illinois_state_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-03-21-western_michigan_uni-michigan_xv2_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2015-03-14-michigan_xv2_uni-grand_valley_state_uni",
+      "year": 2015,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-11-22-michigan_uni-kutztown_uni",
+      "year": 2014,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2014-11-15-michigan_uni-iowa_uni",
+      "year": 2014,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2014-11-15-michigan_xv2_uni-wisconsin_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-11-08-ohio_state_xv2_uni-michigan_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-11-08-ohio_state_xv2_uni-michigan_xv3_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-10-25-michigan_xv2_uni-purdue_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-10-25-michigan_xv3_uni-spring_arbor_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-10-18-indiana_xv2_uni-michigan_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-10-11-michigan_xv2_uni-michigan_state_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-10-04-michigan_xv2_uni-wisconsin_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-09-27-calvin_uni-michigan_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-09-05-notre_dame_uni-michigan_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-08-30-wheeling_uni-michigan_uni",
+      "year": 2014,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2014-08-30-wheeling_xv2_uni-michigan_xv2_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-04-12-michigan_xv2_uni-oakland_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-04-05-michigan_xv2_uni-illinois_state_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-03-29-michigan_xv2_uni-saginaw_valley_state_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-03-22-michigan_xv2_uni-spring_arbor_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2014-03-15-michigan_xv2_uni-eastern_michigan_uni",
+      "year": 2014,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-11-09-michigan_uni-indiana_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-11-09-michigan_xv2_uni-wisconsin_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-11-03-michigan_state_uni-michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-11-03-michigan_state_xv2_uni-michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-10-26-wisconsin_uni-michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-10-26-wisconsin_xv2_uni-michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-10-26-wisconsin_xv2_uni-michigan_xv3_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-10-19-michigan_uni-ohio_state_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-10-19-michigan_xv2_uni-ohio_state_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-10-05-michigan_uni-illinois_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-10-05-michigan_xv2_uni-illinois_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-10-05-michigan_xv3_uni-spring_arbor_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-09-28-michigan_uni-iowa_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-09-28-michigan_xv2_uni-iowa_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-09-14-purdue_uni-michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-09-14-purdue_xv2_uni-michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-09-06-michigan_uni-notre_dame_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-09-06-michigan_xv2_uni-michigan_state_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-08-31-michigan_uni-wheeling_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-08-31-michigan_xv2_uni-wheeling_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-04-20-michigan_uni-central_michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-04-20-michigan_xv2_uni-central_michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-04-13-michigan_uni-iowa_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-04-13-michigan_xv2_uni-purdue_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-04-06-oakland_xv2_uni-michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-04-06-oakland_uni-michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-03-30-western_michigan_xv2_uni-michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2013-03-30-western_michigan_uni-michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-03-22-davenport_uni-michigan_uni",
+      "year": 2013,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2013-03-22-davenport_xv2_uni-michigan_xv2_uni",
+      "year": 2013,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-10-27-michigan_uni-michigan_state_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-10-27-michigan_xv2_uni-michigan_state_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-10-27-michigan_xv3_uni-spring_arbor_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-10-20-ohio_state_uni-michigan_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-10-20-ohio_state_xv2_uni-michigan_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-10-20-ohio_state_xv2_uni-michigan_xv3_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-10-06-indiana_uni-michigan_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-10-06-indiana_xv2_uni-michigan_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-09-29-michigan_uni-purdue_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-09-29-michigan_xv2_uni-purdue_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-09-29-michigan_xv3_uni-spring_arbor_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-09-22-michigan_state_uni-michigan_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-09-22-michigan_state_xv2_uni-michigan_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-09-07-michigan_uni-air_force_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-09-07-michigan_xv2_uni-air_force_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-04-14-miami_ohio_uni-michigan_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-04-14-miami_ohio_xv2_uni-michigan_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-04-06-michigan_state_uni-michigan_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-04-06-michigan_state_xv2_uni-michigan_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-03-31-bowling_green_uni-michigan_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-03-31-bowling_green_xv2_uni-michigan_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-03-24-michigan_uni-grand_valley_state_uni",
+      "year": 2012,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2012-03-24-michigan_xv2_uni-grand_valley_state_xv2_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-03-16-davenport_xv2_uni-michigan_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2012-03-16-michigan_xv2_uni-saginaw_valley_state_uni",
+      "year": 2012,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2011-10-30-michigan_uni-pittsburgh_uni",
+      "year": 2011,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2011-10-29-michigan_uni-west_virginia_uni",
+      "year": 2011,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2011-10-22-grand_valley_state_uni-michigan_uni",
+      "year": 2011,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2011-10-22-grand_valley_state_xv2_uni-michigan_xv2_uni",
+      "year": 2011,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2011-10-15-michigan_uni-western_michigan_uni",
+      "year": 2011,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2011-10-15-michigan_xv2_uni-western_michigan_xv2_uni",
+      "year": 2011,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2011-10-08-davenport_xv2_uni-michigan_uni",
+      "year": 2011,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2011-10-08-hope_uni-michigan_xv2_uni",
+      "year": 2011,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2011-09-24-ferris_state_uni-michigan_uni",
+      "year": 2011,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2011-09-24-ferris_state_xv2_uni-michigan_xv2_uni",
+      "year": 2011,
+      "eligible": false
+    },
+    {
+      "id": "MICH-2011-09-10-bowling_green_uni-michigan_uni",
+      "year": 2011,
+      "eligible": true
+    },
+    {
+      "id": "MICH-2011-09-10-bowling_green_xv2_uni-michigan_xv2_uni",
+      "year": 2011,
+      "eligible": false
+    }
+  ],
+  "existing": [
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-11-09",
+        "side": "",
+        "opp": "Illinois",
+        "a": 10,
+        "b": 45,
+        "loc": "Fortress Obetz - Obetz, OH",
+        "note": "Fortress Obetz - Obetz, OH\tBig Ten 3rd place game",
+        "result": "L 10-45"
+      },
+      "id": "COL-2019-11-09-illinois_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-11-02",
+        "side": "",
+        "opp": "Indiana",
+        "a": 5,
+        "b": 68,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "L 5-68"
+      },
+      "id": "COL-2019-11-02-michigan_uni-indiana_uni"
+    },
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-10-19",
+        "side": "",
+        "opp": "Wisconsin",
+        "a": 37,
+        "b": 17,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 37-17"
+      },
+      "id": "COL-2019-10-19-michigan_uni-wisconsin_uni"
+    },
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-10-11",
+        "side": "",
+        "opp": "Ohio State",
+        "a": 14,
+        "b": 57,
+        "loc": "Fred Beekman Park - Columbus, OH",
+        "note": "Fred Beekman Park - Columbus, OH",
+        "result": "L 14-57"
+      },
+      "id": "COL-2019-10-11-ohio_state_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-09-21",
+        "side": "",
+        "opp": "Minnesota",
+        "a": 43,
+        "b": 14,
+        "loc": "Minneapolis, MN",
+        "note": "Minneapolis, MN",
+        "result": "W 43-14"
+      },
+      "id": "COL-2019-09-21-minnesota_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-11-10",
+        "side": "",
+        "opp": "Minnesota",
+        "a": 39,
+        "b": 28,
+        "loc": "Chicago Blaze Rugby Complex - Chicago, IL",
+        "note": "Chicago Blaze Rugby Complex - Chicago, IL\nBig Ten Championships - 7th place game",
+        "result": "W 39-28"
+      },
+      "id": "COL-2018-11-10-michigan_uni-minnesota_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-10-27",
+        "side": "",
+        "opp": "Ohio State",
+        "a": 5,
+        "b": 53,
+        "loc": "Fred Beekman Park - Columbus, OH",
+        "note": "Fred Beekman Park - Columbus, OH",
+        "result": "L 5-53"
+      },
+      "id": "COL-2018-10-27-ohio_state_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-10-19",
+        "side": "",
+        "opp": "Michigan State",
+        "a": 15,
+        "b": 25,
+        "loc": "Cooley Law School Stadium - Lansing, MI",
+        "note": "Cooley Law School Stadium - Lansing, MI\tBattle for the Mitten",
+        "result": "L 15-25"
+      },
+      "id": "COL-2018-10-20-michigan_state_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-10-13",
+        "side": "",
+        "opp": "Illinois",
+        "a": 24,
+        "b": 17,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 24-17"
+      },
+      "id": "COL-2018-10-13-michigan_uni-illinois_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-09-29",
+        "side": "",
+        "opp": "Wisconsin",
+        "a": 7,
+        "b": 76,
+        "loc": "Madison, WI",
+        "note": "Madison, WI",
+        "result": "L 7-76"
+      },
+      "id": "COL-2018-09-29-wisconsin_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-09-22",
+        "side": "",
+        "opp": "Purdue",
+        "a": 12,
+        "b": 22,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "L 12-22"
+      },
+      "id": "COL-2018-09-22-michigan_uni-purdue_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-09-15",
+        "side": "",
+        "opp": "Minnesota",
+        "a": 15,
+        "b": 20,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI\tOlde Boys Weekend",
+        "result": "L 15-20"
+      },
+      "id": "COL-2018-09-15-michigan_uni-minnesota_uni"
+    },
+    {
+      "source": {
+        "y": 2018,
+        "date": "2018-08-31",
+        "side": "",
+        "opp": "Notre Dame",
+        "a": 0,
+        "b": 47,
+        "loc": "Stinson Rugby Field - South Bend, IN",
+        "note": "Stinson Rugby Field - South Bend, IN",
+        "result": "L 0-47"
+      },
+      "id": "COL-2018-08-31-notre_dame_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-11-11",
+        "side": "",
+        "opp": "Illinois",
+        "a": 12,
+        "b": 33,
+        "loc": "Elkhart, IN",
+        "note": "Elkhart, IN\tBig Ten 5th place game",
+        "result": "L 12-33"
+      },
+      "id": "COL-2017-11-11-michigan_uni-illinois_uni"
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-11-04",
+        "side": "",
+        "opp": "Indiana",
+        "a": 0,
+        "b": 40,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "L 0-40"
+      },
+      "id": "COL-2017-11-04-michigan_uni-indiana_uni"
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-10-28",
+        "side": "",
+        "opp": "Ohio State",
+        "a": 17,
+        "b": 72,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "L 17-72"
+      },
+      "id": "COL-2017-10-28-michigan_uni-ohio_state_uni"
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-10-14",
+        "side": "",
+        "opp": "Minnesota",
+        "a": 21,
+        "b": 17,
+        "loc": "Minneapolis, MN",
+        "note": "Minneapolis, MN",
+        "result": "W 21-17"
+      },
+      "id": "COL-2017-10-14-minnesota_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-10-06",
+        "side": "",
+        "opp": "Michigan State",
+        "a": 0,
+        "b": 26,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "L 0-26"
+      },
+      "id": "COL-2017-10-07-michigan_uni-michigan_state_uni"
+    },
+    {
+      "source": {
+        "y": 2016,
+        "date": "2016-10-29",
+        "side": "",
+        "opp": "Ohio State",
+        "a": 17,
+        "b": 65,
+        "loc": "Fred Beekman Park - Columbus, OH",
+        "note": "Fred Beekman Park - Columbus, OH",
+        "result": "L 17-65"
+      },
+      "id": "COL-2016-10-29-ohio_state_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2016,
+        "date": "2016-10-22",
+        "side": "",
+        "opp": "Illinois",
+        "a": 31,
+        "b": 17,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 31-17"
+      },
+      "id": "COL-2016-10-22-michigan_uni-illinois_uni"
+    },
+    {
+      "source": {
+        "y": 2016,
+        "date": "2016-10-15",
+        "side": "",
+        "opp": "Michigan State",
+        "a": 31,
+        "b": 13,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 31-13"
+      },
+      "id": "COL-2016-10-15-michigan_uni-michigan_state_uni"
+    },
+    {
+      "source": {
+        "y": 2016,
+        "date": "2016-09-17",
+        "side": "",
+        "opp": "Minnesota",
+        "a": 62,
+        "b": 19,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 62-19"
+      },
+      "id": "COL-2016-09-17-michigan_uni-minnesota_uni"
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-11-14",
+        "side": "",
+        "opp": "Wisconsin",
+        "a": 0,
+        "b": 84,
+        "loc": "Rockford, IL",
+        "note": "Rockford, IL\tBig Ten 3rd place game",
+        "result": "L 0-84"
+      },
+      "id": "COL-2015-11-14-michigan_uni-wisconsin_uni"
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-10-31",
+        "side": "",
+        "opp": "Illinois",
+        "a": 52,
+        "b": 12,
+        "loc": "Champaign, IL",
+        "note": "Champaign, IL",
+        "result": "W 52-12"
+      },
+      "id": "COL-2015-10-31-illinois_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-10-24",
+        "side": "",
+        "opp": "Iowa",
+        "a": 78,
+        "b": 14,
+        "loc": "Ann Arbor, MI",
+        "note": "Ann Arbor, MI",
+        "result": "W 78-14"
+      },
+      "id": "COL-2015-10-24-michigan_uni-iowa_uni"
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-10-10",
+        "side": "",
+        "opp": "Minnesota",
+        "a": 59,
+        "b": 5,
+        "loc": "Minneapolis, MN",
+        "note": "Minneapolis, MN",
+        "result": "W 59-5"
+      },
+      "id": "COL-2015-10-10-minnesota_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-10-03",
+        "side": "",
+        "opp": "Indiana",
+        "a": 7,
+        "b": 41,
+        "loc": "Ann Arbor, MI",
+        "note": "Ann Arbor, MI",
+        "result": "L 7-41"
+      },
+      "id": "COL-2015-10-03-michigan_uni-indiana_uni"
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-09-26",
+        "side": "",
+        "opp": "Michigan State",
+        "a": 22,
+        "b": 14,
+        "loc": "East Lansing, MI",
+        "note": "East Lansing, MI",
+        "result": "W 22-14"
+      },
+      "id": "COL-2015-09-26-michigan_state_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2014,
+        "date": "2014-11-08",
+        "side": "",
+        "opp": "Ohio State",
+        "a": 22,
+        "b": 34,
+        "loc": "Fred Beekman Park - Columbus, OH",
+        "note": "Fred Beekman Park - Columbus, OH",
+        "result": "L 22-34"
+      },
+      "id": "COL-2014-11-08-ohio_state_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2014,
+        "date": "2014-10-25",
+        "side": "",
+        "opp": "Purdue",
+        "a": 83,
+        "b": 8,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 83-8"
+      },
+      "id": "COL-2014-10-25-michigan_uni-purdue_uni"
+    },
+    {
+      "source": {
+        "y": 2014,
+        "date": "2014-10-18",
+        "side": "",
+        "opp": "Indiana",
+        "a": 17,
+        "b": 19,
+        "loc": "Bloomington, IN",
+        "note": "Bloomington, IN",
+        "result": "L 17-19"
+      },
+      "id": "COL-2014-10-18-indiana_uni-michigan_uni"
+    },
+    {
+      "source": {
+        "y": 2014,
+        "date": "2014-10-10",
+        "side": "",
+        "opp": "Michigan State",
+        "a": 34,
+        "b": 7,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 34-7"
+      },
+      "id": "COL-2014-10-10-michigan_uni-michigan_state_uni"
+    },
+    {
+      "source": {
+        "y": 2014,
+        "date": "2014-10-04",
+        "side": "",
+        "opp": "Wisconsin",
+        "a": 32,
+        "b": 27,
+        "loc": "Riverside Park - Ann Arbor, MI",
+        "note": "Riverside Park - Ann Arbor, MI",
+        "result": "W 32-27"
+      },
+      "id": "COL-2014-10-04-michigan_uni-wisconsin_uni"
+    },
+    {
+      "source": {
+        "y": 2014,
+        "date": "2014-09-20",
+        "side": "",
+        "opp": "Illinois",
+        "a": 36,
+        "b": 7,
+        "loc": "Champaign, IL",
+        "note": "Champaign, IL",
+        "result": "W 36-7"
+      },
+      "id": "COL-2014-09-20-illinois_uni-michigan_uni"
+    }
+  ],
+  "conflicts": [
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-11-06",
+        "side": "",
+        "opp": "Michigan State",
+        "a": 43,
+        "b": 29,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "W 43-29"
+      },
+      "existing": [
+        {
+          "id": "COL-2019-11-06-michigan_state_uni-michigan_uni",
+          "date": "2019-11-06",
+          "score": [
+            43,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "y": 2019,
+        "date": "2019-10-25",
+        "side": "",
+        "opp": "Notre Dame",
+        "a": 15,
+        "b": 56,
+        "loc": "Mitchell Field - Ann Arbor, MI",
+        "note": "Mitchell Field - Ann Arbor, MI",
+        "result": "L 15-56"
+      },
+      "existing": [
+        {
+          "id": "COL-2019-10-25-michigan_uni-notre_dame_uni",
+          "date": "2019-10-25",
+          "score": [
+            15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-10-21",
+        "side": "",
+        "opp": "Illinois",
+        "a": 14,
+        "b": 20,
+        "loc": "Champaign, IL",
+        "note": "Champaign, IL",
+        "result": "L 14-20"
+      },
+      "existing": [
+        {
+          "id": "COL-2017-10-21-illinois_uni-michigan_uni",
+          "date": "2017-10-21",
+          "score": [
+            14,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "y": 2017,
+        "date": "2017-09-30",
+        "side": "",
+        "opp": "Purdue",
+        "a": 22,
+        "b": 20,
+        "loc": "West Lafayette, IN",
+        "note": "West Lafayette, IN",
+        "result": "W 22-20"
+      },
+      "existing": [
+        {
+          "id": "COL-2017-09-30-purdue_uni-michigan_uni",
+          "date": "2017-09-30",
+          "score": [
+            22,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "y": 2016,
+        "date": "2016-10-08",
+        "side": "",
+        "opp": "Indiana",
+        "a": 0,
+        "b": 64,
+        "loc": "Bloomington, IN",
+        "note": "Bloomington, IN",
+        "result": "L 0-64"
+      },
+      "existing": [
+        {
+          "id": "COL-2016-10-08-indiana_uni-michigan_uni",
+          "date": "2016-10-08",
+          "score": [
+            0,
+            66
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "y": 2016,
+        "date": "2016-09-24",
+        "side": "",
+        "opp": "Iowa",
+        "a": 33,
+        "b": 19,
+        "loc": "Iowa City, IA",
+        "note": "Iowa City, IA",
+        "result": "W 33-19"
+      },
+      "existing": [
+        {
+          "id": "COL-2016-09-24-iowa_uni-michigan_uni",
+          "date": "2016-09-24",
+          "score": [
+            35,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "y": 2015,
+        "date": "2015-11-07",
+        "side": "",
+        "opp": "Ohio State",
+        "a": 32,
+        "b": 36,
+        "loc": "Ann Arbor, MI",
+        "note": "Ann Arbor, MI",
+        "result": "L 32-36"
+      },
+      "existing": [
+        {
+          "id": "COL-2015-11-07-michigan_uni-ohio_state_uni",
+          "date": "2015-11-07",
+          "score": [
+            31,
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "9/27/19 - 7:30 PM\t\tMichigan State\t\t15s\tCooley Law School Stadium - Lansing, MI\tBattle for the Mitten. Postponed due to storm.",
+    "9/23/17 - 1:00 PM\t\tOlde Boys\t0-0\t15s\tMitchell Field - Ann Arbor, MI",
+    "8/29/15 - 12:00 PM\t\t\nMaize vs. Blue Scrimmage\n0-0\t15s\tAnn Arbor, MI"
+  ],
+  "excluded": [
+    {
+      "y": 2019,
+      "date": "2019-10-25",
+      "side": "2nd",
+      "opp": "Michigan RFC",
+      "a": 5,
+      "b": 54,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI\tT: Sasina",
+      "result": "L 5-54",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2019,
+      "date": "2019-10-19",
+      "side": "2nd",
+      "opp": "Intrasquad",
+      "a": 46,
+      "b": 22,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI\tMixed sides",
+      "result": "W 46-22",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2019,
+      "date": "2019-08-31",
+      "side": "",
+      "opp": "Michigan RFC",
+      "a": 32,
+      "b": 12,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI\tFriendly scrimmage, open subs",
+      "result": "W 32-12",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2016,
+      "date": "2016-09-10",
+      "side": "",
+      "opp": "Olde Boys",
+      "a": 21,
+      "b": 52,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI",
+      "result": "L 21-52",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2016,
+      "date": "2016-09-10",
+      "side": "2nd",
+      "opp": "Olde Boys",
+      "a": 17,
+      "b": 24,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI",
+      "result": "L 17-24",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2015,
+      "date": "2015-09-19",
+      "side": "",
+      "opp": "Olde Bloys",
+      "a": 17,
+      "b": 59,
+      "loc": "Ann Arbor, MI",
+      "note": "Ann Arbor, MI",
+      "result": "L 17-59",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2015,
+      "date": "2015-09-19",
+      "side": "2nd",
+      "opp": "Olde Boys",
+      "a": 5,
+      "b": 89,
+      "loc": "Ann Arbor, MI",
+      "note": "Ann Arbor, MI",
+      "result": "L 5-89",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2015,
+      "date": "2015-09-19",
+      "side": "3rd",
+      "opp": "Olde Boys",
+      "a": 33,
+      "b": 35,
+      "loc": "Ann Arbor, MI",
+      "note": "Ann Arbor, MI",
+      "result": "L 33-35",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2014,
+      "date": "2014-09-13",
+      "side": "",
+      "opp": "Olde Boys",
+      "a": 26,
+      "b": 39,
+      "loc": "Ann Arbor, MI",
+      "note": "Ann Arbor, MI",
+      "result": "L 26-39",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2014,
+      "date": "2014-09-13",
+      "side": "3rd",
+      "opp": "Olde Boys",
+      "a": 14,
+      "b": 19,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI",
+      "result": "L 14-19",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2014,
+      "date": "2014-09-13",
+      "side": "2nd",
+      "opp": "Olde Boys",
+      "a": 24,
+      "b": 37,
+      "loc": "Mitchell Field - Ann Arbor, MI",
+      "note": "Mitchell Field - Ann Arbor, MI",
+      "result": "L 24-37",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2013,
+      "date": "2013-09-21",
+      "side": "",
+      "opp": "Olde Boys",
+      "a": 27,
+      "b": 17,
+      "loc": "North Field - Ann Arbor, MI",
+      "note": "North Field - Ann Arbor, MI",
+      "result": "W 27-17",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2013,
+      "date": "2013-09-21",
+      "side": "2nd",
+      "opp": "Olde Boys",
+      "a": 27,
+      "b": 39,
+      "loc": "North Field - Ann Arbor, MI",
+      "note": "North Field - Ann Arbor, MI",
+      "result": "L 27-39",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2013,
+      "date": "2013-09-21",
+      "side": "3rd",
+      "opp": "Olde Boys",
+      "a": 7,
+      "b": 24,
+      "loc": "North Field - Ann Arbor, MI",
+      "note": "North Field - Ann Arbor, MI",
+      "result": "L 7-24",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2013,
+      "date": "2013-03-09",
+      "side": "",
+      "opp": "Trinidad U21s",
+      "a": 14,
+      "b": 27,
+      "loc": "Port of Spain, Trinidad",
+      "note": "Port of Spain, Trinidad",
+      "result": "L 14-27",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2013,
+      "date": "2013-03-02",
+      "side": "",
+      "opp": "Trinidad President Selects",
+      "a": 5,
+      "b": 71,
+      "loc": "Port of Spain, Trinidad",
+      "note": "Port of Spain, Trinidad",
+      "result": "L 5-71",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-09-15",
+      "side": "",
+      "opp": "Olde Boys",
+      "a": 22,
+      "b": 29,
+      "loc": "North Field - Ann Arbor, MI",
+      "note": "North Field - Ann Arbor, MI",
+      "result": "L 22-29",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-09-15",
+      "side": "3rd",
+      "opp": "Olde Boys",
+      "a": 26,
+      "b": 31,
+      "loc": "North Field - Ann Arbor, MI",
+      "note": "North Field - Ann Arbor, MI",
+      "result": "L 26-31",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-09-15",
+      "side": "2nd",
+      "opp": "Olde Boys",
+      "a": 19,
+      "b": 46,
+      "loc": "North Field - Ann Arbor, MI",
+      "note": "North Field - Ann Arbor, MI",
+      "result": "L 19-46",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-09-01",
+      "side": "",
+      "opp": "Ann Arbor RFC",
+      "a": 31,
+      "b": 13,
+      "loc": "Elbel Field - Ann Arbor, MI",
+      "note": "Elbel Field - Ann Arbor, MI",
+      "result": "W 31-13",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-09-01",
+      "side": "2nd",
+      "opp": "Ann Arbor RFC",
+      "a": 41,
+      "b": 26,
+      "loc": "Ann Arbor, MI",
+      "note": "Ann Arbor, MI",
+      "result": "W 41-26",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-03-01",
+      "side": "",
+      "opp": "Paris-Sorbonne",
+      "a": 12,
+      "b": 87,
+      "loc": "Paris, France",
+      "note": "Paris, France",
+      "result": "L 12-87",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2012,
+      "date": "2012-02-28",
+      "side": "",
+      "opp": "Corbeil Essonnes",
+      "a": 28,
+      "b": 38,
+      "loc": "Corbeil Essonnes, France",
+      "note": "Corbeil Essonnes, France",
+      "result": "L 28-38",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2011,
+      "date": "2011-09-17",
+      "side": "",
+      "opp": "Olde Boys",
+      "a": 10,
+      "b": 20,
+      "loc": "Riverside Park - Ann Arbor, MI",
+      "note": "Riverside Park - Ann Arbor, MI",
+      "result": "L 10-20",
+      "reason": "unresolved opponent or informal side"
+    },
+    {
+      "y": 2011,
+      "date": "2011-09-17",
+      "side": "2nd",
+      "opp": "Olde Boys",
+      "a": 19,
+      "b": 34,
+      "loc": "Riverside Park - Ann Arbor, MI",
+      "note": "Riverside Park - Ann Arbor, MI",
+      "result": "L 19-34",
+      "reason": "unresolved opponent or informal side"
+    }
+  ]
+}
