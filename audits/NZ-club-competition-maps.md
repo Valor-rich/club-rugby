@@ -13,3 +13,18 @@ North Harbour union's published Google Maps link centres were imported as approx
 | wrfu-swindale-shield | 12 | 14 | 12 | Marist St Pats, Wellington |
 
 Coordinates added to 51 rows; address-only additions to 6 rows. Validation: membership IDs resolved against metadata, unchanged nonlocation fields, coordinate range checks, shared renderer location grouping, all five templates use the Auckland map section/assets, JavaScript syntax compilation. Browser and deployment verification outstanding.
+
+## User-supplied location completion — 16 December 2026
+
+The user supplied exact coordinates and addresses for the 12 outstanding identities. Imported without rounding. Wellington renamed to Wellington FC Axemen, retaining `wellington_prem` and its existing profile slug. Harbour Hawks' previous Watson Park label was replaced by a representative Ravensbourne club-site label because the user-supplied point is at 144 Ravensbourne Road; Watson Park is retained as prior provenance, not asserted as the same ground. Sumner retains St Leonards Square, with the supplied pavilion location recorded in provenance. No independent verification claimed; previous approximate points remain approximate. Existing matches, membership IDs and ranking rules unchanged.
+
+| Competition | Mapped | Total | Distinct points |
+|---|---:|---:|---:|
+| aru-gallaher-shield | 30 | 30 | 18 |
+| cmrfu-mcnamara-cup | 26 | 26 | 16 |
+| crfu-bascik-transport-cup | 12 | 12 | 12 |
+| orfu-speight-s-championship-shield | 9 | 9 | 9 |
+| nhrfu-kennards-hire-premier-1 | 17 | 17 | 10 |
+| wrfu-swindale-shield | 14 | 14 | 14 |
+
+Validation: exact user coordinate strings stored, all 12 target IDs resolved uniquely, only intended metadata fields changed, shared renderer reports zero unmapped members across six competitions.
