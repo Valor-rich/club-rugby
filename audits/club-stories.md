@@ -215,3 +215,22 @@ Added 136 professional stories (69 external-history stories and 67 WCR archive-b
 | pro_rugby_lions | A Rugby town victory against Quins | WCR archive | https://github.com/Valor-rich/club-rugby/blob/b3a440a973eaf4022b1714fcf55697fbb8453a6b/data/browser-matches/professional.json ; match prem-rugby-1992-04-11-pro_rugby_lions-pro_harlequins |
 
 Validation: all previously blank professional story fields populated; existing stories and non-story data unchanged; source URL syntax and maximum length checked; archive claims constructed from eligible completed match rows with recorded integer scores. Full deployment pending.
+
+### Follow-up editorial verification
+
+Replaced 11 archive-based stories with independently published competition or club histories, and clarified London Irish's 2009 final story. Specifically distinguish California Legion's 2025 formation from its predecessor clubs and Urayasu's 2022 reorganisation. The final new-story batch comprises 80 externally sourced and 56 archive-based entries; all 156 professional profiles remain populated.
+
+| Team ID | Headline | Source |
+|---|---|---|
+| pro_edinburgh | A first for Scottish rugby | https://historical-stats.epcrugby.com/report/laidlaw-leads-edinburgh-into-historic-first-heineken-cup-semi-final/ |
+| pro_fijian_drua | A championship for the islands | https://www.rugby.com.au/news/2018/10/28/mckay-column-nrc-final-review |
+| pro_moana_pasifika | The first victory, in golden point | https://super.rugby/superrugby/news/hurricanes-blow-away-moana-pasifika-in-super-rugby/ ; https://www.hurricanes.co.nz/news/article/10-hurricanes-vs-moana-pasifika-stats-to-impress-your-friends-and-whanau |
+| pro_lions | Three successive trips to the final | https://super.rugby/superrugby/news/grand-finalists-the-following-season/ |
+| pro_urayasu_d_rocks | A new identity on Tokyo Bay | https://urayasu-d-rocks.com/team/history/ ; https://www.ikeuchi.org/en/service/support-program/voice/drocks/ |
+| pro_mlr_california_legion | Two Californian clubs become one | https://legion.rugby/news/rfcla-and-san-diego-legion-unite-to-form-the-california-legion |
+| pro_mlr_dallas_jackals | An upset on playoff debut | https://www.majorleague.rugby/news/major-league-rugby-semifinals-saturday-match-review |
+| pro_mlr_old_glory_dc | The capital’s postseason breakthrough | https://www.majorleague.rugby/news/new-glory-dc-veteran-roberts-on-hopes-to-lead-team-to-playoff-berth-mlr-shield |
+| pro_dragons_rfc | A European revival for Gwent | https://www.dragonsrfc.wales/news/2026/may/dragons-team-for-semi-final-showdown.html ; https://www.dragonsrfc.wales/news/2026/may/carter-and-young-on-semi-final-loss.html |
+| pro_mlr_toronto_arrows | Canada’s cross-border rugby adventure | https://www.majorleague.rugby/news/team-guide-2021 |
+| pro_mlr_houston_sabercats | A Texas season to remember | https://www.majorleague.rugby/news/pote_25 |
+| pro_london_irish | One point from the English title | https://www.premrugby.com/about/history ; https://www.theguardian.com/sport/2009/may/16/premiership-final-leicester-tigers-london-irish |
