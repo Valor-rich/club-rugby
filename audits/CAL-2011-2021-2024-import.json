@@ -1,0 +1,145 @@
+{
+  "new": [
+    {
+      "id": "CAL-2021-04-10-california_uni-byu_uni",
+      "year": 2021,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2021-04-17-saint_marys_uni-california_uni",
+      "year": 2021,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2021-05-01-california_uni-arizona_uni",
+      "year": 2021,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2022-01-15-california_uni-uc_santa_cruz_uni",
+      "year": 2022,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2022-01-15-california_uni-cal_poly_uni",
+      "year": 2022,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2022-01-16-ucla_uni-california_uni",
+      "year": 2022,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2022-01-29-california_development_uni-san_diego_legion_academy",
+      "year": 2022,
+      "eligible": false
+    },
+    {
+      "id": "CAL-2023-01-14-california_uni-uc_santa_barbara_uni",
+      "year": 2023,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2023-01-14-california_uni-uc_san_diego_uni",
+      "year": 2023,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2023-01-15-ucla_uni-california_uni",
+      "year": 2023,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2024-01-13-california_uni-uc_san_diego_uni",
+      "year": 2024,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2024-01-13-california_uni-cal_poly_uni",
+      "year": 2024,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2024-01-14-ucla_uni-california_uni",
+      "year": 2024,
+      "eligible": true
+    },
+    {
+      "id": "CAL-2024-01-17-santa_clara_uni-california_uni",
+      "year": 2024,
+      "eligible": true
+    }
+  ],
+  "duplicates": [
+    "COL-2011-01-12-sacramento_state_uni-california_uni",
+    "COL-2011-01-15-california_uni-usc_uni",
+    "COL-2011-01-15-california_uni-oregon_uni",
+    "COL-2011-01-15-california_uni-washington_state_uni",
+    "COL-2011-01-15-california_uni-arizona_uni",
+    "COL-2011-01-15-california_uni-utah_uni",
+    "COL-2011-01-15-ucla_uni-california_uni",
+    "COL-2011-01-16-ucla_uni-california_uni",
+    "COL-2011-01-22-california_uni-chico_state_uni",
+    "COL-2011-01-29-stanford_uni-california_uni",
+    "COL-2011-02-09-cal_maritime_uni-california_development_uni",
+    "COL-2011-02-11-california_uni-utah_state_uni",
+    "COL-2011-02-11-california_uni-wyoming_uni",
+    "COL-2011-02-12-california_uni-air_force_uni",
+    "COL-2011-02-19-california_uni-ubc_uni",
+    "COL-2011-03-05-san_diego_state_uni-california_uni",
+    "COL-2011-03-12-california_uni-uc_davis_uni",
+    "COL-2011-03-19-sierra_college_uni-california_development_uni",
+    "COL-2011-03-24-ubc_uni-california_uni",
+    "COL-2011-03-26-central_washington_uni-california_uni",
+    "COL-2011-04-02-ucla_uni-california_uni",
+    "COL-2011-04-03-claremont_uni-california_uni",
+    "COL-2011-04-07-santa_rosa_jc_uni-california_development_uni",
+    "COL-2011-04-10-saint_marys_uni-california_uni",
+    "COL-2011-04-17-uc_santa_cruz_uni-california_uni",
+    "COL-2011-04-23-cal_poly_uni-california_uni",
+    "COL-2011-05-07-california_uni-life_uni",
+    "COL-2011-05-14-california_uni-utah_uni",
+    "COL-NCC-2011-01-california_uni-byu_uni",
+    "RH-2022-0002",
+    "RH-2022-0006",
+    "RH-2022-0009",
+    "RH-2022-0010",
+    "RH-2022-0013",
+    "RH-2022-0018",
+    "RH-2022-0020",
+    "RH-2022-0025",
+    "RH-2022-0029",
+    "RH-2022-0034",
+    "RH-2023-0002",
+    "RH-2023-0004",
+    "RH-2023-0005",
+    "RH-2023-0006",
+    "RH-2023-0009",
+    "RH-2023-0012",
+    "RH-2023-0015",
+    "RH-2023-0019",
+    "RH-2023-0025",
+    "RH-2023-0027",
+    "RH-2023-0029",
+    "RH-2023-0032",
+    "RH-2023-0035",
+    "RH-2023-0036",
+    "RH-2024-0002",
+    "RH-2024-0005",
+    "RH-2024-0006",
+    "RH-2024-0011",
+    "RH-2024-0014",
+    "RH-2024-0015",
+    "RH-2024-0019",
+    "RH-2024-0023",
+    "RH-2024-0029",
+    "RH-2024-0034",
+    "RH-2024-0039"
+  ],
+  "conflicts": [],
+  "held": [
+    "Cancelled/postponed and unscored fixtures excluded. June 2011 and November 2022 sevens excluded."
+  ],
+  "source": "User supplied Cal Athletics schedules. 2023 BYU loss corrected to California 14–50, per loss marker and existing result. Existing scored fixtures within one calendar day retained. Storer tournament is abbreviated XVs, not sevens."
+}
