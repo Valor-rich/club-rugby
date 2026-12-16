@@ -167,3 +167,6 @@ Club profiles now show a compact editorial story below the crest. `teams_meta.cs
 ### Club-first profile presentation
 
 The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now give professional, collegiate and amateur club profiles crest-derived identity colours, a responsive horizontal hero, verified founding-year labels, section navigation, and branded statistics and Elo charts. Explicit valid metadata primary/secondary colours override the inferred palette; white or unreadable/missing crests use a neutral fallback. Colours are display-only, not verified official palettes unless explicitly sourced, and never affect ratings. Existing team selection, stories, results, maps, and official links remain available. Social-media feeds and licensed photography are a separate future phase.
+
+
+- URC historical import (branch): 2004/05–2017/18, 1701 supplied records (1700 championship Elo-eligible); regular-season counts complete. Venue inference and unresolved venues documented in [audit](audits/URC-2004-2018-import.md). 2003/04 and 2018/19–2020/21 remain missing. Publication pending merge/workflow.

@@ -61,19 +61,10 @@
         "name": "URC",
         "region": "Europe & South Africa",
         "status": "results imported",
-        "coverage_status": "2001/02–2002/03 Celtic League complete supplied schedules; 2021/22–2026/27 imported, current season partial; 2003/04–2020/21 missing.",
+        "coverage_status": "2001/02–2002/03 and 2004/05–2017/18 supplied historical schedules; 2021/22–2026/27 imported, current season partial; 2003/04 and 2018/19–2020/21 missing. Individual verification pending; 2017/18 European qualifier retained but excluded from championship Elo.",
         "imported_seasons": [
           "2001/02",
           "2002/03",
-          "2021/22",
-          "2022/23",
-          "2023/24",
-          "2024/25",
-          "2025/26",
-          "2026/27"
-        ],
-        "missing_seasons": [
-          "2003/04",
           "2004/05",
           "2005/06",
           "2006/07",
@@ -88,6 +79,15 @@
           "2015/16",
           "2016/17",
           "2017/18",
+          "2021/22",
+          "2022/23",
+          "2023/24",
+          "2024/25",
+          "2025/26",
+          "2026/27"
+        ],
+        "missing_seasons": [
+          "2003/04",
           "2018/19",
           "2019/20",
           "2020/21"
@@ -104,6 +104,91 @@
             "missing_regular": 0,
             "teams": 16,
             "champion_team_id": "pro_munster"
+          },
+          "2004/05": {
+            "played": 110,
+            "missing_regular": 0,
+            "teams": 11,
+            "champion_team_id": "pro_ospreys"
+          },
+          "2005/06": {
+            "played": 110,
+            "missing_regular": 0,
+            "teams": 11,
+            "champion_team_id": "pro_ulster"
+          },
+          "2006/07": {
+            "played": 110,
+            "missing_regular": 0,
+            "teams": 11,
+            "champion_team_id": "pro_ospreys"
+          },
+          "2007/08": {
+            "played": 90,
+            "missing_regular": 0,
+            "teams": 10,
+            "champion_team_id": "pro_leinster"
+          },
+          "2008/09": {
+            "played": 90,
+            "missing_regular": 0,
+            "teams": 10,
+            "champion_team_id": "pro_munster"
+          },
+          "2009/10": {
+            "played": 93,
+            "missing_regular": 0,
+            "teams": 10,
+            "champion_team_id": "pro_ospreys"
+          },
+          "2010/11": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_munster"
+          },
+          "2011/12": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_ospreys"
+          },
+          "2012/13": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_leinster"
+          },
+          "2013/14": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_leinster"
+          },
+          "2014/15": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_glasgow"
+          },
+          "2015/16": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_connacht"
+          },
+          "2016/17": {
+            "played": 135,
+            "missing_regular": 0,
+            "teams": 12,
+            "champion_team_id": "pro_scarlets"
+          },
+          "2017/18": {
+            "played": 152,
+            "missing_regular": 0,
+            "teams": 14,
+            "champion_team_id": "pro_leinster",
+            "qualification_playoff_excluded_from_elo": 1
           }
         }
       },
