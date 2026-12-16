@@ -172,3 +172,5 @@ The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now 
 - Super Rugby Americas 2026: new professional competition `sra`, separate Elo pool, 8 franchise identities, 59 eligible results (56 regular and 3 knockout), Pampas champion; prior SLAR/SRA seasons not imported, provisional default LSI 0, representative venues and source discrepancies documented in [audit](audits/SRA-2026-import.md). Crests, coordinates and full publication pending.
 
 - SLAR/SRA historical extension: all 2020–2026 seasons represented (262 played; 18 administrative/cancelled records); 2020 abandoned, 2021 awarded result excluded from Elo. Historical franchise mappings and venue decisions in [audit](audits/SRA-2020-2025-import.md). 2026 unchanged; publication pending.
+
+- SRA logo paths registered in team and competition metadata; ASCII filenames, image uploads pending. Official display names unchanged.
