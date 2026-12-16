@@ -137,6 +137,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - California 2013/14 and 2014/15: 40 supplied XVs results added; 34 eligible, six provisional development selections held from Elo. Varsity Cup separate; 2015 on-field BYU win retained with championship bonus withheld pending title dispute verification. See [audit](audits/CAL-2014-2015-import.md).
 
+- California 2015/16–2016/17: 36 new XVs records, 27 rating eligible; six duplicates and five sevens excluded; unscored Oregon State forfeit retained. See [audit](audits/CAL-2016-2017-import.md).
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.
