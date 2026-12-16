@@ -1778,3 +1778,74 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2012,arkansas_state_uni,craa-d1a-national-championship,D1A,,USA Rugby,National Championship
 2013,life_uni,craa-d1a-national-championship,D1A,,USA Rugby,National Championship
 2013,saint_marys_uni,craa-d1a-national-championship,D1A,,USA Rugby,National Championship
+2011,california_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,sacramento_state_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,california_uni,usa-collegiate-pending,D1A,,,
+2011,usc_uni,usa-collegiate-pending,,,,
+2011,oregon_uni,usa-collegiate-pending,,,,
+2011,washington_state_uni,usa-collegiate-pending,,,,
+2011,arizona_uni,usa-collegiate-pending,,,,
+2011,utah_uni,usa-collegiate-pending,,,,
+2011,ucla_uni,usa-collegiate-pending,,,,
+2011,chico_state_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,stanford_uni,usa-collegiate-pending,,,,
+2011,california_development_uni,usa-collegiate-pending,DEVELOPMENTAL,,,
+2011,cal_maritime_uni,usa-collegiate-pending,,,,
+2011,utah_state_uni,usa-collegiate-pending,,,,
+2011,wyoming_uni,usa-collegiate-pending,,,,
+2011,air_force_uni,usa-collegiate-pending,,,,
+2011,ubc_uni,usa-collegiate-pending,,,,
+2011,san_diego_state_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,uc_davis_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,sierra_college_uni,usa-collegiate-pending,,,,
+2011,central_washington_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,ucla_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,claremont_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,santa_rosa_jc_uni,usa-collegiate-pending,,,,
+2011,saint_marys_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,uc_santa_cruz_uni,usa-collegiate-pending,,,,
+2011,cal_poly_uni,craa-d1a-california,D1A,,USA Rugby,California
+2011,life_uni,craa-d1a-national-championship,D1A,,USA Rugby,National Championship
+2011,utah_uni,craa-d1a-national-championship,D1A,,USA Rugby,National Championship
+2012,california_uni,usa-collegiate-pending,D1A,,,
+2012,usc_uni,usa-collegiate-pending,,,,
+2012,oregon_state_uni,usa-collegiate-pending,,,,
+2012,ucla_uni,usa-collegiate-pending,,,,
+2012,california_development_uni,usa-collegiate-pending,DEVELOPMENTAL,,,
+2012,loyola_marymount_uni,usa-collegiate-pending,,,,
+2012,santa_clara_uni,usa-collegiate-pending,,,,
+2012,stanford_uni,usa-collegiate-pending,,,,
+2012,sacramento_state_uni,usa-collegiate-pending,,,,
+2012,arizona_uni,usa-collegiate-pending,,,,
+2012,arizona_state_uni,usa-collegiate-pending,,,,
+2012,ubc_uni,usa-collegiate-pending,,,,
+2012,cal_poly_uni,usa-collegiate-pending,,,,
+2012,utah_uni,usa-collegiate-pending,,,,
+2012,uc_davis_uni,usa-collegiate-pending,,,,
+2012,uc_santa_cruz_uni,usa-collegiate-pending,,,,
+2012,saint_marys_uni,usa-collegiate-pending,,,,
+2013,california_uni,usa-collegiate-pending,D1A,,,
+2013,uc_davis_uni,usa-collegiate-pending,,,,
+2013,uc_san_diego_uni,usa-collegiate-pending,,,,
+2013,uc_santa_barbara_uni,usa-collegiate-pending,,,,
+2013,ucla_uni,usa-collegiate-pending,,,,
+2013,california_development_uni,usa-collegiate-pending,DEVELOPMENTAL,,,
+2013,santa_clara_uni,usa-collegiate-pending,,,,
+2013,stanford_uni,usa-collegiate-pending,,,,
+2013,california_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2013,arizona_state_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2013,cal_maritime_uni,usa-collegiate-pending,,,,
+2013,cal_poly_uni,usa-collegiate-pending,,,,
+2013,ubc_uni,usa-collegiate-pending,,,,
+2013,santa_rosa_jc_uni,usa-collegiate-pending,,,,
+2013,ucla_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2013,arizona_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2013,penn_state_uni,usa-collegiate-pending,,,,
+2013,james_madison_uni,usa-collegiate-pending,,,,
+2013,oregon_state_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2013,utah_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2013,saint_marys_uni,usa-collegiate-pending,,,,
+2013,california_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2013,notre_dame_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2013,navy_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2013,byu_uni,usa-varsity-cup,D1A,,Varsity Cup,
