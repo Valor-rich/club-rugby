@@ -135,6 +135,8 @@ Total records: **16,667**, including 383 non-eligible records; 534 team metadata
 
 - USA senior men's club XVs: 6973 canonical records (6177 Elo-eligible), 516 new team entries, 19 new competitions and 2216 season memberships from the Rugby Xplorer-derived 2022/23–2026/27 archive. Sixteen geographic unions, four Super Regionals, Nationals and inter-union D1 pathways registered; existing WCR IDs and rating formula retained. 2026/27 partial; source identity inferences, excluded ambiguous results, fixture conflicts and event-rating policy documented in [import audit](audits/USA-club-rugby-2022-2027-import.json). Publication requires workflow verification.
 
+- California 2013/14 and 2014/15: 40 supplied XVs results added; 34 eligible, six provisional development selections held from Elo. Varsity Cup separate; 2015 on-field BYU win retained with championship bonus withheld pending title dispute verification. See [audit](audits/CAL-2014-2015-import.md).
+
 ## 7. Outstanding work / known limitations
 
 - Continue historical coverage according to user priorities. Super 12 canonical archive is now complete for 1996–2005: 10 seasons, 690 eligible matches, 66 unique regular-season pairings and three finals per season; individual historical verification remains pending. See the live season files and catalog; the earlier baseline counts above are historical. Super 15 2011–2015 complete supplied seasons: 624 played championship matches, one cancelled fixture and two promotion/relegation matches. 2016 also imported; later historical gaps remain.

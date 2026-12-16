@@ -4059,3 +4059,49 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2013,notre_dame_uni,usa-varsity-cup,D1A,,Varsity Cup,
 2013,navy_uni,usa-varsity-cup,D1A,,Varsity Cup,
 2013,byu_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2014,california_uni,usa-collegiate-pending,D1A,,,
+2014,uc_santa_barbara_uni,usa-collegiate-pending,,,,
+2014,uc_davis_uni,usa-collegiate-pending,,,,
+2014,uc_riverside_uni,usa-collegiate-pending,,,,
+2014,ucla_uni,usa-collegiate-pending,,,,
+2014,california_development_uni,usa-collegiate-pending,DEVELOPMENTAL,,,
+2014,cal_maritime_uni,usa-collegiate-pending,,,,
+2014,california_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2014,oregon_state_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2014,stanford_uni,usa-collegiate-pending,,,,
+2014,ubc_uni,usa-collegiate-pending,,,,
+2014,santa_clara_uni,usa-collegiate-pending,,,,
+2014,ucla_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2014,arizona_state_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2014,arizona_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2014,santa_rosa_jc_uni,usa-collegiate-pending,,,,
+2014,cal_poly_uni,usa-collegiate-pending,,,,
+2014,utah_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2014,dartmouth_uni,usa-collegiate-pending,,,,
+2014,saint_marys_uni,usa-collegiate-pending,,,,
+2014,california_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2014,ucla_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2014,central_washington_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2014,byu_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2015,california_uni,usa-collegiate-pending,D1A,,,
+2015,uc_davis_uni,usa-collegiate-pending,,,,
+2015,uc_santa_barbara_uni,usa-collegiate-pending,,,,
+2015,uc_santa_cruz_uni,usa-collegiate-pending,,,,
+2015,ucla_uni,usa-collegiate-pending,,,,
+2015,cal_poly_uni,usa-collegiate-pending,,,,
+2015,california_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2015,arizona_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2015,ubc_uni,usa-collegiate-pending,,,,
+2015,california_development_uni,usa-collegiate-pending,DEVELOPMENTAL,,,
+2015,stanford_uni,usa-collegiate-pending,,,,
+2015,arizona_state_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2015,ucla_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2015,cal_maritime_uni,usa-collegiate-pending,,,,
+2015,utah_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2015,oregon_state_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
+2015,santa_clara_uni,usa-collegiate-pending,,,,
+2015,saint_marys_uni,usa-collegiate-pending,,,,
+2015,california_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2015,texas_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2015,navy_uni,usa-varsity-cup,D1A,,Varsity Cup,
+2015,byu_uni,usa-varsity-cup,D1A,,Varsity Cup,
