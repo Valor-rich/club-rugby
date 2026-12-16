@@ -4,13 +4,13 @@ function generate(d,read,listRoot) {
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const id=v=>{if(!/^[a-zA-Z0-9_-]+$/.test(v))throw Error('Unsafe ID '+v);return v;};
  const key=v=>{const k=String(v??'').trim().toLowerCase();return {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'}[k]||k;};
- const alias={'craa-d1aa-independent':'craa-d1a-independent','craa-florida-d2':'craa-d1aa-florida','craa-california-d1aa':'craa-d1a-california','craa-d1a-big-ten':'ncr-big-ten-d1','craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
+ const alias={'craa-d1aa-national-championship':'craa-d1a-national-championship','craa-d1aa-independent':'craa-d1a-independent','craa-florida-d2':'craa-d1aa-florida','craa-california-d1aa':'craa-d1a-california','craa-d1a-big-ten':'ncr-big-ten-d1','craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
  const archives=new Set(['craa-d1a-pac','usa-collegiate-pending']);
  const ck=x=>alias[x]||x, family=x=>['french-first-division','top-16'].includes(x)?'top-14':/^super-rugby(?:-|$)/.test(x||'')?'super-rugby-pacific':x;
- const names={'craa-d1a-independent':'Independent Rugby','craa-d1aa-florida':'Florida Rugby','craa-d1a-california':'California'};
+ const names={'craa-d1a-national-championship':'CRAA National Championship XVs','craa-d1a-independent':'Independent Rugby','craa-d1aa-florida':'Florida Rugby','craa-d1a-california':'California'};
  const ct=d.teams.filter(t=>t.rugby_category!=='professional'),pt=d.teams.filter(t=>t.rugby_category==='professional');
  const tm=new Map(d.metadata.teams.map(t=>[key(t.team_id),t])),ci=new Map(ct.map(t=>[key(t.team_id),t]));
- const cc=new Map(d.metadata.competitions.filter(c=>c.rugby_category!=='professional'&&!alias[c.competition_id]&&!archives.has(c.competition_id)).map(c=>[c.competition_id,{...c,name:names[c.competition_id]||c.competition_name}]));
+ const cc=new Map(d.metadata.competitions.filter(c=>c.rugby_category!=='professional'&&!alias[c.competition_id]&&!archives.has(c.competition_id)).map(c=>[c.competition_id,{...c,name:names[c.competition_id]||c.competition_name,...(c.competition_id==='craa-d1a-national-championship'?{description:"Annual men's collegiate national knockout championships in separate D1A and D1AA divisions; historical D1A archive coverage varies by year."}:{})}]));
  const pc=new Map(d.professional.competitions.filter(c=>family(c.competition_id)===c.competition_id).map(c=>[c.competition_id,c.competition_id==='super-rugby-pacific'?{...c,name:'Super Rugby',region:'International'}:c]));
  const memberships=d.metadata.memberships, recent=new Map();
  const confirmed=new Set(memberships.filter(m=>m.competition_id!=='usa-collegiate-pending').map(m=>m.season+'|'+key(m.team_id)));
@@ -83,6 +83,8 @@ function generate(d,read,listRoot) {
   s=s.replace(/<!-- WCR SEO COMPETITION -->[\s\S]*?<!-- \/WCR SEO COMPETITION -->/g,'').replace(/(<main\b[^>]*>)/i,(_,tag)=>tag+'<!-- WCR SEO COMPETITION -->'+fallback+'<!-- /WCR SEO COMPETITION -->');
   add(path,head(s,a.title,a.desc,a.url,a.graph));
  }
+ const championshipLegacy=cl('craa-d1aa-national-championship'),championshipTarget=cl('craa-d1a-national-championship');
+ add(championshipLegacy,"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>CRAA D1AA National Championship | WCR</title><meta name=\"robots\" content=\"noindex,follow\"><link rel=\"canonical\" href=\"https://www.worldclubrugby.com/leagues/craa-d1a-national-championship.html\"><meta http-equiv=\"refresh\" content=\"0;url=craa-d1a-national-championship.html#d1aa\"></head><body><p>The CRAA D1AA championship has moved to the <a href=\"craa-d1a-national-championship.html#d1aa\">D1AA tab of the CRAA National Championship XVs</a>.</p></body></html>",false);redirects.set(championshipLegacy,championshipTarget);
  // Keep internal/archive-only league pages accessible but never index them.
  for(const x of archives){
   const path=cl(x),page=read(path);

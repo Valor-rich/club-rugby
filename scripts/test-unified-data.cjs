@@ -32,6 +32,9 @@ const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},
 for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),sandbox);
 (async()=>{
  const {XVN,WCRPro}=sandbox.window;
+ assert.equal(XVN.competitionKey('craa-d1aa-national-championship'),'craa-d1a-national-championship');
+ const bracketSandbox={};vm.runInNewContext(fs.readFileSync('assets/championship-divisions.js','utf8'),bracketSandbox);
+ const partial=records.filter(m=>['CRAA-ADD-2026-0008','RX-CRAA-20261209-0056'].includes(m.match_id));const d1aa=bracketSandbox.WCRD1AABracket.seasonBracket(partial,'2026');assert.equal(d1aa.rows.length,2);assert.equal(d1aa.champion,'');assert.equal(d1aa.next.size,0);
  for(const id of ['french-first-division','top-16','top-14'])assert.equal(WCRPro.family(id),'top-14');
  assert.equal(WCRPro.family('super-rugby-12'),'super-rugby-pacific');
  assert.equal(WCRPro.family('prem-rugby'),'prem-rugby');
