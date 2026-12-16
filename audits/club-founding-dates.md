@@ -138,3 +138,25 @@ Added optional `founded_date`, `founded_source`, `founded_note` to canonical tea
 | zingari_prem | 1887 | https://www.aucklandrugby.co.nz/news/information-about-zingaririchmond-rugby-club-2025217 | Merger year; predecessor dates earlier. |
 
 Pre-commit checks: all IDs unique and present, dates/source strings checked, original CSV columns unchanged, JS syntax and exact date rendering/unknown/parent handling smoke checks. Full publisher, browser verification pending. No match, rating or membership changes.
+
+## Supplementary source research — 16 December 2026
+
+Added 13 further dates, principally professional club histories and collegiate/senior official sources. Professional team lineage is stated explicitly where applicable; sources that distinguish representative origins from professional-era entry are noted. Existing metadata fields and dates unchanged.
+
+| Team ID | Date | Source | Note |
+|---|---|---|---|
+| pro_connacht | 1885-12-08 | https://www.connachtrugby.ie/about/history/272/ | Provincial rugby lineage. |
+| pro_munster | 1879 | https://www.munsterrugby.ie/timeline/1879/ | Munster Branch foundation. |
+| pro_cardiff_rugby | 1876 | https://www.cardiffrugby.wales/about-us/ | Club lineage, consistent with WCR's Cardiff identity. |
+| pro_scarlets | 1872 | https://www.scarlets.wales/article/scarlets-statement-llanelli-rfc/ | Club's stated Llanelli heritage; regional era began 2003. |
+| pro_glasgow | 1872 | https://glasgowwarriors.org/about-us/history/ | District lineage; professional era began 1996. |
+| pro_edinburgh | 1872 | https://edinburghrugby.org/about-us/history/ | District lineage; professional era began 1996. |
+| pro_dragons_rfc | 2003 | https://www.dragonsrfc.wales/about.html | Regional professional side. |
+| pro_force | 2005 | https://westernforce.rugby/news/force-celebrate-20th-anniversary-brumbies-game-202557 | Club's stated founding anniversary; its careers page separately refers to formation in 2004. |
+| pro_moana_pasifika | 2020 | https://pmagroup.org.nz/updates/moana-pasifika-set-to-conclude-super-rugby-chapter-at-the-end-of-the-2026-season | Original representative team began 2020; Super Rugby debut 2022. |
+| pro_fijian_drua | 2017 | https://rugbyunion.nz/drua/ | Original National Rugby Championship team; Super Rugby debut 2022. |
+| brown_uni | 1960 | https://www.brown.edu/index.php/news/2022-12-15/rugby |  |
+| harvard_uni | 1872 | https://www.ivyrugby.com/harvard-men | Reported club founding year; first interuniversity rugby match in 1874. |
+| santa_monica_prem | 1972 | https://www.santamonicarugby.com/about-smrc/ |  |
+
+Current direct coverage: collegiate 10/335; club 84/731; professional 43/156.
