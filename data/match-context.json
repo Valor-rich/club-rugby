@@ -61,9 +61,10 @@
         "name": "URC",
         "region": "Europe & South Africa",
         "status": "results imported",
-        "coverage_status": "2001/02 Celtic League complete supplied schedule; 2021/22–2026/27 imported, current season partial; 2002/03–2020/21 missing.",
+        "coverage_status": "2001/02–2002/03 Celtic League complete supplied schedules; 2021/22–2026/27 imported, current season partial; 2003/04–2020/21 missing.",
         "imported_seasons": [
           "2001/02",
+          "2002/03",
           "2021/22",
           "2022/23",
           "2023/24",
@@ -72,7 +73,6 @@
           "2026/27"
         ],
         "missing_seasons": [
-          "2002/03",
           "2003/04",
           "2004/05",
           "2005/06",
@@ -98,6 +98,12 @@
             "missing_regular": 0,
             "teams": 15,
             "champion_team_id": "pro_leinster"
+          },
+          "2002/03": {
+            "played": 63,
+            "missing_regular": 0,
+            "teams": 16,
+            "champion_team_id": "pro_munster"
           }
         }
       },
