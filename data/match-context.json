@@ -1063,22 +1063,78 @@
         "name": "Super Rugby Americas",
         "region": "South America",
         "status": "results imported",
-        "coverage_status": "2026 complete: 56 regular-season matches and three knockout matches. 2020–2025 SLAR/SRA history not imported; 2027 not imported.",
+        "coverage_status": "Every completed or abandoned SLAR/SRA season 2020–2026 represented. 2020 abandoned after three matches; 17 identified unplayed regular fixtures retained as cancelled. 2021 includes one awarded, non-Elo match. 2027 not imported. Historical score, UTC dates, and venues remain individually provisional.",
         "imported_seasons": [
-          "2026"
-        ],
-        "missing_seasons": [
           "2020",
           "2021",
           "2022",
           "2023",
           "2024",
-          "2025"
+          "2025",
+          "2026"
         ],
+        "missing_seasons": [],
         "season_match_counts": {
+          "2020": 3,
+          "2021": 32,
+          "2022": 33,
+          "2023": 45,
+          "2024": 45,
+          "2025": 45,
           "2026": 59
         },
         "historical_coverage": {
+          "2020": {
+            "played": 3,
+            "missing_regular": 0,
+            "teams": 5,
+            "champion_team_id": null,
+            "cancelled": 17,
+            "administrative": 0,
+            "season_status": "abandoned; no champion",
+            "planned_regular": 20,
+            "postseason_only_participant": "pro_sra_cafeteros"
+          },
+          "2021": {
+            "played": 32,
+            "missing_regular": 0,
+            "teams": 6,
+            "champion_team_id": "pro_sra_jaguares_xv",
+            "cancelled": 0,
+            "administrative": 1
+          },
+          "2022": {
+            "played": 33,
+            "missing_regular": 0,
+            "teams": 6,
+            "champion_team_id": "pro_sra_penarol",
+            "cancelled": 0,
+            "administrative": 0
+          },
+          "2023": {
+            "played": 45,
+            "missing_regular": 0,
+            "teams": 7,
+            "champion_team_id": "pro_sra_penarol",
+            "cancelled": 0,
+            "administrative": 0
+          },
+          "2024": {
+            "played": 45,
+            "missing_regular": 0,
+            "teams": 7,
+            "champion_team_id": "pro_sra_dogos",
+            "cancelled": 0,
+            "administrative": 0
+          },
+          "2025": {
+            "played": 45,
+            "missing_regular": 0,
+            "teams": 7,
+            "champion_team_id": "pro_sra_penarol",
+            "cancelled": 0,
+            "administrative": 0
+          },
           "2026": {
             "played": 59,
             "missing_regular": 0,
@@ -2382,6 +2438,26 @@
         "status": "active",
         "rank": null,
         "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_jaguares_xv",
+        "name": "Jaguares XV",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "status": "historical",
+        "competition_id": "sra",
+        "rank": null,
+        "venue_source": "2021–22 hub competition; no permanent home match venue established"
+      },
+      {
+        "team_id": "pro_sra_cafeteros",
+        "name": "Cafeteros Pro",
+        "city": "Medellín",
+        "country": "Colombia",
+        "status": "historical",
+        "competition_id": "sra",
+        "rank": null,
+        "venue_source": "2021–22 hub competition; no permanent home match venue established"
       }
     ],
     "archive_metadata": [
