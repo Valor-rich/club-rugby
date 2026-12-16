@@ -1,0 +1,759 @@
+{
+  "new": [
+    {
+      "id": "CAL-2006-01-14-california_development_uni-cal_maritime_uni",
+      "year": 2006,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-01-14-california_uni-cal_poly_humboldt_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-01-21-california_uni-oregon_state_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-01-21-california_uni-washington_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-01-21-california_uni-usc_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-01-22-california_uni-washington_state_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-01-28-california_uni-uc_davis_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-02-04-nevada_reno_uni-california_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-02-15-california_uni-ubc_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-02-18-california_uni-sacramento_state_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-02-25-saint_marys_uni-california_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-03-04-california_uni-nyac_prem",
+      "year": 2006,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-03-11-stanford_uni-california_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-03-14-california_uni-uc_santa_cruz_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2006-03-18-california_uni-colorado_uni",
+      "year": 2006,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-10-california_uni-cal_poly_humboldt_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-13-california_uni-saint_marys_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-17-california_uni-uc_santa_cruz_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-20-california_uni-washington_state_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-20-california_uni-arizona_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-20-california_uni-oregon_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-20-california_uni-usc_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-21-loyola_marymount_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-21-ucla_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-01-27-california_uni-uc_davis_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-02-03-chico_state_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-02-04-chico_state_uni-california_development_uni",
+      "year": 2007,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-02-09-stanford_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-02-14-sacramento_state_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-02-21-california_uni-ubc_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-02-24-uc_davis_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-03-03-california_development_uni-sacramento_state_uni",
+      "year": 2007,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-03-03-california_uni-ombac_prem",
+      "year": 2007,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-03-10-california_uni-nevada_reno_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-03-17-california_uni-stanford_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-03-24-saint_marys_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-03-28-ubc_uni-california_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-04-21-california_uni-new_mexico_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-04-22-california_uni-san_diego_state_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2007-05-04-california_uni-navy_uni",
+      "year": 2007,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-16-california_uni-cal_poly_humboldt_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-19-california_uni-stanford_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-23-california_uni-uc_santa_cruz_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-26-california_uni-usc_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-26-california_uni-washington_state_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-26-california_uni-oregon_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-01-27-ucla_uni-california_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-02-chico_state_uni-california_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-06-cal_maritime_uni-california_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-08-ombac_prem-california_uni",
+      "year": 2008,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-12-california_uni-sacramento_state_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-16-california_uni-saint_marys_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-20-california_uni-ubc_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-02-23-california_uni-utah_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-03-01-california_uni-new_mexico_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-03-05-california_uni-santa_clara_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-03-09-california_uni-texas_am_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-03-15-uc_davis_uni-california_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-03-16-nevada_reno_uni-california_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-03-26-ubc_uni-california_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-04-18-california_uni-tennessee_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-04-19-california_uni-cal_poly_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2008-05-02-california_uni-saint_marys_uni",
+      "year": 2008,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-10-california_uni-cal_poly_humboldt_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-17-california_uni-arizona_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-17-california_uni-washington_state_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-17-ucla_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-17-california_uni-oregon_state_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-18-california_uni-washington_state_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-18-ucla_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-24-california_uni-nevada_reno_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-01-31-california_uni-chico_state_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-01-california_uni-santa_clara_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-05-cal_maritime_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-06-california_uni-calgary_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-08-stanford_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-13-california_uni-wyoming_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-13-california_uni-vmi_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-13-california_uni-navy_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-21-california_uni-ubc_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-28-california_uni-florida_college_allstars_uni",
+      "year": 2009,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-02-28-california_uni-nyac_prem",
+      "year": 2009,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-01-california_uni-eastern_penn_college_allstars_uni",
+      "year": 2009,
+      "eligible": false,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-07-uc_santa_cruz_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-11-california_uni-sacramento_state_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-14-california_uni-uc_davis_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-21-saint_marys_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-26-ubc_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-03-28-central_washington_uni-california_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-04-17-lsu_uni-utah_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": true
+    },
+    {
+      "id": "CAL-2009-04-17-san_diego_state_uni-bowling_green_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": true
+    },
+    {
+      "id": "CAL-2009-04-18-cal_poly_uni-air_force_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": true
+    },
+    {
+      "id": "CAL-2009-04-18-utah_uni-bowling_green_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": true
+    },
+    {
+      "id": "CAL-2009-04-18-california_uni-minnesota_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-04-18-san_diego_state_uni-lsu_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": true
+    },
+    {
+      "id": "CAL-2009-04-19-air_force_uni-minnesota_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": true
+    },
+    {
+      "id": "CAL-2009-04-19-california_uni-cal_poly_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2009-05-01-california_uni-army_uni",
+      "year": 2009,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-09-california_uni-cal_poly_humboldt_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-16-california_uni-usc_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-16-california_uni-oregon_state_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-16-california_uni-oregon_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-16-california_uni-arizona_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-16-california_uni-washington_state_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-16-ucla_uni-california_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-17-california_uni-claremont_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-17-ucla_uni-california_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-23-california_uni-sacramento_state_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-01-30-california_uni-stanford_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-10-california_uni-cal_maritime_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-12-california_uni-western_washington_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-12-california_uni-san_diego_state_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-13-california_uni-minnesota_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-20-uc_davis_uni-california_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-24-california_uni-ubc_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-02-28-uc_santa_cruz_uni-california_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-03-13-chico_state_uni-california_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-03-20-california_uni-saint_marys_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-03-24-ubc_uni-california_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-03-25-california_uni-central_washington_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-04-17-california_uni-ucla_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-04-18-california_uni-penn_state_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2010-04-30-california_uni-arkansas_state_uni",
+      "year": 2010,
+      "eligible": true,
+      "other": false
+    },
+    {
+      "id": "CAL-2003-04-05-california_uni-norcal_allstars_uni",
+      "year": 2003,
+      "eligible": false,
+      "other": false
+    }
+  ],
+  "duplicates": [
+    "COL-NCC-2007-01-california_uni-byu_uni",
+    "COL-NCC-2008-01-california_uni-byu_uni",
+    "COL-NCC-2009-01-byu_uni-california_uni",
+    "COL-NCC-2010-01-california_uni-byu_uni"
+  ],
+  "conflicts": [],
+  "held": [
+    "2008-03-20 St Cuthbert's RFC touring match excluded under standing tour policy; no score fixtures excluded; June 2010 sevens excluded."
+  ],
+  "source": "User supplied California Athletics men's XVs schedules; January UCLA tournaments abbreviated XVs; known reserve and cross-category fixtures not Elo eligible; all-star selections recorded separately and noneligible."
+}
