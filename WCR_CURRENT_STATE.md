@@ -158,3 +158,8 @@ Update this file in the same change set, or a follow-up documentation commit, af
 **New-chat starter:** Read `WCR_CURRENT_STATE.md` from the current GitHub main branch, inspect relevant current code/data, and continue the requested WCR task. Treat GitHub as the single source of truth.
 
 Further references: [Season storage contract](WCR-SEASON-STORAGE.md) · [Archived project history and user decisions](audits/WCR_PROJECT_HISTORY.md) · [Historical unified migration](WCR-UNIFIED-MIGRATION.md) · [Branding](WCR-BRANDING.md) · [Audits](audits/).
+
+
+### Club editorial stories
+
+Club profiles now show a compact editorial story below the crest. `teams_meta.csv` supports optional `story_title`, `story_text`, and `story_sources`; professional and collegiate/club loaders expose these fields. Curated stories supersede the labelled WCR archive or directory fallback. See [initial editorial audit](audits/club-stories.md). Keep club history accurate and sourced; no invented records.

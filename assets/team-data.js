@@ -71,6 +71,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
         club_type:m.club_type || competition?.club_type || "Traditional", governing_body:membership?.governing_body || competition?.governing_body || m.governing_body || "", institution:m.institution || "", nickname:m.nickname || "", conference:membership?.conference || competition?.conference || "", geographic_union:m.geographic_union || competition?.union || '', local_area_union:m.local_area_union || '', regional_pro_team:m.regional_pro_team || '',
         logo:m.logo, city:m.city, state:m.state, country:m.country, stadium:m.stadium,
         founded_date:m.founded_date||'', founded_source:m.founded_source||'', founded_note:m.founded_note||'',
+        story_title:m.story_title||'', story_text:m.story_text||'', story_sources:m.story_sources||'',
         street_address:m.street_address, suburb:m.suburb, postcode:m.postcode, latitude:m.latitude, longitude:m.longitude, location_source:m.location_source, location_verified:m.location_verified,
         website:m.website, instagram:m.instagram, facebook:m.facebook, x:m.x, youtube:m.youtube,
         team_id:key(base.team_id), slug:base.team_id==='grand_valley_state_dev_uni'?'grand-valley-state':base.slug

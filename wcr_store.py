@@ -42,7 +42,7 @@ def professional_rankings(rows,context,metadata,root):
     # Common Elo math; existing pool, playoff, season and eligibility policies.
     import rugby_rankings as e
     catalog=context["professional_catalog"]
-    fields="team_id competition_id logo city state country stadium website instagram facebook x youtube street_address suburb postcode latitude longitude location_source location_verified geographic_union local_area_union regional_pro_team club_type governing_body institution nickname parent_team_id team_role primary_color text_color status venue_source founded_date founded_source founded_note".split()
+    fields="team_id competition_id logo city state country stadium website instagram facebook x youtube street_address suburb postcode latitude longitude location_source location_verified geographic_union local_area_union regional_pro_team club_type governing_body institution nickname parent_team_id team_role primary_color text_color status venue_source founded_date founded_source founded_note story_title story_text story_sources".split()
     pro=[{**{k:t.get(k,"") for k in fields},"name":t["team_name"],"rank":None} for t in metadata["teams"] if t["rugby_category"]=="professional"]
     known={t["team_id"] for t in pro}
     assert len(known)==len(pro) and {t["team_id"] for t in catalog["teams"]}<=known

@@ -50,6 +50,8 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  const n=summary.match_counts.club+summary.match_counts.collegiate;
  assert.equal(c.teams.length,summary.teams.filter(t=>t.rugby_category!=='professional').length);
  assert.equal(p.teams.length,summary.teams.filter(t=>t.rugby_category==='professional').length);
+ for(const team of [c.teams.find(t=>t.team_id==='michigan_uni'),p.teams.find(t=>t.team_id==='pro_crusaders')]){assert(team?.story_title);assert(team?.story_text);assert(team?.story_sources?.startsWith('https://'));}
+ for(const t of summary.metadata.teams.filter(t=>t.story_text)){assert(t.story_title&&t.story_sources&&t.story_sources.split(/\s*;\s*/).every(u=>/^https:\/\//.test(u)));assert(t.story_text.trim().split(/\s+/).length<=65);}
  for(const [id,date] of [['michigan_uni','1959'],['california_uni','1882'],['waiuku_prem','1956-03-05']]){const t=c.teams.find(t=>t.team_id===id);assert.equal(t?.founded_date,date);assert(t?.founded_source?.startsWith('https://'));}
  const bath=p.teams.find(t=>t.team_id==='pro_bath');assert.equal(bath?.founded_date,'1865');assert(bath?.founded_source?.startsWith('https://'));
  for(const t of summary.metadata.teams){assert(!t.founded_date||(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(t.founded_date)&&/^https:\/\//.test(t.founded_source)),'Sourced founding date '+t.team_id);}
