@@ -215,7 +215,8 @@ def seasons_sorted(vals):
     try: return [str(i) for i in sorted(set(int(v) for v in vals if str(v).strip()!=""))]
     except: return sorted(set(str(v) for v in vals if str(v).strip()!=""))
 
-def compute_league_elos_by_season(matches):
+def compute_league_elos_by_season(matches, history=None):
+    """Optionally capture post-match Elo from the exact same rating calculation."""
     for c in ["date_utc","league_id","home_team_id","away_team_id","home_score","away_score","season"]:
         if c not in matches.columns: raise ValueError(f"Missing {c}")
     matches = matches.copy()
@@ -242,6 +243,9 @@ def compute_league_elos_by_season(matches):
                 stage = stage_from_row(r); neutral = bool(r["is_neutral"])
                 newH, newA = update_match(ratings.get(h,ELO_CENTER), ratings.get(a,ELO_CENTER), hs, as_, stage, neutral, r.get("level", "D1"))
                 ratings[h], ratings[a] = newH, newA
+                if history is not None:
+                    for tid, value in ((h, newH), (a, newA)):
+                        history.setdefault(tid, []).append({"date": r["parsed_date"].isoformat(), "elo": float(value), "pool": league, "match_id": r["match_id"]})
 
             last_ratings = ratings.copy()
             last_mean = float(np.mean(list(ratings.values()))) if ratings else ELO_CENTER

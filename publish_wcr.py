@@ -23,7 +23,9 @@ rating_matches = nz.prepare_rating_matches(m, meta, members)
 university_ids = set(meta.loc[meta.club_type.eq("University"), "team_id"])
 college = rating_matches.home_team_id.isin(university_ids) & rating_matches.away_team_id.isin(university_ids)
 rating_matches.loc[college, "league_id"] = "USA Collegiate Rugby"
-league = e.compute_league_elos_by_season(rating_matches)
+elo_history = {}
+league = e.compute_league_elos_by_season(rating_matches, history=elo_history)
+assert sum(map(len, elo_history.values())) == 2 * len(rating_matches), "Incomplete match Elo history"
 global_table = nz.select_latest_pool(e.build_global_table(league, str(root)), rating_matches, e.parse_local_date)
 league = nz.select_latest_pool(league, rating_matches, e.parse_local_date)
 def apply_collegiate_strength(table, matches, college_mask, strengths):
@@ -123,7 +125,8 @@ for r in g.to_dict("records"):
         used_slugs.add(slug)
     t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(rank_map[tid]) if tid in rank_map else None,league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"])
     t["rank_history"] = rank_history.get(tid, [])
-    t.setdefault("history", [])
+    t["history"] = sorted(elo_history.get(tid, []), key=lambda point: point["date"])
+    assert t["history"], f"Missing Elo history: {tid}"
     teams.append(t)
 assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
 assert len(teams)>=len(old), "Unexpected reduction in ranked clubs"

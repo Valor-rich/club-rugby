@@ -12,6 +12,19 @@ assert.deepEqual(store.unpack(store.pack(records)),records,'Lossless codec');
 for(const category of categories)assert.equal(summary.match_counts[category],eligible.filter(r=>r.rugby_category===category).length);
 assert.equal(new Set(summary.teams.map(t=>t.team_id)).size,summary.teams.length);
 assert.deepEqual(Object.keys(history.by_team).sort(),summary.teams.map(t=>t.team_id).sort());
+// Every eligible club/collegiate appearance has one exact post-match Elo point.
+const appearances=new Map();
+for(const m of eligible.filter(r=>r.rugby_category!=='professional'))for(const id of [m.home_team_id,m.away_team_id]){
+ if(!appearances.has(id))appearances.set(id,[]);
+ appearances.get(id).push(m.match_id);
+}
+for(const t of summary.teams.filter(t=>t.rugby_category!=='professional')){
+ const points=history.by_team[t.team_id].history;
+ assert.deepEqual(points.map(p=>p.match_id).sort(),(appearances.get(t.team_id)||[]).sort(),'Complete match Elo history '+t.team_id);
+ assert(points.every(p=>Number.isFinite(p.elo)&&p.pool&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)),'Valid Elo points '+t.team_id);
+ assert(points.every((p,i)=>!i||p.date>=points[i-1].date),'Chronological Elo points '+t.team_id);
+}
+assert(history.by_team.michigan_uni.history.length>1,'Michigan Elo history regression');
 assert(eligible.every(r=>['played','scored-forfeit'].includes(r.match_status)),'Only completed eligible matches may enter Elo');
 assert.equal(summary.professional.match_count,summary.match_counts.professional);
 const feeds={'club_collegiate':'data/browser-matches/club-collegiate.json','professional':'data/browser-matches/professional.json'};
