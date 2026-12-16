@@ -36,6 +36,31 @@ for(const [category,path] of Object.entries(feeds)){
  assert.deepEqual(feed.season_archives,archives,'Source archive parity');
  assert.equal(info.eligible_count,expected.filter(r=>r.rating_eligible).length);
 }
+
+// Profile presentation tests: run pure helpers without loading browser data.
+const profileSource=fs.readFileSync('assets/profile.js','utf8');
+const profileBoundary=profileSource.indexOf("\nconst host=document.getElementById('clubProfile'),slug=");
+assert(profileBoundary>0);
+const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({crestColors,clubPalette,clubContrast,clubHero,clubProfileNav})');
+const pixels=[];for(let i=0;i<180;i++)pixels.push(255,255,255,255);for(let i=0;i<100;i++)pixels.push(0,39,76,255);for(let i=0;i<65;i++)pixels.push(255,203,5,255);for(let i=0;i<100;i++)pixels.push(255,0,0,0);
+const inferred=identity.crestColors(pixels);
+assert.equal(inferred.primary,'#00274C');assert.equal(inferred.secondary,'#FFCB05');
+assert.equal(identity.crestColors([255,255,255,255,255,0,0,0]).primary,'');
+for(const primary_color of ['#fff','#000000','#FFCB05','#C8102E','#00274C','#00FF00','invalid']){
+ const palette=identity.clubPalette({primary_color},inferred);
+ assert(identity.clubContrast(palette.end,'#FFFFFF')>=5.5);
+ assert(identity.clubContrast(palette.start,'#FFFFFF')>=4.5);
+ assert(identity.clubContrast(palette.ink,'#FFFFFF')>=5);
+ assert(identity.clubContrast(palette.accent,palette.end)>=3);
+}
+assert.equal(identity.clubPalette({primary_color:'#c10'},inferred).primary,'#CC1100');
+assert.equal(identity.clubPalette({primary_color:'invalid'},{}).primary,'#334155');
+const proHero=identity.clubHero({name:'Test <club>',country:'France',founded_date:'1900'}, {level:'pro',rank:3},null,'France','assets/logo.png');
+assert(proHero.includes('Test &lt;club&gt;')&&proHero.includes('Professional rugby')&&proHero.includes('#3 professional rank')&&proHero.includes('Est. 1900'));
+const uniHero=identity.clubHero({name:'University',country:'USA'}, {rugby_category:'collegiate',rank:null},null,'USA','');
+assert(uniHero.includes('Collegiate rugby')&&uniHero.includes('Not globally ranked')&&!uniHero.includes('<img'));
+for(const id of ['club-overview','club-story','club-rankings','club-results','club-information'])assert(identity.clubProfileNav().includes('href="#'+id+'"')&&profileSource.includes('id="'+id+'"'));
+
 const calls=[];
 const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},fetch:async url=>{
  const p=String(url).replace(/^\.\.\//,'');

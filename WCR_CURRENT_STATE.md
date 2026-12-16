@@ -163,3 +163,7 @@ Further references: [Season storage contract](WCR-SEASON-STORAGE.md) · [Archive
 ### Club editorial stories
 
 Club profiles now show a compact editorial story below the crest. `teams_meta.csv` supports optional `story_title`, `story_text`, and `story_sources`; professional and collegiate/club loaders expose these fields. Curated stories supersede the labelled WCR archive or directory fallback. See [initial editorial audit](audits/club-stories.md). Keep club history accurate and sourced; no invented records.
+
+### Club-first profile presentation
+
+The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now give professional, collegiate and amateur club profiles crest-derived identity colours, a responsive horizontal hero, verified founding-year labels, section navigation, and branded statistics and Elo charts. Explicit valid metadata primary/secondary colours override the inferred palette; white or unreadable/missing crests use a neutral fallback. Colours are display-only, not verified official palettes unless explicitly sourced, and never affect ratings. Existing team selection, stories, results, maps, and official links remain available. Social-media feeds and licensed photography are a separate future phase.

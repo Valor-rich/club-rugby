@@ -224,3 +224,41 @@
 #clubProfile .club-story-credit a{font-weight:750;color:#00716f;text-decoration:underline;text-underline-offset:3px}
 #clubProfile .club-story-credit a:focus-visible{outline:2px solid #00716f;outline-offset:4px}
 @media(max-width:540px){#clubProfile .club-story{margin:10px 0 22px;padding:20px 17px;border-radius:12px}}
+
+/* Club-first identity system. Scoped to profile pages; global WCR navigation is unchanged. */
+#clubProfile{--club-primary:#334155;--club-secondary:#aab1bc;--club-start:#111c2b;--club-end:#334155;--club-ink:#334155;--club-accent:#d1d5db;--club-soft:#f3f4f6}
+#clubProfile .club-profile-content{margin-top:28px}
+#clubProfile .club-hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:clamp(20px,4vw,50px);padding:clamp(24px,5vw,58px);min-height:280px;border-radius:20px 20px 0 0;background:linear-gradient(118deg,var(--club-start),var(--club-end));color:#fff;border-bottom:5px solid var(--club-accent);box-shadow:0 12px 32px rgba(15,23,42,.12)}
+#clubProfile .club-hero::after{content:"";position:absolute;z-index:-1;inset:0 0 0 55%;background:repeating-linear-gradient(115deg,transparent 0 42px,rgba(255,255,255,.055) 43px 67px,transparent 68px 100px);pointer-events:none}
+#clubProfile .club-hero .badge{width:clamp(118px,15vw,176px);height:clamp(118px,15vw,176px);border-radius:18px;background:#fff;color:var(--club-ink);box-shadow:0 12px 30px rgba(0,0,0,.16);font-size:36px;flex:none}
+#clubProfile .club-hero .badge img{padding:12px;object-fit:contain}
+#clubProfile .club-hero-copy{min-width:0;flex:1}
+#clubProfile .club-hero .eyebrow{color:#fff;opacity:1;letter-spacing:.15em;font-size:11px;font-weight:800;margin-bottom:10px}
+#clubProfile .club-hero h1{font-size:clamp(30px,4.8vw,58px);line-height:1.04;letter-spacing:-.045em;font-weight:900;margin:0;overflow-wrap:anywhere;color:#fff}
+#clubProfile .club-hero p{font-size:clamp(14px,1.6vw,17px);color:#fff;margin:12px 0 0}
+#clubProfile .club-hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#clubProfile .club-hero-tags span{display:inline-flex;align-items:center;min-height:32px;padding:5px 11px;border:1px solid rgba(255,255,255,.52);border-radius:6px;background:rgba(0,0,0,.14);color:#fff;font-size:12px;font-weight:750}
+#clubProfile .club-profile-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:12px 20px;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+#clubProfile .club-profile-nav a{color:var(--club-ink);font-size:14px;font-weight:800;padding:7px 3px;border-bottom:2px solid transparent}
+#clubProfile .club-profile-nav a:hover,#clubProfile .club-profile-nav a:focus-visible{border-bottom-color:var(--club-ink)}
+#clubProfile [id^="club-"]{scroll-margin-top:100px}
+#clubProfile .profile-ranking-summary .stat{border-top:3px solid var(--club-primary);padding:18px;min-width:0;box-shadow:0 5px 18px rgba(15,23,42,.055)}
+#clubProfile .profile-ranking-summary .stat strong{color:var(--club-ink);font-size:clamp(23px,3vw,35px);font-variant-numeric:tabular-nums}
+#clubProfile .profile-ranking-summary .stat span{display:block;margin-top:5px;font-size:12px;line-height:1.35}
+#clubProfile .profile-performance-card{border-top:3px solid var(--club-primary)}
+#clubProfile .profile-win-value,#clubProfile .club-story-kicker,#clubProfile .club-story-credit a,#clubProfile .club-selected-team .eyebrow{color:var(--club-ink)}
+#clubProfile .profile-win-track{background:#e5e7eb}
+#clubProfile .profile-win-fill{background:var(--club-ink)}
+#clubProfile .club-story{margin-top:26px;background:linear-gradient(115deg,#fff,var(--club-soft));border-left-color:var(--club-primary)}
+#clubProfile .club-story p{color:#243041}
+#clubProfile .club-story-credit a:focus-visible{outline-color:var(--club-ink)}
+#clubProfile .club-team-choice.selected{border-color:var(--club-ink);background:var(--club-soft)}
+#clubProfile .club-team-choice:hover,#clubProfile .club-team-choice:focus-visible{outline-color:var(--club-ink)}
+#clubProfile .socials a:hover,#clubProfile .socials a:focus-visible{border-color:var(--club-ink);color:var(--club-ink)}
+#clubProfile .panel h2,#clubProfile .profile-ranking-summary h2,#clubProfile .profile-playing-summary h2{letter-spacing:-.025em}
+#clubProfile .panel h2{border-left:3px solid var(--club-primary);padding-left:10px}
+#clubProfile .profile-grid>section{min-width:0}
+#clubProfile .table-wrap{border-radius:10px}
+#clubProfile a:focus-visible{outline:2px solid var(--club-ink);outline-offset:3px}
+@media(max-width:700px){#clubProfile .club-profile-content{margin-top:18px}#clubProfile .club-hero{min-height:0;gap:18px;padding:25px 20px}#clubProfile .club-hero .badge{width:105px;height:105px;border-radius:13px}#clubProfile .club-hero h1{font-size:clamp(25px,5.5vw,36px)}#clubProfile .club-hero-tags{margin-top:12px}#clubProfile .club-profile-nav{gap:0 15px;padding:10px 14px}#clubProfile .profile-ranking-summary .stat{padding:14px}}
+@media(max-width:430px){#clubProfile .club-hero{align-items:flex-start;flex-direction:column;gap:15px}#clubProfile .club-hero .badge{width:92px;height:92px}#clubProfile .club-hero .badge img{padding:7px}#clubProfile .club-hero h1{font-size:32px}#clubProfile .club-hero .eyebrow{font-size:10px}#clubProfile .club-hero::after{inset:0 0 0 35%}#clubProfile .club-profile-nav a{font-size:12px}}
