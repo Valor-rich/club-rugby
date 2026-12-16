@@ -1057,6 +1057,35 @@
           }
         },
         "coverage_status": "2000/01 complete supplied schedule: 200 first-phase matches (groups of 10 and 11 teams), seven championship playoffs and one relegation playoff; venues not supplied."
+      },
+      {
+        "competition_id": "sra",
+        "name": "Super Rugby Americas",
+        "region": "South America",
+        "status": "results imported",
+        "coverage_status": "2026 complete: 56 regular-season matches and three knockout matches. 2020–2025 SLAR/SRA history not imported; 2027 not imported.",
+        "imported_seasons": [
+          "2026"
+        ],
+        "missing_seasons": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "season_match_counts": {
+          "2026": 59
+        },
+        "historical_coverage": {
+          "2026": {
+            "played": 59,
+            "missing_regular": 0,
+            "teams": 8,
+            "champion_team_id": "pro_sra_pampas"
+          }
+        }
       }
     ],
     "teams": [
@@ -2257,6 +2286,102 @@
         "competition_id": "prem-rugby",
         "status": "historical",
         "rank": null
+      },
+      {
+        "team_id": "pro_sra_capibaras",
+        "name": "Capibaras XV",
+        "city": "Rosario",
+        "state": "Santa Fe",
+        "country": "Argentina",
+        "stadium": "Hipódromo Independencia",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_cobras",
+        "name": "Cobras Brasil Rugby",
+        "city": "São Paulo",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "stadium": "Estádio Nicolau Alayon",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_dogos",
+        "name": "Dogos XV",
+        "city": "Córdoba",
+        "state": "Córdoba",
+        "country": "Argentina",
+        "stadium": "Córdoba Athletic Club",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_pampas",
+        "name": "Pampas XV",
+        "city": "San Isidro",
+        "state": "Buenos Aires",
+        "country": "Argentina",
+        "stadium": "Estadio del CASI (La Catedral)",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_penarol",
+        "name": "Peñarol Rugby",
+        "city": "Montevideo",
+        "state": "",
+        "country": "Uruguay",
+        "stadium": "Estadio Charrúa",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_selknam",
+        "name": "Selknam",
+        "city": "Santiago",
+        "state": "",
+        "country": "Chile",
+        "stadium": "Saint George’s College",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_tarucas",
+        "name": "Tarucas",
+        "city": "San Miguel de Tucumán",
+        "state": "Tucumán",
+        "country": "Argentina",
+        "stadium": "Estadio Héctor Cabrera (Tucumán Lawn Tennis)",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
+      },
+      {
+        "team_id": "pro_sra_yacare",
+        "name": "Yacaré XV",
+        "city": "Luque",
+        "state": "",
+        "country": "Paraguay",
+        "stadium": "Estadio Héroes de Curupayty",
+        "competition_id": "sra",
+        "status": "active",
+        "rank": null,
+        "venue_source": "Representative 2026 match venue; some franchises rotate grounds; https://www.americasrugbynews.com/competitions/2026-super-rugby-americas/ ; https://brasilrugby.com.br/super-rugby-americas/"
       }
     ],
     "archive_metadata": [

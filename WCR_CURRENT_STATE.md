@@ -167,3 +167,6 @@ Club profiles now show a compact editorial story below the crest. `teams_meta.cs
 ### Club-first profile presentation
 
 The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now give professional, collegiate and amateur club profiles crest-derived identity colours, a responsive horizontal hero, verified founding-year labels, section navigation, and branded statistics and Elo charts. Explicit valid metadata primary/secondary colours override the inferred palette; white or unreadable/missing crests use a neutral fallback. Colours are display-only, not verified official palettes unless explicitly sourced, and never affect ratings. Existing team selection, stories, results, maps, and official links remain available. Social-media feeds and licensed photography are a separate future phase.
+
+
+- Super Rugby Americas 2026: new professional competition `sra`, separate Elo pool, 8 franchise identities, 59 eligible results (56 regular and 3 knockout), Pampas champion; prior SLAR/SRA seasons not imported, provisional default LSI 0, representative venues and source discrepancies documented in [audit](audits/SRA-2026-import.md). Crests, coordinates and full publication pending.
