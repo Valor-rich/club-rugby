@@ -174,3 +174,5 @@ The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now 
 - SLAR/SRA historical extension: all 2020–2026 seasons represented (262 played; 18 administrative/cancelled records); 2020 abandoned, 2021 awarded result excluded from Elo. Historical franchise mappings and venue decisions in [audit](audits/SRA-2020-2025-import.md). 2026 unchanged; publication pending.
 
 - SRA logo paths registered in team and competition metadata; ASCII filenames, image uploads pending. Official display names unchanged.
+
+- Publication repair: added season-level Rugby All Games source links to 119 Celtic League 2001/02–2002/03 records, retaining submitted scores and provisional verification. This resolves the missing-source error in run 49925776749; full publication verification pending.
