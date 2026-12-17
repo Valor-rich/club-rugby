@@ -262,3 +262,11 @@
 #clubProfile a:focus-visible{outline:2px solid var(--club-ink);outline-offset:3px}
 @media(max-width:700px){#clubProfile .club-profile-content{margin-top:18px}#clubProfile .club-hero{min-height:0;gap:18px;padding:25px 20px}#clubProfile .club-hero .badge{width:105px;height:105px;border-radius:13px}#clubProfile .club-hero h1{font-size:clamp(25px,5.5vw,36px)}#clubProfile .club-hero-tags{margin-top:12px}#clubProfile .club-profile-nav{gap:0 15px;padding:10px 14px}#clubProfile .profile-ranking-summary .stat{padding:14px}}
 @media(max-width:430px){#clubProfile .club-hero{align-items:flex-start;flex-direction:column;gap:15px}#clubProfile .club-hero .badge{width:92px;height:92px}#clubProfile .club-hero .badge img{padding:7px}#clubProfile .club-hero h1{font-size:32px}#clubProfile .club-hero .eyebrow{font-size:10px}#clubProfile .club-hero::after{inset:0 0 0 35%}#clubProfile .club-profile-nav a{font-size:12px}}
+
+/* Let the history plot occupy the full available panel height. */
+#clubProfile #club-rankings{display:flex;flex-direction:column;min-width:0}
+#clubProfile #club-rankings .rating-chart-summary{margin:0 0 10px}
+#clubProfile #club-rankings .rating-chart-plot{position:relative;flex:1 1 300px;min-height:300px;width:100%}
+#clubProfile #club-rankings .rating-chart-plot .chart{position:absolute;inset:0;width:100%;height:100%;display:block}
+#clubProfile #club-rankings .chart-note{margin:10px 0 0}
+@media(max-width:850px){#clubProfile #club-rankings .rating-chart-plot{flex-basis:clamp(280px,55vw,420px);min-height:280px}}

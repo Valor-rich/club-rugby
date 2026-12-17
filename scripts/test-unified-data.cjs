@@ -55,6 +55,13 @@ const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({cr
 const interleaved=[{"date":"2026-01-01","competition":"League","elo":1510,"before_elo":1500,"wcr_rating":51.4},{"date":"2026-01-02","competition":"Cup","elo":1520,"before_elo":1510,"wcr_rating":52.9},{"date":"2026-01-03","competition":"League","elo":1540,"before_elo":1520,"wcr_rating":55.7}];
 const eloMarkup=identity.chart(interleaved);
 assert.equal((eloMarkup.match(/<polyline/g)||[]).length,1);
+assert(eloMarkup.includes('rating-chart-plot')&&eloMarkup.includes('viewBox="0 0 760 420"'));
+const tall=identity.chart(interleaved,700,550);
+assert(tall.includes('viewBox="0 0 700 550"')&&tall.includes('y1="518"')&&tall.includes('y="542"'));
+const compact=identity.chart(interleaved,300,280);
+assert(compact.includes('viewBox="0 0 300 280"')&&compact.includes('y1="248"')&&compact.includes('y="272"'));
+assert(!/NaN|Infinity/.test(tall+compact));
+
 assert.equal((eloMarkup.match(/<circle/g)||[]).length,3);
 assert(!/NaN|Infinity/.test(eloMarkup));
 assert(eloMarkup.includes('League')&&eloMarkup.includes('Cup')&&eloMarkup.includes('>100</text>')&&eloMarkup.includes('>0</text>'));
