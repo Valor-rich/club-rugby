@@ -11,22 +11,75 @@ class UnifiedTeamEloTests(unittest.TestCase):
         c=self.match("3","2026-01-01","League","A","B")
         c["is_grand_final"]=True
         for professional in (False, True):
-            r,h,s,_,_=e.replay_team_elos([c,b,a],{"Cup":30},professional)
+            r,h,s,_,_=e.replay_team_elos([c,b,a],{"League":0},professional)
             self.assertEqual(h["A"][1]["before_elo"],h["A"][0]["elo"])
             self.assertEqual(h["A"][2]["before_elo"],h["A"][1]["elo"])
             self.assertAlmostEqual(sum(r.values()),4520)
             self.assertEqual(s[2026]["C"],r["C"])
             self.assertEqual(h["A"][-1]["wcr_rating"],e.elo_to_wcr(r["A"]))
-            self.assertEqual(h["A"][1]["weight"],1.3)
+            self.assertEqual(h["A"][1]["weight"],1.0)
 
-    def test_weight_and_division_seed(self):
-        m=self.match("1","2026-01-01","Cup","A","B")
-        r0,*_=e.replay_team_elos([m],{})
-        r1,*_=e.replay_team_elos([m],{"Cup":30})
-        self.assertAlmostEqual((r1["A"]-1500)/(r0["A"]-1500),1.3)
+    def test_strength_changes_seed_not_match_exchange(self):
+        m=self.match("1","2026-01-01","League","A","B")
+        r0,h0,*_=e.replay_team_elos([m],{"League":0})
+        r1,h1,*_=e.replay_team_elos([m],{"League":100})
+        self.assertAlmostEqual(r1["A"]-r0["A"],100)
+        self.assertAlmostEqual(h1["A"][0]["delta"],h0["A"][0]["delta"])
+        self.assertEqual(h1["A"][0]["weight"],1.0)
         m["level"]="D2"
-        r,h,*_=e.replay_team_elos([m],{})
-        self.assertEqual(h["A"][0]["before_elo"],1300)
+        r,h,*_=e.replay_team_elos([m],{"League":100})
+        self.assertEqual(h["A"][0]["before_elo"],1400)
+
+    def test_cup_first_uses_each_teams_primary_league(self):
+        cup=self.match("1","2026-01-01","Cup","A","B")
+        a=self.match("2","2026-01-02","Strong","A","C")
+        b=self.match("3","2026-01-03","Standard","B","D")
+        r,h,*_=e.replay_team_elos([b,cup,a],{"Strong":300,"Standard":0},True)
+        self.assertEqual(h["A"][0]["before_elo"],1800)
+        self.assertEqual(h["B"][0]["before_elo"],1500)
+        self.assertEqual(h["A"][0]["seed"]["seed_competition"],"Strong")
+        self.assertGreater(h["B"][0]["before_elo"],h["B"][0]["elo"])
+        self.assertEqual(h["A"][1]["before_elo"],h["A"][0]["elo"])
+
+    def test_cup_memberships_and_promotion(self):
+        cup=self.match("1","2026-01-01","Cup","A","B")
+        promoted=self.match("2","2027-01-01","Strong","A","C")
+        members=[dict(team_id="A",season=2026,competition_id="Strong",division="D2"),
+                 dict(team_id="B",season=2026,competition_id="Standard",division="D3")]
+        r,h,*_=e.replay_team_elos([cup,promoted],{"Strong":100,"Standard":0},memberships=members)
+        self.assertEqual(h["A"][0]["before_elo"],1400)
+        self.assertEqual(h["B"][0]["before_elo"],1200)
+        self.assertEqual(h["A"][1]["before_elo"],h["A"][0]["elo"])
+        self.assertEqual(h["A"][0]["seed"]["seed_source"],"same-season-membership")
+
+    def test_mixed_division_source_evidence(self):
+        m=self.match("1","2026-01-01","League","A","B",home_source_division="D1",away_source_division="D2")
+        m["level"]="D1/D2"
+        _,h,*_=e.replay_team_elos([m],{"League":0})
+        self.assertEqual(h["A"][0]["before_elo"],1500)
+        self.assertEqual(h["B"][0]["before_elo"],1300)
+
+    def test_nonconference_does_not_seed_visiting_team_at_hosts_strength(self):
+        event=self.match("1","2026-01-01","Strong","A","B",match_type="NON_CONFERENCE")
+        a=self.match("2","2026-01-02","Strong","A","C")
+        b=self.match("3","2026-01-03","Standard","B","D")
+        _,h,*_=e.replay_team_elos([event,a,b],{"Strong":100,"Standard":0})
+        self.assertEqual(h["A"][0]["before_elo"],1600)
+        self.assertEqual(h["B"][0]["before_elo"],1500)
+
+    def test_configured_cups_never_seed(self):
+        from pathlib import Path
+        strengths=e.load_league_strengths([],str(Path(__file__).resolve().parent))
+        self.assertEqual(strengths["top-14"],300)
+        self.assertEqual(strengths["japan-league-one-d1"],0)
+        self.assertEqual(strengths["aru-gallaher-shield"],100)
+        for cid in ("champions-cup","challenge-cup","craa-d1a-national-championship",
+                    "ncr-xvs-nationals-d1","usa-club-xvs-nationals","usa-varsity-cup"):
+            self.assertNotIn(cid,strengths)
+        m=self.match("1","2026-01-01","champions-cup","A","B")
+        _,h,*_=e.replay_team_elos([m],strengths,True)
+        self.assertEqual(h["A"][0]["before_elo"],1500)
+        self.assertEqual(h["A"][0]["seed"]["seed_source"],"division-only-provisional")
 
     def test_upset_moves_more_than_expected_win(self):
         first=self.match("1","2026-01-01","League","A","B")
@@ -171,7 +224,7 @@ class ProfessionalCompetitionFamilyTests(unittest.TestCase):
                 for i, (cid, date, season) in enumerate(zip(ids,
                     ["2001-06-01", "2005-06-01", "2006-06-01"],
                     ["2000/01", "2004/05", "2005/06"]))]
-        with TemporaryDirectory() as tmp, patch.object(e, "load_league_strengths", return_value={"top-14":30}):
+        with TemporaryDirectory() as tmp, patch.object(e, "load_league_strengths", return_value={"top-14":300}):
             pro, out = professional_rankings(rows, {"professional_catalog":{"teams":teams,"competitions":comps}},
                 {"teams":teams,"competitions":[]}, Path(tmp))
         self.assertEqual(set(out["coverage"]), {"top-14"})
@@ -185,8 +238,8 @@ class ProfessionalCompetitionFamilyTests(unittest.TestCase):
             points = team["history"]
             self.assertEqual([h["competition_id"] for h in points], ids)
             self.assertTrue(all(h["pool"] == "professional" for h in points))
-            self.assertTrue(all(h["weight"] == 1.3 for h in points))
-            self.assertEqual(points[0]["before_elo"], 1500)
+            self.assertTrue(all(h["weight"] == 1.0 for h in points))
+            self.assertEqual(points[0]["before_elo"], 1800)
             for earlier, later in zip(points, points[1:]):
                 self.assertEqual(earlier["elo"], later["before_elo"])
             self.assertEqual(points[-1]["elo"], team["global_rating"])

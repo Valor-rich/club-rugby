@@ -15,6 +15,8 @@ assert.deepEqual(Object.keys(history.by_team).sort(),summary.teams.map(t=>t.team
 // Every eligible appearance, including professional cups, must update the same team balance.
 assert.equal(summary.rating_method,'unified-team-elo-v1');
 assert.equal(history.rating_method,'unified-team-elo-v1');
+assert.equal(summary.calibration_method,'primary-league-division-seed-v1');
+assert.equal(history.calibration_method,'primary-league-division-seed-v1');
 const appearances=new Map();
 const canonical=id=>id==='queanbeyan_Prem'?'queanbeyan_prem':id;
 for(const m of eligible)for(const raw of [m.home_team_id,m.away_team_id]){
@@ -28,6 +30,13 @@ for(const t of summary.teams){
  assert.deepEqual(points.map(p=>p.match_id).sort(),(appearances.get(t.team_id)||[]).sort(),'Complete match Elo history '+t.team_id);
  assert(points.every(p=>Number.isFinite(p.elo)&&Number.isFinite(p.before_elo)&&Math.abs(p.wcr_rating-score(p.elo))<1e-9&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)),'Valid Elo points '+t.team_id);
  assert(points.every((p,i)=>!i||(p.date>=points[i-1].date&&Math.abs(p.before_elo-points[i-1].elo)<1e-9)),'Continuous Elo '+t.team_id);
+ assert(points.every(p=>p.weight===1),'No tier multipliers '+t.team_id);
+ if(points.length){
+  const seed=points[0].seed;
+  assert(seed&&Number.isFinite(seed.initial_elo)&&Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed evidence '+t.team_id);
+  assert.equal(seed.initial_elo,1500+seed.division_adjustment+seed.lsi);
+  assert(!points.slice(1).some(p=>p.seed),'No repeated seeding '+t.team_id);
+ }
  if(points.length){
   assert(Math.abs(t.global_rating-points.at(-1).elo)<1e-9,'Latest Elo '+t.team_id);
   assert(Math.abs(t.wcr_rating-points.at(-1).wcr_rating)<1e-9,'Graph/leaderboard rating parity '+t.team_id);

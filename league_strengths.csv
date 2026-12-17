@@ -1,150 +1,89 @@
-league_id,LSI
-ARU Gallaher Shield,30
-SRU Shute Shield,30
-QPR Hospital Cup,30
-CRFU Bascik Transport Cup,30
-CMRFU McNamara Cup,30
-ORFU Speight's Championship Shield,15
-ACT John I Dent Cup,15
-SCRFU SoCal D1,0
-MWRU Men's D1,0
-PNW Rugby Premiership,0
-NCRFU Men's D1/D2,0
-USA Collegiate Rugby,0
-NCR Atlantic Rugby Conference D1,0
-NCR Liberty Rugby Conference D1,0
-NCR Big Ten Men's Rugby,0
-NCR Big Rivers Rugby Conference D1,0
-NCR D1 Independents,0
-CRAA D1A Rocky Mountain,0
-CRAA D1A Midwest,0
-CRAA D1A Rugby East,0
-CRAA D1A California,0
-CRAA D1A Big Ten,0
-CRAA D1A Independent,0
-NCR Great Plains Rugby Conference D1AA,0
-SEC Rugby Conference,0
-NCR Mid-American Conference Men's Rugby D1AA,0
-CRAA D1A National Championship,30
-NCR XVs National Championship,30
-CRAA D1AA California Rugby Competition,0
-FirstPoint USA Scholars Cup,0
-CRAA D1A Challenger Cup,0
-NHRFU Kennards Hire Premier 1,30
-American Rugby Premiership,0
-CRAA D1A PAC,0
-CRAA D1A Mid-South,0
-CRAA D1AA Northern California,0
-CRAA D1AA Southwest,0
-CRAA D1AA Northwest,0
-CRAA D1AA Heart of America,0
-CRAA D1AA Florida,0
-Florida Collegiate Conference D2,0
-CRAA D1AA National Championship,0
-NCR Southern Rugby Conference,0
-NCR Lonestar Rugby Conference,0
-NCR Liberty Rugby Conference D2,0
-NCR Liberty Rugby Conference D1AA,0
-NCR Mid-Atlantic Rugby Conference D1AA,0
-NCR Great Midwest Collegiate Rugby Conference D2,0
-CRAA D1AA Independent,0
-top-14,15
-prem-rugby,15
-super-rugby-pacific,15
-united-rugby-championship,15
-japan-league-one-d1,0
-WRFU Swindale Shield,30
-CRAA D1A Red River,0
-Midwest Club Rugby D3,0
-Midwest Club Rugby D2,0
-Rocky Mountain Club Rugby D3,0
-Midwest Club Rugby D3/D4,0
-Empire Club Rugby D3,0
-Midwest Club Rugby D4,0
-Midwest Club Rugby D2/D3,0
-Empire Club Rugby D1,0
-Empire Club Rugby D4,0
-Mid-Atlantic Conference Men's D1,0
-Capital Club Rugby D3,0
-New England Club Rugby D2,0
-Capital Club Rugby D4,0
-New England Club Rugby D4,0
-Capital Club Rugby D2,0
-Empire Club Rugby D2,0
-New England Club Rugby D3,0
-Carolinas Club Rugby D3,0
-Eastern Pennsylvania Club Rugby D4,0
-Eastern Pennsylvania Club Rugby D3,0
-Eastern Pennsylvania Club Rugby D2,0
-Mid-America Club Rugby D3,0
-Mid-America Club Rugby D2,0
-Pacific Northwest Club Rugby D3,0
-True South Club Rugby D2,0
-True South Club Rugby D3,0
-Carolinas Club Rugby D2,0
-Texas Club Rugby D3,0
-Texas Club Rugby D4,0
-Texas Club Rugby D2,0
-Texas Club Rugby D1,0
-Florida Club Rugby D2,0
-Florida Club Rugby D4,0
-Florida Club Rugby D3,0
-Southern California Club Rugby D2,0
-Southern California Club Rugby D3,0
-SoCal D1,0
-Northern California Club Rugby D3,0
-Northern California Club Rugby D4,0
-Georgia Club Rugby UNVERIFIED,0
-Northern California Club Rugby D2/D3,0
-Northern California Club Rugby D3/D4,0
-Northern California Club Rugby D1/D3,0
-USA Club Rugby Atlantic Super Regional knockout D4,0
-USA Club Rugby Atlantic Super Regional knockout D3,0
-USA Club Rugby Atlantic Super Regional knockout D2,0
-USA Club Rugby Atlantic Super Regional knockout D1,0
-USA Club Rugby Gulf Coast Super Regional knockout D3,0
-USA Club Rugby Gulf Coast Super Regional knockout D2,0
-USA Club Rugby XVs National Championships knockout D1,0
-USA Club Rugby XVs National Championships knockout D1/D2,0
-USA Club Rugby XVs National Championships knockout D3,0
-USA Club Rugby XVs National Championships knockout D2,0
-Midwest Club Rugby D1/D2,0
-Rocky Mountain Club Rugby D2/D3,0
-Rocky Mountain Club Rugby D4,0
-Rocky Mountain Club Rugby D3/D4,0
-Pacific Northwest Club Rugby UNVERIFIED,0
-Carolinas Club Rugby D4,0
-Empire Club Rugby D3/D4,0
-Rocky Mountain Club Rugby D2,0
-Southwest Club Rugby D3,0
-Empire Club Rugby D2/D3,0
-Capital Club Rugby D2/D3,0
-Capital Club Rugby D1/D2,0
-Midwest Club Rugby D1/D3,0
-USA Club Rugby Atlantic Super Regional knockout D3/D4,0
-USA Club Rugby Atlantic Super Regional knockout D2/D3,0
-USA Club Rugby Pacific Super Regional knockout D1,0
-USA Club Rugby Pacific Super Regional knockout D2,0
-USA Club Rugby Pacific Super Regional knockout D3,0
-USA Club Rugby Northern Super Regional knockout D3,0
-USA Club Rugby Northern Super Regional knockout D1,0
-Georgia Club Rugby D3,0
-Florida Club Rugby D1/D2,0
-Southwest Club Rugby D2,0
-Southwest Club Rugby D2/D3,0
-Midwest Club Rugby D2/D4,0
-USA Club Rugby Northern Super Regional knockout D2,0
-USA Club Rugby Gulf Coast Super Regional knockout D1,0
-Pacific Northwest Club Rugby D4,0
-Texas Club Rugby D3/D4,0
-True South Club Rugby D4,0
-Atlantic North Men's D1,0
-New England Club Rugby D3/D4,0
-Carolinas Club Rugby D1/D2,0
-Carolinas Club Rugby D1,0
-Texas Club Rugby D1/D2,0
-Varsity Cup,0
-champions-cup,30
-challenge-cup,15
-major-league-rugby,0
-sra,0
+league_id,LSI,competition_type,strength_tier,prestige
+act-john-i-dent-cup,50,primary,2,
+aru-gallaher-shield,100,primary,1,
+cmrfu-mcnamara-cup,100,primary,1,
+crfu-bascik-transport-cup,100,primary,1,
+orfu-speight-s-championship-shield,50,primary,2,
+qpr-hospital-cup,100,primary,1,
+sru-shute-shield,100,primary,1,
+scrfu-socal-d1,0,primary,3,
+mwru-mens-premiership,0,primary,3,
+pnw-rugby-premiership,0,primary,3,
+ncrfu-norcal-d1-d2,0,primary,3,
+ncr-arc-d1,0,primary,unrated,
+usa-collegiate-pending,,archive,,
+ncr-liberty-d1,0,primary,unrated,
+ncr-big-ten-d1,0,primary,unrated,
+ncr-big-rivers-d1,0,primary,unrated,
+ncr-d1-independents,0,primary,unrated,
+craa-d1a-rocky-mountain,0,primary,unrated,
+craa-d1a-midwest,0,primary,unrated,
+craa-d1a-rugby-east,0,primary,unrated,
+craa-d1a-california,0,primary,unrated,
+craa-d1a-big-ten,0,primary,unrated,
+craa-d1a-independent,0,primary,unrated,
+ncr-gprc-d1aa,0,primary,unrated,
+ncr-sec-d1aa,0,primary,unrated,
+ncr-mac-d1aa,0,primary,unrated,
+craa-d1a-national-championship,,cup,,qualifying-championship
+craa-california-d1aa,0,primary,unrated,
+ncr-scholars-cup-d1,,cup,,qualifying-championship
+craa-d1a-challenger-cup,,cup,,qualifying-championship
+ncr-xvs-nationals-d1,,cup,,qualifying-championship
+nhrfu-kennards-hire-premier-1,100,primary,1,
+american-rugby-premiership,0,primary,3,
+craa-d1a-pac,0,primary,unrated,
+craa-d1a-mid-south,0,primary,unrated,
+craa-d1aa-northern-california,0,primary,unrated,
+craa-d1aa-southwest,0,primary,unrated,
+craa-d1aa-northwest,0,primary,unrated,
+craa-d1aa-heart-of-america,0,primary,unrated,
+craa-d1aa-florida,0,primary,unrated,
+craa-florida-d2,0,primary,unrated,
+craa-d1aa-national-championship,,cup,,qualifying-championship
+ncr-southern-rugby-conference,0,primary,unrated,
+ncr-lonestar,0,primary,unrated,
+ncr-marc-d1aa,0,primary,unrated,
+ncr-great-midwest-d2,0,primary,unrated,
+craa-d1aa-independent,0,primary,unrated,
+ncr-great-lakes,0,primary,unrated,
+ncr-great-midwest-d3,0,primary,unrated,
+ncr-north-atlantic,0,primary,unrated,
+ncr-high-peaks,0,primary,unrated,
+ncr-gateway-d2,0,primary,unrated,
+ncr-allegheny-d2,0,primary,unrated,
+super-rugby-pacific,300,primary,1,
+top-14,300,primary,1,
+united-rugby-championship,300,primary,1,
+prem-rugby,300,primary,1,
+japan-league-one-d1,0,primary,2,
+champions-cup,,cup,,elite-international
+challenge-cup,,cup,,international
+major-league-rugby,0,primary,2,
+wrfu-swindale-shield,100,primary,1,
+craa-d1a-red-river,0,primary,unrated,
+usa-club-mid-atlantic-d1,0,primary,3,
+usa-club-atlantic-north-d1,0,primary,3,
+usa-club-xvs-nationals,,cup,,qualifying-championship
+usa-club-southwest,0,primary,3,
+usa-club-new-england,0,primary,3,
+usa-club-capital,0,primary,3,
+usa-club-eastern-pennsylvania,0,primary,3,
+usa-club-empire,0,primary,3,
+usa-club-texas,0,primary,3,
+usa-club-florida,0,primary,3,
+usa-club-true-south,0,primary,3,
+usa-club-georgia,0,primary,3,
+usa-club-carolinas,0,primary,3,
+usa-club-mid-america,0,primary,3,
+usa-club-rocky-mountain,0,primary,3,
+usa-club-pacific-super-regional,,cup,,qualifying-championship
+usa-club-atlantic-super-regional,,cup,,qualifying-championship
+usa-club-gulf-coast-super-regional,,cup,,qualifying-championship
+usa-club-northern-super-regional,,cup,,qualifying-championship
+usa-varsity-cup,,cup,,qualifying-championship
+usa-michigan-historical-xvs,,archive,,
+sra,0,primary,2,
+ncr-xvs-nationals-d1aa,,cup,,qualifying-championship
+ncr-xvs-nationals-d2,,cup,,qualifying-championship
+ncr-xvs-nationals-d3,,cup,,qualifying-championship

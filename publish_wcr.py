@@ -20,8 +20,8 @@ names = e.compute_team_names(m, meta)
 # Validate source membership/identity conventions, but never split team Elo by competition.
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 nz.prepare_rating_matches(m, meta, members)
-strengths = e.load_league_strengths(m.league_id.unique(), str(root))
-ratings, elo_history, snapshots, seeds, last = e.replay_team_elos(m.to_dict("records"), strengths)
+strengths = e.load_league_strengths(m.competition_id.unique(), str(root))
+ratings, elo_history, snapshots, seeds, last = e.replay_team_elos(m.to_dict("records"), strengths, memberships=members.to_dict("records"))
 assert sum(map(len, elo_history.values())) == 2 * len(m), "Incomplete match Elo history"
 assert all(points[-1]["elo"] == ratings[tid] for tid, points in elo_history.items())
 # Preserve compatibility CSV columns; league_rating and global_rating are the SAME balance.
@@ -29,7 +29,9 @@ mean = sum(ratings.values()) / len(ratings)
 sd = max(e.SD_FLOOR, pd.Series(list(ratings.values())).std())
 global_table = pd.DataFrame([{"team_id": tid, "league_id": last[tid]["competition"],
     "league_rating": elo, "global_rating": elo, "league_mean": mean, "league_sd": sd,
-    "LSI": last[tid]["lsi"], "z": (elo-mean)/sd, "division_adjustment": seeds[tid]}
+    "LSI": last[tid]["lsi"], "z": (elo-mean)/sd, "division_adjustment": seeds[tid],
+    "initial_elo": last[tid]["initial_elo"], "seed_competition": last[tid]["seed_competition"],
+    "seed_source": last[tid]["seed_source"], "seed_division": last[tid]["seed_division"]}
     for tid, elo in ratings.items()])
 stats = e.compute_latest_season_stats(m)
 def enrich(frame):
@@ -41,7 +43,7 @@ def enrich(frame):
 g = enrich(global_table).sort_values(["global_rating","team_id"], ascending=[False,True]).reset_index(drop=True)
 g["rank"] = g.index + 1
 g["wcr_rating"] = g.global_rating.map(e.elo_to_wcr)
-league = g.drop(columns=["rank","league_mean","league_sd","LSI","z","global_rating","division_adjustment"]).sort_values(["league_id","league_rating"], ascending=[True,False])
+league = g.drop(columns=["rank","league_mean","league_sd","LSI","z","global_rating","division_adjustment","initial_elo","seed_competition","seed_source","seed_division"]).sort_values(["league_id","league_rating"], ascending=[True,False])
 old = store.previous_club_teams(root)
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
 comps = comps.loc[comps.rugby_category.ne("professional")].copy()

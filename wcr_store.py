@@ -18,7 +18,7 @@ def database(root):
     from wcr_season_store import database as load
     return load(root)
 
-CLUB_COLUMNS=["match_id","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type","competition_id"]
+CLUB_COLUMNS=["match_id","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type","competition_id","home_source_division","away_source_division"]
 
 def club_rating_frame(root):
     rows,_=database(root)
@@ -65,8 +65,13 @@ def professional_rankings(rows,context,metadata,root):
     eligible={t["team_id"] for t in pro if t["status"]!="historical"}
     records=defaultdict(lambda:defaultdict(list))
     raw_strengths=e.load_league_strengths([family(m["competition_id"]) for m in matches],str(root))
-    strengths={m["competition_id"]:raw_strengths.get(family(m["competition_id"]),0) for m in matches}
-    ratings,histories,snapshots,_,_=e.replay_team_elos(matches,strengths,professional=True)
+    # Historical family IDs inherit their primary league's seed; qualifying cups do not.
+    strengths=dict(raw_strengths)
+    strengths.update({m["competition_id"]:raw_strengths[family(m["competition_id"])]
+                      for m in matches if m["competition_id"] != "super-rugby-trans-tasman"
+                      and family(m["competition_id"]) in raw_strengths})
+    primary_metadata={t["team_id"]:family(t["competition_id"]) for t in pro}
+    ratings,histories,snapshots,_,_=e.replay_team_elos(matches,strengths,professional=True,primary_metadata=primary_metadata)
     assert sum(map(len,histories.values()))==2*len(matches)
     for m in sorted(matches,key=lambda m:(m["date_utc"],m["match_id"])):
         s=season(m)
@@ -94,7 +99,7 @@ def professional_rankings(rows,context,metadata,root):
             if tid not in c["teams"]:c["teams"].append(tid)
             if tid not in ss["teams"]:ss["teams"].append(tid)
             if cid not in membership.setdefault(tid,[]):membership[tid].append(cid)
-    return pro,{"schema_version":1,"ranking_status":"published","ranking_method":"provisional: one persistent Elo per team; competition-weighted match exchanges","competitions":comps,"coverage":coverage,"membership":membership,"match_count":len(matches)}
+    return pro,{"schema_version":1,"ranking_status":"published","ranking_method":"provisional: one persistent Elo per team; initial primary league and division calibration; uniform stage-based match exchanges","competitions":comps,"coverage":coverage,"membership":membership,"match_count":len(matches)}
 
 def publish(root,club_teams):
     root=Path(root);rows,context=database(root)
@@ -110,6 +115,6 @@ def publish(root,club_teams):
         histories[t["team_id"]]={k:t.get(k,[]) for k in ("history","rank_history")}
         summary_teams.append({k:v for k,v in t.items() if k not in ("history","rank_history","recent_matches","matches")})
     counts={k:sum(m["rugby_category"]==k and m["rating_eligible"] for m in rows) for k in ("club","collegiate","professional")}
-    write_json(root/"data/summary.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
-    write_json(root/"data/ranking-history.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","by_team":histories})
+    write_json(root/"data/summary.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
+    write_json(root/"data/ranking-history.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","by_team":histories})
     print("WCR match counts:",counts,"total records:",len(rows))

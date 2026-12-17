@@ -168,14 +168,28 @@ def load_teams_meta(base_dir):
         return pd.DataFrame(columns=["team_id","team_name","league_id","logo","primary_color","text_color"])
 
 def load_league_strengths(leagues, base_dir):
-    lsis = {lg:0.0 for lg in leagues}
+    """Return primary-league initial Elo offsets, keyed by canonical competition ID.
+
+    A zero-offset primary league is distinct from a qualifying cup (no entry).
+    The legacy leagues argument is retained for compatibility.
+    """
     p = os.path.join(base_dir, LEAGUE_STRENGTHS_CSV)
-    if os.path.exists(p):
-        df = pd.read_csv(p)
-        if "league_id" in df.columns and "LSI" in df.columns:
-            for _, r in df.iterrows():
-                lsis[str(r["league_id"])] = float(r["LSI"])
-    return lsis
+    if not os.path.exists(p):
+        return {}
+    df = pd.read_csv(p, dtype=str).fillna("")
+    if not {"league_id", "LSI", "competition_type"} <= set(df.columns) or df.league_id.duplicated().any():
+        raise ValueError("Invalid league strength configuration")
+    offsets = {}
+    for row in df.to_dict("records"):
+        cid = row["league_id"]
+        if row["competition_type"] == "primary":
+            offset = float(row["LSI"])
+            if not math.isfinite(offset):
+                raise ValueError("Invalid league strength: " + cid)
+            offsets[cid] = offset
+        elif row["competition_type"] not in {"cup", "archive"} or row["LSI"]:
+            raise ValueError("Non-primary competition must have no league strength: " + cid)
+    return offsets
 
 # ----------------------- ELO -----------------------
 def update_match(rh, ra, hs, as_, stage, neutral, division="D1"):
@@ -194,39 +208,102 @@ def stage_from_row(row):
 
 DIVISION_SEED = {"D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400, "D4": -400}
 
-def replay_team_elos(matches, strengths, professional=False):
-    """One persistent rating per team; chronological matches, no pool resets or offsets."""
+# Mixed-grade labels are not public eligibility divisions. Prefer per-side or membership evidence.
+MIXED_SEED = {"D1/D2": -100, "D1/D3": -150, "D2/D4": -300, "D3/D4": -350}
+
+def initial_team_seeds(ordered, strengths, professional=False, memberships=(), primary_metadata=None):
+    """Resolve one initial seed per identity using league evidence, never cup prestige."""
+    from collections import defaultdict
+    membership = defaultdict(set)
+    for row in memberships:
+        cid = row.get("competition_id", "")
+        division = str(row.get("division", "")).strip().upper()
+        if cid in strengths and division in DIVISION_SEED:
+            membership[(row["team_id"], str(row["season"]))].add((cid, division))
+    first, primary, by_season = {}, {}, {}
+    def division_for(m, side, tid, cid):
+        if professional:
+            return "D1"
+        actual = str(m.get(side + "_source_division", "")).strip().upper()
+        if actual in DIVISION_SEED:
+            return actual
+        known = {d for c, d in membership[(tid, str(m["season"]))] if c == cid}
+        if len(known) == 1:
+            return next(iter(known))
+        return str(m.get("level", "")).strip().upper()
+    for m in ordered:
+        cid = m.get("competition_id") or m.get("league_id", "")
+        # Regional preseason/knockout and non-conference fixtures also cannot set league strength.
+        typ = str(m.get("match_type", "")).upper()
+        is_primary = cid in strengths and not (typ.startswith(("AKL_KNOCKOUT_", "AR_CUP_", "CROSS_CATEGORY", "NATIONAL_")) or typ in {"NON_CONFERENCE", "SUPER_REGIONAL"})
+        for side in ("home", "away"):
+            tid = m[side + "_team_id"]
+            division = division_for(m, side, tid, cid)
+            season = str(m["season"])
+            first.setdefault(tid, (cid, division, season, is_primary))
+            if is_primary:
+                primary.setdefault(tid, (cid, division))
+                by_season.setdefault((tid, season), (cid, division))
+    seeds = {}
+    for tid, (cid, division, season, is_primary) in first.items():
+        known = membership[(tid, season)]
+        if is_primary:
+            source = "first-primary-match"
+        elif len(known) == 1:
+            cid, division = next(iter(known))
+            source = "same-season-membership"
+        elif (tid, season) in by_season:
+            cid, division = by_season[(tid, season)]
+            source = "same-season-primary-match"
+        elif tid in primary:
+            cid, division = primary[tid]
+            source = "earliest-primary-match-provisional"
+        elif professional and (primary_metadata or {}).get(tid) in strengths:
+            cid, division = primary_metadata[tid], "D1"
+            source = "metadata-primary-provisional"
+        else:
+            cid = ""
+            source = "division-only-provisional"
+        adjustment = 0 if professional else DIVISION_SEED.get(division, MIXED_SEED.get(division, 0))
+        offset = float(strengths.get(cid, 0))
+        seeds[tid] = {"seed_competition": cid, "seed_source": source, "seed_division": division,
+                      "division_adjustment": adjustment, "lsi": offset, "initial_elo": ELO_CENTER + adjustment + offset}
+    return seeds
+
+def replay_team_elos(matches, strengths, professional=False, memberships=(), primary_metadata=None):
+    """One persistent rating per team, with league/division calibration only at entry."""
     from collections import defaultdict
     ratings, seeds, last = {}, {}, {}
     history, snapshots = defaultdict(list), {}
     ordered = sorted(matches, key=lambda m: (parse_local_date(m["date_utc"]), m["match_id"]))
+    seed_details = initial_team_seeds(ordered, strengths, professional, memberships, primary_metadata)
     for m in ordered:
         date = parse_local_date(m["date_utc"]).isoformat()
         year = int(date[:4])
         h, a = m["home_team_id"], m["away_team_id"]
         competition = m["competition_id"] if professional else m["league_id"]
         division = "D1" if professional else str(m.get("level", "")).strip().upper()
-        lsi = float(strengths.get(competition, 0))
-        weight = 1.0 + lsi / 100.0
-        if weight <= 0:
-            raise ValueError("Invalid competition strength: " + competition)
+        weight = 1.0  # compatibility history field; no league-tier multiplier
         for tid in (h, a):
             if tid not in ratings:
-                seeds[tid] = 0 if professional else DIVISION_SEED.get(division, 0)
-                ratings[tid] = ELO_CENTER + seeds[tid]
+                seeds[tid] = seed_details[tid]["division_adjustment"]
+                ratings[tid] = seed_details[tid]["initial_elo"]
         hs, aw = int(m["home_score"]), int(m["away_score"])
         neutral = to_bool(m.get("is_neutral", m.get("neutral_venue", False)))
         stage = "final" if to_bool(m.get("is_grand_final", False)) else "playoff" if professional and m.get("stage") == "playoff" else "regular"
         before_h, before_a = ratings[h], ratings[a]
         expected = expected_score(before_h + (0 if neutral else HGA), before_a)
         outcome = 1 if hs > aw else 0 if hs < aw else 0.5
-        exchange = k_by_stage(stage) * weight * margin_multiplier(hs-aw) * (outcome-expected)
+        exchange = k_by_stage(stage) * margin_multiplier(hs-aw) * (outcome-expected)
         bonus = championship_bonus(division) if stage == "final" and hs != aw else 0.0
         ratings[h] = before_h + exchange + (bonus if hs > aw else 0)
         ratings[a] = before_a - exchange + (bonus if aw > hs else 0)
         for tid, before in ((h, before_h), (a, before_a)):
-            last[tid] = {"competition": competition, "lsi": lsi, "season": m["season"]}
-            history[tid].append({"date": date, "elo": ratings[tid], "wcr_rating": elo_to_wcr(ratings[tid]), "before_elo": before, "delta": ratings[tid]-before, "match_id": m["match_id"], "competition_id": m.get("competition_id", competition), "competition": competition, "pool": "professional" if professional else "club-collegiate", "weight": weight, "season": m["season"]})
+            last[tid] = {"competition": competition, "season": m["season"], **seed_details[tid]}
+            point = {"date": date, "elo": ratings[tid], "wcr_rating": elo_to_wcr(ratings[tid]), "before_elo": before, "delta": ratings[tid]-before, "match_id": m["match_id"], "competition_id": m.get("competition_id", competition), "competition": competition, "pool": "professional" if professional else "club-collegiate", "weight": weight, "season": m["season"]}
+            if not history[tid]:
+                point["seed"] = dict(seed_details[tid])
+            history[tid].append(point)
         if year not in snapshots:
             snapshots[year] = {}
         snapshots[year][h] = ratings[h]
