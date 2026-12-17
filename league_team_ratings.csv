@@ -129,7 +129,7 @@ shirley_prem,Canterbury Metro Club Rugby,1122.1704555523843,Shirley,assets/logos
 usa_rx_91269_prem,Capital Club Rugby D2,1442.2761478430762,Raleigh Vipers,,,,,USA,,,,,,,5,5,0,0,WWWWW,Traditional,USA Club Rugby,,41.76847020003767
 usa_rx_91268_prem,Capital Club Rugby D2,1321.2275588720738,Riverlands,,,,,USA,,,,,,,6,3,0,3,LLWLW,Traditional,USA Club Rugby,,26.325922737553913
 usa_rx_91270_prem,Capital Club Rugby D2,1312.632970627964,RRFC Golden Boars,,,,,USA,,,,,,,9,5,0,4,WWWLL,Traditional,USA Club Rugby,,25.377647593268932
-usa_rx_91259_prem,Capital Club Rugby D2,1294.3364598645335,Norfolk Blues,,,,,USA,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,23.435267668960236
+usa_rx_91259_prem,Capital Club Rugby D2,1294.3364598645335,Norfolk Blues,assets/logos/Norfolk Blues.png,,,,USA,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,23.435267668960236
 usa_rx_91254_prem,Capital Club Rugby D2,1235.4482557237627,James River,,,,,USA,,,,,,,6,3,0,3,WWLLW,Traditional,USA Club Rugby,,17.90374845018554
 usa_rx_91271_prem,Capital Club Rugby D2,1219.6470949108962,Richmond,,,,,USA,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,16.60560170148479
 usa_rx_91273_xv2,Capital Club Rugby D3,1425.7364815182727,Rocky Gorge XV 2,,,,,USA,,,,,,,5,4,0,1,WLWWW,Traditional,USA Club Rugby,,39.47246186356111
@@ -351,13 +351,13 @@ usa_rx_91414_prem,Mid-America Club Rugby D3,1149.24422532695,Rowdies,,,,,USA,,,,
 usa_rx_91432_prem,Mid-America Club Rugby D3,1145.3464709374814,Springfield Celts,,,,,USA,,,,,,,4,1,0,3,LLLW,Traditional,USA Club Rugby,,11.490901330493475
 usa_rx_91416_prem,Mid-America Club Rugby D3,1037.5132109470208,Outlaws,,,,,USA,,,,,,,5,1,0,4,WLLLL,Traditional,USA Club Rugby,,6.52356744738879
 usa_rx_91426_prem,Mid-America Club Rugby D3,1018.7969072024415,Mercenaries,,,,,USA,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,5.896547805313085
-usa_rx_91273_prem,Mid-Atlantic Conference Men's D1,1734.863799088157,Rocky Gorge,,,,,USA,,,,,,,6,5,1,0,WWWWD,Traditional,USA Club Rugby,,79.4453914037011
-usa_rx_91378_prem,Mid-Atlantic Conference Men's D1,1688.958739677054,Schuylkill River,,,,,USA,,,,,,,6,5,0,1,LWWWW,Traditional,USA Club Rugby,,74.79547681580985
-usa_rx_91267_prem,Mid-Atlantic Conference Men's D1,1577.5718581981178,Potomac Exiles,,,,,USA,,,,,,,6,2,1,3,LLLWD,Traditional,USA Club Rugby,,60.98161573313433
-usa_rx_91262_prem,Mid-Atlantic Conference Men's D1,1562.7928565726002,NOVA,,,,,USA,,,,,,,6,3,0,3,WWLLL,Traditional,USA Club Rugby,,58.93949596993593
-usa_rx_91280_prem,Mid-Atlantic Conference Men's D1,1464.2778805354012,Washington Irish,,,,,USA,,,,,,,5,1,1,3,LLLWD,Traditional,USA Club Rugby,,44.87721245719268
-usa_rx_91246_prem,Mid-Atlantic Conference Men's D1,1373.2832138396577,Baltimore Chesapeake,,,,,USA,,,,,,,6,2,1,3,WLWLD,Traditional,USA Club Rugby,,32.53175272608563
-usa_rx_91282_prem,Mid-Atlantic Conference Men's D1,1279.470410491225,Washington,,,,,USA,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,21.934793061783893
+usa_rx_91273_prem,Mid-Atlantic Conference Men's D1,1734.863799088157,Rocky Gorge,assets/logos/Rocky Gorge.png,,,,USA,,,,,,,6,5,1,0,WWWWD,Traditional,USA Club Rugby,,79.4453914037011
+usa_rx_91378_prem,Mid-Atlantic Conference Men's D1,1688.958739677054,Schuylkill River,assets/logos/Schuylkill River.png,,,,USA,,,,,,,6,5,0,1,LWWWW,Traditional,USA Club Rugby,,74.79547681580985
+usa_rx_91267_prem,Mid-Atlantic Conference Men's D1,1577.5718581981178,Potomac Exiles,assets/logos/Potomac Exiles.png,,,,USA,,,,,,,6,2,1,3,LLLWD,Traditional,USA Club Rugby,,60.98161573313433
+usa_rx_91262_prem,Mid-Atlantic Conference Men's D1,1562.7928565726002,NOVA,assets/logos/NOVA.png,,,,USA,,,,,,,6,3,0,3,WWLLL,Traditional,USA Club Rugby,,58.93949596993593
+usa_rx_91280_prem,Mid-Atlantic Conference Men's D1,1464.2778805354012,Washington Irish,assets/logos/Washington Irish.png,,,,USA,,,,,,,5,1,1,3,LLLWD,Traditional,USA Club Rugby,,44.87721245719268
+usa_rx_91246_prem,Mid-Atlantic Conference Men's D1,1373.2832138396577,Baltimore Chesapeake,assets/logos/Baltimore Chesapeake.png,,,,USA,,,,,,,6,2,1,3,WLWLD,Traditional,USA Club Rugby,,32.53175272608563
+usa_rx_91282_prem,Mid-Atlantic Conference Men's D1,1279.470410491225,Washington,assets/logos/Washington.png,,,,USA,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,21.934793061783893
 usa_rx_91160_prem,Midwest Club Rugby D2,1554.0014386443254,Wisconsin,,,,,USA,,,,,,,8,7,0,1,WWWWW,Traditional,USA Club Rugby,,57.70944969806117
 usa_rx_91075_prem,Midwest Club Rugby D2,1472.7732241815238,Fort Wayne,,,,,USA,,,,,,,9,6,0,3,WWWWL,Traditional,USA Club Rugby,,46.089753079524584
 usa_rx_91292_prem,Midwest Club Rugby D2,1472.6718661981445,Buffalo,,,,,USA,,,,,,,7,6,0,1,WWWWL,Traditional,USA Club Rugby,,46.075256036077676
@@ -437,7 +437,7 @@ usa_rx_91143_xv2,Midwest Club Rugby D4,1485.6067719284877,Queen City XV 2,,,,,US
 pittsburgh_forge_xv3,Midwest Club Rugby D4,1443.2568779980131,Pittsburgh Forge XV 3,assets/logos/pittsburgh_forgelogo.png,,,,USA,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,41.905846783319674
 usa_rx_91074_prem,Midwest Club Rugby D4,1335.8863316570014,Columbus Rhinos,,,,,USA,,,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,27.99490772858291
 usa_rx_91081_prem,Midwest Club Rugby D4,1277.344198815336,Westside Outcasts,,,,,USA,,,,,,,6,4,0,2,WLWWL,Traditional,USA Club Rugby,,21.725931465936878
-usa_rx_91265_prem,Midwest Club Rugby D4,1267.263188515116,Pittsburgh Harlequins,,,,,USA,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,20.755269013144485
+usa_rx_91265_prem,Midwest Club Rugby D4,1267.263188515116,Pittsburgh Harlequins,assets/logos/Pittsburgh Harlequins.png,,,,USA,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,20.755269013144485
 usa_rx_91135_prem,Midwest Club Rugby D4,1255.6541268698165,Columbus Coyotes,,,,,USA,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,19.677595108139943
 usa_rx_105557_prem,Midwest Club Rugby D4,1229.7138865234383,Eau Claire Orcs,,,,,USA,,,,,,,6,4,0,2,WLWWW,Traditional,USA Club Rugby,,17.423691751003442
 usa_rx_91090_prem,Midwest Club Rugby D4,1223.6749013984397,Iowa Falls,,,,,USA,,,,,,,3,1,0,2,WLL,Traditional,USA Club Rugby,,16.929174439468156
