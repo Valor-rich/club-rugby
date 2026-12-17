@@ -178,3 +178,5 @@ The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now 
 - Publication repair: added season-level Rugby All Games source links to 119 Celtic League 2001/02–2002/03 records, retaining submitted scores and provisional verification. This resolves the missing-source error in run 49925776749; full publication verification pending.
 
 - Rugby East correction: Southern Virginia 48–21 Mount St Mary's, 21 November 2026 (non-conference), replaces 41–21 on 22 November; preserve existing match ID and Elo pool. Official host and visiting-team reports confirm the score/date and fixture classification. Autumn conference coverage 21 matches plus one non-conference match.
+
+- NCR men's 2026 championship weekend: 12 results across D1/D1AA/D2/D3, four title finals and eight other fixtures; new separate lower-division championship pools (default LSI), four registered teams, prior D1 results preserved. Earlier lower-division rounds incomplete. See [audit](audits/NCR-2026-championship-weekend.md). Publication verification pending.
