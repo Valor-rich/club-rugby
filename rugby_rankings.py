@@ -27,8 +27,23 @@ HGA = 50.0
 K_REGULAR = 20.0
 K_PLAYOFF = 30.0
 K_FINAL = 35.0
-CHAMPIONSHIP_WIN_BONUS = 20.0
-CHAMPIONSHIP_BONUS_BY_DIVISION = {"D1": 20.0, "D1A": 20.0, "D1AA": 15.0, "D1-AA": 15.0, "D2": 10.0, "D2/D3": 5.0, "D3": 5.0, "DEVELOPMENTAL": 0.0}
+CHAMPIONSHIP_WIN_BONUS = 40.0
+CHAMPIONSHIP_BONUS_BY_DIVISION = {"D1": 40.0, "D1A": 40.0, "D1AA": 30.0, "D1-AA": 30.0, "D2": 20.0, "D2/D3": 10.0, "D3": 10.0, "DEVELOPMENTAL": 0.0}
+# Provisional recency parameters; preserve calibrated seed and continuous identity.
+OFFSEASON_RETENTION = {"professional": .95, "club": .90, "collegiate": .85}
+CATEGORY_K_FACTOR = {"professional": 1.0, "club": 1.25, "collegiate": 1.5}
+RECENCY_METHOD = "category-gap-retention-v1"
+
+def offseason_adjustment(elo, anchor, gap_days, category):
+    """No change through 90 days; smoothly reach full regression at 180 days.
+    Cap at one offseason per gap because archival gaps may reflect missing data.
+    """
+    exponent = min(1.0, max(0.0, (gap_days - 90) / 90.0))
+    return (anchor - elo) * (1.0 - OFFSEASON_RETENTION[category] ** exponent)
+
+def match_k(stage, home_category, away_category):
+    """Symmetric exchange even when clubs and collegiate teams meet."""
+    return k_by_stage(stage) * (CATEGORY_K_FACTOR[home_category] + CATEGORY_K_FACTOR[away_category]) / 2.0
 
 def championship_bonus(division):
     return CHAMPIONSHIP_BONUS_BY_DIVISION.get(str(division).strip().upper(), 0.0)
@@ -270,16 +285,21 @@ def initial_team_seeds(ordered, strengths, professional=False, memberships=(), p
                       "division_adjustment": adjustment, "lsi": offset, "initial_elo": ELO_CENTER + adjustment + offset}
     return seeds
 
-def replay_team_elos(matches, strengths, professional=False, memberships=(), primary_metadata=None):
-    """One persistent rating per team, with league/division calibration only at entry."""
+def replay_team_elos(matches, strengths, professional=False, memberships=(), primary_metadata=None, team_categories=None):
+    """One persistent rating, calibrated at entry and adjusted for inactivity at return."""
     from collections import defaultdict
     ratings, seeds, last = {}, {}, {}
+    last_dates = {}
+    categories = team_categories or {}
+    def category_for(tid):
+        return "professional" if professional else categories.get(tid, "club")
     history, snapshots = defaultdict(list), {}
     ordered = sorted(matches, key=lambda m: (parse_local_date(m["date_utc"]), m["match_id"]))
     seed_details = initial_team_seeds(ordered, strengths, professional, memberships, primary_metadata)
     for m in ordered:
-        date = parse_local_date(m["date_utc"]).isoformat()
-        year = int(date[:4])
+        match_date = parse_local_date(m["date_utc"])
+        date = match_date.isoformat()
+        year = match_date.year
         h, a = m["home_team_id"], m["away_team_id"]
         competition = m["competition_id"] if professional else m["league_id"]
         division = "D1" if professional else str(m.get("level", "")).strip().upper()
@@ -292,15 +312,25 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
         neutral = to_bool(m.get("is_neutral", m.get("neutral_venue", False)))
         stage = "final" if to_bool(m.get("is_grand_final", False)) else "playoff" if professional and m.get("stage") == "playoff" else "regular"
         before_h, before_a = ratings[h], ratings[a]
-        expected = expected_score(before_h + (0 if neutral else HGA), before_a)
+        gaps = {tid: (match_date-last_dates[tid]).days if tid in last_dates else 0 for tid in (h, a)}
+        adjustment = {tid: offseason_adjustment(ratings[tid], seed_details[tid]["initial_elo"], gaps[tid], category_for(tid)) for tid in (h, a)}
+        pre_h, pre_a = before_h + adjustment[h], before_a + adjustment[a]
+        expected = expected_score(pre_h + (0 if neutral else HGA), pre_a)
         outcome = 1 if hs > aw else 0 if hs < aw else 0.5
-        exchange = k_by_stage(stage) * margin_multiplier(hs-aw) * (outcome-expected)
+        effective_k = match_k(stage, category_for(h), category_for(a))
+        exchange = effective_k * margin_multiplier(hs-aw) * (outcome-expected)
         bonus = championship_bonus(division) if stage == "final" and hs != aw else 0.0
-        ratings[h] = before_h + exchange + (bonus if hs > aw else 0)
-        ratings[a] = before_a - exchange + (bonus if aw > hs else 0)
-        for tid, before in ((h, before_h), (a, before_a)):
+        bonus_h, bonus_a = (bonus if hs > aw else 0.0), (bonus if aw > hs else 0.0)
+        ratings[h] = pre_h + exchange + bonus_h
+        ratings[a] = pre_a - exchange + bonus_a
+        for tid, before, pre, win_bonus in ((h, before_h, pre_h, bonus_h), (a, before_a, pre_a, bonus_a)):
+            last_dates[tid] = match_date
             last[tid] = {"competition": competition, "season": m["season"], **seed_details[tid]}
             point = {"date": date, "elo": ratings[tid], "wcr_rating": elo_to_wcr(ratings[tid]), "before_elo": before, "delta": ratings[tid]-before, "match_id": m["match_id"], "competition_id": m.get("competition_id", competition), "competition": competition, "pool": "professional" if professional else "club-collegiate", "weight": weight, "season": m["season"]}
+            # before_elo remains the prior published balance for continuous history.
+            point.update(pre_match_elo=pre, offseason_delta=adjustment[tid],
+                         match_delta=ratings[tid]-pre, championship_bonus=win_bonus,
+                         gap_days=gaps[tid], category=category_for(tid), effective_k=effective_k)
             if not history[tid]:
                 point["seed"] = dict(seed_details[tid])
             history[tid].append(point)

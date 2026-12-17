@@ -21,7 +21,7 @@ names = e.compute_team_names(m, meta)
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 nz.prepare_rating_matches(m, meta, members)
 strengths = e.load_league_strengths(m.competition_id.unique(), str(root))
-ratings, elo_history, snapshots, seeds, last = e.replay_team_elos(m.to_dict("records"), strengths, memberships=members.to_dict("records"))
+ratings, elo_history, snapshots, seeds, last = e.replay_team_elos(m.to_dict("records"), strengths, memberships=members.to_dict("records"), team_categories=meta.set_index("team_id")["rugby_category"].to_dict())
 assert sum(map(len, elo_history.values())) == 2 * len(m), "Incomplete match Elo history"
 assert all(points[-1]["elo"] == ratings[tid] for tid, points in elo_history.items())
 # Preserve compatibility CSV columns; league_rating and global_rating are the SAME balance.

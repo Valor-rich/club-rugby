@@ -14,7 +14,9 @@ class UnifiedTeamEloTests(unittest.TestCase):
             r,h,s,_,_=e.replay_team_elos([c,b,a],{"League":0},professional)
             self.assertEqual(h["A"][1]["before_elo"],h["A"][0]["elo"])
             self.assertEqual(h["A"][2]["before_elo"],h["A"][1]["elo"])
-            self.assertAlmostEqual(sum(r.values()),4520)
+            self.assertAlmostEqual(sum(r.values()),4500 + 40 + sum(p["offseason_delta"] for points in h.values() for p in points))
+            self.assertEqual(h["A"][-1]["championship_bonus"], 40)
+            self.assertEqual(h["B"][-1]["championship_bonus"], 0)
             self.assertEqual(s[2026]["C"],r["C"])
             self.assertEqual(h["A"][-1]["wcr_rating"],e.elo_to_wcr(r["A"]))
             self.assertEqual(h["A"][1]["weight"],1.0)
@@ -90,15 +92,52 @@ class UnifiedTeamEloTests(unittest.TestCase):
         r,h,*_=e.replay_team_elos([first,next_match],{})
         self.assertGreater(h["B"][-1]["delta"],expected_gain)
 
+class RecencyTests(unittest.TestCase):
+    def test_gap_grace_cap_and_category_retention(self):
+        for category, retain in (("professional", .95), ("club", .90), ("collegiate", .85)):
+            for gap in (0, 7, 90):
+                self.assertEqual(e.offseason_adjustment(1700, 1500, gap, category), 0)
+            for gap in (180, 900):
+                self.assertAlmostEqual(1700 + e.offseason_adjustment(1700, 1500, gap, category), 1500 + 200*retain)
+                self.assertAlmostEqual(1300 + e.offseason_adjustment(1300, 1500, gap, category), 1500 - 200*retain)
+            self.assertEqual(e.offseason_adjustment(1800, 1800, 180, category), 0)
+            self.assertLess(abs(e.offseason_adjustment(1700, 1500, 135, category)), 200*(1-retain))
+
+    def test_category_k_and_cross_category_exchange(self):
+        self.assertEqual(e.match_k("regular", "professional", "professional"), 20)
+        self.assertEqual(e.match_k("regular", "club", "club"), 25)
+        self.assertEqual(e.match_k("regular", "collegiate", "collegiate"), 30)
+        self.assertEqual(e.match_k("regular", "club", "collegiate"), 27.5)
+        self.assertEqual(e.match_k("final", "club", "collegiate"), e.match_k("final", "collegiate", "club"))
+
+    def test_replay_gap_and_history_reconcile(self):
+        def game(mid, date, competition, score):
+            return dict(match_id=mid, date_utc=date, season=int(date[:4]), league_id=competition,
+                        competition_id=competition, home_team_id="A", away_team_id="B",
+                        home_score=score, away_score=0, level="D1", is_neutral=True, is_grand_final=False)
+        games = [game("1","2025-01-01","League",30), game("2","2025-01-08","Cup",30),
+                 game("3","2025-07-08","League",30)]
+        r,h,s,*_ = e.replay_team_elos(games, {"League":100}, team_categories={"A":"club","B":"collegiate"})
+        for tid, retain in (("A",.90),("B",.85)):
+            points = h[tid]
+            self.assertEqual(points[1]["offseason_delta"],0)
+            self.assertEqual(points[1]["effective_k"],27.5)
+            self.assertEqual(points[2]["before_elo"],points[1]["elo"])
+            self.assertAlmostEqual(points[2]["pre_match_elo"],1600+(points[1]["elo"]-1600)*retain)
+            self.assertAlmostEqual(points[2]["delta"],points[2]["offseason_delta"]+points[2]["match_delta"])
+            self.assertEqual(points[-1]["elo"],r[tid])
+            self.assertEqual(s[2025][tid],r[tid])
+        self.assertAlmostEqual(h["A"][-1]["match_delta"]+h["B"][-1]["match_delta"],0)
+
 class ChampionshipBonusTests(unittest.TestCase):
     def test_winner_only(self):
         for hs, away in [(36,22),(22,36),(20,20)]:
             h,a=e.update_match(1500,1500,hs,away,"final",True)
-            self.assertAlmostEqual(h+a,3000+(20 if hs!=away else 0))
+            self.assertAlmostEqual(h+a,3000+(40 if hs!=away else 0))
             if hs!=away:
-                self.assertAlmostEqual(abs(h-a),35*e.margin_multiplier(hs-away)+20)
+                self.assertAlmostEqual(abs(h-a),35*e.margin_multiplier(hs-away)+40)
     def test_division_bonuses(self):
-        for division, bonus in [("D1",20),("D1A",20),("D1AA",15),("D1-AA",15),("D2",10),("D2/D3",5),("D3",5),("Developmental",0)]:
+        for division, bonus in [("D1",40),("D1A",40),("D1AA",30),("D1-AA",30),("D2",20),("D2/D3",10),("D3",10),("Developmental",0)]:
             for hs, away in [(36,22),(22,36),(20,20)]:
                 h,a=e.update_match(1500,1500,hs,away,"final",True,division)
                 self.assertAlmostEqual(h+a,3000+(bonus if hs!=away else 0))

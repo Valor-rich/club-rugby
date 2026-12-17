@@ -17,6 +17,8 @@ assert.equal(summary.rating_method,'unified-team-elo-v1');
 assert.equal(history.rating_method,'unified-team-elo-v1');
 assert.equal(summary.calibration_method,'primary-league-division-seed-v1');
 assert.equal(history.calibration_method,'primary-league-division-seed-v1');
+assert.equal(summary.recency_method,'category-gap-retention-v1');
+assert.equal(history.recency_method,summary.recency_method);
 const appearances=new Map();
 const canonical=id=>id==='queanbeyan_Prem'?'queanbeyan_prem':id;
 for(const m of eligible)for(const raw of [m.home_team_id,m.away_team_id]){
@@ -31,6 +33,7 @@ for(const t of summary.teams){
  assert(points.every(p=>Number.isFinite(p.elo)&&Number.isFinite(p.before_elo)&&Math.abs(p.wcr_rating-score(p.elo))<1e-9&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)),'Valid Elo points '+t.team_id);
  assert(points.every((p,i)=>!i||(p.date>=points[i-1].date&&Math.abs(p.before_elo-points[i-1].elo)<1e-9)),'Continuous Elo '+t.team_id);
  assert(points.every(p=>p.weight===1),'No tier multipliers '+t.team_id);
+ assert(points.every(p=>[p.pre_match_elo,p.offseason_delta,p.match_delta,p.championship_bonus,p.effective_k,p.gap_days].every(Number.isFinite)&&Math.abs(p.before_elo+p.offseason_delta-p.pre_match_elo)<1e-8&&Math.abs(p.pre_match_elo+p.match_delta-p.elo)<1e-8&&Math.abs(p.delta-p.offseason_delta-p.match_delta)<1e-8&&p.category===t.rugby_category&&(p.gap_days>90||p.offseason_delta===0)),'Recency accounting '+t.team_id);
  if(points.length){
   const seed=points[0].seed;
   assert(seed&&Number.isFinite(seed.initial_elo)&&Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed evidence '+t.team_id);
