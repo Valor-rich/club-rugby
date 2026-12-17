@@ -188,3 +188,10 @@ The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now 
 ### Publication fast path (17 December 2026)
 
 The existing serialized publication workflow now selects a full data rebuild or a presentation-only fast path using `publish_cache.py`. A committed `data/publish-cache.json` records SHA-256 fingerprints of canonical match shards, metadata, rating/publisher code and all validated data outputs. Missing or changed fingerprints force a full build, as does manual workflow dispatch. The stamp is written only after the rebuilt database, history and browser feed checks pass. Presentation changes reuse the validated outputs, still run the Python and browser regression tests, and retain SEO, sitemap and site maintenance. The logo optimizer now fingerprints each original and its derivative, plus the generator/Pillow version, regenerating only changed or missing/corrupt derivatives and removing obsolete ones. No match records or Elo rules change. The French lineage regression checks original competition IDs, shared strength weighting, and uninterrupted Elo rather than requiring source IDs to be rewritten.
+
+### Professional competition weights (user-directed, 17 December 2026)
+
+- Tier 1 (LSI 30, 1.30×): Investec Champions Cup.
+- Tier 2 (LSI 15, 1.15×): Top 14, Super Rugby Pacific, URC, PREM Rugby, EPCR Challenge Cup.
+- Tier 3 (LSI 0, 1.00×): Major League Rugby, Japan League One, Super Rugby Americas.
+- Historical competition aliases inherit their family weight. These weights apply to the entire historical replay; club/collegiate LSI values, eligibility, championship bonuses and Elo formula are unchanged. Challenge Cup weighting is configured ahead of result imports.
