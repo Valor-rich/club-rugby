@@ -244,8 +244,8 @@
     "season": 2026,
     "league_id": "NCR XVs National Championship D2",
     "level": "D2",
-    "home_team_id": "benedictine_uni",
-    "home_team_name": "Benedictine University Eagles",
+    "home_team_id": "benedictine_college_uni",
+    "home_team_name": "Benedictine College Black Monks",
     "away_team_id": "northern_iowa_uni",
     "away_team_name": "University of Northern Iowa Panthers",
     "venue_name": "Cedar Falls · Field 1",
@@ -267,7 +267,7 @@
     "source": "NCR official 2026 men's championship schedule (user supplied)",
     "source_url": "https://ncr.rugby/xvs-nationals/",
     "date_basis": "Source local calendar date; UTC conversion pending",
-    "verification_status": "Marked Final; scores not supplied; outcome and reason unverified",
+    "verification_status": "Kansas Benedictine College confirmed by November 9 playoff report; marked Final without scores, outcome unverified",
     "source_values": {
       "game_number": 11,
       "round": "Play In – West",
@@ -285,7 +285,8 @@
         "competition_id": "ncr-xvs-nationals-d2",
         "match_type": "NATIONAL_PLAYOFF"
       }
-    ]
+    ],
+    "identity_source": "https://www.goffrugbyreport.com/news/playoff-spots-decided-ncr"
   },
   {
     "match_id": "NCR-NAT-2026-G13",

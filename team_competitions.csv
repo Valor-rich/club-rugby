@@ -4202,7 +4202,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,iona_uni,ncr-xvs-nationals-d1aa,D1AA,,NCR,National Championship
 2026,minnesota_duluth_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
 2026,loyola_chicago_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
-2026,benedictine_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
 2026,northern_iowa_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
 2026,cornell_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
 2026,miami_ohio_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
@@ -4278,3 +4277,12 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,springfield_college_uni,ncr-north-atlantic,D3,,NCR,North Atlantic Collegiate Rugby Men
 2026,maine_farmington_uni,ncr-north-atlantic,Developmental,,NCR,North Atlantic Collegiate Rugby Men
 2026,umass_dartmouth_uni,ncr-north-atlantic,Developmental,,NCR,North Atlantic Collegiate Rugby Men
+2026,washington_st_louis_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,saint_louis_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,southern_illinois_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,maryville_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,benedictine_college_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,missouri_st_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,pittsburg_state_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,john_brown_uni,ncr-gateway-d2,D2,,NCR,Gateway Men's Collegiate Rugby Conference
+2026,benedictine_college_uni,ncr-xvs-nationals-d2,D2,,NCR,National Championship
