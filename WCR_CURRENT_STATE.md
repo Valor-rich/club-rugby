@@ -200,3 +200,5 @@ The existing serialized publication workflow now selects a full data rebuild or 
 - Historical competition aliases inherit their family weight. These weights apply to the entire historical replay; club/collegiate LSI values, eligibility, championship bonuses and Elo formula are unchanged. Challenge Cup weighting is configured ahead of result imports.
 
 - MARC men's 2026 autumn: 113 dated records (94 Elo eligible, 17 possible administrative scores excluded, 2 unscored), 33 programme identities; all supplied regular standings reconcile. Separate West Chester XV 2. D1AA full regular season, lower-division playoff gaps retained. See [MARC audit](audits/NCR-MARC-2026-import.md). Full publication pending.
+
+- NCR 2026 national men's XVs playoff schedule completed from supplied official 75-game listing: 18 existing scored records retained, 56 newly eligible results, one scoreless Final record excluded, all four title finals preserved. 11 new identities; 53 championship memberships added. See [audit](audits/NCR-2026-national-playoffs-complete.md). Full publication pending.
