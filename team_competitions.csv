@@ -271,7 +271,7 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,south_carolina_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
 2026,tennessee_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
 2026,clemson_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
-2026,louisiana_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
+2026,lsu_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
 2026,alabama_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 1
 2026,auburn_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
 2026,georgia_uni,ncr-sec-d1aa,D1AA,,NCR,Tier 2
@@ -4302,3 +4302,20 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,st_thomas_mn_xv2_uni,ncr-northern-lights,Developmental,,NCR,Developmental South
 2026,macalester_uni,ncr-northern-lights,Developmental,,NCR,Developmental South
 2026,southwest_minnesota_state_uni,ncr-northern-lights,Developmental,,NCR,Developmental South
+2026,alfred_uni,ncr-lake-effect,D3,,NCR,A
+2026,colgate_uni,ncr-lake-effect,D3,,NCR,A
+2026,rochester_uni,ncr-lake-effect,D3,,NCR,A
+2026,ithaca_uni,ncr-lake-effect,D3,,NCR,A
+2026,suny_brockport_uni,ncr-lake-effect,D3,,NCR,A
+2026,suny_geneseo_uni,ncr-lake-effect,D3,,NCR,A
+2026,buffalo_state_uni,ncr-lake-effect,D3,,NCR,A
+2026,le_moyne_uni,ncr-lake-effect,D3,,NCR,A
+2026,montana_uni,ncr-northwest,D3,,NCR,East
+2026,idaho_uni,ncr-northwest,D3,,NCR,East
+2026,gonzaga_uni,ncr-northwest,D3,,NCR,East
+2026,central_oregon_community_college_uni,ncr-northwest,D3,,NCR,West
+2026,western_oregon_uni,ncr-northwest,D3,,NCR,West
+2026,washington_state_uni,ncr-northwest,Open,,NCR,Open
+2026,oregon_tech_uni,ncr-northwest,D3,,NCR,West
+2026,tennessee_xv3_uni,ncr-sec-d1aa,Developmental,,NCR,Third Side
+2026,south_carolina_xv2_uni,ncr-sec-d1aa,Developmental,,NCR,Reserves

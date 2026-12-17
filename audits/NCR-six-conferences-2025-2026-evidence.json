@@ -1,0 +1,1019 @@
+{
+  "stats": {
+    "LEC": {
+      "new": 29,
+      "new_eligible": 19,
+      "eligible": 19,
+      "admin": 10,
+      "unscored": 0,
+      "held_conflict": 0,
+      "unique": 29,
+      "verified_extra": 1,
+      "source_listings": 28,
+      "within_duplicates": 0
+    },
+    "NW": {
+      "existing": 1,
+      "eligible": 1,
+      "admin": 0,
+      "unscored": 13,
+      "held_conflict": 1,
+      "unique": 14,
+      "new": 13,
+      "new_eligible": 0,
+      "unresolved": 12,
+      "placeholder_listings": 4,
+      "source_listings": 23,
+      "within_duplicates": 5
+    },
+    "SEC": {
+      "existing": 66,
+      "eligible": 55,
+      "admin": 11,
+      "unscored": 4,
+      "held_conflict": 0,
+      "unique": 70,
+      "new": 6,
+      "new_eligible": 2,
+      "existing_held": 11,
+      "placeholder_listings": 5,
+      "source_listings": 83,
+      "within_duplicates": 8,
+      "resolved_credit_existing": 3,
+      "resolved_credit_new": 2
+    },
+    "LSC": {
+      "existing": 39,
+      "eligible": 35,
+      "admin": 4,
+      "unscored": 7,
+      "held_conflict": 0,
+      "unique": 46,
+      "new": 7,
+      "new_eligible": 0,
+      "existing_held": 4,
+      "source_listings": 46,
+      "within_duplicates": 0
+    },
+    "MAC": {
+      "new": 0,
+      "new_eligible": 0,
+      "eligible": 11,
+      "admin": 3,
+      "unscored": 0,
+      "held_conflict": 0,
+      "unique": 14,
+      "existing": 13,
+      "placeholder_listings": 1,
+      "source_listings": 15,
+      "within_duplicates": 0,
+      "cross_duplicate": 1
+    },
+    "SRC": {
+      "existing": 86,
+      "eligible": 81,
+      "admin": 10,
+      "unscored": 10,
+      "held_conflict": 0,
+      "unique": 101,
+      "new": 13,
+      "new_eligible": 2,
+      "existing_held": 9,
+      "cross_duplicate": 2,
+      "placeholder_listings": 7,
+      "source_listings": 141,
+      "within_duplicates": 33,
+      "resolved_credit_existing": 6
+    }
+  },
+  "new_teams": [
+    "buffalo_state_uni",
+    "central_oregon_community_college_uni",
+    "gonzaga_uni",
+    "idaho_uni",
+    "ithaca_uni",
+    "le_moyne_uni",
+    "oregon_tech_uni",
+    "suny_geneseo_uni",
+    "tennessee_xv3_uni",
+    "south_carolina_xv2_uni"
+  ],
+  "changed": [
+    "data/matches/ncr-arc-d1/2026.json",
+    "data/matches/ncr-big-rivers-d1/2026.json",
+    "data/matches/ncr-big-ten-d1/2026.json",
+    "data/matches/ncr-d1-independents/2026.json",
+    "data/matches/ncr-lake-effect/2026.json",
+    "data/matches/ncr-lonestar/2026.json",
+    "data/matches/ncr-mac-d1aa/2026.json",
+    "data/matches/ncr-northwest/2026.json",
+    "data/matches/ncr-sec-d1aa/2026.json",
+    "data/matches/ncr-southern-rugby-conference/2026.json",
+    "data/matches/usa-collegiate-pending/2026.json"
+  ],
+  "standings": {
+    "LEC:colgate_uni": [
+      6,
+      1,
+      0,
+      244,
+      66
+    ],
+    "LEC:buffalo_state_uni": [
+      1,
+      6,
+      0,
+      127,
+      306
+    ],
+    "LEC:suny_brockport_uni": [
+      3,
+      4,
+      0,
+      155,
+      165
+    ],
+    "LEC:suny_geneseo_uni": [
+      3,
+      4,
+      0,
+      150,
+      241
+    ],
+    "LEC:alfred_uni": [
+      7,
+      0,
+      0,
+      250,
+      58
+    ],
+    "LEC:ithaca_uni": [
+      3,
+      4,
+      0,
+      233,
+      179
+    ],
+    "LEC:rochester_uni": [
+      5,
+      2,
+      0,
+      234,
+      182
+    ],
+    "LEC:le_moyne_uni": [
+      0,
+      7,
+      0,
+      0,
+      196
+    ],
+    "NW:montana_uni": [
+      1,
+      0,
+      0,
+      48,
+      19
+    ],
+    "NW:central_washington_uni": [
+      0,
+      1,
+      0,
+      19,
+      48
+    ],
+    "SEC:kennesaw_uni": [
+      0,
+      2,
+      0,
+      15,
+      91
+    ],
+    "SEC:auburn_uni": [
+      2,
+      0,
+      0,
+      111,
+      44
+    ],
+    "SEC:georgia_uni": [
+      1,
+      1,
+      0,
+      49,
+      40
+    ],
+    "SEC:alabama_uni": [
+      0,
+      5,
+      0,
+      31,
+      446
+    ],
+    "SEC:clemson_uni": [
+      2,
+      3,
+      0,
+      194,
+      163
+    ],
+    "SEC:kentucky_uni": [
+      5,
+      0,
+      0,
+      261,
+      71
+    ],
+    "SEC:lsu_uni": [
+      1,
+      4,
+      0,
+      100,
+      191
+    ],
+    "SEC:south_carolina_uni": [
+      4,
+      1,
+      0,
+      216,
+      63
+    ],
+    "SEC:tennessee_uni": [
+      3,
+      2,
+      0,
+      217,
+      85
+    ],
+    "SEC:georgia_college_uni": [
+      0,
+      2,
+      0,
+      5,
+      129
+    ],
+    "SEC:north_georgia_uni": [
+      2,
+      0,
+      0,
+      129,
+      5
+    ],
+    "SEC:tennessee_tech_uni": [
+      4,
+      1,
+      0,
+      119,
+      87
+    ],
+    "SEC:western_kentucky_uni": [
+      0,
+      3,
+      0,
+      0,
+      60
+    ],
+    "SEC:middle_tennessee_uni": [
+      2,
+      3,
+      0,
+      134,
+      107
+    ],
+    "SEC:north_alabama_uni": [
+      3,
+      2,
+      0,
+      120,
+      140
+    ],
+    "SEC:vanderbilt_uni": [
+      3,
+      2,
+      0,
+      134,
+      80
+    ],
+    "SEC:eastern_kentucky_uni": [
+      1,
+      3,
+      0,
+      39,
+      124
+    ],
+    "SEC:sewanee_uni": [
+      0,
+      4,
+      0,
+      22,
+      203
+    ],
+    "SEC:georgia_tech_uni": [
+      5,
+      0,
+      0,
+      319,
+      86
+    ],
+    "SEC:mississippi_state_uni": [
+      1,
+      3,
+      0,
+      61,
+      154
+    ],
+    "SEC:southeastern_louisiana_uni": [
+      0,
+      4,
+      0,
+      0,
+      80
+    ],
+    "SEC:louisiana_tech_uni": [
+      0,
+      2,
+      0,
+      22,
+      75
+    ],
+    "SEC:memphis_uni": [
+      4,
+      0,
+      0,
+      175,
+      27
+    ],
+    "SEC:tulane_uni": [
+      3,
+      0,
+      0,
+      92,
+      22
+    ],
+    "SEC:ole_miss_uni": [
+      2,
+      1,
+      0,
+      77,
+      69
+    ],
+    "LSC:texas_state_uni": [
+      2,
+      3,
+      0,
+      143,
+      169
+    ],
+    "LSC:baylor_uni": [
+      0,
+      3,
+      0,
+      49,
+      159
+    ],
+    "LSC:rice_uni": [
+      1,
+      3,
+      0,
+      50,
+      154
+    ],
+    "LSC:sam_houston_state_uni": [
+      3,
+      1,
+      0,
+      169,
+      88
+    ],
+    "LSC:texas_am_uni": [
+      4,
+      1,
+      0,
+      224,
+      76
+    ],
+    "LSC:texas_uni": [
+      3,
+      2,
+      0,
+      125,
+      114
+    ],
+    "LSC:north_texas_uni": [
+      4,
+      1,
+      0,
+      232,
+      127
+    ],
+    "LSC:texas_am_corpus_christi_uni": [
+      1,
+      3,
+      0,
+      72,
+      144
+    ],
+    "LSC:university_of_dallas_uni": [
+      1,
+      3,
+      0,
+      60,
+      114
+    ],
+    "LSC:texas_tech_uni": [
+      5,
+      0,
+      0,
+      173,
+      49
+    ],
+    "LSC:angelo_state_uni": [
+      0,
+      4,
+      0,
+      27,
+      151
+    ],
+    "LSC:utsa_uni": [
+      2,
+      2,
+      0,
+      131,
+      110
+    ],
+    "LSC:houston_uni": [
+      1,
+      2,
+      0,
+      91,
+      86
+    ],
+    "LSC:ut_dallas_uni": [
+      1,
+      4,
+      0,
+      93,
+      255
+    ],
+    "LSC:st_edwards_uni": [
+      4,
+      1,
+      0,
+      205,
+      67
+    ],
+    "LSC:tcu_uni": [
+      3,
+      1,
+      0,
+      126,
+      68
+    ],
+    "LSC:letourneau_uni": [
+      0,
+      3,
+      0,
+      28,
+      129
+    ],
+    "LSC:smu_uni": [
+      3,
+      1,
+      0,
+      110,
+      48
+    ],
+    "MAC:bowling_green_uni": [
+      5,
+      1,
+      0,
+      212,
+      116
+    ],
+    "MAC:western_michigan_uni": [
+      2,
+      4,
+      0,
+      182,
+      156
+    ],
+    "MAC:louisville_uni": [
+      5,
+      1,
+      0,
+      179,
+      92
+    ],
+    "MAC:cincinnati_uni": [
+      0,
+      6,
+      0,
+      22,
+      231
+    ],
+    "SRC:elon_uni": [
+      1,
+      3,
+      0,
+      51,
+      116
+    ],
+    "SRC:hampden_sydney_uni": [
+      2,
+      2,
+      0,
+      116,
+      162
+    ],
+    "SRC:duke_uni": [
+      5,
+      0,
+      0,
+      217,
+      101
+    ],
+    "SRC:wake_forest_uni": [
+      1,
+      3,
+      0,
+      62,
+      64
+    ],
+    "SRC:richmond_uni": [
+      4,
+      1,
+      0,
+      205,
+      58
+    ],
+    "SRC:christendom_uni": [
+      4,
+      1,
+      0,
+      268,
+      79
+    ],
+    "SRC:christopher_newport_uni": [
+      0,
+      5,
+      0,
+      21,
+      257
+    ],
+    "SRC:william_mary_uni": [
+      3,
+      2,
+      0,
+      121,
+      142
+    ],
+    "SRC:vmi_uni": [
+      4,
+      1,
+      0,
+      275,
+      56
+    ],
+    "SRC:college_of_charleston_uni": [
+      3,
+      2,
+      0,
+      133,
+      116
+    ],
+    "SRC:western_carolina_uni": [
+      1,
+      3,
+      0,
+      29,
+      106
+    ],
+    "SRC:furman_uni": [
+      0,
+      4,
+      0,
+      14,
+      129
+    ],
+    "SRC:citadel_uni": [
+      3,
+      2,
+      0,
+      132,
+      80
+    ],
+    "SRC:washington_lee_uni": [
+      2,
+      2,
+      0,
+      86,
+      121
+    ],
+    "SRC:radford_uni": [
+      2,
+      3,
+      0,
+      168,
+      201
+    ],
+    "SRC:emory_henry_uni": [
+      2,
+      3,
+      0,
+      54,
+      164
+    ],
+    "SRC:north_carolina_uni": [
+      0,
+      3,
+      0,
+      40,
+      97
+    ],
+    "SRC:charlotte_uni": [
+      4,
+      0,
+      0,
+      140,
+      64
+    ],
+    "SRC:virginia_uni": [
+      2,
+      2,
+      0,
+      104,
+      116
+    ],
+    "SRC:unc_greensboro_uni": [
+      0,
+      4,
+      0,
+      10,
+      198
+    ],
+    "SRC:east_carolina_uni": [
+      1,
+      3,
+      0,
+      85,
+      141
+    ],
+    "SRC:appalachian_state_uni": [
+      1,
+      3,
+      0,
+      89,
+      144
+    ],
+    "SRC:nc_state_uni": [
+      2,
+      2,
+      0,
+      87,
+      101
+    ],
+    "SRC:coastal_carolina_uni": [
+      3,
+      1,
+      0,
+      107,
+      55
+    ],
+    "SRC:virginia_tech_uni": [
+      2,
+      1,
+      0,
+      121,
+      71
+    ],
+    "SRC:unc_wilmington_uni": [
+      4,
+      0,
+      0,
+      216,
+      12
+    ]
+  },
+  "placeholder_listings": [
+    {
+      "source": "User-supplied Exposure Rugby Events schedule",
+      "academic_season": "2026/27",
+      "conference": "Northwest Men's Collegiate Rugby Conference",
+      "division": "East",
+      "date": "Sat. 9/19",
+      "local_date": "2026-09-19",
+      "time": "12:00 PM",
+      "venue": "NWCRC",
+      "field": "BSU",
+      "home": "(Apply Credit)",
+      "away": "Idaho",
+      "score": "-",
+      "counts_against_standings": true
+    },
+    {
+      "source": "User-supplied Exposure Rugby Events schedule",
+      "academic_season": "2026/27",
+      "conference": "Northwest Men's Collegiate Rugby Conference",
+      "division": "Open",
+      "date": "Sat. 10/17",
+      "local_date": "2026-10-17",
+      "time": "12:00 PM",
+      "venue": "NWCRC",
+      "field": "WSU",
+      "home": "Washington State University Men",
+      "away": "(Apply Credit)",
+      "score": "-",
+      "counts_against_standings": true
+    },
+    {
+      "source": "User-supplied Exposure Rugby Events schedule",
+      "academic_season": "2026/27",
+      "conference": "Northwest Men's Collegiate Rugby Conference",
+      "division": "West",
+      "date": "Sat. 10/3",
+      "local_date": "2026-10-03",
+      "time": "12:00 PM",
+      "venue": "NWCRC",
+      "field": "WOU",
+      "home": "Western Oregon",
+      "away": "(Apply Credit)",
+      "score": "-",
+      "counts_against_standings": true
+    },
+    {
+      "source": "User-supplied Exposure Rugby Events schedule",
+      "academic_season": "2026/27",
+      "conference": "Northwest Men's Collegiate Rugby Conference",
+      "division": "West",
+      "date": "Sat. 10/10",
+      "local_date": "2026-10-10",
+      "time": "12:00 PM",
+      "venue": "NWCRC",
+      "field": "WOU",
+      "home": "(Apply Credit)",
+      "away": "Western Oregon",
+      "score": "-",
+      "counts_against_standings": true
+    },
+    {
+      "source": "User-supplied Exposure Rugby Events schedule",
+      "academic_season": "2026/27",
+      "conference": "Mid-American Conference Men's Rugby",
+      "division": "Division IAA",
+      "date": "Sat. 10/31",
+      "local_date": "2026-10-31",
+      "time": "1:00 PM",
+      "venue": "MAC",
+      "field": "LOUIS",
+      "home": "(Apply Credit)*",
+      "away": "Louisville*",
+      "score": "14 - 24",
+      "counts_against_standings": false
+    }
+  ],
+  "conflicts": [],
+  "resolved_credits": [
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southeastern Collegiate Rugby Conference",
+        "division": "DIAA Tier 1",
+        "date": "Sat. 8/29",
+        "local_date": "2026-08-29",
+        "time": "11:00 AM",
+        "venue": "SCRC",
+        "field": "SC",
+        "home": "(Apply Credit)*",
+        "away": "South Carolina*",
+        "score": "19 - 10",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0001",
+      "note": "Apply Credit source entry matched to existing real-team result by named opponent, score and date."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southeastern Collegiate Rugby Conference",
+        "division": "DIAA Tier 1",
+        "date": "Sat. 9/5",
+        "local_date": "2026-09-05",
+        "time": "1:00 PM",
+        "venue": "SCRC",
+        "field": "CU",
+        "home": "Clemson*",
+        "away": "(Apply Credit)*",
+        "score": "24 - 22",
+        "counts_against_standings": false
+      },
+      "match_id": "SRC-2026-0059",
+      "note": "Apply Credit source entry matched to existing real-team result by named opponent, score and date."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southeastern Collegiate Rugby Conference",
+        "division": "DIAA Tier 1",
+        "date": "Sat. 9/12",
+        "local_date": "2026-09-12",
+        "time": "1:00 PM",
+        "venue": "SCRC",
+        "field": "SC",
+        "home": "(Apply Credit)*",
+        "away": "South Carolina*",
+        "score": "10 - 22",
+        "counts_against_standings": false
+      },
+      "match_id": "SRC-2026-0063",
+      "note": "Apply Credit source entry matched to existing real-team result by named opponent, score and date."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "D (DIII East)",
+        "date": "Sat. 10/17",
+        "local_date": "2026-10-17",
+        "time": "11:00 AM",
+        "venue": "SRC",
+        "field": "WING",
+        "home": "VMI*",
+        "away": "(Apply Credit)*",
+        "score": "7 - 58",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0005",
+      "note": "Wingate official schedule confirms VMI opponent and 58–7."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "E (Hybrid)",
+        "date": "Sat. 9/5",
+        "local_date": "2026-09-05",
+        "time": "11:00 AM",
+        "venue": "SRC",
+        "field": "WING",
+        "home": "Virginia Tech*",
+        "away": "(Apply Credit)*",
+        "score": "12 - 33",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0002",
+      "note": "Apply Credit source entry matched to existing real-team result by named opponent, score and date."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "E (Hybrid)",
+        "date": "Sat. 9/19",
+        "local_date": "2026-09-19",
+        "time": "11:00 AM",
+        "venue": "SRC",
+        "field": "WING",
+        "home": "East Carolina*",
+        "away": "(Apply Credit)*",
+        "score": "0 - 74",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0003",
+      "note": "Apply Credit source entry matched to existing real-team result by named opponent, score and date."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "E (Hybrid)",
+        "date": "Sat. 10/3",
+        "local_date": "2026-10-03",
+        "time": "11:00 AM",
+        "venue": "SRC",
+        "field": "UNCC",
+        "home": "(Apply Credit)*",
+        "away": "UNC - Charlotte*",
+        "score": "28 - 5",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0004",
+      "note": "Wingate official schedule confirms Oct 2 rather than Oct 3, score 28–5."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "E (Hybrid)",
+        "date": "Sat. 10/17",
+        "local_date": "2026-10-17",
+        "time": "11:00 AM",
+        "venue": "SRC",
+        "field": "WING",
+        "home": "VMI*",
+        "away": "(Apply Credit)*",
+        "score": "7 - 58",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0005",
+      "note": "Wingate official schedule confirms VMI opponent and 58–7."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "E (Hybrid)",
+        "date": "Fri. 10/23",
+        "local_date": "2026-10-23",
+        "time": "7:00 PM",
+        "venue": "SRC",
+        "field": "UNC",
+        "home": "North Carolina*",
+        "away": "(Apply Credit)*",
+        "score": "0 - 74",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0006",
+      "note": "Apply Credit source entry matched to existing real-team result by named opponent, score and date."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southern Rugby Conference Men",
+        "division": "E (Hybrid)",
+        "date": "Sat. 11/7",
+        "local_date": "2026-11-07",
+        "time": "11:00 AM",
+        "venue": "SRC",
+        "field": "LAND",
+        "home": "(Apply Credit)*",
+        "away": "Lander*",
+        "score": "47 - 22",
+        "counts_against_standings": false
+      },
+      "match_id": "WING-2026-0008",
+      "note": "Wingate official schedule confirms opponent/date but no score; existing Wingate 47–24 Lander retained, submitted 47–22 recorded as conflicting source evidence."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southeastern Collegiate Rugby Conference",
+        "division": "D1AA Tier 2",
+        "date": "Sat. 8/29",
+        "local_date": "2026-08-29",
+        "time": "11:00 AM",
+        "venue": "SCRC",
+        "field": "UGA",
+        "home": "Georgia*",
+        "away": "(Apply Credit)*",
+        "score": "38 - 17",
+        "counts_against_standings": false
+      },
+      "match_id": "SEC-CREDIT-2026-0005",
+      "note": "Official Georgia event distinguishes South Carolina B from its first XV; score confirmed by Rugby Radar; source credit resolved."
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Southeastern Collegiate Rugby Conference",
+        "division": "DIAA Tier 1",
+        "date": "Sat. 9/12",
+        "local_date": "2026-09-12",
+        "time": "9:00 AM",
+        "venue": "SCRC",
+        "field": "LSU",
+        "home": "Louisiana*",
+        "away": "(Apply Credit)*",
+        "score": "7 - 52",
+        "counts_against_standings": false
+      },
+      "match_id": "SEC-CREDIT-2026-0008",
+      "note": "GRR confirms Loyola New Orleans vs LSU on Sep 11, rather than submitted Sep 12; score corroborated."
+    }
+  ],
+  "actual": {
+    "records": 280,
+    "eligible": 208,
+    "new": 68,
+    "new_eligible": 23,
+    "administrative": 37,
+    "unresolved": 35,
+    "excluded_prior_eligible": 24,
+    "source_listings": 332,
+    "remaining_credit_listings": 5,
+    "existing": 212
+  },
+  "validation": "80 posted numerical standings rows exactly reconciled W/L/T/PF/PA; match status, unique fixture keys, identity and membership checks, WCR contract 3 tests, rating/championship 23 tests, actual SQLite/codec round trip on 1,570 relevant 2025/26 records. Full repository publish pending.",
+  "source_note": "Source: user-supplied Exposure Rugby Events October/November 2026 and October 2025 schedule and standings, including attached Southern Rugby Conference Men text. 336 displayed entries; 332 canonical source listings include one independently confirmed final, five unresolved credit listings preserved here. Conference breakdown stats reflect processing events and cross-list duplicates; actual aggregate counts are unique match records."
+}
