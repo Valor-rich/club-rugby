@@ -88,6 +88,20 @@ const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},
 for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),sandbox);
 (async()=>{
  const {XVN,WCRPro}=sandbox.window;
+ const inherited=XVN.inheritTeamLogos([
+  {team_id:'first',team_role:'flagship',rugby_category:'club',country:'USA',logo:'first.png'},
+  {team_id:'second',parent_team_id:'first',team_role:'additional',rugby_category:'club',country:'USA',logo:''},
+  {team_id:'third',parent_team_id:'first',team_role:'development',rugby_category:'club',country:'USA',logo:'old.png'},
+  {team_id:'other',parent_team_id:'first',team_role:'additional',rugby_category:'collegiate',country:'USA',logo:'other.png'},
+  {team_id:'orphan',parent_team_id:'missing',team_role:'additional',rugby_category:'club',country:'USA',logo:'own.png'}
+ ]);
+ assert.deepEqual(Array.from(inherited,t=>t.logo),['first.png','first.png','first.png','other.png','own.png']);
+ const crestRows=XVN.inheritTeamLogos(summary.metadata.teams), crestById=new Map(crestRows.map(t=>[t.team_id,t]));
+ for(const row of crestRows){
+  const parent=crestById.get(row.parent_team_id);
+  if(['additional','development'].includes(row.team_role)&&parent&&parent!==row&&parent.rugby_category===row.rugby_category&&parent.country===row.country&&parent.logo)assert.equal(row.logo,parent.logo,'Reserve crest '+row.team_id);
+ }
+
  for(const [old,id] of Object.entries({"Midwest D1A":"craa-d1a-midwest","Rugby East D1A":"craa-d1a-rugby-east","Northern California D1AA":"craa-d1aa-northern-california","Southwest D1AA":"craa-d1aa-southwest","Northwest D1AA":"craa-d1aa-northwest","Heart of America D1AA":"craa-d1aa-heart-of-america","Gateway Rugby D2":"ncr-gateway-d2","Allegheny Rugby Union D2":"ncr-allegheny-d2","Red River D1A":"craa-d1a-red-river"}))assert.equal(XVN.sourceLeagueIds[old],id,'Historical competition label lookup');
  const named=summary.metadata.competitions.filter(c=>Object.values({"Midwest D1A":"craa-d1a-midwest","Rugby East D1A":"craa-d1a-rugby-east","Northern California D1AA":"craa-d1aa-northern-california","Southwest D1AA":"craa-d1aa-southwest","Northwest D1AA":"craa-d1aa-northwest","Heart of America D1AA":"craa-d1aa-heart-of-america","Gateway Rugby D2":"ncr-gateway-d2","Allegheny Rugby Union D2":"ncr-allegheny-d2","Red River D1A":"craa-d1a-red-river"}).includes(c.competition_id));assert.equal(named.length,9);assert(named.every(c=>! /\sD[123]A{0,2}$/i.test(c.competition_name)),'Public collegiate competition names omit division suffixes');
  assert.equal(XVN.competitionKey('craa-d1aa-national-championship'),'craa-d1a-national-championship');

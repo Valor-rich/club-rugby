@@ -35,9 +35,16 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     }
     return [...out.values()];
   }
+  function inheritTeamLogos(rows){
+  const byId=new Map(rows.map(row=>[key(row.team_id),row]));
+  return rows.map(row=>{
+    const parent=byId.get(key(row.parent_team_id));
+    return ['additional','development'].includes(row.team_role)&&parent&&key(parent.team_id)!==key(row.team_id)&&parent.rugby_category===row.rugby_category&&parent.country===row.country&&parent.logo?{...row,logo:parent.logo}:row;
+  });
+}
   async function load(root='', {includeMatches=true,includeHistory=false}={}) {
     const {summary,teams:baseTeams,matches,matchCount,seasonArchives}=await window.WCRMatchStore.view(root,{category:'club_collegiate',includeMatches,includeHistory});
-    const metaRows=summary.metadata.teams.filter(t=>t.rugby_category!=='professional'), sourceCompetitions=summary.metadata.competitions.filter(c=>c.rugby_category!=='professional'), sourceMemberships=cleanMemberships(summary.metadata.memberships);
+    const metaRows=inheritTeamLogos(summary.metadata.teams.filter(t=>t.rugby_category!=='professional')), sourceCompetitions=summary.metadata.competitions.filter(c=>c.rugby_category!=='professional'), sourceMemberships=cleanMemberships(summary.metadata.memberships);
     const competitions=sourceCompetitions.filter(c=>!competitionAliases[c.competition_id]&&!archiveCompetitionIds.has(c.competition_id)).map(c=>{
       if(c.competition_id==='craa-d1a-national-championship')return {...c,competition_name:'CRAA National Championship XVs',description:"Annual men's collegiate national knockout championships in separate D1A and D1AA divisions; historical D1A archive coverage varies by year.",format:'Men’s D1A and D1AA national championships'};
       if(c.competition_id==='craa-d1a-independent')return {...c,competition_name:'Independent Rugby',description:"Men's CRAA independent collegiate XVs across D1A and D1AA.",format:"Men's Division 1A and 1AA independent university rugby"};
@@ -114,7 +121,7 @@ function clubProfileSelection(teams,slug,requestedId){
  const selected=group.teams.find(t=>key(t.team_id)===key(requestedId))||base;
  return {group,selected,path:clubProfilePath(group,selected),redirect:base!==group.club};
 }
-  window.XVN={clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
+  window.XVN={inheritTeamLogos,clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
 })();
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */
