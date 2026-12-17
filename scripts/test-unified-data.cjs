@@ -41,7 +41,25 @@ for(const [category,path] of Object.entries(feeds)){
 const profileSource=fs.readFileSync('assets/profile.js','utf8');
 const profileBoundary=profileSource.indexOf("\nconst host=document.getElementById('clubProfile'),slug=");
 assert(profileBoundary>0);
-const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({crestColors,clubPalette,clubContrast,clubHero,clubProfileNav})');
+const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({crestColors,clubPalette,clubContrast,clubHero,clubProfileNav,chart})');
+// Elo rendering: interleaved competitions must each have a continuous independent line.
+const interleaved=[{"date":"2026-01-01","pool":"League","elo":1500},{"date":"2026-01-02","pool":"Cup","elo":1700},{"date":"2026-01-03","pool":"League","elo":1520},{"date":"2026-01-04","pool":"Cup","elo":1690},{"date":"2026-01-05","pool":"League","elo":1540}];
+const eloMarkup=identity.chart(interleaved);
+assert.equal((eloMarkup.match(/<polyline/g)||[]).length,2);
+assert.equal((eloMarkup.match(/<circle/g)||[]).length,5);
+assert(!/NaN|Infinity/.test(eloMarkup));
+assert(eloMarkup.includes('League')&&eloMarkup.includes('Cup'));
+const lone=identity.chart([{date:'2026-01-01',pool:'<cup>',elo:1500}]);
+assert(lone.includes('&lt;cup&gt;')&&!lone.includes('<polyline')&&lone.includes('<circle'));
+assert(identity.chart([{elo:null},{elo:''}]).includes('Not enough'));
+for(const {history:points} of Object.values(history.by_team)){
+ const groups=new Map();
+ for(const p of points)groups.set(p.pool,(groups.get(p.pool)||0)+1);
+ const markup=identity.chart(points);
+ assert.equal((markup.match(/<circle/g)||[]).length,points.length);
+ assert.equal((markup.match(/<polyline/g)||[]).length,[...groups.values()].filter(n=>n>1).length);
+ assert(!/NaN|Infinity/.test(markup));
+}
 const pixels=[];for(let i=0;i<180;i++)pixels.push(255,255,255,255);for(let i=0;i<100;i++)pixels.push(0,39,76,255);for(let i=0;i<65;i++)pixels.push(255,203,5,255);for(let i=0;i<100;i++)pixels.push(255,0,0,0);
 const inferred=identity.crestColors(pixels);
 assert.equal(inferred.primary,'#00274C');assert.equal(inferred.secondary,'#FFCB05');

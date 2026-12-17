@@ -76,7 +76,31 @@ function clubHero(club,t,group,location,clubLogo){
 }
 function clubProfileNav(){return '<nav class="club-profile-nav" aria-label="Club profile sections"><a href="#club-overview">Overview</a><a href="#club-story">Club story</a><a href="#club-rankings">Elo history</a><a href="#club-results">Results</a><a href="#club-information">Club info</a></nav>';}
 
-function chart(history){const h=(history||[]).filter(x=>Number.isFinite(Number(x.elo)));if(h.length<2)return '<p class="small">Not enough match history to chart.</p>';const vals=h.map(x=>Number(x.elo)),min=Math.min(...vals),max=Math.max(...vals),pad=Math.max(15,(max-min)*.12),lo=min-pad,hi=max+pad;const x=i=>48+i*694/(h.length-1),y=v=>18+(hi-v)*194/(hi-lo);const segments=[];h.forEach((p,i)=>{if(!i||p.pool!==h[i-1].pool)segments.push([]);segments.at(-1).push(`${x(i).toFixed(1)},${y(vals[i]).toFixed(1)}`)});const first=h[0].date||'',last=h.at(-1).date||'';return `<svg class="chart" viewBox="0 0 760 250" role="img" aria-label="Historical club Elo"><line x1="48" y1="212" x2="742" y2="212" stroke="#e7edf1"/>${segments.map(points=>points.length===1?`<circle cx="${points[0].split(',')[0]}" cy="${points[0].split(',')[1]}" r="3" fill="var(--club-ink,#334155)"/>`:`<polyline points="${points.join(' ')}" fill="none" stroke="var(--club-ink,#334155)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}<circle cx="${x(vals.length-1)}" cy="${y(vals.at(-1))}" r="5" fill="var(--club-ink,#334155)"/><text x="48" y="240" fill="#6d8292" font-size="11">${esc(first)}</text><text x="742" y="240" text-anchor="end" fill="#6d8292" font-size="11">${esc(last)}</text></svg><p class="chart-note">Match-level Elo history reconstructed chronologically from the supplied match results.${new Set(h.map(p=>p.pool).filter(Boolean)).size>1?' Separate rating pools are not connected.':''}</p>`;}
+function chart(history) {
+ const pools=new Map();
+ for(const point of history||[]){
+  if(point.elo==null||point.elo===''||!Number.isFinite(Number(point.elo)))continue;
+  const pool=String(point.pool||'Unspecified rating pool');
+  if(!pools.has(pool))pools.set(pool,[]);
+  pools.get(pool).push(point);
+ }
+ if(!pools.size)return '<p class="small">Not enough match history to chart.</p>';
+ const ordered=[...pools].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+ const plots=ordered.map(([pool,points])=>{
+  const h=points.slice().sort((a,b)=>String(a.date||'').localeCompare(String(b.date||'')));
+  const vals=h.map(p=>Number(p.elo)),min=Math.min(...vals),max=Math.max(...vals);
+  const pad=Math.max(15,(max-min)*.12),lo=Math.floor(min-pad),hi=Math.ceil(max+pad);
+  const x=i=>h.length===1?395:54+i*688/(h.length-1),y=v=>18+(hi-v)*168/(hi-lo);
+  const ticks=[hi,Math.round((hi+lo)/2),lo];
+  const grid=ticks.map(v=>`<line x1="54" y1="${y(v)}" x2="742" y2="${y(v)}" stroke="currentColor" opacity=".13"/><text x="47" y="${y(v)+4}" text-anchor="end" fill="currentColor" font-size="11">${v}</text>`).join('');
+  const line=h.length>1?`<polyline points="${vals.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="var(--club-ink,#334155)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`:'';
+  const dots=h.map((p,i)=>`<circle cx="${x(i)}" cy="${y(vals[i])}" r="${i===h.length-1?5:2.5}" fill="var(--club-ink,#334155)"><title>${esc(p.date||'Date unknown')} · Elo ${vals[i].toFixed(1)}</title></circle>`).join('');
+  const first=String(h[0].date||''),last=String(h.at(-1).date||'');
+  const dates=first===last?`<text x="395" y="211" text-anchor="middle" fill="currentColor" font-size="11">${esc(first)}</text>`:`<text x="54" y="211" fill="currentColor" font-size="11">${esc(first)}</text><text x="742" y="211" text-anchor="end" fill="currentColor" font-size="11">${esc(last)}</text>`;
+  return `<section class="elo-pool-chart" style="margin:12px 0 22px"><h3 style="font-size:15px;margin:0">${esc(pool)}</h3><p class="small" style="margin:3px 0 8px">${h.length} ${h.length===1?'match':'matches'} · Latest Elo ${vals.at(-1).toFixed(1)}</p><svg class="chart" viewBox="0 0 760 220" role="img" aria-label="${esc(pool)} historical Elo">${grid}${line}${dots}${dates}</svg></section>`;
+ }).join('');
+ return plots+'<p class="chart-note">Post-match Elo in chronological match order. Each competition rating pool has its own chart and Elo scale; ratings from separate pools are not combined.</p>';
+}
 function socials(t){const defs=[['website','Official website'],['instagram','Instagram'],['facebook','Facebook'],['x','X'],['youtube','YouTube']];const links=defs.map(([k,label])=>{const u=safeUrl(t[k]);return u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`:''}).filter(Boolean);return links.length?links.join(''):'<span class="placeholder">No official website or social links supplied yet.</span>';}
 function clubLocation(t){
  const clean=v=>String(v??'').trim();
