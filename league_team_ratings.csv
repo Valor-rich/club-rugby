@@ -851,13 +851,13 @@ usa_rx_93113_prem,Southwest Club Rugby D3,1116.2084800885846,Albuquerque Aardvar
 usa_rx_93126_prem,Southwest Club Rugby D3,1115.7722104788338,Prescott Blacksheep,,,,,USA,,,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,9.869646556115285
 usa_rx_93124_prem,Southwest Club Rugby D3,1090.6614843483762,Phoenix Storm,,,,,USA,,,,,,,6,0,0,6,LLLLL,Traditional,USA Club Rugby,,8.656300198188429
 usa_rx_93133_prem,Southwest Club Rugby D3,1058.656684908246,Tucson Magpies Rugby Club,,,,,USA,,,,,,,7,1,0,6,LLLLL,Traditional,USA Club Rugby,,7.306213135765285
-usa_rx_93138_prem,Texas Club Rugby D1,1776.5885620832128,Austin Blacks,,,,,USA,,,,,,,9,8,0,1,WWWWL,Traditional,USA Club Rugby,,83.09214337009007
+usa_rx_93138_prem,Texas Club Rugby D1,1776.5885620832128,Austin Blacks,assets/logos/austin_blacks.png,,,,USA,,,,,,,9,8,0,1,WWWWL,Traditional,USA Club Rugby,,83.09214337009007
 usa_rx_93145_prem,Texas Club Rugby D1,1645.3444170545317,Dallas Reds,,,,,USA,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,69.77633573333638
 usa_rx_93166_xv2,Texas Club Rugby D1,1512.0135442399467,Sabercats XV 2,,,,,USA,,,,,,,8,4,0,4,WLLWL,Traditional,USA Club Rugby,,51.72819929005563
 usa_rx_93139_prem,Texas Club Rugby D1,1485.5067150648838,Austin Huns,,,,,USA,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,47.91545762903261
 usa_rx_93166_prem,Texas Club Rugby D1,1473.6283434472177,Sabercats,,,,,USA,,,,,,,10,4,0,6,LWWLL,Traditional,USA Club Rugby,,46.212085287691586
 usa_rx_93144_prem,Texas Club Rugby D1,1320.983058929008,Dallas Quins,,,,,USA,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,26.298633713009274
-usa_rx_93138_xv2,Texas Club Rugby D2,1512.326465161623,Austin Blacks XV 2,,,,,USA,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,51.77317701885389
+usa_rx_93138_xv2,Texas Club Rugby D2,1512.326465161623,Austin Blacks XV 2,assets/logos/austin_blacks.png,,,,USA,,,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,51.77317701885389
 usa_rx_93154_prem,Texas Club Rugby D2,1503.7624495642324,HURT,,,,,USA,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,50.54143885251949
 usa_rx_93168_prem,Texas Club Rugby D2,1467.4396709449416,San Antonio,,,,,USA,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,45.32786200354712
 usa_rx_93151_prem,Texas Club Rugby D2,1353.791389675402,Grand Prairie,,,,,USA,,,,,,,8,4,0,4,LWLLL,Traditional,USA Club Rugby,,30.11885639461284
@@ -867,7 +867,7 @@ usa_rx_93149_prem,Texas Club Rugby D2,1211.44836243642,Fort Worth,,,,,USA,,,,,,,
 usa_rx_93170_prem,Texas Club Rugby D2,1182.9057264510986,West Houston,,,,,USA,,,,,,,8,0,0,8,LLLLL,Traditional,USA Club Rugby,,13.879418463214927
 usa_rx_93153_prem,Texas Club Rugby D2,1176.0210258600193,HARC,,,,,USA,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,13.412447328538098
 usa_rx_93139_xv2,Texas Club Rugby D2,1145.6508643040313,Austin Huns XV 2,,,,,USA,,,,,,,3,1,0,2,LLW,Traditional,USA Club Rugby,,11.508734392944922
-usa_rx_93138_xv3,Texas Club Rugby D3,1577.9562855504496,Austin Blacks XV 3,,,,,USA,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,61.034257745296024
+usa_rx_93138_xv3,Texas Club Rugby D3,1577.9562855504496,Austin Blacks XV 3,assets/logos/austin_blacks.png,,,,USA,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,61.034257745296024
 usa_rx_93152_prem,Texas Club Rugby D3,1335.0956069083486,Houston Arrows,,,,,USA,,,,,,,1,1,0,0,W,Traditional,USA Club Rugby,,27.90324606179921
 usa_rx_93163_prem,Texas Club Rugby D3,1285.5025119497443,OKC Tribe,,,,,USA,,,,,,,6,3,0,3,LWLWL,Traditional,USA Club Rugby,,22.535170537644724
 usa_rx_93154_xv2,Texas Club Rugby D3,1284.3160707741167,HURT XV 2,,,,,USA,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,22.41616922030951
@@ -892,7 +892,7 @@ usa_rx_105372_prem,Texas Club Rugby D4,1320.4874041796709,Collin County Copperhe
 usa_rx_93171_xv2,Texas Club Rugby D4,1264.7844821137867,Woodlands XV 2,,,,,USA,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,20.5215663005197
 usa_rx_93148_prem,Texas Club Rugby D4,1182.680393436269,Old Skool,,,,,USA,,,,,,,5,2,0,3,LWLWL,Traditional,USA Club Rugby,,13.863921191193974
 usa_rx_93142_prem,Texas Club Rugby D4,1173.0112069175518,Corpus Christi Crabs,,,,,USA,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,13.212505155056457
-usa_rx_93138_xv4,Texas Club Rugby D4,1141.2650668183571,Austin Blacks XV 4,,,,,USA,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,11.254104491438136
+usa_rx_93138_xv4,Texas Club Rugby D4,1141.2650668183571,Austin Blacks XV 4,assets/logos/austin_blacks.png,,,,USA,,,,,,,3,3,0,0,WWW,Traditional,USA Club Rugby,,11.254104491438136
 usa_rx_93152_xv2,Texas Club Rugby D4,1126.9092066930245,Houston Arrows XV 2,,,,,USA,,,,,,,2,2,0,0,WW,Traditional,USA Club Rugby,,10.454791341587208
 usa_rx_93143_xv2,Texas Club Rugby D4,1114.2335076851866,DARC XV 2,,,,,USA,,,,,,,3,2,0,1,WLW,Traditional,USA Club Rugby,,9.79113396602049
 usa_rx_9900264_prem,Texas Club Rugby D4,1110.2240732494788,Laredo,,,,,USA,,,,,,,2,1,0,1,WL,Traditional,USA Club Rugby,,9.589162440819443
@@ -954,7 +954,7 @@ western_oregon_uni,USA Collegiate Rugby,1224.415780896261,Western Oregon Univers
 petone_prem,Wellington Club Rugby,1843.3477690526,Petone,assets/logos/petone.png,,,Lower Hutt,New Zealand,Petone Recreation Ground,,,,,,16,14,0,2,WWLWW,Traditional,,,87.83042130680346
 hutt_old_boys_marist_prem,Wellington Club Rugby,1765.2523946505053,Hutt Old Boys Marist,assets/logos/hutt_old_boys_marist.png,,,Lower Hutt,New Zealand,Hutt Recreation Ground,,,,,,16,11,0,5,WWWWL,Traditional,,,82.15545703171873
 upper_hutt_rams_prem,Wellington Club Rugby,1706.828513381818,Upper Hutt Rams,assets/logos/upper_hutt_rams.png,,,Upper Hutt,New Zealand,Maidstone Park,,,,,,15,12,0,3,WWWWL,Traditional,,,76.68484690899045
-oriental_rongotai_prem,Wellington Club Rugby,1701.314379827314,Oriental-Rongotai,,,,Wellington,New Zealand,Polo Ground,,,,,,14,8,1,5,WDWLW,Traditional,,,76.1125277378738
+oriental_rongotai_prem,Wellington Club Rugby,1701.314379827314,Oriental-Rongotai,assets/logos/oriental_rongotai.png,,,Wellington,New Zealand,Polo Ground,,,,,,14,8,1,5,WDWLW,Traditional,,,76.1125277378738
 tawa_prem,Wellington Club Rugby,1651.2416616173766,Tawa,,,,Wellington,New Zealand,Lyndhurst Park,,,,,,15,9,0,6,WLWLL,Traditional,,,70.48740642925347
 paremata_plimmerton_prem,Wellington Club Rugby,1620.8900258865576,Paremata-Plimmerton,,,,Porirua,New Zealand,Ngāti Toa Domain,,,,,,16,10,0,6,LWLWW,Traditional,,,66.72778855576102
 old_boys_university_prem,Wellington Club Rugby,1567.6362937787321,Old Boys University,,,,Wellington,New Zealand,Nairnville Park,,,,,,15,8,1,6,DLWLL,Traditional,,,59.61252051339809
