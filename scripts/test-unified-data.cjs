@@ -62,14 +62,24 @@ const compact=identity.chart(interleaved,300,280);
 assert(compact.includes('viewBox="0 0 300 280"')&&compact.includes('y1="248"')&&compact.includes('y="272"'));
 assert(!/NaN|Infinity/.test(tall+compact));
 
-assert.equal((eloMarkup.match(/<circle/g)||[]).length,3);
+assert.equal((eloMarkup.match(/<circle/g)||[]).length,0);
+assert.equal((eloMarkup.match(/<rect /g)||[]).length,3);
+assert.equal((eloMarkup.match(/>2026<\/text>/g)||[]).length,1);
+assert(!/>2026-01-0[13]<\/text>/.test(eloMarkup));
+const longHistory=interleaved.map((p,i)=>({...p,date:['2018-03-17','2022-07-01','2026-07-04'][i]}));
+const years=identity.chart(longHistory,700,550);
+assert(years.includes('>2018</text>')&&years.includes('>2026</text>')&&years.includes('>2022</text>'));
+assert(!/>\d{4}-\d{2}-\d{2}<\/text>/.test(years));
+assert(years.includes('2018-03-17 · League'));
+
 assert(!/NaN|Infinity/.test(eloMarkup));
 assert(eloMarkup.includes('League')&&eloMarkup.includes('Cup')&&eloMarkup.includes('>100</text>')&&eloMarkup.includes('>0</text>'));
 assert(identity.chart([{date:'2026-01-01',pool:'old',elo:1500}]).includes('awaiting'));
 assert(identity.chart([{elo:null},{elo:''}]).includes('Not enough'));
 for(const {history:points} of Object.values(history.by_team)){
  const markup=identity.chart(points);
- assert.equal((markup.match(/<circle/g)||[]).length,points.length);
+ assert.equal((markup.match(/<circle/g)||[]).length,0);
+ assert.equal((markup.match(/<rect /g)||[]).length,points.length);
  assert.equal((markup.match(/<polyline/g)||[]).length,points.length>1?1:0);
  assert(!/NaN|Infinity/.test(markup));
 }
