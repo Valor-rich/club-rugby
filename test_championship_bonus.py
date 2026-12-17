@@ -180,7 +180,17 @@ class ProfessionalCompetitionFamilyTests(unittest.TestCase):
         self.assertEqual(out["membership"]["a"], ["top-14"])
         for team in pro:
             self.assertEqual(len(team["history"]), 3)
-            self.assertTrue(all(h["competition_id"]=="top-14" for h in team["history"]))
+            # Public coverage consolidates the French lineage; individual Elo points
+            # preserve source competitions and share one continuous team balance.
+            points = team["history"]
+            self.assertEqual([h["competition_id"] for h in points], ids)
+            self.assertTrue(all(h["pool"] == "professional" for h in points))
+            self.assertTrue(all(h["weight"] == 1.3 for h in points))
+            self.assertEqual(points[0]["before_elo"], 1500)
+            for earlier, later in zip(points, points[1:]):
+                self.assertEqual(earlier["elo"], later["before_elo"])
+            self.assertEqual(points[-1]["elo"], team["global_rating"])
+            self.assertEqual(points[-1]["wcr_rating"], team["wcr_rating"])
         self.assertEqual([m["competition_id"] for m in rows], ids)
 
 if __name__=="__main__":

@@ -19,6 +19,8 @@ on:
       - test_championship_bonus.py
       - scripts/test-unified-data.cjs
       - publish_wcr.py
+      - publish_cache.py
+      - test_publish_cache.py
       - maintain_site.py
       - scripts/seo.cjs
       - optimize_logos.py
@@ -48,11 +50,26 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install pandas==2.2.3 numpy==1.26.4 Pillow==11.3.0
-      - run: python -m unittest test_championship_bonus
+      - run: python -m unittest test_championship_bonus test_publish_cache
+      - name: Determine whether ranking data changed
+        id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          rebuild="$(python publish_cache.py check)"
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then rebuild=true; fi
+          echo "rebuild=$rebuild" >> "$GITHUB_OUTPUT"
+          echo "Full ranking rebuild: $rebuild"
       - run: python scripts/test-season-store.py
+        if: steps.plan.outputs.rebuild == 'true'
       - run: python publish_wcr.py
+        if: steps.plan.outputs.rebuild == 'true'
       - run: python wcr_season_store.py verify
+        if: steps.plan.outputs.rebuild == 'true'
       - run: node scripts/test-unified-data.cjs
+      - name: Record validated data fingerprints
+        if: steps.plan.outputs.rebuild == 'true'
+        run: python publish_cache.py record
       - run: python optimize_logos.py
       - run: node scripts/seo.cjs
       - run: python maintain_site.py
@@ -62,7 +79,7 @@ jobs:
         run: |
           git config user.name "WCR publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/browser-matches data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv clubs leagues sitemap.xml robots.txt assets/logo-thumbnails
+          git add data/publish-cache.json data/browser-matches data/matches.json data/summary.json data/ranking-history.json global_rankings.csv league_team_ratings.csv team_competitions.csv clubs leagues sitemap.xml robots.txt assets/logo-thumbnails
           git add -- '*.html'
           if ! git diff --cached --quiet; then
             git commit -m "Publish unified WCR data and rankings"
