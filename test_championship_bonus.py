@@ -1,6 +1,42 @@
 import unittest
 import rugby_rankings as e
 
+class UnifiedTeamEloTests(unittest.TestCase):
+    def match(self, mid, date, competition, h, a, **kw):
+        return dict(match_id=mid,date_utc=date,season=int(date[:4]),league_id=competition,competition_id=competition,home_team_id=h,away_team_id=a,home_score=30,away_score=10,level="D1",is_neutral=True,is_grand_final=False,**kw)
+
+    def test_cross_competition_and_year_continuity(self):
+        a=self.match("1","2025-01-01","League","A","B")
+        b=self.match("2","2025-02-01","Cup","A","C")
+        c=self.match("3","2026-01-01","League","A","B")
+        c["is_grand_final"]=True
+        for professional in (False, True):
+            r,h,s,_,_=e.replay_team_elos([c,b,a],{"Cup":30},professional)
+            self.assertEqual(h["A"][1]["before_elo"],h["A"][0]["elo"])
+            self.assertEqual(h["A"][2]["before_elo"],h["A"][1]["elo"])
+            self.assertAlmostEqual(sum(r.values()),4520)
+            self.assertEqual(s[2026]["C"],r["C"])
+            self.assertEqual(h["A"][-1]["wcr_rating"],e.elo_to_wcr(r["A"]))
+            self.assertEqual(h["A"][1]["weight"],1.3)
+
+    def test_weight_and_division_seed(self):
+        m=self.match("1","2026-01-01","Cup","A","B")
+        r0,*_=e.replay_team_elos([m],{})
+        r1,*_=e.replay_team_elos([m],{"Cup":30})
+        self.assertAlmostEqual((r1["A"]-1500)/(r0["A"]-1500),1.3)
+        m["level"]="D2"
+        r,h,*_=e.replay_team_elos([m],{})
+        self.assertEqual(h["A"][0]["before_elo"],1300)
+
+    def test_upset_moves_more_than_expected_win(self):
+        first=self.match("1","2026-01-01","League","A","B")
+        next_match=self.match("2","2026-02-01","Cup","A","B")
+        r,h,*_=e.replay_team_elos([first,next_match],{})
+        expected_gain=h["A"][-1]["delta"]
+        next_match["home_score"],next_match["away_score"]=10,30
+        r,h,*_=e.replay_team_elos([first,next_match],{})
+        self.assertGreater(h["B"][-1]["delta"],expected_gain)
+
 class ChampionshipBonusTests(unittest.TestCase):
     def test_winner_only(self):
         for hs, away in [(36,22),(22,36),(20,20)]:

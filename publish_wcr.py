@@ -17,36 +17,20 @@ assert m.date_utc.map(e.parse_local_date).notna().all(), "Invalid date"
 for col in ("home_score", "away_score"):
     assert pd.to_numeric(m[col], errors="coerce").notna().all(), "Invalid score"
 names = e.compute_team_names(m, meta)
-# One shared collegiate rating pool; match league remains the source conference.
+# Validate source membership/identity conventions, but never split team Elo by competition.
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
-rating_matches = nz.prepare_rating_matches(m, meta, members)
-university_ids = set(meta.loc[meta.club_type.eq("University"), "team_id"])
-college = rating_matches.home_team_id.isin(university_ids) & rating_matches.away_team_id.isin(university_ids)
-rating_matches.loc[college, "league_id"] = "USA Collegiate Rugby"
-elo_history = {}
-league = e.compute_league_elos_by_season(rating_matches, history=elo_history)
-assert sum(map(len, elo_history.values())) == 2 * len(rating_matches), "Incomplete match Elo history"
-global_table = nz.select_latest_pool(e.build_global_table(league, str(root)), rating_matches, e.parse_local_date)
-league = nz.select_latest_pool(league, rating_matches, e.parse_local_date)
-def apply_collegiate_strength(table, matches, college_mask, strengths):
-    """Use the highest competition LSI played in each university's latest season, not a sum."""
-    college_matches = matches.loc[college_mask, ["season", "league_id", "home_team_id", "away_team_id"]]
-    appearances = pd.concat([
-        college_matches.rename(columns={side: "team_id"})[["season", "league_id", "team_id"]]
-        for side in ("home_team_id", "away_team_id")
-    ], ignore_index=True)
-    appearances["season"] = appearances.season.astype(int)
-    latest = appearances[appearances.season.eq(appearances.groupby("team_id").season.transform("max"))].copy()
-    latest["strength"] = latest.league_id.map(strengths).fillna(0.0)
-    best = latest.groupby("team_id").strength.max()
-    result = table.copy()
-    mask = result.league_id.eq("USA Collegiate Rugby")
-    new_lsi = result.loc[mask, "team_id"].map(best).fillna(result.loc[mask, "LSI"])
-    result.loc[mask, "global_rating"] += new_lsi - result.loc[mask, "LSI"]
-    result.loc[mask, "LSI"] = new_lsi
-    return result.sort_values("global_rating", ascending=False).reset_index(drop=True)
-
-global_table = apply_collegiate_strength(global_table, m, college, e.load_league_strengths(m.league_id.unique(), str(root)))
+nz.prepare_rating_matches(m, meta, members)
+strengths = e.load_league_strengths(m.league_id.unique(), str(root))
+ratings, elo_history, snapshots, seeds, last = e.replay_team_elos(m.to_dict("records"), strengths)
+assert sum(map(len, elo_history.values())) == 2 * len(m), "Incomplete match Elo history"
+assert all(points[-1]["elo"] == ratings[tid] for tid, points in elo_history.items())
+# Preserve compatibility CSV columns; league_rating and global_rating are the SAME balance.
+mean = sum(ratings.values()) / len(ratings)
+sd = max(e.SD_FLOOR, pd.Series(list(ratings.values())).std())
+global_table = pd.DataFrame([{"team_id": tid, "league_id": last[tid]["competition"],
+    "league_rating": elo, "global_rating": elo, "league_mean": mean, "league_sd": sd,
+    "LSI": last[tid]["lsi"], "z": (elo-mean)/sd, "division_adjustment": seeds[tid]}
+    for tid, elo in ratings.items()])
 stats = e.compute_latest_season_stats(m)
 def enrich(frame):
     frame = e.add_team_fields(frame, names, meta).merge(stats, on="team_id", how="left")
@@ -54,13 +38,11 @@ def enrich(frame):
     for col in ("club_type", "governing_body", "institution"):
         frame[col] = frame.team_id.map(meta.set_index("team_id")[col]).fillna("")
     return frame
-league = enrich(league).sort_values(["league_id","league_rating"], ascending=[True,False]).drop_duplicates(["league_id","team_id"])
-g = enrich(global_table).sort_values("global_rating", ascending=False).drop_duplicates("team_id").reset_index(drop=True)
+g = enrich(global_table).sort_values(["global_rating","team_id"], ascending=[False,True]).reset_index(drop=True)
 g["rank"] = g.index + 1
-for frame, col in ((league,"league_rating"),(g,"global_rating")):
-    frame["wcr_rating"] = frame[col].map(e.elo_to_wcr)
+g["wcr_rating"] = g.global_rating.map(e.elo_to_wcr)
+league = g.drop(columns=["rank","league_mean","league_sd","LSI","z","global_rating","division_adjustment"]).sort_values(["league_id","league_rating"], ascending=[True,False])
 old = store.previous_club_teams(root)
-members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
 comps = comps.loc[comps.rugby_category.ne("professional")].copy()
 assert not comps.competition_id.duplicated().any()
@@ -72,34 +54,35 @@ if stale_pending.any():
     members.to_csv(root/"team_competitions.csv", index=False)
 assert not members.duplicated(["season","team_id","competition_id"]).any()
 assert set(members.competition_id) <= set(comps.competition_id)
-assert set(g.team_id) <= set(meta.team_id), "Ranked team missing metadata"
-current = members.assign(_year=members.season.astype(int)).sort_values("_year").drop_duplicates("team_id", keep="last")
-assert set(g.team_id) <= set(current.team_id), "Ranked team missing current membership"
-latest_members = members[members.season.eq(members.groupby("team_id").season.transform("max"))]
-DIVISION_ADJUSTMENT = {"D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400}
-division_adjustments = latest_members.assign(adjustment=latest_members.division.str.upper().map(DIVISION_ADJUSTMENT)).groupby("team_id").adjustment.max()
-eligible = set(division_adjustments.dropna().index)
-g["division_adjustment"] = g.team_id.map(division_adjustments).fillna(0)
-g["global_rating"] += g["division_adjustment"]
-g["wcr_rating"] = g.global_rating.map(e.elo_to_wcr)
-g = g.sort_values("global_rating", ascending=False).reset_index(drop=True)
+assert set(g.team_id) <= set(meta.team_id), "Rated team missing metadata"
+# Preserve public division eligibility; teams with incomplete membership still receive Elo,
+# but are not assigned a public rank until confirmed. Never invent affiliations.
+rankable_divisions = set(e.DIVISION_SEED) - {"D4"}
+def ranked_ids(frame):
+    latest = frame.loc[frame.season.eq(frame.groupby("team_id").season.transform("max"))]
+    return set(latest.loc[latest.division.str.strip().str.upper().isin(rankable_divisions), "team_id"])
+eligible = ranked_ids(members)
+missing_members = sorted(set(g.team_id) - set(members.team_id))
+if missing_members:
+    print("Rated but unranked; missing season memberships:", ", ".join(missing_members))
 ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
 ranked["rank"] = ranked.index + 1
 rank_map = dict(zip(ranked.team_id, ranked["rank"]))
-# Reconstruct season-end global ranks using only results and memberships available by that season.
+# Calendar-year snapshots from the same chronological replay (no re-fitting or z-scores).
 rank_history = {}
-for year in sorted(m.season.astype(int).unique()):
-    past = m.season.astype(int).le(year)
-    historical = nz.select_latest_pool(e.build_global_table(e.compute_league_elos_by_season(rating_matches.loc[past]), str(root)), rating_matches.loc[past], e.parse_local_date)
-    historical = apply_collegiate_strength(historical, m.loc[past], college.loc[past], e.load_league_strengths(m.league_id.unique(), str(root)))
-    hm = members.loc[members.season.astype(int).le(year)].copy()
-    hm = hm.loc[hm.season.eq(hm.groupby("team_id").season.transform("max"))]
-    adjustments = hm.assign(adjustment=hm.division.str.upper().map(DIVISION_ADJUSTMENT)).groupby("team_id").adjustment.max().dropna()
-    historical = historical.loc[historical.team_id.isin(adjustments.index)].copy()
-    historical["global_rating"] += historical.team_id.map(adjustments)
-    historical = historical.sort_values("global_rating", ascending=False).drop_duplicates("team_id")
-    for position, tid in enumerate(historical.team_id, 1):
-        rank_history.setdefault(tid, []).append({"year": int(year), "rank": position})
+member_groups = {tid: frame for tid, frame in members.groupby("team_id")}
+for year, balances in sorted(snapshots.items()):
+    # Autumn competitions may use the following calendar year as their season ID.
+    asof = set()
+    for tid in balances:
+        frame = member_groups.get(tid)
+        if frame is None:
+            continue
+        seasons = [int(p["season"]) for p in elo_history[tid] if int(p["date"][:4]) <= year]
+        if seasons and tid in ranked_ids(frame.loc[frame.season.astype(int).le(max(seasons))]):
+            asof.add(tid)
+    for position, tid in enumerate(sorted(asof, key=lambda t: (-balances[t], t)), 1):
+        rank_history.setdefault(tid, []).append({"year": year, "rank": position})
 m["date_utc"] = m.date_utc.map(lambda x:e.parse_local_date(x).isoformat())
 for col in ("season","home_score","away_score"):
     m[col] = pd.to_numeric(m[col]).astype(int)

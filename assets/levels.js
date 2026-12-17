@@ -40,7 +40,7 @@ function proPages(d){
  }
 
  const ranked=WCRPro.ranked(d);
- if($('proTop25')){$('proTop25').innerHTML=ranked.length?ranked.slice(0,25).map(t=>row(teamLeague(d,t),true)).join(''):pending();$('proLadderNote').textContent=ranked.length?'Provisional WCR Pro ratings · tiered league-strength offsets.':'Professional results are being collected; global rankings await verification and calibration.';}
+ if($('proTop25')){$('proTop25').innerHTML=ranked.length?ranked.slice(0,25).map(t=>row(teamLeague(d,t),true)).join(''):pending();$('proLadderNote').textContent=ranked.length?'Provisional WCR Pro ratings · one Elo per team across competitions.':'Professional results are being collected; global rankings await verification and calibration.';}
  if($('proCompetitionGrid')){
  const old=new URLSearchParams(location.search).get('competition');
  if(old&&publicCompetitions(d).some(c=>c.competition_id===family(old))){location.replace(competitionUrl(old));return;}

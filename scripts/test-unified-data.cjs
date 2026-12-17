@@ -12,17 +12,26 @@ assert.deepEqual(store.unpack(store.pack(records)),records,'Lossless codec');
 for(const category of categories)assert.equal(summary.match_counts[category],eligible.filter(r=>r.rugby_category===category).length);
 assert.equal(new Set(summary.teams.map(t=>t.team_id)).size,summary.teams.length);
 assert.deepEqual(Object.keys(history.by_team).sort(),summary.teams.map(t=>t.team_id).sort());
-// Every eligible club/collegiate appearance has one exact post-match Elo point.
+// Every eligible appearance, including professional cups, must update the same team balance.
+assert.equal(summary.rating_method,'unified-team-elo-v1');
+assert.equal(history.rating_method,'unified-team-elo-v1');
 const appearances=new Map();
-for(const m of eligible.filter(r=>r.rugby_category!=='professional'))for(const id of [m.home_team_id,m.away_team_id]){
+const canonical=id=>id==='queanbeyan_Prem'?'queanbeyan_prem':id;
+for(const m of eligible)for(const raw of [m.home_team_id,m.away_team_id]){
+ const id=canonical(raw);
  if(!appearances.has(id))appearances.set(id,[]);
  appearances.get(id).push(m.match_id);
 }
-for(const t of summary.teams.filter(t=>t.rugby_category!=='professional')){
+const score=elo=>100/(1+10**((1500-elo)/400));
+for(const t of summary.teams){
  const points=history.by_team[t.team_id].history;
  assert.deepEqual(points.map(p=>p.match_id).sort(),(appearances.get(t.team_id)||[]).sort(),'Complete match Elo history '+t.team_id);
- assert(points.every(p=>Number.isFinite(p.elo)&&p.pool&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)),'Valid Elo points '+t.team_id);
- assert(points.every((p,i)=>!i||p.date>=points[i-1].date),'Chronological Elo points '+t.team_id);
+ assert(points.every(p=>Number.isFinite(p.elo)&&Number.isFinite(p.before_elo)&&Math.abs(p.wcr_rating-score(p.elo))<1e-9&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)),'Valid Elo points '+t.team_id);
+ assert(points.every((p,i)=>!i||(p.date>=points[i-1].date&&Math.abs(p.before_elo-points[i-1].elo)<1e-9)),'Continuous Elo '+t.team_id);
+ if(points.length){
+  assert(Math.abs(t.global_rating-points.at(-1).elo)<1e-9,'Latest Elo '+t.team_id);
+  assert(Math.abs(t.wcr_rating-points.at(-1).wcr_rating)<1e-9,'Graph/leaderboard rating parity '+t.team_id);
+ }
 }
 assert(history.by_team.michigan_uni.history.length>1,'Michigan Elo history regression');
 assert(eligible.every(r=>['played','scored-forfeit'].includes(r.match_status)),'Only completed eligible matches may enter Elo');
@@ -42,22 +51,19 @@ const profileSource=fs.readFileSync('assets/profile.js','utf8');
 const profileBoundary=profileSource.indexOf("\nconst host=document.getElementById('clubProfile'),slug=");
 assert(profileBoundary>0);
 const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({crestColors,clubPalette,clubContrast,clubHero,clubProfileNav,chart})');
-// Elo rendering: interleaved competitions must each have a continuous independent line.
-const interleaved=[{"date":"2026-01-01","pool":"League","elo":1500},{"date":"2026-01-02","pool":"Cup","elo":1700},{"date":"2026-01-03","pool":"League","elo":1520},{"date":"2026-01-04","pool":"Cup","elo":1690},{"date":"2026-01-05","pool":"League","elo":1540}];
+// A league/cup/league sequence is one line, and stale pool histories must not be joined.
+const interleaved=[{"date":"2026-01-01","competition":"League","elo":1510,"before_elo":1500,"wcr_rating":51.4},{"date":"2026-01-02","competition":"Cup","elo":1520,"before_elo":1510,"wcr_rating":52.9},{"date":"2026-01-03","competition":"League","elo":1540,"before_elo":1520,"wcr_rating":55.7}];
 const eloMarkup=identity.chart(interleaved);
-assert.equal((eloMarkup.match(/<polyline/g)||[]).length,2);
-assert.equal((eloMarkup.match(/<circle/g)||[]).length,5);
+assert.equal((eloMarkup.match(/<polyline/g)||[]).length,1);
+assert.equal((eloMarkup.match(/<circle/g)||[]).length,3);
 assert(!/NaN|Infinity/.test(eloMarkup));
-assert(eloMarkup.includes('League')&&eloMarkup.includes('Cup'));
-const lone=identity.chart([{date:'2026-01-01',pool:'<cup>',elo:1500}]);
-assert(lone.includes('&lt;cup&gt;')&&!lone.includes('<polyline')&&lone.includes('<circle'));
+assert(eloMarkup.includes('League')&&eloMarkup.includes('Cup')&&eloMarkup.includes('>100</text>')&&eloMarkup.includes('>0</text>'));
+assert(identity.chart([{date:'2026-01-01',pool:'old',elo:1500}]).includes('awaiting'));
 assert(identity.chart([{elo:null},{elo:''}]).includes('Not enough'));
 for(const {history:points} of Object.values(history.by_team)){
- const groups=new Map();
- for(const p of points)groups.set(p.pool,(groups.get(p.pool)||0)+1);
  const markup=identity.chart(points);
  assert.equal((markup.match(/<circle/g)||[]).length,points.length);
- assert.equal((markup.match(/<polyline/g)||[]).length,[...groups.values()].filter(n=>n>1).length);
+ assert.equal((markup.match(/<polyline/g)||[]).length,points.length>1?1:0);
  assert(!/NaN|Infinity/.test(markup));
 }
 const pixels=[];for(let i=0;i<180;i++)pixels.push(255,255,255,255);for(let i=0;i<100;i++)pixels.push(0,39,76,255);for(let i=0;i<65;i++)pixels.push(255,203,5,255);for(let i=0;i<100;i++)pixels.push(255,0,0,0);

@@ -42,17 +42,15 @@ Canonical season JSON + metadata CSV + archive context
 
 SQLite contains match, team, alias, competition, family, season, venue, source, association, membership, Elo-history and snapshot tables, plus a grand-final winners view. Original row payloads are retained losslessly. Venue labels are not a fully reconciled global venue registry. SQLite is not a separately editable source or a database server. The website stays static; summary-only pages do not request match results.
 
-## 3. Rating methodology (do not change without instruction)
+## 3. Rating methodology (user-directed unified Elo, 17 December 2026)
 
-The code is authoritative; these are the reviewed constants and policies.
-
-- Public scale: `100 / (1 + 10 ** ((1500 - elo) / 400))`. Display to one decimal where applicable; preserve full precision for ordering. 100 is theoretical, not automatically assigned to the top team; this is not a win probability.
-- Elo centre 1500; home advantage 50 (zero for explicitly neutral matches); K regular 20, playoff 30, final 35; margin multiplier `min(ln(abs(score_difference)+1), 1.8)`. A draw therefore has zero rating movement under the current formula.
-- Preseason blend: 70% prior rating, 30% prior pool mean. Global rating: `1500 + LSI + 150 * z`, with pool standard-deviation floor 60.
-- Championship bonus to the winner only: D1/D1A +20, D1AA/D1-AA +15, D2 +10, D2/D3/D3 +5, developmental 0. Preserve existing stage policy: club/collegiate engine uses the grand-final flag (other matches regular); professional engine distinguishes explicit playoff stage and final flag.
-- Club/collegiate: shared collegiate Elo pool; latest-season highest applicable competition LSI, division adjustments D1/D1A 0, D1AA/D1-AA -100, D2 -200, D2/D3 -250, D3 -300, developmental -400. NZ/Australian lower grades have distinct pools, latest-pool selection; Auckland knockout pools do not replace regular-season ratings. Membership eligibility and flagship/additional-team identities remain important.
-- Professional: separate competition-family pools; Super Rugby eras grouped into the Super Rugby Pacific family, and French First Division and Top 16 grouped into the Top 14 family, for rating continuity; original competition IDs retained. Current ranks exclude historical-status teams; professional ratings are provisional tiered competition offsets. Club/collegiate and professional rankings are not cross-calibrated into a single global leaderboard.
-- Only explicitly eligible played/scored-forfeit records enter Elo. Unknown scores are not zero; scheduled, administrative and cancelled records are retained as appropriate but excluded from rating calculations.
+- One persistent rating per stable team ID across all eligible competitions, including domestic, cups, playoffs and national championships. Separate professional and club/collegiate leaderboards remain; distinct reserve XV IDs are not combined.
+- Process all results in calendar-date order, tie-break by match ID when kickoff time is unavailable. No competition resets, season resets, best-pool selection, z-score normalisation or recurring division/LSI offsets.
+- Existing Elo centre 1500, HGA 50 (neutral 0), K regular 20/playoff 30/final 35, margin multiplier capped at 1.8. Existing club grand-final and professional playoff/final stage policies retained. Draws still have zero exchange under existing margin formula.
+- Competition strength weights the zero-sum match exchange by 1 + LSI/100: 0 = 1.00×, 15 = 1.15×, 30 = 1.30×. Professional family aliases inherit their existing LSI. Championship winner bonuses remain +20 D1/D1A, +15 D1AA, +10 D2, +5 D2/D3/D3; not scaled by LSI.
+- First eligible club/collegiate appearance seeds the team at 1500 plus the prior division adjustment (D1/D1A 0, D1AA -100, D2 -200, D2/D3 -250, D3 -300, developmental/D4 -400). Unknown divisions seed at 1500, professional teams at 1500. No re-seeding on promotion, relegation or competition switch. Disconnected match networks and uneven historical coverage mean global comparisons are provisional.
+- Public WCR rating = 100 / (1 + 10 ** ((1500 - Elo) / 400)); one continuous 0–100 graph, latest point matches the leaderboard. Calendar-year rank snapshots use the same replay, not independent recalculations. Legacy CSV league_rating/global_rating columns now contain the same balance; mean/SD/z are diagnostics only. LSI column denotes latest match competition strength; division_adjustment is initial seed.
+- Preserve source eligibility, stable IDs, membership-based public ranking eligibility and professional historical-status exclusion. Missing membership does not erase match history: team remains rated but unranked until confirmed. No invented affiliations. Source data unchanged by methodology migration.
 
 ## 4. Import contract
 
@@ -184,3 +182,5 @@ The shared `assets/profile.js` renderer and scoped `assets/site.css` styles now 
 - Elo chart repair: render one continuous, labelled SVG per rating pool, with independent labelled scales, match-order dates and point tooltips. Single-match pools remain visible as points. No changes to data or methodology. Direct chart checks passed for 983 published teams and 54642 points, including 276 multi-pool teams; regression checks added to publication suite. Browser rendering and full publication pending.
 
 - Shared reserve crests: synchronized 69 additional/development team logo paths with their registered parent teams (99 linked teams with available parent crests, 129 without). Browser resolves parent crests dynamically from metadata so future parent updates propagate. Separate IDs, results, rankings and competition memberships retained. Metadata and inheritance checks passed; publication verification pending.
+
+- Unified Elo migration: one per-team balance, all competitions; profile chart uses WCR 0–100. Added 14 missing 2026 NCR postseason memberships supported by imported match appearances. Legacy incomplete historical affiliations remain unranked rather than fabricated. Existing full publication was failing at missing membership assertion (run 49947130241); this migration retains the affected histories and preserves ranking eligibility. Focused replay and chart tests passed; full repository publication and live deployment pending.

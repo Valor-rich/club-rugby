@@ -136,6 +136,7 @@ def _clean_team_columns(df: pd.DataFrame) -> pd.DataFrame:
     id_aliases = {
         "two blues_prem": "two_blues_prem",
         "ardmoremarist_prem": "ardmore_marist_prem",
+        "queanbeyan_prem": "queanbeyan_prem",
     }
     for side in ("home", "away"):
         id_col = f"{side}_team_id"
@@ -190,6 +191,52 @@ def update_match(rh, ra, hs, as_, stage, neutral, division="D1"):
 
 def stage_from_row(row):
     return "final" if str(row.get("is_grand_final","")).strip().upper()=="TRUE" else "regular"
+
+DIVISION_SEED = {"D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400, "D4": -400}
+
+def replay_team_elos(matches, strengths, professional=False):
+    """One persistent rating per team; chronological matches, no pool resets or offsets."""
+    from collections import defaultdict
+    ratings, seeds, last = {}, {}, {}
+    history, snapshots = defaultdict(list), {}
+    ordered = sorted(matches, key=lambda m: (parse_local_date(m["date_utc"]), m["match_id"]))
+    for m in ordered:
+        date = parse_local_date(m["date_utc"]).isoformat()
+        year = int(date[:4])
+        h, a = m["home_team_id"], m["away_team_id"]
+        competition = m["competition_id"] if professional else m["league_id"]
+        division = "D1" if professional else str(m.get("level", "")).strip().upper()
+        lsi = float(strengths.get(competition, 0))
+        weight = 1.0 + lsi / 100.0
+        if weight <= 0:
+            raise ValueError("Invalid competition strength: " + competition)
+        for tid in (h, a):
+            if tid not in ratings:
+                seeds[tid] = 0 if professional else DIVISION_SEED.get(division, 0)
+                ratings[tid] = ELO_CENTER + seeds[tid]
+        hs, aw = int(m["home_score"]), int(m["away_score"])
+        neutral = to_bool(m.get("is_neutral", m.get("neutral_venue", False)))
+        stage = "final" if to_bool(m.get("is_grand_final", False)) else "playoff" if professional and m.get("stage") == "playoff" else "regular"
+        before_h, before_a = ratings[h], ratings[a]
+        expected = expected_score(before_h + (0 if neutral else HGA), before_a)
+        outcome = 1 if hs > aw else 0 if hs < aw else 0.5
+        exchange = k_by_stage(stage) * weight * margin_multiplier(hs-aw) * (outcome-expected)
+        bonus = championship_bonus(division) if stage == "final" and hs != aw else 0.0
+        ratings[h] = before_h + exchange + (bonus if hs > aw else 0)
+        ratings[a] = before_a - exchange + (bonus if aw > hs else 0)
+        for tid, before in ((h, before_h), (a, before_a)):
+            last[tid] = {"competition": competition, "lsi": lsi, "season": m["season"]}
+            history[tid].append({"date": date, "elo": ratings[tid], "wcr_rating": elo_to_wcr(ratings[tid]), "before_elo": before, "delta": ratings[tid]-before, "match_id": m["match_id"], "competition_id": m.get("competition_id", competition), "competition": competition, "pool": "professional" if professional else "club-collegiate", "weight": weight, "season": m["season"]})
+        if year not in snapshots:
+            snapshots[year] = {}
+        snapshots[year][h] = ratings[h]
+        snapshots[year][a] = ratings[a]
+    # Carry inactive teams forward between calendar-year snapshots without a reset.
+    cumulative = {}
+    for year, changes in sorted(snapshots.items()):
+        cumulative.update(changes)
+        snapshots[year] = dict(cumulative)
+    return ratings, history, snapshots, seeds, last
 
 def compute_team_names(matches, teams_meta=None):
     """Display names come from teams_meta.csv, joined only by stable team_id.

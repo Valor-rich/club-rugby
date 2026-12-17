@@ -18,7 +18,7 @@ def database(root):
     from wcr_season_store import database as load
     return load(root)
 
-CLUB_COLUMNS=["match_id","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type"]
+CLUB_COLUMNS=["match_id","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type","competition_id"]
 
 def club_rating_frame(root):
     rows,_=database(root)
@@ -63,50 +63,27 @@ def professional_rankings(rows,context,metadata,root):
     assert all(m["home_team_id"] in known and m["away_team_id"] in known and m["competition_id"] in compids and m.get("source_url") for m in matches)
     season=lambda m:str(m.get("season") or m["date_utc"][:4])
     eligible={t["team_id"] for t in pro if t["status"]!="historical"}
-    pools=defaultdict(lambda:defaultdict(list)); records=defaultdict(lambda:defaultdict(list))
-    histories=defaultdict(list); snapshots=defaultdict(dict)
-    strengths=e.load_league_strengths([family(m["competition_id"]) for m in matches],str(root))
+    records=defaultdict(lambda:defaultdict(list))
+    raw_strengths=e.load_league_strengths([family(m["competition_id"]) for m in matches],str(root))
+    strengths={m["competition_id"]:raw_strengths.get(family(m["competition_id"]),0) for m in matches}
+    ratings,histories,snapshots,_,_=e.replay_team_elos(matches,strengths,professional=True)
+    assert sum(map(len,histories.values()))==2*len(matches)
     for m in sorted(matches,key=lambda m:(m["date_utc"],m["match_id"])):
-        cid,s=family(m["competition_id"]),season(m)
-        pools[cid][s].append(m)
+        s=season(m)
         for tid,a,b in ((m["home_team_id"],m["home_score"],m["away_score"]),(m["away_team_id"],m["away_score"],m["home_score"])):
             records[tid][s].append("W" if a>b else "L" if a<b else "D")
-    def standardize(ratings,cid):
-        values=list(ratings.values());avg=sum(values)/len(values)
-        sd=max(e.SD_FLOOR,math.sqrt(sum((v-avg)**2 for v in values)/(len(values)-1)) if len(values)>1 else 0)
-        return [{"team_id":tid,"global_rating":e.ELO_CENTER+strengths.get(cid,0)+(elo-avg)/sd*e.SIGMA_GLOBAL} for tid,elo in ratings.items()]
-    current=[]
-    for cid,seasons in pools.items():
-        previous=None
-        for s,ms in sorted(seasons.items()):
-            ids=dict.fromkeys(t for m in ms for t in (m["home_team_id"],m["away_team_id"]))
-            avg=sum(previous.values())/len(previous) if previous else e.ELO_CENTER
-            r={t:e.BLEND_WEIGHT*previous.get(t,avg)+(1-e.BLEND_WEIGHT)*avg if previous else e.ELO_CENTER for t in ids}
-            for m in ms:
-                h,a=m["home_team_id"],m["away_team_id"]
-                stage="final" if m.get("is_grand_final") is True else "playoff" if m.get("stage")=="playoff" else "regular"
-                r[h],r[a]=e.update_match(r[h],r[a],m["home_score"],m["away_score"],stage,m.get("is_neutral",m.get("neutral_venue")) is True,"D1")
-                for t in (h,a):
-                    histories[t].append({"date":m["date_utc"],"elo":r[t],"competition_id":cid})
-            snapshots[int(ms[-1]["date_utc"][:4])][cid]=standardize(r,cid)
-            previous=r
-        if previous:current.extend(standardize(previous,cid))
-    def unique_rank(entries):
-        best={}
-        for r in entries:
-            t=r["team_id"]
-            if t not in best or best[t]["global_rating"]<r["global_rating"]:best[t]=r
-        return [{**r,"rank":i} for i,r in enumerate(sorted(best.values(),key=lambda r:(-r["global_rating"],r["team_id"])),1)]
-    ranks={r["team_id"]:r for r in unique_rank(r for r in current if r["team_id"] in eligible)}
+    current=sorted((tid for tid in ratings if tid in eligible),key=lambda tid:(-ratings[tid],tid))
+    ranks={tid:i for i,tid in enumerate(current,1)}
     rank_history=defaultdict(list)
-    for year,groups in sorted(snapshots.items()):
-        for r in unique_rank(r for group in groups.values() for r in group):
-            rank_history[r["team_id"]].append({"year":year,"rank":r["rank"]})
+    for year,balances in sorted(snapshots.items()):
+        for i,tid in enumerate(sorted(balances,key=lambda tid:(-balances[tid],tid)),1):
+            rank_history[tid].append({"year":year,"rank":i})
     for t in pro:
-        tid=t["team_id"];r=ranks.get(tid,{});rec=records.get(tid,{})
+        tid=t["team_id"];rec=records.get(tid,{})
         seq=rec[max(rec)] if rec else []
-        t.update(rank=r.get("rank"),global_rating=r.get("global_rating"),played=len(seq),won=seq.count("W"),drawn=seq.count("D"),lost=seq.count("L"),form="".join(seq[-5:]),
-            history=sorted((h for h in histories[tid] if h["competition_id"]==family(t["competition_id"])),key=lambda h:h["date"]),rank_history=rank_history[tid])
+        elo=ratings.get(tid)
+        t.update(rank=ranks.get(tid),global_rating=elo,league_rating=elo,wcr_rating=e.elo_to_wcr(elo) if elo is not None else None,played=len(seq),won=seq.count("W"),drawn=seq.count("D"),lost=seq.count("L"),form="".join(seq[-5:]),
+            history=histories[tid],rank_history=rank_history[tid])
     coverage={};membership={}
     for m in sorted(matches,key=lambda m:(m["date_utc"],m["match_id"]),reverse=True):
         cid,s=family(m["competition_id"]),season(m)
@@ -117,7 +94,7 @@ def professional_rankings(rows,context,metadata,root):
             if tid not in c["teams"]:c["teams"].append(tid)
             if tid not in ss["teams"]:ss["teams"].append(tid)
             if cid not in membership.setdefault(tid,[]):membership[tid].append(cid)
-    return pro,{"schema_version":1,"ranking_status":"published","ranking_method":"provisional: tiered competition offsets; supplied results","competitions":comps,"coverage":coverage,"membership":membership,"match_count":len(matches)}
+    return pro,{"schema_version":1,"ranking_status":"published","ranking_method":"provisional: one persistent Elo per team; competition-weighted match exchanges","competitions":comps,"coverage":coverage,"membership":membership,"match_count":len(matches)}
 
 def publish(root,club_teams):
     root=Path(root);rows,context=database(root)
@@ -133,6 +110,6 @@ def publish(root,club_teams):
         histories[t["team_id"]]={k:t.get(k,[]) for k in ("history","rank_history")}
         summary_teams.append({k:v for k,v in t.items() if k not in ("history","rank_history","recent_matches","matches")})
     counts={k:sum(m["rugby_category"]==k and m["rating_eligible"] for m in rows) for k in ("club","collegiate","professional")}
-    write_json(root/"data/summary.json",{"schema_version":1,"teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
-    write_json(root/"data/ranking-history.json",{"schema_version":1,"by_team":histories})
+    write_json(root/"data/summary.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
+    write_json(root/"data/ranking-history.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","by_team":histories})
     print("WCR match counts:",counts,"total records:",len(rows))
