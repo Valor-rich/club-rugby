@@ -123,6 +123,7 @@ const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},
 for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),sandbox);
 (async()=>{
  const {XVN,WCRPro}=sandbox.window;
+ await require('./test-ncr-championship.cjs').run();
  const inherited=XVN.inheritTeamLogos([
   {team_id:'first',team_role:'flagship',rugby_category:'club',country:'USA',logo:'first.png'},
   {team_id:'second',parent_team_id:'first',team_role:'additional',rugby_category:'club',country:'USA',logo:''},
