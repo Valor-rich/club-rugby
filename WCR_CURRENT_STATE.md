@@ -198,3 +198,5 @@ The existing serialized publication workflow now selects a full data rebuild or 
 - Tier 2 (LSI 15, 1.15×): Top 14, Super Rugby Pacific, URC, PREM Rugby, EPCR Challenge Cup.
 - Tier 3 (LSI 0, 1.00×): Major League Rugby, Japan League One, Super Rugby Americas.
 - Historical competition aliases inherit their family weight. These weights apply to the entire historical replay; club/collegiate LSI values, eligibility, championship bonuses and Elo formula are unchanged. Challenge Cup weighting is configured ahead of result imports.
+
+- MARC men's 2026 autumn: 113 dated records (94 Elo eligible, 17 possible administrative scores excluded, 2 unscored), 33 programme identities; all supplied regular standings reconcile. Separate West Chester XV 2. D1AA full regular season, lower-division playoff gaps retained. See [MARC audit](audits/NCR-MARC-2026-import.md). Full publication pending.
