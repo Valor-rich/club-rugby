@@ -17,9 +17,12 @@ assert.equal(summary.rating_method,'unified-team-elo-v1');
 assert.equal(history.rating_method,'unified-team-elo-v1');
 assert.equal(summary.calibration_method,'primary-league-division-seed-v1');
 assert.equal(history.calibration_method,'primary-league-division-seed-v1');
-assert.equal(summary.recency_method,'category-gap-retention-v1');
+assert.equal(summary.recency_method,'category-gap-retention-v2');
 assert.equal(history.recency_method,summary.recency_method);
 const appearances=new Map();
+const matchesById=new Map(eligible.map(m=>[m.match_id,m]));
+const retention={professional:.95,club:.80,collegiate:.70};
+const finalBonus={D1:60,D1A:60,D1AA:45,"D1-AA":45,D2:30,"D2/D3":15,D3:15};
 const canonical=id=>id==='queanbeyan_Prem'?'queanbeyan_prem':id;
 for(const m of eligible)for(const raw of [m.home_team_id,m.away_team_id]){
  const id=canonical(raw);
@@ -39,6 +42,14 @@ for(const t of summary.teams){
   assert(seed&&Number.isFinite(seed.initial_elo)&&Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed evidence '+t.team_id);
   assert.equal(seed.initial_elo,1500+seed.division_adjustment+seed.lsi);
   assert(!points.slice(1).some(p=>p.seed),'No repeated seeding '+t.team_id);
+  for(const p of points){
+   const expectedDecay=(seed.initial_elo-p.before_elo)*(1-retention[t.rugby_category]**Math.min(1,Math.max(0,(p.gap_days-90)/90)));
+   assert(Math.abs(p.offseason_delta-expectedDecay)<1e-8,'Offseason retention formula '+t.team_id+' '+p.match_id);
+   const m=matchesById.get(p.match_id);assert(m,'History match '+p.match_id);
+   const winner=m.home_score>m.away_score?canonical(m.home_team_id):m.away_score>m.home_score?canonical(m.away_team_id):null;
+   const division=t.rugby_category==='professional'?'D1':String(m.level||'').trim().toUpperCase();
+   assert.equal(p.championship_bonus,m.is_grand_final&&winner===t.team_id?(finalBonus[division]||0):0,'Winner-only grand-final bonus '+t.team_id+' '+p.match_id);
+  }
  }
  if(points.length){
   assert(Math.abs(t.global_rating-points.at(-1).elo)<1e-9,'Latest Elo '+t.team_id);

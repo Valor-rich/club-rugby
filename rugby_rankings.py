@@ -27,12 +27,12 @@ HGA = 50.0
 K_REGULAR = 20.0
 K_PLAYOFF = 30.0
 K_FINAL = 35.0
-CHAMPIONSHIP_WIN_BONUS = 40.0
-CHAMPIONSHIP_BONUS_BY_DIVISION = {"D1": 40.0, "D1A": 40.0, "D1AA": 30.0, "D1-AA": 30.0, "D2": 20.0, "D2/D3": 10.0, "D3": 10.0, "DEVELOPMENTAL": 0.0}
+CHAMPIONSHIP_WIN_BONUS = 60.0
+CHAMPIONSHIP_BONUS_BY_DIVISION = {"D1": CHAMPIONSHIP_WIN_BONUS, "D1A": CHAMPIONSHIP_WIN_BONUS, "D1AA": 45.0, "D1-AA": 45.0, "D2": 30.0, "D2/D3": 15.0, "D3": 15.0, "DEVELOPMENTAL": 0.0}
 # Provisional recency parameters; preserve calibrated seed and continuous identity.
-OFFSEASON_RETENTION = {"professional": .95, "club": .90, "collegiate": .85}
+OFFSEASON_RETENTION = {"professional": .95, "club": .80, "collegiate": .70}
 CATEGORY_K_FACTOR = {"professional": 1.0, "club": 1.25, "collegiate": 1.5}
-RECENCY_METHOD = "category-gap-retention-v1"
+RECENCY_METHOD = "category-gap-retention-v2"
 
 def offseason_adjustment(elo, anchor, gap_days, category):
     """No change through 90 days; smoothly reach full regression at 180 days.
