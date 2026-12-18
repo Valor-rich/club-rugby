@@ -1,0 +1,651 @@
+{
+  "source_listings": {
+    "TRI": 33,
+    "UNY": 18,
+    "MAC": 15
+  },
+  "new_teams": [
+    "bard_uni",
+    "clarkson_uni",
+    "fairfield_xv2_uni",
+    "hamilton_college_uni",
+    "hofstra_uni",
+    "montclair_state_uni",
+    "paul_smiths_uni",
+    "seton_hall_uni",
+    "st_lawrence_uni",
+    "suny_maritime_uni",
+    "suny_new_paltz_uni",
+    "suny_oneonta_uni",
+    "suny_plattsburgh_uni",
+    "suny_potsdam_uni",
+    "union_college_uni",
+    "vassar_uni"
+  ],
+  "new_memberships": 18,
+  "new_competitions": [
+    "ncr-tri-state",
+    "ncr-upstate-new-york"
+  ],
+  "standings_rows": {
+    "TRI|A": {
+      "usmma_kings_point_uni": {
+        "pts": 25,
+        "w": 5,
+        "l": 0,
+        "t": 0,
+        "ps": 268,
+        "pa": 7,
+        "pd": 261,
+        "source_label": "United States Merchant Marine Academy - Kings Point Men"
+      },
+      "suny_maritime_uni": {
+        "pts": 25,
+        "w": 5,
+        "l": 0,
+        "t": 0,
+        "ps": 217,
+        "pa": 90,
+        "pd": 127,
+        "source_label": "(Apply Credit)"
+      },
+      "suny_new_paltz_uni": {
+        "pts": 17,
+        "w": 3,
+        "l": 4,
+        "t": 0,
+        "ps": 174,
+        "pa": 230,
+        "pd": -56,
+        "source_label": "SUNY - New Paltz Men"
+      },
+      "hofstra_uni": {
+        "pts": 16,
+        "w": 3,
+        "l": 2,
+        "t": 0,
+        "ps": 130,
+        "pa": 169,
+        "pd": -39,
+        "source_label": "Hofstra"
+      },
+      "seton_hall_uni": {
+        "pts": 16,
+        "w": 3,
+        "l": 3,
+        "t": 0,
+        "ps": 176,
+        "pa": 255,
+        "pd": -79,
+        "source_label": "Seton Hall"
+      },
+      "vassar_uni": {
+        "pts": 9,
+        "w": 1,
+        "l": 6,
+        "t": 0,
+        "ps": 151,
+        "pa": 216,
+        "pd": -65,
+        "source_label": "Vassar"
+      },
+      "fairfield_xv2_uni": {
+        "pts": 7,
+        "w": 1,
+        "l": 1,
+        "t": 0,
+        "ps": 52,
+        "pa": 52,
+        "pd": 0,
+        "source_label": "(Apply Credit)"
+      },
+      "montclair_state_uni": {
+        "pts": 0,
+        "w": 0,
+        "l": 5,
+        "t": 0,
+        "ps": 18,
+        "pa": 167,
+        "pd": -149,
+        "source_label": "Montclair State University Men"
+      }
+    },
+    "TRI|Developmental": {
+      "suny_oneonta_uni": {
+        "pts": 5,
+        "w": 1,
+        "l": 0,
+        "t": 0,
+        "ps": 28,
+        "pa": 0,
+        "pd": 28,
+        "source_label": "SUNY - Oneonta Men"
+      },
+      "union_college_uni": {
+        "pts": 0,
+        "w": 0,
+        "l": 1,
+        "t": 0,
+        "ps": 0,
+        "pa": 28,
+        "pd": -28,
+        "source_label": "Union College Men"
+      }
+    },
+    "UNY|A": {
+      "clarkson_uni": {
+        "pts": 20,
+        "w": 5,
+        "l": 0,
+        "t": 0,
+        "ps": 201,
+        "pa": 17,
+        "pd": 184,
+        "source_label": "Clarkson"
+      },
+      "st_lawrence_uni": {
+        "pts": 16,
+        "w": 4,
+        "l": 1,
+        "t": 0,
+        "ps": 193,
+        "pa": 78,
+        "pd": 115,
+        "source_label": "St. Lawrence"
+      },
+      "hamilton_college_uni": {
+        "pts": 12,
+        "w": 3,
+        "l": 2,
+        "t": 0,
+        "ps": 120,
+        "pa": 133,
+        "pd": -13,
+        "source_label": "Hamilton"
+      },
+      "suny_plattsburgh_uni": {
+        "pts": 9,
+        "w": 2,
+        "l": 3,
+        "t": 0,
+        "ps": 122,
+        "pa": 140,
+        "pd": -18,
+        "source_label": "Plattsburgh"
+      },
+      "paul_smiths_uni": {
+        "pts": 4,
+        "w": 1,
+        "l": 4,
+        "t": 0,
+        "ps": 114,
+        "pa": 177,
+        "pd": -63,
+        "source_label": "Paul Smith's College Men"
+      },
+      "suny_potsdam_uni": {
+        "pts": 0,
+        "w": 0,
+        "l": 5,
+        "t": 0,
+        "ps": 0,
+        "pa": 205,
+        "pd": -205,
+        "source_label": "SUNY - Potsdam Men"
+      }
+    },
+    "MAC|Division IAA": {
+      "louisville_uni": {
+        "pts": 25,
+        "w": 5,
+        "l": 1,
+        "t": 0,
+        "ps": 179,
+        "pa": 92,
+        "pd": 87,
+        "source_label": "Louisville"
+      },
+      "bowling_green_uni": {
+        "pts": 24,
+        "w": 5,
+        "l": 1,
+        "t": 0,
+        "ps": 212,
+        "pa": 116,
+        "pd": 96,
+        "source_label": "Bowling Green"
+      },
+      "western_michigan_uni": {
+        "pts": 11,
+        "w": 2,
+        "l": 4,
+        "t": 0,
+        "ps": 182,
+        "pa": 156,
+        "pd": 26,
+        "source_label": "Western Michigan"
+      },
+      "cincinnati_uni": {
+        "pts": 4,
+        "w": 0,
+        "l": 6,
+        "t": 0,
+        "ps": 22,
+        "pa": 231,
+        "pd": -209,
+        "source_label": "Cincinnati"
+      }
+    }
+  },
+  "unscored_standings": [
+    {
+      "team_id": "bard_uni",
+      "group": "TRI|Developmental"
+    },
+    {
+      "team_id": "rpi_uni",
+      "group": "UNY|A"
+    }
+  ],
+  "new_records": {
+    "TRI": {
+      "count": 32,
+      "eligible": 15,
+      "administrative": 7,
+      "unresolved": 10
+    },
+    "UNY": {
+      "count": 18,
+      "eligible": 8,
+      "administrative": 10,
+      "unresolved": 0
+    }
+  },
+  "score_date_corrections": [
+    [
+      "2026-09-20",
+      "Montclair v Vassar",
+      "0–43",
+      "0–42"
+    ],
+    [
+      "2026-10-03",
+      "Vassar v Maritime",
+      "15–32",
+      "15–39"
+    ],
+    [
+      "2026-10-24",
+      "Vassar v Seton Hall",
+      "24 October",
+      "25 October"
+    ]
+  ],
+  "unresolved_credit": [
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Tri-State Men's Collegiate Rugby Conference",
+        "division": "A",
+        "date": "Sun. 10/11",
+        "local_date": "2026-10-11",
+        "time": "1:00 PM",
+        "venue": "TRIM",
+        "field": "VASS",
+        "home": "Vassar",
+        "away": "(Apply Credit)",
+        "score": "-",
+        "counts_against_standings": true
+      },
+      "reason": "Extra unscored Vassar listing; same-day official Vassar schedule identifies only USMMA match. Do not invent or duplicate opponent."
+    }
+  ],
+  "mac_duplicates": [
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Fri. 9/4",
+        "local_date": "2026-09-04",
+        "time": "7:00 PM",
+        "venue": "MAC",
+        "field": "LOUIS",
+        "home": "Louisville",
+        "away": "Tennessee",
+        "score": "-",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "SEC-2026-0026"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Fri. 9/18",
+        "local_date": "2026-09-18",
+        "time": "8:00 PM",
+        "venue": "MAC",
+        "field": "LOUIS",
+        "home": "Wisconsin*",
+        "away": "Louisville*",
+        "score": "7 - 45",
+        "counts_against_standings": false
+      },
+      "existing_match_id": "B10-2026-0014"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 9/26",
+        "local_date": "2026-09-26",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "BOWLG",
+        "home": "Bowling Green",
+        "away": "Western Michigan",
+        "score": "53 - 27",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0001"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 9/26",
+        "local_date": "2026-09-26",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "CINCI",
+        "home": "Louisville",
+        "away": "Cincinnati",
+        "score": "75 - 0",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0002"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/3",
+        "local_date": "2026-10-03",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "WESTM",
+        "home": "Western Michigan",
+        "away": "Cincinnati",
+        "score": "102 - 0",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0003"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/3",
+        "local_date": "2026-10-03",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "LOUIS",
+        "home": "Bowling Green",
+        "away": "Louisville",
+        "score": "15 - 24",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0004"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/10",
+        "local_date": "2026-10-10",
+        "time": "12:00 PM",
+        "venue": "MAC",
+        "field": "WESTM",
+        "home": "Western Michigan",
+        "away": "Louisville",
+        "score": "22 - 27",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0005"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/17",
+        "local_date": "2026-10-17",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "BOWLG",
+        "home": "Louisville",
+        "away": "Bowling Green",
+        "score": "24 - 43",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0006"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/17",
+        "local_date": "2026-10-17",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "CINCI",
+        "home": "Cincinnati",
+        "away": "Western Michigan",
+        "score": "F - W",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-F17"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/24",
+        "local_date": "2026-10-24",
+        "time": "12:00 PM",
+        "venue": "MAC",
+        "field": "CINCI",
+        "home": "Bowling Green",
+        "away": "Cincinnati",
+        "score": "W - F",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-F24"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/31",
+        "local_date": "2026-10-31",
+        "time": "12:00 PM",
+        "venue": "MAC",
+        "field": "WESTM",
+        "home": "Western Michigan",
+        "away": "Bowling Green",
+        "score": "19 - 47",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0007"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/31",
+        "local_date": "2026-10-31",
+        "time": "12:00 PM",
+        "venue": "MAC",
+        "field": "LOUIS",
+        "home": "Louisville",
+        "away": "Cincinnati",
+        "score": "W - F",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-F31"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 10/31",
+        "local_date": "2026-10-31",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "LOUIS",
+        "home": "(Apply Credit)*",
+        "away": "Louisville*",
+        "score": "14 - 24",
+        "counts_against_standings": false
+      },
+      "existing_match_id": null
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 11/7",
+        "local_date": "2026-11-07",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "BOWLG",
+        "home": "Cincinnati",
+        "away": "Bowling Green",
+        "score": "22 - 54",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0008"
+    },
+    {
+      "listing": {
+        "source": "User-supplied Exposure Rugby Events schedule",
+        "academic_season": "2026/27",
+        "conference": "Mid-American Conference Men's Rugby",
+        "division": "Division IAA",
+        "date": "Sat. 11/7",
+        "local_date": "2026-11-07",
+        "time": "1:00 PM",
+        "venue": "MAC",
+        "field": "LOUIS",
+        "home": "Louisville",
+        "away": "Western Michigan",
+        "score": "29 - 12",
+        "counts_against_standings": true
+      },
+      "existing_match_id": "MAC-2026-0009"
+    }
+  ],
+  "credit_resolution": [
+    {
+      "date": "2026-09-13",
+      "home": "USMMA",
+      "away": "F_B",
+      "note": "Inferred Fairfield B from simultaneous Maritime–Montclair booking and two credit standings rows; score not supplied."
+    },
+    {
+      "date": "2026-09-13",
+      "home": "MONT",
+      "away": "MARI",
+      "note": "Maritime credit identity inferred from Maritime field and exact 217–90 five-win standings reconciliation."
+    },
+    {
+      "date": "2026-09-19",
+      "home": "F_B",
+      "away": "MARI",
+      "note": "Two credit teams identified by the official participant list and aggregate standings; field Fairfield establishes provisional host orientation; no score."
+    },
+    {
+      "date": "2026-09-27",
+      "home": "VASS",
+      "away": "F_B",
+      "note": "Vassar official match report identifies Fairfield Development XV and verifies score."
+    },
+    {
+      "date": "2026-09-27",
+      "home": "USMMA",
+      "away": "MARI",
+      "note": "Maritime field and the two credit standings rows imply Maritime opponent; unscored."
+    },
+    {
+      "date": "2026-10-03",
+      "home": "HOF",
+      "away": "F_B",
+      "note": "Hofstra calendar confirms Fairfield opponent, field indicates B side; no result."
+    },
+    {
+      "date": "2026-10-03",
+      "home": "VASS",
+      "away": "MARI",
+      "note": "Vassar official detailed report identifies Maritime and verifies 15–39, rather than submitted 15–32."
+    },
+    {
+      "date": "2026-10-10",
+      "home": "SH",
+      "away": "F_B",
+      "note": "Fairfield field and two credit standings rows imply Fairfield B; no result."
+    },
+    {
+      "date": "2026-10-11",
+      "home": "HOF",
+      "away": "MARI",
+      "note": "Hofstra calendar confirms Maritime opponent; submitted score retained."
+    },
+    {
+      "date": "2026-10-18",
+      "home": "NP",
+      "away": "F_B",
+      "note": "Fairfield B aggregate 52–52 (25–24 and 27–28) exactly reconciles the one-win/one-loss credit row."
+    },
+    {
+      "date": "2026-10-18",
+      "home": "MARI",
+      "away": "SH",
+      "note": "Maritime field and exact five-win 217–90 standings reconciliation identify opponent."
+    },
+    {
+      "date": "2026-10-25",
+      "home": "NP",
+      "away": "MARI",
+      "note": "Maritime field and exact five-win 217–90 standings reconciliation identify opponent."
+    }
+  ],
+  "source_coverage_note": "2026/27 autumn supplied regular season Tri-State and Upstate plus three Upstate playoff games; Tri-State playoffs not supplied. Results are not individually verified unless noted."
+}
