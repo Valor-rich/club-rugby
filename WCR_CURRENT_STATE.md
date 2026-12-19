@@ -1,6 +1,6 @@
 # WCR — Current State and New-Chat Handover
 
-**Reviewed:** 18 December 2026 (New Zealand)  
+**Reviewed:** 19 December 2026 (New Zealand)  
 **Verified repository baseline:** [637c3239d13af4dff2036bfcb34ef8a1ea3375a9](https://github.com/Valor-rich/club-rugby/commit/637c3239d13af4dff2036bfcb34ef8a1ea3375a9)
 
 This is the short, living entry point for new WCR work sessions. It supersedes outdated architecture descriptions in older chats, uploads and historical documentation. The latest committed code and data on `main` take precedence over this snapshot. Inspect them before making changes; do not treat snapshot counts as permanently current.
@@ -219,3 +219,11 @@ The existing serialized publication workflow now selects a full data rebuild or 
 ### 19 December 2026 — CRAA and Colorado source reconciliation
 
 Reviewed the user-supplied Rugby Xplorer and RugbyHawk Colorado XVs listings against the current canonical data. Added 22 played results, 11 unscored/cancelled fixtures and one non-rating potential administrative 28–0; corrected Grand Canyon 48–7 Colorado (official report) and two existing local match dates. 155 listings already recorded; 12 conflicting or administrative listings retained without changing existing results; one unscored Colorado Mesa listing is audit-only. Added 15 confirmed Rocky Mountain memberships for 2023–24. Coverage is partial; see [full source reconciliation](audits/CRAA-Colorado-2026-12-19-evidence.json). Publication status must be checked separately.
+
+### 19 December 2026 — Club and college directory
+
+All 1,185 non-professional rows in `teams_meta.csv` have a short, sourced story. The public directory groups 1,064 teams into 896 profiles. Preserve the existing editorial copy when adding data. Most new blurbs describe a specific pair of results or an individual match. The links in `story_sources` identify the supporting records. Check the match ID when editing a season file as source line numbers can move.
+
+The [contact and location audit](audits/club-directory-sources-2026-12-19.csv) records evidence for updated fields, including shared parent club details. Club websites, university programme pages and directory listings supplied contact details. Social links can change. Recorded grounds include recurring home venues from the fixture archive. Map pins can represent a park or sports complex and do not establish a current playing field or entrance. Keep unconfirmed coordinates blank and check both the venue and locality before adding a pin.
+
+The public directory includes 261 mapped teams across 185 grounds. Of 896 club profiles, 652 have websites, 291 have Instagram, 257 have Facebook and 306 have street addresses. [Publication checks](https://github.com/Valor-rich/club-rugby/actions/runs/50460861279) passed, with match counts and published ratings unchanged. [Published snapshot](https://github.com/Valor-rich/club-rugby/commit/aa2d0954e06420a3ed10ee03368b0d16e9c27fb0) and [successful Pages deployment](https://github.com/Valor-rich/club-rugby/actions/runs/50461086775).
