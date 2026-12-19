@@ -1,0 +1,1885 @@
+team_id,fields,evidence
+iowa_state_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Southwest%20Recreation%20Complex&query_place_id=ChIJTRywwgZ67ocRB5W59GrLKpo
+iowa_state_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-heart-of-america/2026.json
+iowa_state_uni,website,https://cyclonehealth.iastate.edu/sport-clubs/mrugby
+michigan_uni,instagram,https://www.mrugby.com/wp-content/uploads/2023/09/Annual-Report-2022-2023-1.pdf#page=25
+michigan_uni,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/mi/washtenaw-county-26161/parks/mitchell-field-2647589/
+michigan_uni,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Mitchell%20Field&query_place_id=ChIJKYj1jmGuPIgRMPTVnTzVgwY
+navy_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=USNA%20Rugby%20Field&query_place_id=ChIJyT7ou9f3t4kRr8H_ot-64xo
+navy_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2026.json
+navy_uni,website,https://navysports.com/sports/mens-rugby
+cal_poly_humboldt_uni,"instagram, website",https://www.humboldtrugby.com/men
+georgia_uni,"instagram, website",https://www.ugarugby.com/about-uga-rugby/
+georgia_tech_uni,website,https://gtrugby.com/
+atlanta_premier_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Atlanta%20Rugby%20Grounds&query_place_id=ChIJ-cGWxjEc9YgROuescD8wvkA
+auburn_uni,instagram,https://mobile.twstalker.com/Auburn_Rugby
+auburn_uni,website,https://auburn.campuslabs.com/engage/organization/mensrugby
+college_rifles_prem,facebook,https://www.collegerifles.co.nz/
+eden_prem,facebook,https://d26phqdbpt0w91.cloudfront.net/NonVideo/e1fe2de5-f106-46c8-90f9-c35ba77e7674.pdf#page=25
+eden_prem,instagram,https://www.edenrugby.co.nz/
+manurewa_prem,"founded_date, founded_source",http://www.manurewarugby.co.nz/
+papakura_prem,facebook,https://papakura.co.nz/listing/papakura-rugby-football-club-inc/
+papakura_prem,website,https://www.papakurarugby.co.nz/
+papatoetoe_prem,"facebook, instagram",https://d26phqdbpt0w91.cloudfront.net/NonVideo/e1fe2de5-f106-46c8-90f9-c35ba77e7674.pdf#page=35
+papatoetoe_prem,website,https://www.sporty.co.nz/papatoetoerugby/handbook/handbook
+patumahoe_prem,"facebook, instagram, website",https://patumahoerugby.co.nz/contact/
+pukekohe_prem,facebook,https://xplorer.rugby/pukekohe-rfc/about-us
+pukekohe_prem,website,https://www.sporty.co.nz/pukekoherugby
+suburbs_prem,instagram,https://www.suburbsrugby.co.nz/home?em=0
+suburbs_prem,website,https://www.suburbsrugby.co.nz/
+waitemata_prem,"facebook, instagram, website",https://www.waitematarugby.co.nz/sponsors
+weymouth_prem,website,https://clubweymouth.co.nz/rugby/
+puketapapa_roskill_prem,"facebook, instagram",https://linktr.ee/puketapaparoskill
+puketapapa_roskill_prem,website,https://www.sporty.co.nz/puketapapa/
+waitakere_city_prem,"facebook, instagram",https://www.sporty.co.nz/waitakerecityrugby/home?em=0
+waitakere_city_prem,website,https://www.waitakererugby.co.nz/
+east_tamaki_prem,website,https://www.sporty.co.nz/easttamakirfc
+otahuhu_prem,website,https://www.sporty.co.nz/otahuhurfc/about-us/tab1
+texas_uni,"facebook, instagram",https://utaustin.guide/ut/clubs/texasrugby
+texas_uni,website,https://utexas.campuslabs.com/engage/organization/texasrugby
+western_washington_uni,"location_source, postcode, street_address, suburb",https://www.google.com/maps/search/?api=1&query=deWilde%20Rugby%20%26%20Polo%20Fields&query_place_id=ChIJBV1VZBK5hVQR2ztFNpAypr8
+belmont_abbey_uni,instagram,https://abbeyathletics.com/socialaccounts.aspx
+bend_roughriders_prem,facebook,https://pacificnorthwest.rugby/clubs
+bend_roughriders_prem,"instagram, website",https://www.bendrugby.org/bend-roughriders
+bend_roughriders_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=High%20Desert%20Middle%20School&query_place_id=ChIJw8vfwO7GuFQRFSa7EdIriZs
+california_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Witter%20Rugby%20Field&query_place_id=ChIJ8YYKtDB8hYARZh0dn3H5hKA
+california_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-collegiate-pending/2021.json
+southern_nazarene_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=SNU%20Rugby%20Pitch&query_place_id=ChIJbSc4yt4FsocRFfR0Riy421U
+southern_nazarene_uni,website,https://snuathletics.com/facilities/snu-rugby-pitch/90
+virginia_tech_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Upper%20Rec%20Fields&query_place_id=ChIJu4Ez_fWVTYgRQf5Tt2CtOaM
+virginia_tech_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+indiana_uni,instagram,https://gondola.cc/posts/64867359-indianarugby-instagram
+indiana_uni,website,https://www.iurugby.com/
+florida_atlantic_uni,website,https://faurugby.wordpress.com/
+boise_united_prem,"latitude, location_source, longitude",https://maps.roadtrippers.com/us/boise-id/sports/willow-lane-athletic-complex
+boise_united_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Willow%20Lane%20Athletic%20Complex&query_place_id=ChIJqe5wMDj_rlQRo6jQ9dQisM8
+boise_united_prem,website,https://www.boiseunitedrugby.club/contact
+appalachian_state_uni,"founded_date, founded_source, website",https://ahorugby.club/
+northeastern_uni,instagram,https://paintthetown.live/boston/rugby/
+northeastern_uni,website,https://nurugby.sites.northeastern.edu/
+colorado_uni,website,https://www.colorado.edu/sportclubs/mens-sports/mens-rugby
+bowling_green_uni,instagram,https://bgsuclubsports.com/news/2026/9/8/mens-rugby-starts-season-with-a-win-against-indiana.aspx
+bowling_green_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-collegiate-pending/2011.json
+bowling_green_uni,website,https://bgsuclubsports.com/sports/mrugby
+brothersbrisbane_prem,instagram,https://linktr.ee/BrothersRugbyClub
+gps_prem,"latitude, location_source, longitude",https://australia247.info/explore/queensland/brisbane_city/ashgrove/gps-rugby-club-07-3366-1266.html
+northbrisbane_prem,street_address,Repair existing text encoding
+southbrisbane_prem,website,https://www.southsrugby.com/
+sunnybank_prem,website,https://www.sunnybankrugby.com.au/
+uqrfc_prem,website,https://uqrugby.com/
+westbrisbane_prem,website,https://www.westsbulldogsrugby.com.au/pages/about-us
+fordham_uni,"facebook, website",https://www.fordham.edu/athletics/club-sports/club-mens-rugby/
+southern_virginia_uni,instagram,https://knightathletics.com/news/2026/4/25/mens-rugby-southern-virginia-university-rugby-closes-season-at-collegiate-rugby-championships.aspx
+southern_virginia_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=The%20Fields%20at%20Southern%20Virginia%20University&query_place_id=ChIJKzwpMXkzs4kRpNLnQ-c_wRc
+southern_virginia_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2026.json
+southern_virginia_uni,website,https://knightathletics.com/sports/mens-rugby
+buffalo_uni,website,https://buffalo.campuslabs.com/engage/organization/mensrugby
+harvard_uni,facebook,https://www.ivyrugby.com/harvard-men
+harvard_uni,website,https://soco.college.harvard.edu/258025/home/
+tuggeranong_prem,"facebook, instagram, website",https://www.vikingsrugby.com.au/
+tuggeranong_prem,"latitude, location_source, longitude",https://routewick.com/au/places/viking-park
+tuggeranong_prem,postcode,https://www.google.com/maps/search/?api=1&query=Vikings%20Park&query_place_id=ChIJiV2zh0-1F2sRG9llNnVRK_Y
+uni_north_prem,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=ANU%20North%20Oval&query_place_id=ChIJYyhOSlxNFmsR_0kxqHHLSZg
+uni_north_prem,website,https://www.owlsrugby.com.au/
+western_districts_prem,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Jamison%20Oval&query_place_id=ChIJAQAAPH2tF2sR8Voe6Sgq2KA
+western_districts_prem,website,https://www.westslions.com.au/
+northern_iowa_uni,website,https://unimensrugby.wixsite.com/home
+north_carolina_uni,facebook,https://linktr.ee/uncrugby
+north_carolina_uni,instagram,https://ncr.rugby/clubs/university-of-north-carolina-chapel-hill-men/
+citadel_uni,facebook,https://www.citadel.edu/commandant/wp-content/uploads/sites/96/CA_Clublist-MAR-2024.pdf#page=5
+citadel_uni,instagram,https://ncr.rugby/clubs/the-citadel-men/
+college_of_charleston_uni,website,https://cofc.campuslabs.com/engage/organization/cofcmensrugby
+queens_charlotte_uni,instagram,https://www.queensboysrugbycamps.com/
+queens_charlotte_uni,website,https://queensathletics.com/sports/mens-rugby?path=mrug
+charlotte_uni,instagram,https://ncr.rugby/clubs/university-of-north-carolina-charlotte-men/
+charlotte_uni,website,https://www.49ersrugby.org/
+charlotte_prem,"facebook, instagram, website",https://charlotterugby.com/media
+virginia_uni,"founded_date, founded_source, website",https://virginiamensrugby.com/about-club/
+boston_college_uni,facebook,https://alumnibcrugby.wixsite.com/bcrugby/stay-connected
+boston_college_uni,"founded_date, founded_source, instagram, website",https://www.bc.edu/bc-web/offices/rec/sports/club-sports/Club_Sports_Teams/Rugby-Mens.html
+chicago_griffins_prem,"facebook, instagram, website",https://www.chicagogriffins.com/join-the-team
+chicago_griffins_prem,"latitude, location_source, longitude",https://www.dgcoursereview.com/courses/schiller-playfield-temp-course.15099
+chicago_griffins_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Schiller%20Playfield&query_place_id=27046322
+chicago_lions_prem,"facebook, instagram, website",https://www.chicagolions.com/
+chicago_lions_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Lions%20for%20Hope%20Sports%20Complex&query_place_id=34534520
+chico_state_uni,instagram,https://linktr.ee/chicostatemensrugbyclub
+chico_state_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Chico%20State%20Rugby%20Field&query_place_id=ChIJg-6a8mong4ARQYkgmWtecic
+chico_state_uni,website,https://chicorugby.org/
+high school old boys_prem,"facebook, instagram",https://www.oldboys.co.nz/
+lincoln_university_prem,facebook,https://register.charities.govt.nz/Charity/CC34736
+marist_albion_prem,facebook,https://www.cinch.org.nz/mobile/2760/entry/2940
+new_brighton_prem,facebook,https://www.newbrightonrugby.co.nz/junior-rugby/managers-coaches-2
+shirley_prem,"facebook, instagram",https://www.sporty.co.nz/shirleyrugby/Sponsorship-2/Club-Viking-Sponsorship
+shirley_prem,website,https://www.shirleyrugby.co.nz/senior-rugby
+sumner_prem,facebook,https://www.cinch.org.nz/entries/3408
+sumner_prem,website,https://sumnerrugby.co.nz/
+university of canterbury_prem,facebook,https://ucsa.org.nz/club/7217/
+university of canterbury_prem,website,https://ucrugby.co.nz/home/
+cincinnati_wolfhounds_prem,facebook,https://www.beaconortho.com/news/cincinnati-wolfhounds-rugby-football-club/
+cincinnati_wolfhounds_prem,"instagram, website",https://cincinnatirfc.com/
+cincinnati_wolfhounds_prem,"location_source, postcode, street_address, suburb",https://www.google.com/maps/search/?api=1&query=Brimelow%20Rugby%20Grounds&query_place_id=ChIJfzAFZhhPQIgRIc6NohrxvlM
+cincinnati_uni,website,https://ucrfc.co/
+claremont_uni,"facebook, instagram, website",https://claremontcollegesrugby.com/
+claremont_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Parents%20Field&query_place_id=ChIJq-gvbwAxw4AReiSqlT-E9jg
+clemson_uni,website,https://clemsonrugby.com/
+texas_am_uni,website,https://getinvolved.tamu.edu/org/mens-rugby
+air_force_uni,"facebook, instagram, website",https://zoomierugby.com/mens-team
+missouri_uni,website,https://engage.missouri.edu/mizzoumensclubrugby/home/
+south_carolina_uni,"facebook, instagram",https://ncr.rugby/clubs/university-of-south-carolina-men/
+south_carolina_uni,website,https://gamecockrugby.com/
+ohio_state_uni,instagram,https://linktr.ee/ohiostaterugby
+ohio_state_uni,website,https://www.osurugby.com/
+coastal_carolina_uni,"founded_date, founded_source, website",https://coastal.campuslabs.com/engage/organization/ccurugbyclub
+miami_uni,"instagram, website",https://umiamirugby.com/
+oregon_state_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Student%20Legacy%20Park&query_place_id=ChIJiTort7lAwFQRbTNZ4-heHV4
+oregon_state_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-northwest/2026.json
+thomas_more_uni,website,https://thomasmoresaints.com/sports/mens-rugby
+western_carolina_uni,website,https://wcu.campuslabs.com/engage/organization/men-s-rugby-football-club
+uc_davis_uni,"facebook, instagram",https://craa.rugby/california-mens-1a/
+uc_davis_uni,website,https://www.ucdavisrugby.com/
+embry_riddle_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-florida-d2/2025.json
+north_texas_uni,"facebook, website",https://recsports.unt.edu/programs/sportclubs/unt-sports-clubs/mens-rugby.html
+detroit_tradesmen_prem,"facebook, instagram, website",https://www.detroittradesmen.com/
+detroit_tradesmen_prem,"latitude, location_source, longitude",https://mapcarta.com/22343970
+detroit_tradesmen_prem,"postcode, street_address, suburb",https://www.google.com/maps/search/?api=1&query=Glenn%20W.%20Levey%20Middle%20School&query_place_id=ChIJy1DR6li2JIgRyy5V1Ze-ae0
+southernrfc_prem,website,https://www.srfc.co.nz/
+taieri_prem,website,https://www.sporty.co.nz/taierirugby/Home
+zingari_prem,"instagram, website",https://www.sporty.co.nz/zingaririchmond/social-media
+duke_uni,instagram,https://www.linkedin.com/company/duke-rugby
+michigan_state_uni,facebook,https://linktr.ee/msurfc
+michigan_state_uni,"instagram, website",https://recsports.msu.edu/club-mens-rugby
+central_washington_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-national-championship/2025.json
+central_washington_uni,website,https://wildcatsports.com/sports/mens-rugby
+elon_uni,"instagram, website",https://www.elon.edu/u/campus-recreation/club-mens-rugby/
+principia_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-heart-of-america/2026.json
+mount_st_marys_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Echo%20Field&query_place_id=ChIJBRysZQm3yYkR7kgyzHcModc
+mount_st_marys_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+mount_st_marys_uni,website,https://mountathletics.com/sports/mens-rugby/
+oregon_uni,"facebook, website",https://clubsports.uoregon.edu/rugby-men
+fairfield_uni,instagram,https://ncr.rugby/clubs/fairfield-university-men/
+fairfield_uni,website,https://clubsports.fairfieldstags.com/sports/mens-rugby
+arkansas_uni,"founded_date, founded_source, instagram, website",https://arkansasrugby.org/mensrugby/
+chuckanut_bay_prem,"facebook, instagram, website",https://www.chuckanut.rugby/contact
+chuckanut_bay_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Chuckanut%20Bay%20Rugby%20Football%20Club&query_place_id=ChIJQ0eOHui5hVQRRGl4q-tQgUA
+colorado_state_uni,website,https://www.coloradostaterugby.com/
+indiana_tech_uni,"facebook, instagram",https://linktr.ee/intechmrugby
+indiana_tech_uni,website,https://indianatechwarriors.com/sports/mens-rugby
+mary_washington_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Hanover%20Recreation%20Field&query_place_id=ChIJ____ovTBtokRuBDKu1RXdwc
+mary_washington_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+mary_washington_uni,website,https://umweagles.com/sports/mens-rugby
+fresno_state_uni,website,https://engage.fresnostate.edu/organization/fresno-state-men-s-rugby-club
+florida_uni,"facebook, instagram",https://www.gatorsrugby.com/contact-us
+florida_uni,website,https://www.ufrugby.com/welcome.html
+aquinas_uni,instagram,https://hometeamrecruiting.com/colleges/aquinas-college/mens-rugby
+aquinas_uni,website,https://aqsaints.com/sports/mens-rugby
+davenport_uni,"facebook, instagram",https://linktr.ee/davenportrugby
+davenport_uni,website,https://dupanthers.com/sports/mens-rugby/
+east_carolina_uni,"founded_date, founded_source, website",https://ecumensrugby.weebly.com/
+furman_uni,"facebook, instagram",https://www.furmanrugby.com/
+lander_uni,instagram,https://landerbearcats.com/socialaccounts.aspx
+lander_uni,website,https://landerbearcats.com/sports/mrugby?path=mrugby
+southeastern_louisiana_uni,"founded_date, founded_source",https://www.sportsengine.com/org/southeastern-louisiana-university-rfc
+hampden_sydney_uni,website,https://hscathletics.com/sports/mens-rugby
+dartmouth_uni,website,https://dartmouthsports.com/sports/mrugby
+james_madison_uni,"facebook, instagram",https://www.jmu.edu/recreation/sports/sport-clubs/clubs/mensrugby.shtml
+james_madison_uni,"founded_date, founded_source, website",https://www.jmumensrugbyclub.com/
+life_west_prem,"facebook, website",https://www.lifewestrugby.com/
+rice_uni,instagram,https://gondola.cc/posts/80453708-ricemrugby-instagram
+houston_uni,website,https://uh.campuslabs.com/engage/organization/Rugby
+sam_houston_state_uni,instagram,https://linktr.ee/bearkatsrugby
+sam_houston_state_uni,website,https://www.shsurugby.com/
+indianapolis_impalas_prem,"facebook, instagram, website",https://www.indianapolisrugbyclub.com/
+indianapolis_impalas_prem,"latitude, location_source, longitude",https://latitude.to/map/us/united-states/regions/state-of-nevada/douglas-county/cities/indianapolis/articles/173460/kuntz-stadium
+indianapolis_impalas_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Kuntz%20Stadium&query_place_id=28164838
+marian_uni,"facebook, instagram",https://ncr.rugby/clubs/marian-university-men/
+marian_uni,website,https://muknights.com/sports/mens-rugby
+iowa_uni,"facebook, instagram",https://linktr.ee/iowa_rugby
+iowa_uni,website,https://uiowa.campuslabs.com/engage/organization/rugby-org-uiowa-edu
+cornell_uni,facebook,https://www.ivyrugby.com/cornell-men
+cornell_uni,"instagram, website",https://cornellrugby.com/men/fan
+north_florida_uni,website,https://northfloridarugby.wordpress.com/
+arkansas_state_uni,"facebook, instagram",https://linktr.ee/astaterugby
+arkansas_state_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Curt%20Huckaby%20Field&query_place_id=ChIJfeoKRP0r1IcR80nBYy9qe5g
+arkansas_state_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-national-championship/2024.json
+western_michigan_uni,website,https://www.broncorugby.com/
+kansas_city_blues_prem,"facebook, instagram, website",https://kcblues.org/about/
+kansas_city_blues_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Swope%20Soccer%20Village&query_place_id=ChIJcRi6Pk3kwIcRE0AiZGNVNVc
+kennesaw_uni,instagram,https://linktr.ee/ksurugby
+kennesaw_uni,website,https://kennesawstaterugby.com/
+valley_kangaroos_prem,"facebook, founded_date, founded_source, instagram, website",https://valleyrugby.com/about/
+rhode_island_uni,facebook,https://events.uri.edu/group/mens_rugby
+rhode_island_uni,instagram,https://www.uri.edu/magazine/issues/summer-2020/join-the-club/
+rhode_island_uni,website,https://uriclubsports.com/sports/2025/8/21/about-mens-rugby.aspx
+tennessee_uni,website,https://www.tennesseerugby.com/
+tennessee_reserves_uni,website,Club contact or base from tennessee_uni
+kutztown_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Kutztown%20University%20Rugby%20Field&query_place_id=ChIJ94lwDcbTxYkRFTmkfsGfZHw
+kutztown_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+kutztown_uni,website,https://kubears.com/sports/mrugby
+wyoming_uni,"founded_date, founded_source, website",https://www.uwyo.edu/rec/club-sports/mens-rugby.html
+kansas_uni,"facebook, instagram",https://linktr.ee/KansasRugby
+kansas_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Westwick%20Rugby%20Complex&query_place_id=18717578
+kansas_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-heart-of-america/2026.json
+mckendree_uni,instagram,https://craa.rugby/midwest-mens-1a/
+mckendree_uni,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/il/st-clair-county-17163/parks/leemon-football-field-1987784/
+mckendree_uni,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Leemon%20Field&query_place_id=27045376
+mckendree_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-midwest/2026.json
+mckendree_uni,website,https://mckbearcats.com/sports/mens-rugby/coaches
+chicago_blaze_prem,"facebook, instagram, website",https://www.chicagoblazerugby.com/fall-2026.html
+chicago_blaze_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Chicago%20Blaze%20Rugby%20Club&query_place_id=ChIJNwaHP7xcDogR8LzZhGGI7q8
+niagara_uni,website,https://clubsports.niagara.edu/mens/rugby/
+kentucky_uni,website,https://www.kentuckyrugby.org/
+nebraska_uni,website,https://unl.campuslabs.com/engage/organization/men-s-rugby-club
+belmont_shore_prem,"founded_date, founded_source",https://www.belmontshorerfc.com/
+cal_state_long_beach_uni,website,https://www.longbeachstaterugby.com/
+ucla_uni,"facebook, instagram",https://linktr.ee/uclarugby
+ucla_uni,website,https://www.community.ucla.edu/clubsport/mrugby
+usc_uni,instagram,https://www.uscrugby.com/
+usc_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Allyson%20Felix%20Track%20%26%20Field&query_place_id=ChIJXae3TPvHwoAR22PTcUcVxLc
+usc_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-southwest/2026.json
+loyola_marymount_uni,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/ca/los-angeles-county-06037/parks/sullivan-field-2104515/
+loyola_marymount_uni,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Sullivan%20Field&query_place_id=ChIJUUD8Jb6wwoARaY4-SsEMJqY
+loyola_marymount_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-southwest/2026.json
+siena_uni,website,https://sienasaints.com/sports/mens-rugby
+louisville_uni,facebook,https://nitter.gq/uoflrugby
+texas_tech_uni,instagram,https://linktr.ee/TexasTechRugby
+texas_tech_uni,website,https://techconnect.dsa.ttu.edu/organization/mensrugby
+wisconsin_uni,website,https://recwell.wisc.edu/mrugby/
+mystic_river_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/ma/middlesex-county-25017/parks/pine-banks-park-600009/
+mystic_river_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Pine%20Banks%20Park&query_place_id=ChIJ2St58MVz44kRds9vtwvoTZQ
+kansas_state_uni,website,https://ksufr.com/
+life_uni,"facebook, instagram",https://liferunningeagles.com/sports/mens-rugby
+life_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Lupo%20Field&query_place_id=ChIJIXAcjk8R9YgROjHjDc_KZmE
+life_university_prem,"facebook, instagram",https://liferunningeagles.com/sports/mcrg
+life_university_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Lupo%20Field&query_place_id=ChIJIXAcjk8R9YgROjHjDc_KZmE
+memphis_uni,website,https://tigerrugby.org/
+miami_tridents_prem,facebook,https://linktr.ee/miamitridentsrugby
+miami_tridents_prem,"instagram, website",https://www.pitchero.com/clubs/themiamitridents/
+miami_tridents_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Athalie%20Range%20Park&query_place_id=27056940
+metropolis_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Columbia%20Park&query_place_id=27007140
+metropolis_prem,website,https://www.metropolisrugby.com/
+minnesota_uni,"instagram, website",https://umnmrugbyclub.umn.edu/
+saint_marys_uni,"facebook, instagram, website",https://www.stmarys-ca.edu/athletics/club-sports/mens-rugby
+saint_marys_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-california/2025.json
+middle_tennessee_uni,website,https://mtsu.rugby/
+yale_uni,facebook,https://www.ivyrugby.com/yale-men
+yale_uni,website,https://www.yalemensrugby.com/about
+tulane_uni,website,https://tulane.campuslabs.com/engage/organization/tulane-men-s-rugby
+iona_uni,"founded_date, founded_source, instagram, website",https://www.iona.edu/student-life/recreation/club-sports/mens-rugby
+nyac_prem,"founded_date, founded_source",https://www.nyac.org/Athletics/Athletic_Teams/Rugby
+nyac_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/ny/westchester-county-36119/islands/travers-island-967766/
+nyac_prem,"postcode, suburb",https://www.google.com/maps/search/?api=1&query=Travers%20Island&query_place_id=ChIJlccci6yNwokRDvV0E5Ntmj0
+old_blue_prem,instagram,https://s3.amazonaws.com/jerseywatch-files/production/organizations/5498/downloads/OB__24_FALL_PREVIEW.pdf#page=6
+old_blue_prem,"latitude, location_source, longitude",https://latitude.to/articles-by-country/us/united-states/84189/columbia-soccer-stadium
+old_blue_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Baker%20Athletics%20Complex&query_place_id=ChIJHWRdYfLzwokRU2nwHgkxoGU
+columbia_uni,website,https://www.columbiarugby.club/
+delaware_uni,"facebook, founded_date, founded_source, website",https://www.delawarerugby.com/
+wildfires_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Newcastle_Number_2_Sports_Ground
+oklahoma_uni,website,https://www.oklahomarugby.org/
+walsh_uni,instagram,https://ncr.rugby/clubs/walsh-university-men/
+walsh_uni,website,https://athletics.walsh.edu/sports/mens-rugby
+takapuna_prem,website,https://www.takapunarugby.co.nz/
+massey_prem,"facebook, website",https://www.masseyrfc.co.nz/newsarticle/40077
+east_coast_bays_prem,website,https://www.baysrugby.com/
+northcote_prem,facebook,https://www.cab.org.nz/community-directory/KB00002792
+northcote_prem,website,https://northcoterugby.nz/
+silverdale_prem,website,https://www.silverdalerugby.co.nz/
+helensville_prem,website,https://www.helensvillerugby.co.nz/
+mahurangi_prem,website,https://www.mahurangirugbyclub.co.nz/about-us/about-mahurangi-rfc
+kumeu_prem,website,https://www.kumeurugby.co.nz/
+notre_dame_uni,website,https://rugby.nd.edu/
+utah_valley_uni,instagram,https://www.uvu.edu/competitivesports/index.html
+central_florida_uni,"instagram, website",https://www.ucfmensrugby.com/
+ole_miss_uni,"founded_date, founded_source, website",https://olemissrugbyclub.org/
+grand_canyon_uni,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/GCU_Stadium
+grand_canyon_uni,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=GCU%20Stadium&query_place_id=ChIJxZmf5VETK4cRtBhcobNNg7U
+grand_canyon_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-collegiate-pending/2023.json
+grand_canyon_uni,website,https://gcuclubsports.com/sports/mens-rugby
+pittsburgh_forge_prem,"facebook, instagram, website",https://pghrugby.com/
+pittsburgh_forge_prem,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Phillip%20Murray%20Playground&query_place_id=ChIJVVVViRvxNIgRuzjMut4GM6c
+tsunami_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Lents%20Park&query_place_id=27710441
+marist_uni,website,https://www.marist.edu/clubs/mens-rugby
+princeton_uni,"facebook, instagram, website",https://purfc.campusrec.princeton.edu/contact/
+brown_uni,website,https://www.brownrugby.com/
+queanbeyan_prem,facebook,https://www.googong.net/-/media/peet/documents/act/googong/communitynewsletters/cgoo5169-newsletter-march-2021-v4.pdf#page=10
+queanbeyan_prem,"latitude, location_source, longitude",https://www.qprc.nsw.gov.au/Facilities-Recreation/Parks-Playgrounds-Sportsgrounds/Taylor-Park
+queanbeyan_prem,website,https://queanbeyanwhitesrugby.com.au/contact
+radford_uni,website,https://www.radfordrugby.com/radford-rugby-team
+nc_state_uni,"facebook, instagram, website",https://ncstatemensrugby.com/
+ut_dallas_uni,"instagram, website",https://utdallasrugby.org/
+eastern_kentucky_uni,website,https://ekurugby.com/
+virginia_commonwealth_uni,"founded_date, founded_source, website",https://ramsconnect.vcu.edu/mensrugbyatvcu/home/
+virginia_commonwealth_uni,instagram,https://www.southernrugbyconference.com/about-3-14
+richmond_uni,website,https://spiderrugby.wordpress.com/contact-us/
+rit_uni,"instagram, website",https://campusgroups.rit.edu/mrc/home/
+louisiana_tech_uni,facebook,https://www.latech.edu/student-life/student-support-and-resources/intramural-sports-recreation/club-sports.php
+sacramento_prem,website,https://www.capitalsrugby.com/
+sacramento_state_uni,instagram,https://www.csus.edu/student-life/student-organizations/sports-recreation/club-sports.html
+sacramento_state_uni,website,https://csus.campusgroups.com/mrugby/home/
+american_river_uni,website,https://arc.losrios.edu/american-river-rugby-club
+utah_uni,website,https://www.utah-rugby.com/
+utsa_uni,"facebook, instagram, website",https://utsamensrugby.club/
+ombac_prem,"facebook, instagram",https://ombacrugby.org/
+old_aztecs_prem,"instagram, website",https://www.oarugbysandiego.com/contact
+old_aztecs_prem,"latitude, location_source, longitude",https://mapcarta.com/W366070012
+old_aztecs_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Robb%20Field%20Recreation%20Center&query_place_id=ChIJe0M4F2Sr3oARxtBFVWJRy9E
+san_diego_state_uni,website,https://arc.sdsu.edu/mens_rugby
+uc_san_diego_uni,"instagram, website",https://recreation.ucsd.edu/competitive-sports/m-rugby/
+san_francisco_state_uni,"instagram, website",https://sites.google.com/view/sfsumensrugby/home
+san_jose_prem,"facebook, instagram",https://www.sanjoserugby.com/
+san_jose_state_uni,"facebook, instagram",https://linktr.ee/sjsumensrugby
+san_jose_state_uni,website,https://sammyapp.sjsu.edu/mrc/home/
+texas_state_uni,facebook,https://linktr.ee/txstrugby
+texas_state_uni,instagram,https://ncr.rugby/clubs/texas-state-university-men/
+texas_state_uni,website,https://txst.campuslabs.com/engage/organization/txstrugby
+uc_santa_barbara_uni,"latitude, location_source, longitude",https://routewick.com/us/places/harder-stadium
+uc_santa_barbara_uni,postcode,https://www.google.com/maps/search/?api=1&query=Harder%20Stadium&query_place_id=ChIJpb4uN2E_6YARyXh8op_2jYI
+uc_santa_barbara_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-california/2023.json
+uc_santa_barbara_uni,website,https://recreation.ucsb.edu/sport-club/mens-rugby
+santa_clara_uni,instagram,https://craa.rugby/california-mens-1a/
+santa_clara_uni,website,https://www.scu.edu/recreation/clubsports/current/mens-rugby/contact-us/
+santa_monica_prem,"facebook, website",https://www.santamonicarugby.com/men/
+santa_monica_prem,"latitude, location_source, longitude",https://www.latlong.net/poi/john-adams-middle-school-273474
+santa_monica_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=John%20Adams%20Middle%20School&query_place_id=ChIJWwZFPCe7woAR4AL3LSOsWcM
+santa_monica_prem,"stadium, venue_source",https://opensiderugby.com/club/203-santa-monica-dolphins
+seattle_orcas_prem,"latitude, location_source, longitude",https://www.latlong.net/place/warren-g-magnuson-park-seattle-wa-usa-19034.html
+seattle_orcas_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Magnuson%20Park%20Field%205&query_place_id=ChIJg8OjRDcTkFQRdV5ySggZ6D4
+washington_uni,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=University%20of%20Washington%20Intramural%20Activities%20Building%20%28IMA%29&query_place_id=7XyhkkFGSzFNMe6uppsyHQ
+washington_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1aa-northwest/2026.json
+washington_uni,website,https://www.huskyrugby.com/
+notre_dame_college_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+notre_dame_college_uni,website,https://notredamefalcons.com/sports/mens-rugby
+american_international_uni,website,https://aicyellowjackets.com/sports/mens-rugby
+drury_uni,website,https://drurypanthers.com/sports/mrugby
+st_bonaventure_uni,"location_source, postcode, street_address, suburb",https://www.google.com/maps/search/?api=1&query=St.%20Bonaventure%20University&query_place_id=ChIJt4UpC3p60okRr60yoqabIB0
+st_bonaventure_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+lindenwood_uni,facebook,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lindenwoodsl-sports.com/documents/2012/5/15/LU_Rugby_July_12-15_2012_Camp.pdf#page=2
+lindenwood_uni,"latitude, longitude",https://en.wikipedia.org/wiki/Harlen_C._Hunter_Stadium
+lindenwood_uni,"location_source, street_address",https://lindenwoodlions.com/sports/2020/9/10/Hunter-stadium.aspx?id=398
+lindenwood_uni,"postcode, suburb",https://www.google.com/maps/search/?api=1&query=Harlen%20C.%20Hunter%20Stadium&query_place_id=ChIJuaZaARov34cRkkHw_csY6FA
+lindenwood_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-collegiate-pending/2026.json
+lindenwood_uni,website,https://lindenwoodlions.com/sports/mens-rugby
+st_louis_bombers_prem,"founded_date, founded_source, website",https://www.stlouisbombers.com/
+st_louis_bombers_prem,"latitude, location_source, longitude",https://gaapitchfinder.com/clubs/st-louis-gaelic-athletic-club-united-states.html
+st_louis_bombers_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Emerson%20Central%20Fields&query_place_id=ChIJwTUjhkq12IcR785AJ3__GAM
+eckerd_uni,instagram,https://igdatahub.com/profile/tritonsrugby/
+eckerd_uni,website,https://ectritonrugby.wixsite.com/rugby/contact
+stanford_uni,instagram,https://stanfordclubsports.com/sports/2020/8/31/Alumni-%20Womens%20Rugby%20.aspx
+stanford_uni,"location_source, postcode, suburb",https://www.google.com/maps/search/?api=1&query=Steuber%20Rugby%20Stadium&query_place_id=ChIJdSwtXt-6j4ARscgOdzHGh0g
+stanford_uni,website,https://web.stanford.edu/group/mrugby/contact.htm
+mississippi_state_uni,"facebook, instagram",https://www.urec.msstate.edu/node/232
+mississippi_state_uni,website,https://msstate.campuslabs.com/engage/organization/msu-rugby-club
+uconn_uni,website,https://uconnrugby.com/
+eagle_rock_prem,"instagram, website",https://eaglerockrugby.com/
+eastwood_prem,"latitude, location_source, longitude",https://www.rugbyleagueproject.org/venues/tg-millner-field/summary.html
+gordon_prem,facebook,https://gordonrugby.com.au/
+gordon_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Chatswood_Oval
+manly_prem,instagram,https://www.manlyrugby.com.au/
+randwick_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Coogee_Oval
+randwick_prem,postcode,https://www.google.com/maps/search/?api=1&query=Coogee%20Oval&query_place_id=ChIJ934M2RSyEmsRa3co-87IQ8c
+randwick_prem,website,https://randwickrugby.com.au/
+southern_districts_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Forshaw_Park
+southern_districts_prem,postcode,https://www.google.com/maps/search/?api=1&query=Forshaw%20Rugby%20Park&query_place_id=ChIJcZnDgna4EmsRdSkndApjm9c
+southern_districts_prem,website,https://www.southerndistricts.com.au/
+sydney_university_prem,website,https://sydneyunirugby.com.au/club/
+two_blues_prem,"facebook, instagram, website",https://twobluesrugby.com.au/contact/
+warringah_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Pittwater_Park
+warringah_prem,postcode,https://www.google.com/maps/search/?api=1&query=Warringah%20Rugby%20Club&query_place_id=ChIJuXNrK-JUDWsR6smQaSjp8RQ
+warringah_prem,website,https://www.warringahrugby.com.au/facilities
+westharbour_prem,"latitude, location_source, longitude",https://latitude.to/map/au/australia/cities/sydney/articles/96823/concord-oval
+westharbour_prem,website,https://westharbourrugby.com.au/about/
+tacoma_nomads_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/wa/pierce-county-53053/parks/portland-avenue-park-1507592/
+tacoma_nomads_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Portland%20Avenue%20Park&query_place_id=NvAHAdPJSEDNKko0QRTc6A
+tacoma_nomads_prem,website,https://tacomarugby.com/nomads/
+florida_state_uni,website,https://nolecentral.dsa.fsu.edu/organization/nolesrugby
+florida_state_reserves_uni,website,Club contact or base from florida_state_uni
+south_florida_uni,"facebook, instagram, website",https://bullsconnect.usf.edu/mensrugby/home/
+arizona_state_uni,website,https://asurugby.com/
+rpi_uni,"founded_date, founded_source, website",https://rugby.union.rpi.edu/
+arizona_uni,"facebook, instagram",https://rec.arizona.edu/sports/club-sports/rugby-mens
+arizona_uni,website,https://www.arizonarugby.org/elite-team-sport-promotion
+alabama_uni,"founded_date, founded_source, website",https://uarugbydotcom.wordpress.com/
+alabama_uni,instagram,https://gondola.cc/posts/5386281-alabamamensrugby-instagram
+penn_state_uni,"location_source, postcode, suburb",https://www.google.com/maps/search/?api=1&query=West%20Campus%20IM%20Field%202&query_place_id=ChIJg71334SozokRflVqQRIQuQo
+penn_state_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2022.json
+penn_state_uni,website,https://gopsusports.com/mens-rugby-prospects
+illinois_uni,instagram,https://linktr.ee/illinoismensrugby
+illinois_uni,"latitude, location_source, longitude",https://www.geonames.org/4892680/florida-and-lincoln-playing-field.html
+illinois_uni,postcode,https://www.google.com/maps/search/?api=1&query=Florida%20and%20Lincoln%20Playing%20Field&query_place_id=ChIJ____7xvXDIgRpvMmjgMZRAE
+illinois_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/ncr-big-ten-d1/2025.json
+illinois_uni,website,https://one.illinois.edu/illinoismensrugby/home/
+cal_maritime_uni,instagram,https://craa.rugby/d2-men-teams/
+cal_maritime_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Bodnar%20Field&query_place_id=ChIJtXFk0G1zhYAR9KGSkKRKGDM
+clark_county_chiefs_prem,"founded_date, founded_source, website",https://ccrugby.com/teams/chiefs
+clark_county_chiefs_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=Laurin%20Middle%20School&query_place_id=ChIJ0XfIO4WxlVQRdYU5q8nfpm0
+baylor_uni,"facebook, instagram",https://linktr.ee/baylorrugby
+baylor_uni,website,https://www.baylorrugby.org/
+wayne_state_college_uni,website,https://wscrecreation.com/sports/mens-rugby
+babson_uni,website,https://belong.babson.edu/burc/home/
+purdue_uni,"facebook, instagram",https://linktr.ee/purduemensrugby
+purdue_uni,website,https://www.mensrugbypurdue.com/
+orsu_jesters_prem,"location_source, postcode, street_address",https://www.google.com/maps/search/?api=1&query=OREGON%20RUGBY%20CENTER&query_place_id=ChIJAZhmJjdylVQRmN_BoU2csDI
+orsu_jesters_prem,website,https://www.portlandrugby.org/services/catering
+army_uni,"location_source, postcode",https://www.google.com/maps/search/?api=1&query=Anderson%20Rugby%20Complex&query_place_id=ChIJqQ5joMPMwokRdrxrolzvvNM
+army_uni,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/craa-d1a-rugby-east/2026.json
+army_uni,website,https://goarmywestpoint.com/sports/mens-rugby
+wheeling_uni,facebook,https://wheeling.edu/about/social-media/
+wheeling_uni,website,https://wucardinals.com/sports/rugby/coaches
+white_plains_prem,"facebook, instagram",https://www.whiteplainsrugby.club/
+william_mary_uni,"founded_date, founded_source, website",https://tribelink.wm.edu/organization/rugbym
+william_mary_uni,instagram,https://triberugby.pages.wm.edu/contact-us/
+unc_wilmington_uni,"facebook, instagram",https://ncr.rugby/clubs/university-of-north-carolina-wilmington-men/
+unc_wilmington_uni,website,https://www.seahawkrugby.com/about-us
+wingate_uni,instagram,https://linktr.ee/WingateRugby
+wingate_uni,website,https://wingatebulldogs.com/sports/mens-rugby
+iup_uni,"facebook, instagram",https://linktr.ee/iuphawksrugby
+iup_uni,"founded_date, founded_source, website",https://www.iuphawksrugby.com/
+miami_ohio_uni,website,https://www.murugby.com/
+denver_uni,"facebook, instagram",https://ncr.rugby/clubs/university-of-denver-men/
+colorado_school_of_mines_uni,instagram,https://linktr.ee/minesclubsports
+saint_louis_uni,website,https://www.slurugby.com/
+washington_st_louis_uni,"instagram, website",https://washubears.com/sports/2022/8/12/mens-rugby.aspx
+uw_eau_claire_uni,website,https://www.uwecrugby.com/
+providence_uni,website,https://recreation.providence.edu/club-sports/mens-rugby/
+norwich_uni,website,https://norwichathletics.com/sports/mens-rugby
+montana_uni,instagram,https://www.umt.edu/club-sports/mens-club-sports/rugby-mens/
+montana_uni,website,https://www.umgrizrugby.com/
+montana_state_uni,website,https://www.rugbymsu.org/media
+saginaw_valley_state_uni,"instagram, website",https://www.svsu.edu/campusrecreation/clubsports/rugby-men/
+ferris_state_uni,"facebook, instagram, website",https://www.ferrisrugby.com/
+uw_la_crosse_uni,website,https://orgs.uwlax.edu/organization/mensrugbyclub
+uw_platteville_uni,"founded_date, founded_source, website",https://uwplatt.campuslabs.com/engage/organization/rugbyfootballclubmen
+northern_michigan_uni,"facebook, founded_date, founded_source, website",https://nmu.edu/recsports/mens-rugby
+michigan_tech_uni,"founded_date, founded_source, website",https://mturugby.wordpress.com/about/
+marquette_uni,website,https://marquetteuniversit1.wixsite.com/murugby/meet-the-team
+illinois_state_uni,"founded_date, founded_source, website",https://redbirdlife.illinoisstate.edu/organization/mensrugbyclub
+uw_whitewater_uni,website,https://uww.campusgroups.com/rugbymens/home/
+northern_illinois_uni,website,https://www.niurugby.org/
+chicago_uni,website,https://www.uchicagorugby.com/
+loyola_chicago_uni,"facebook, instagram, website",https://www.loyolachicagomensrugby.com/
+illinois_chicago_uni,"instagram, website",https://recreation.uic.edu/programs/sport-clubs/mens-rugby-club/
+waitemata_d2,"facebook, instagram, website",Club contact or base from waitemata_prem
+college_rifles_d3,facebook,Club contact or base from college_rifles_prem
+suburbs_d3,"instagram, website",Club contact or base from suburbs_prem
+eden_d3,"facebook, instagram",Club contact or base from eden_prem
+east_tamaki_d3,website,Club contact or base from east_tamaki_prem
+waitakere_city_d3,"facebook, instagram, website",Club contact or base from waitakere_city_prem
+massey_d3,"facebook, website",Club contact or base from massey_prem
+mt_wellington_prem,facebook,https://d26phqdbpt0w91.cloudfront.net/NonVideo/4248cd8c-68f9-4ab4-8cfd-d06697e8096f.pdf#page=26
+mt_wellington_prem,website,https://www.mtwellingtonrugby.co.nz/
+papakura_d2,"facebook, website",Club contact or base from papakura_prem
+patumahoe_d2,"facebook, instagram, website",Club contact or base from patumahoe_prem
+pukekohe_d2,"facebook, website",Club contact or base from pukekohe_prem
+waiuku_prem,website,https://waiukudrfc.co.nz/
+pukekohe_d3,"facebook, website",Club contact or base from pukekohe_prem
+onewhero_prem,website,https://www.sporty.co.nz/onewherorugby/contact
+drury_prem,website,https://www.druryrugby.co.nz/contact
+massey_d2,"facebook, website",Club contact or base from massey_prem
+takapuna_d2,website,Club contact or base from takapuna_prem
+east_coast_bays_d2,website,Club contact or base from east_coast_bays_prem
+northcote_d2,"facebook, website",Club contact or base from northcote_prem
+silverdale_d2,website,Club contact or base from silverdale_prem
+kumeu_d2,website,Club contact or base from kumeu_prem
+glenfield_prem,facebook,https://www.northharbourrugby.co.nz/webpages/club-contacts/
+glenfield_prem,website,https://www.glenfieldrugby.co.nz/
+avalon_prem,website,https://www.avalonrugby.co.nz/
+hutt_old_boys_marist_prem,facebook,https://host.io/hobm.co.nz
+hutt_old_boys_marist_prem,website,https://www.hobm.co.nz/contact-hobm-rugby-football-club
+johnsonville_prem,website,https://www.jrfc.co.nz/
+marist_st_pats_prem,website,https://www.msprugby.co.nz/about-us/contact
+northern_united_prem,facebook,https://thecommunity.co.nz/venues/official-northern-united-rugby-football-club-porirua-nz/
+northern_united_prem,website,https://www.northsrugby.co.nz/history
+old_boys_university_prem,website,https://oburugby.com/about-obu/our-history/
+oriental_rongotai_prem,website,https://www.sporty.co.nz/ories
+paremata_plimmerton_prem,website,https://www.paremataplimmertonrugby.club/
+petone_prem,facebook,https://www.wrfu.co.nz/community-resource-hub/our-community
+petone_prem,website,https://petonerugby.com/
+poneke_prem,website,https://www.ponekerugby.co.nz/
+tawa_prem,instagram,https://charities.co.nz/charity/cc65082/
+tawa_prem,website,https://tawarugby.co.nz/
+upper_hutt_rams_prem,facebook,https://www.wrfu.co.nz/community-resource-hub/our-community
+upper_hutt_rams_prem,website,https://www.sporty.co.nz/Upperhuttrams/about-us
+wainuiomata_prem,website,https://www.sporty.co.nz/wainuiomatarugby/
+wellington_prem,website,https://www.sporty.co.nz/WellingtonFC
+new_mexico_uni,facebook,https://directory.unm.edu/departments/department_phone_list.php?dept=10494
+lsu_uni,"facebook, website",https://lsurugby.com/
+colgate_uni,"facebook, instagram",https://ncr.rugby/clubs/colgate-university-men/
+colgate_uni,website,https://www.colgaterugby.com/
+tufts_uni,instagram,https://gotuftsjumbos.com/sports/2022/7/15/tufts-mens-rugby-club.aspx
+tufts_uni,website,https://tuftsrugby.weebly.com/
+west_virginia_uni,website,https://wvurugby.com/
+new_mexico_state_uni,website,https://nmsu.campuslabs.com/engage/organization/mensrugby
+catholic_uni,website,https://fitness.catholic.edu/club-sports/mens-rugby1.html
+west_chester_uni,instagram,https://www.wcupa.edu/_services/stu/health-and-wellness/campusrec/registered-sport-clubs.aspx
+west_chester_uni,website,https://ramconnect.wcupa.edu/wcurfc/home/
+usa_rx_103867_prem,"city, state",https://www.spacecityrugby.com/copy-of-schedule
+usa_rx_103867_prem,"founded_date, founded_source, website",https://www.spacecityrugby.com/about-us
+usa_rx_105183_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Carolyn%20Crayton%20Park&query_place_id=27510943
+usa_rx_105183_prem,"facebook, instagram, website",https://www.maconloverugby.org/
+usa_rx_105183_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_105192_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lake%20Stevens%20Community%20Park&query_place_id=ChIJRydrjv-smlQR8jmqWrn52zI
+usa_rx_105192_prem,"instagram, website",https://snocorugby.com/
+usa_rx_105192_prem,"latitude, location_source, longitude",https://mapcarta.com/W546637021
+usa_rx_105192_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2027.json
+usa_rx_105309_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Oylear%20Field&query_place_id=ChIJFxPJK2cnoFQR2xvZdjweEio
+usa_rx_105309_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2027.json
+usa_rx_105309_prem,website,https://www.moscowrugby.com/program/men-s-rugby/25117
+usa_rx_105311_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Stables%20Park&query_place_id=27043848
+usa_rx_105311_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-carolinas/2026.json
+usa_rx_105311_prem,website,https://myrtlebeachrugby.godaddysites.com/
+usa_rx_105315_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Hodge%20Park%20Rugby%20Field&query_place_id=ChIJiepMW0BWwIcRnF_QBn80rEI
+usa_rx_105315_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json
+usa_rx_105344_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Barker%20Field&query_place_id=ChIJL1d5MWVx_IgRTEif4HM58H4
+usa_rx_105344_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_105344_prem,website,https://hhirfc.com/
+usa_rx_105372_prem,"founded_date, founded_source, website",https://www.collincountyrugby.com/
+usa_rx_105506_prem,"city, state",https://www.homes.com/local-guide/raeford-nc/
+usa_rx_105557_prem,"city, state",https://www.wisconsin.rugby/about
+usa_rx_105694_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Monadnock%20Rugby%20Football%20Club&query_place_id=ChIJsYbR3Hd04YkRTpW436VJwNg
+usa_rx_105694_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2026.json
+usa_rx_105717_prem,"city, state",https://www.reddit.com/r/Waco/comments/1xnri4w/waco_wombats/
+usa_rx_105718_prem,"city, state",https://www.cfisd.net/athletics/facilities/cy-fair-federal-credit-union-stadium
+usa_rx_105722_prem,"city, state",https://www.twinportsrugby.org/aboutus
+usa_rx_105722_prem,"facebook, founded_date, founded_source, instagram, website",https://www.twinportsrugby.org/icemonkeys
+usa_rx_105750_prem,"city, state",https://www.hellbenderrugbyclub.com/bylaws
+usa_rx_105750_prem,instagram,https://linktr.ee/hellbenderrfc
+usa_rx_105750_prem,website,https://www.hellbenderrugbyclub.com/
+usa_rx_105788_prem,"city, facebook, instagram, state, website",https://www.fullertonrfc.com/
+usa_rx_105788_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/scrfu-socal-d1/2026.json
+usa_rx_105844_prem,"city, state",https://www.reddingrfc.com/event-details/touch-rugby-tournament-and-fundraiser
+usa_rx_105844_prem,website,https://www.reddingrfc.com/mens-rugby
+usa_rx_91046_prem,"city, state",https://greensburgrugby.wordpress.com/contact/
+usa_rx_91046_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91046_prem,website,https://greensburgrugby.wordpress.com/
+usa_rx_91049_prem,"city, state",https://www.wqln.org/community-calendar/event/gundog-dan-rucks-als-7s-rugby-tournament-02-06-2026-15-11-45
+usa_rx_91052_prem,"city, state, website",https://southpittrugby.com/join/
+usa_rx_91054_prem,"city, state",https://opensiderugby.com/club/266-chicago-dragons
+usa_rx_91054_prem,"facebook, instagram, website",https://www.chicagodragons.org/
+usa_rx_91057_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Smith%20%28Joseph%20Higgins%29%20Park&query_place_id=34534854
+usa_rx_91057_prem,"facebook, founded_date, founded_source, instagram, website",https://www.chicagoriotrugby.com/about-the-club
+usa_rx_91057_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/il/cook-county-17031/parks/smith-park-418642/
+usa_rx_91057_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91061_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=James%20O.%20Breen%20Community%20Park&query_place_id=10244334
+usa_rx_91061_prem,"founded_date, founded_source, website",https://www.foxvalleyrugby.org/
+usa_rx_91061_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91063_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lake%20County%20Rugby%20Club&query_place_id=ChIJLU9h67iPD4gRcdd4sPz-7Kk
+usa_rx_91063_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91064_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Montrose%20Harbor&query_place_id=ChIJu2WvqwjTD4gRh6unvogNzHc
+usa_rx_91064_prem,"facebook, instagram, website",https://lincolnparkrfc.com/contact-us/
+usa_rx_91064_prem,"latitude, location_source, longitude",https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/413756
+usa_rx_91064_prem,"stadium, venue_source",https://opensiderugby.com/club/99-lincoln-park
+usa_rx_91065_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Northwest%20Indiana%20Rugby%20Football%20Club&query_place_id=ChIJ44cx437gEYgR9CSkZgNmWc4
+usa_rx_91065_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91065_prem,website,https://nwirugby.com/mens-team
+usa_rx_91066_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Busse%20Woods&query_place_id=1-aeZ0kCrJYxx_UrFsLQaA
+usa_rx_91066_prem,"latitude, location_source, longitude",https://www.latlong.net/place/busse-woods-il-usa-3594.html
+usa_rx_91066_prem,"stadium, venue_source",https://opensiderugby.com/club/125-northwest-woodsmen
+usa_rx_91066_prem,website,https://woodsmenrugby.com/
+usa_rx_91068_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Peoria%20Rugby%20Club&query_place_id=ChIJG76ftb5eCogRY6AA8Kw4uNM
+usa_rx_91068_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91069_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lyran%20Park&query_place_id=27071611
+usa_rx_91069_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91069_prem,website,https://www.rockfordravens.com/
+usa_rx_91070_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Dan%20Ryan%20Woods-North&query_place_id=ChIJTdXpnfMvDogRI2wUQcQDKxI
+usa_rx_91070_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/il/cook-county-17031/woods/dan-ryan-woods-1737467/
+usa_rx_91070_prem,"stadium, venue_source",https://opensiderugby.com/club/156-south-side-irish
+usa_rx_91070_prem,website,https://ssirugby.com/
+usa_rx_91075_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=McMillen%20Park&query_place_id=ChIJp1QUbNT6FYgRRt93DBewK_0
+usa_rx_91075_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91075_prem,website,https://www.fwrfc.com/matchschedule
+usa_rx_91079_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Moose%20Rugby%20Grounds&query_place_id=ChIJO3-GRITcFogRUQ2f0gNcPjI
+usa_rx_91079_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91081_prem,"city, state, website",https://westsiderugbyfootballclub.org/outcasts/
+usa_rx_91081_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91082_prem,"city, state",https://opensiderugby.com/team/228-white-river-md3
+usa_rx_91083_prem,"city, state",https://opensiderugby.com/club/38-bremer-county-bucks
+usa_rx_91084_prem,"city, state",https://muckrack.com/morgan-flynn/articles
+usa_rx_91085_prem,"city, state",https://usa.rugby/news/6-pack-club-preview-september-21st-22nd-2019
+usa_rx_91086_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Des%20Moines%20Rugby%20Club&query_place_id=ChIJGyDsyGUg7IcRQyuVZesvUVc
+usa_rx_91086_prem,"facebook, instagram",https://linktr.ee/DesMoinesRugby
+usa_rx_91086_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91086_prem,website,https://www.desmoinesrugbyclub.com/
+usa_rx_91089_prem,"city, state",https://www.icducksrugby.com/about-ducksrugby
+usa_rx_91089_prem,"facebook, founded_date, founded_source, instagram, website",https://www.icducksrugby.com/
+usa_rx_91090_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Iowa%20Falls%20Rugby%20Football%20Club&query_place_id=ChIJnUJpFW7Y8YcRlJ_IFLe9eks
+usa_rx_91090_prem,facebook,https://usaclub.rugby/2026/02/26/all-iowa-rugby-tournament/
+usa_rx_91090_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91092_prem,"city, state",https://opensiderugby.com/club/119-northeast-iowa
+usa_rx_91095_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Centennial%20Park&query_place_id=12788693
+usa_rx_91095_prem,"facebook, instagram, website",https://www.quadcityirishrc.com/mens-team
+usa_rx_91095_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91097_prem,"city, state",https://opensiderugby.com/team/238-west-des-moines-wombats-md3
+usa_rx_91097_prem,facebook,https://midwest.rugby/clubs/west-des-moines-wombats/
+usa_rx_91098_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Marshall%20Park&query_place_id=27088352
+usa_rx_91098_prem,"latitude, location_source, longitude",https://maps.roadtrippers.com/us/lansing-mi/nature/marshall-park-lansing
+usa_rx_91098_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2025.json
+usa_rx_91098_prem,website,https://www.lansingrugby.com/our-teams
+usa_rx_91099_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Austin%20Dannis%20Park&query_place_id=27070016
+usa_rx_91099_prem,"facebook, instagram",https://linktr.ee/detroitrugby
+usa_rx_91099_prem,"founded_date, founded_source, website",https://www.detroitrugby.org/contact
+usa_rx_91099_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91101_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Findlay%20Rugby%20Football%20Club&query_place_id=ChIJKayuuhoCPIgRs7AmgrwsjhE
+usa_rx_91101_prem,"founded_date, founded_source, website",https://www.findlayrugby.org/about
+usa_rx_91101_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91102_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Rollingwood%20Park&query_place_id=ChIJIZnKT0iBI4gR8Cr3s730wBw
+usa_rx_91102_prem,facebook,https://flintdaily.news/event/flint-rogues-rugby-home-game/2026-09-12/
+usa_rx_91102_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/mi/genesee-county-26049/parks/rollingwood-park-630230/
+usa_rx_91102_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91102_prem,website,https://www.flintrugby.net/contact-us/
+usa_rx_91104_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Highland%20Park&query_place_id=ChIJufedg62tGYgRWXDWJx6Kmvo
+usa_rx_91104_prem,"founded_date, founded_source, website",https://grandrapidsrugby.com/about/
+usa_rx_91104_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/mi/kent-county-26081/parks/highland-park-628249/
+usa_rx_91104_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91105_prem,"city, state",https://www.kalamazoorugby.com/club-details
+usa_rx_91105_prem,"facebook, website",https://www.kalamazoorugby.com/updates
+usa_rx_91106_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lillie%20Park%20South&query_place_id=12666553
+usa_rx_91106_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91106_prem,website,https://www.michiganrugby.org/about-us
+usa_rx_91107_prem,"city, state",https://www.toledorugby.com/oleboys
+usa_rx_91107_prem,"founded_date, founded_source, website",https://www.toledorugby.com/
+usa_rx_91107_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91108_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Silver%20Lake%20Recreation%20Area&query_place_id=ChIJ37HkDd4zHogRlEVoQjb7SPI
+usa_rx_91108_prem,"facebook, website",https://www.grandtraverserugby.com/
+usa_rx_91108_prem,"latitude, location_source, longitude",https://mapcarta.com/26795748
+usa_rx_91108_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2024.json
+usa_rx_91110_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Bigelow%20Park&query_place_id=ChIJZ99fcPrgI4gR5oqVW4V_hVM
+usa_rx_91110_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/mi/bay-county-26017/parks/bigelow-park-2547330/
+usa_rx_91110_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91111_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Frog%20Island%20Park&query_place_id=27078151
+usa_rx_91111_prem,"facebook, instagram",https://linktr.ee/ypsimensrugby
+usa_rx_91111_prem,"latitude, location_source, longitude",https://mapcarta.com/28520004
+usa_rx_91111_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91113_prem,"city, state",https://opensiderugby.com/team/530-wailers-md3
+usa_rx_91113_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91113_prem,website,https://www.bansheerugby.com/
+usa_rx_91114_prem,"city, state",https://midwest.rugby/2026-midwest-playoffs/
+usa_rx_91116_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Land%20Of%20Memories%20Municipal%20Park&query_place_id=23603248
+usa_rx_91116_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/mn/blue-earth-county-27013/parks/land-of-memories-park-2051504/
+usa_rx_91116_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2024.json
+usa_rx_91122_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=East%20Park&query_place_id=27050496
+usa_rx_91122_prem,"latitude, location_source, longitude",https://www.pdga.com/course-directory/course/east-park-0
+usa_rx_91122_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91123_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Sanford%20Rugby%20Pitch&query_place_id=ChIJB65GcgDLjocR4u2zj-Gvj-Y
+usa_rx_91123_prem,"facebook, instagram, website",https://siouxfallscrow.rugby/location
+usa_rx_91123_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91124_prem,"city, state",https://rugbyfancentral.com/usa-club-rugby/club/st-cloud-feeders-md4/
+usa_rx_91124_prem,facebook,https://visitstcloud.com/things/st-cloud-rugby-club/
+usa_rx_91124_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91124_prem,website,https://www.stcloudrugby.org/seniormensrugby
+usa_rx_91125_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Afton%20Heights%20Park&query_place_id=ChIJoYp9kj_W94cR1OTooITAhBk
+usa_rx_91125_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91125_prem,website,https://saintpaulrugby.com/
+usa_rx_91127_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Akron%20Rugby&query_place_id=ChIJx1Klja_WMIgRJXGKsSZR288
+usa_rx_91127_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2025.json
+usa_rx_91127_prem,website,https://www.akronrugby.com/field-directions
+usa_rx_91128_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Weis%20Park&query_place_id=ChIJIbOdE0XQNogRuVhvRcVvsws
+usa_rx_91128_prem,"founded_date, founded_source, website",https://www.cantonrugby.com/men
+usa_rx_91128_prem,instagram,https://linktr.ee/CantonRugby
+usa_rx_91128_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2025.json
+usa_rx_91129_prem,"city, state",https://www.keltsrfc.com/join.html
+usa_rx_91129_prem,"founded_date, founded_source, instagram, website",https://www.keltsrfc.com/
+usa_rx_91131_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Cleveland%20Metroparks%20Polo%20Field&query_place_id=ChIJt9Lz678EMYgRMDybAPx1ZuA
+usa_rx_91131_prem,"facebook, founded_date, founded_source, instagram, website",https://cleveland-rugby.com/
+usa_rx_91131_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91133_prem,"city, state",https://opensiderugby.com/club/51-cleveland-rovers
+usa_rx_91133_prem,website,https://www.clevelandrovers.com/contact
+usa_rx_91134_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Rhodes%20Park&query_place_id=27059530
+usa_rx_91134_prem,"founded_date, founded_source, website",https://castawaysrugby.org/about
+usa_rx_91134_prem,instagram,https://linktr.ee/castaways_rugby
+usa_rx_91134_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/oh/franklin-county-39049/parks/rhodes-park-1071730/
+usa_rx_91134_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91135_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Huntley%20Bowl%20Park&query_place_id=ChIJTWthIKyMOIgRYuBoUZZJcKc
+usa_rx_91135_prem,"facebook, website",https://www.columbuscoyotes.com/
+usa_rx_91135_prem,instagram,https://igrugby.org/club/columbus-coyotes-rfc/
+usa_rx_91135_prem,"stadium, venue_source",https://opensiderugby.com/club/267-columbus-coyotes
+usa_rx_91136_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Fortress%20Obetz&query_place_id=27017079
+usa_rx_91136_prem,"stadium, venue_source",https://opensiderugby.com/club/305-columbus-rugby-club
+usa_rx_91138_prem,"city, state",https://www.daytonrugby.com/50th-anniversary/
+usa_rx_91138_prem,"facebook, instagram, website",https://www.daytonrugby.com/men/
+usa_rx_91141_prem,"city, state",https://www.louisvillerugby.com/news
+usa_rx_91141_prem,website,https://www.louisvillerugby.com/club/men
+usa_rx_91142_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=UCJRD%20Sports%20Complex&query_place_id=ChIJg-8Jzr3EOIgRYjzYdSIKfx0
+usa_rx_91142_prem,"latitude, location_source, longitude",https://www.itouchmap.com/?d=1955500&f=park&s=OH
+usa_rx_91142_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91143_prem,"city, state",https://www.localgymsandfitness.com/UY/Montevideo/263609093695261/Queen-City-Rugby-Football-Club
+usa_rx_91146_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Greenville%20Lions%20Park&query_place_id=ChIJ30O4hR_JA4gRJsKgxM8mww0
+usa_rx_91146_prem,"facebook, instagram, website",https://www.appletonrugby.com/contact-2/
+usa_rx_91146_prem,"latitude, location_source, longitude",https://opengovny.com/place/ChIJwc0rQCDJA4gRqPtPgeXRovw
+usa_rx_91146_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91148_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Capital%20Credit%20Union%20Park&query_place_id=27038632
+usa_rx_91148_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Capital_Credit_Union_Park
+usa_rx_91148_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91148_prem,website,https://gbrugby.org/
+usa_rx_91149_prem,"city, state",https://opensiderugby.com/club/96-kenosha-mammoths
+usa_rx_91149_prem,"founded_date, founded_source, website",https://kenoshamammoths.wixsite.com/home
+usa_rx_91151_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Brown%20Deer%20Park&query_place_id=27048977
+usa_rx_91151_prem,"facebook, instagram, website",https://milwaukeerugby.org/get-involved/contact/
+usa_rx_91151_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91152_prem,"city, state",https://www.mkebeerbarons.com/join
+usa_rx_91152_prem,"facebook, instagram",https://igrugby.org/club/milwaukee-beer-barons/
+usa_rx_91152_prem,website,https://www.mkebeerbarons.com/about
+usa_rx_91153_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Minooka%20Park&query_place_id=6765067
+usa_rx_91153_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91153_prem,website,https://www.blackandbluerfc.com/
+usa_rx_91154_prem,"city, state",https://www.wisconsin.rugby/about
+usa_rx_91156_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Nashotah%20Park&query_place_id=ChIJadUt6HW0BYgR8tA1DN0ENKE
+usa_rx_91156_prem,"facebook, website",https://orfc.com/
+usa_rx_91156_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json
+usa_rx_91157_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Winnebago%20County%20Community%20Park&query_place_id=27072649
+usa_rx_91157_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91157_prem,website,https://www.oshkoshrugby.com/
+usa_rx_91160_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Wisconsin%20Rugby%20Sports%20Complex&query_place_id=ChIJO1ZYx0paBogREI1DD1BvLL4
+usa_rx_91160_prem,"founded_date, founded_source, website",https://www.wisconsinrugbyclub.com/about
+usa_rx_91160_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_91169_prem,"city, state",https://atlantabucksrugby.org/contact-us
+usa_rx_91169_prem,"facebook, instagram, website",https://atlantabucksrugby.org/
+usa_rx_91170_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Columbus%20Rugby%20Club&query_place_id=ChIJMWCApmXNjIgRZHJ5LUxZX8E
+usa_rx_91170_prem,"facebook, founded_date, founded_source, instagram, website",https://columbusfortbenningrugby.weebly.com/
+usa_rx_91170_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_91171_prem,"city, state",https://www.highcountryrugby.com/contact-info/
+usa_rx_91171_prem,"founded_date, founded_source, website",https://www.highcountryrugby.com/
+usa_rx_91171_prem,instagram,https://linktr.ee/highcountryrfc
+usa_rx_91172_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Innovation%20Academy&query_place_id=ChIJY6R3tsh19YgRQ8LZcqlQ5Bg
+usa_rx_91172_prem,"latitude, location_source, longitude",https://mapcarta.com/W1025762379
+usa_rx_91172_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_91172_prem,website,https://exilesrugby.org/mens-rugby-north-fulton
+usa_rx_91173_prem,"city, state",https://www.athensrugby.org/schedule
+usa_rx_91173_prem,facebook,https://georgiarugby.org/clubs/
+usa_rx_91173_prem,website,https://www.athensrugby.org/
+usa_rx_91174_prem,"city, state",https://therugbyradar.com/story/renegades-old-boys-silverbacks-macon-love-montgomery-yellowhammers-january-23-2027-georgia-mens-rugby
+usa_rx_91175_prem,"facebook, instagram",https://linktr.ee/gwinnettlions
+usa_rx_91176_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Larry%20Bray%20Memorial%20Pitch&query_place_id=ChIJVVVVtKvN-YgRnFDefbrpHBI
+usa_rx_91176_prem,facebook,https://www.augustasportscouncil.org/events/xkt1mkzqlcaumi0t6zeo4f6zco62ci
+usa_rx_91176_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2027.json
+usa_rx_91176_prem,website,https://www.augustarugby.org/
+usa_rx_91183_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Monadnock%20Rugby%20Football%20Club&query_place_id=ChIJsYbR3Hd04YkRTpW436VJwNg
+usa_rx_91183_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2023.json
+usa_rx_91184_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Irish%20Cultural%20Center%20of%20Western%20New%20England%20%28office%29&query_place_id=WvIDJ4mHVjtvamwbJDz5PA
+usa_rx_91184_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91184_prem,website,https://www.springfieldriflesrugby.com/
+usa_rx_91185_prem,"facebook, instagram, website",https://www.capecodrugby.org/men
+usa_rx_91187_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=The%20Joseph%20%22Jay%22%20Kirwin%20Memorial%20Rugby%20Pitch&query_place_id=ChIJdzxYIX-l5YkRtoD2ztXCzAE
+usa_rx_91187_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91187_prem,website,https://www.newportrugby.com/
+usa_rx_91188_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Union%20Point%20Sports%20Complex&query_place_id=ChIJhYUEVr2d5IkRfPUnSBMB1C0
+usa_rx_91188_prem,"founded_date, founded_source, website",https://www.bostonrugby.org/about-the-club
+usa_rx_91188_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Union_Point_Sports_Complex
+usa_rx_91188_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91189_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Irish%20Cultural%20Center&query_place_id=4wgdR-DI3LliLPuOJhBrng
+usa_rx_91189_prem,"facebook, instagram, website",https://www.wolfhoundsrugby.org/
+usa_rx_91189_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91190_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Briggs%20Field&query_place_id=ChIJ-444A_9544kRSur2unx_kBk
+usa_rx_91190_prem,"latitude, location_source, longitude",https://mapcarta.com/22208330
+usa_rx_91190_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91191_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Joe%20Moakley%20Park&query_place_id=27023553
+usa_rx_91191_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91192_prem,"city, state",https://www.localgymsandfitness.com/US/Portsmouth/1531756540378114/Freedom-Rugby-Football-Club
+usa_rx_91192_prem,"facebook, instagram, website",https://seacoastmensrugby.com/about-us/
+usa_rx_91192_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91193_prem,"city, state",https://en.wikipedia.org/wiki/New_London%2C_Connecticut
+usa_rx_91194_prem,"city, state",https://www.bostonironsides.org/nerfu-and-igr.html
+usa_rx_91194_prem,"facebook, instagram, website",https://www.bostonironsides.org/mens-15.html
+usa_rx_91195_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Mad%20River%20Rugby%20Club&query_place_id=ChIJ8yAKhl-WtUwRyjSOLdpOuJU
+usa_rx_91195_prem,"founded_date, founded_source, instagram, website",https://www.madriverrugby.org/about
+usa_rx_91195_prem,"latitude, location_source, longitude",https://www.stowevt.gov/Departments/Parks-Recreation/Parks-Facilities/Polo-Fields
+usa_rx_91195_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91199_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Joe%20Moakley%20Park&query_place_id=27023553
+usa_rx_91199_prem,"facebook, instagram, website",https://www.charlesriverrugby.com/
+usa_rx_91199_prem,"stadium, venue_source",https://opensiderugby.com/club/44-charles-river-rugby
+usa_rx_91200_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Dennis%20O%27Brien%20Field&query_place_id=ChIJPZQHba9c5IkRalg_Dx9R9Yw
+usa_rx_91200_prem,"stadium, venue_source",https://opensiderugby.com/club/135-providence-rugby
+usa_rx_91200_prem,website,https://www.providencerugby.com/men
+usa_rx_91201_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Burlington%20Rugby%20Football%20Club%20Pitch&query_place_id=ChIJG6LsUwB3ykwRHA5M695Je68
+usa_rx_91201_prem,"facebook, instagram, website",https://www.vermontrugby.org/
+usa_rx_91201_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91202_prem,"city, state",https://prospeo.io/c/portland-rugby-club
+usa_rx_91202_prem,"stadium, venue_source",https://opensiderugby.com/club/134-portland-rugby
+usa_rx_91203_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Knights%20of%20Columbus%20Park&query_place_id=ChIJiat-UmEH5IkRYyIlciQwwkA
+usa_rx_91203_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91204_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Union%20Point%20Sports%20Complex&query_place_id=ChIJhYUEVr2d5IkRfPUnSBMB1C0
+usa_rx_91204_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Union_Point_Sports_Complex
+usa_rx_91204_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91204_prem,website,https://www.ssrugby.com/teams
+usa_rx_91205_prem,"city, state",https://hartfordwanderers.org/spring-schedule-announcement/
+usa_rx_91205_prem,"facebook, instagram, website",https://hartfordwanderers.org/
+usa_rx_91206_prem,"city, state",https://www.albanyknicks.org/youth.html
+usa_rx_91206_prem,website,https://www.albanyknicks.org/
+usa_rx_91207_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Highland-Goffe%27s%20Falls%20Elementary%20School&query_place_id=ChIJ5_swviZM4okRgZS-O6mRdnM
+usa_rx_91207_prem,instagram,https://www.localgymsandfitness.com/US/Manchester/1653364231565599/Amoskeag-Rugby-Club
+usa_rx_91207_prem,"latitude, location_source, longitude",https://www.latlong.net/poi/highland-goffe-s-falls-elementary-school-77481
+usa_rx_91207_prem,"stadium, venue_source",https://opensiderugby.com/club/32-amoskeag
+usa_rx_91207_prem,website,https://www.amoskeagrugby.com/team-mens
+usa_rx_91208_prem,"city, state",https://www.salem-chamber.com/list/member/north-shore-rugby-football-club-5871
+usa_rx_91208_prem,"latitude, location_source, longitude",https://www.latlong.net/poi/salem-high-school-75432
+usa_rx_91208_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json
+usa_rx_91209_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Upper%20Valley%20Rugby&query_place_id=ChIJbRClfVm0tEwR0gE5b63PEQU
+usa_rx_91209_prem,"facebook, instagram, website",https://www.uppervalleyrugby.com/
+usa_rx_91209_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2024.json
+usa_rx_91210_prem,"city, facebook, founded_date, founded_source, instagram, state, website",https://www.babaracusrugby.com/
+usa_rx_91212_prem,"city, state",https://www.berkeleyrugby.org/field-location
+usa_rx_91212_prem,"instagram, website",https://www.berkeleyrugby.org/contact-us
+usa_rx_91215_prem,"city, state, website",https://chicoadultrugby.my.canva.site/
+usa_rx_91215_prem,instagram,https://chicorugby.org/
+usa_rx_91216_prem,"city, state",https://www.bizprofile.net/ca/colusa/colusa-tule-club-llc
+usa_rx_91218_prem,"city, state",https://www.goldendogsrugby.com/general-5
+usa_rx_91218_prem,website,https://www.goldendogsrugby.com/
+usa_rx_91220_prem,"city, state",https://www.goldendogsrugby.com/general-5
+usa_rx_91220_prem,facebook,https://linktr.ee/fresnorugbyclub
+usa_rx_91223_prem,"founded_date, founded_source, instagram, website",https://marinrugbyclub.com/
+usa_rx_91225_prem,"city, state",https://en.wikipedia.org/wiki/Mendocino_Steam_Donkeys_Rugby_Football_Club
+usa_rx_91227_prem,facebook,https://www.linkedin.com/company/olde-gaels-rugby-club
+usa_rx_91231_prem,"city, state, website",https://www.renozephyrsrfc.com/
+usa_rx_91231_prem,facebook,https://www.renoyouthsports.org/rugby
+usa_rx_91234_prem,"city, state",https://fogrugby.com/season-fixtures-results
+usa_rx_91234_prem,"instagram, website",https://fogrugby.com/frequently-asked-questions
+usa_rx_91235_prem,"city, instagram, state, website",https://www.sfggrugby.com/page/show/7643212-sfgg-mens-rugby-sfgg-mens-rugby-
+usa_rx_91235_prem,facebook,https://www.linkedin.com/in/andrewkearney
+usa_rx_91236_prem,"city, state",https://finalscout.com/company/san_joaquin_regional_transit_district
+usa_rx_91246_prem,"city, state",https://baltimorerugby.net/schedule/
+usa_rx_91246_prem,"facebook, instagram, website",https://baltimorerugby.net/
+usa_rx_91247_prem,"city, state",https://igrugby.org/club/baltimore-flamingos/
+usa_rx_91252_prem,"city, facebook, instagram, state, website",https://frederickmensrugby.com/
+usa_rx_91254_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Dorey%20Park%20and%20Recreation%20Center&query_place_id=17850817
+usa_rx_91254_prem,"founded_date, founded_source, instagram, website",https://jamesriverrugby.net/home.html
+usa_rx_91254_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/va/henrico-county-51087/parks/dorey-park-1760380/
+usa_rx_91254_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-capital/2027.json
+usa_rx_91258_prem,"city, state",https://usrugby.com/rugby/maryland-dc-virginia/
+usa_rx_91258_prem,website,https://www.pitchero.com/clubs/newportnewsrugbyfootballclub/teams/44676
+usa_rx_91259_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lafayette%20Park&query_place_id=27023778
+usa_rx_91259_prem,"facebook, website",https://bluesrugby.org/facebook/
+usa_rx_91259_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/va/norfolk-city-51710/parks/lafayette-park-1478905/
+usa_rx_91259_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-atlantic-d1/2023.json
+usa_rx_91261_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=A%20B%20Demarco%20Memorial%20Park&query_place_id=ChIJ____NH7Bx4kR6GPM4RoLbok
+usa_rx_91261_prem,"founded_date, founded_source, website",https://www.nbayrugby.org/
+usa_rx_91261_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91264_prem,website,https://www.paxrugby.com/teams/?p=about&s=htosports&u=PAXRUGBY
+usa_rx_91265_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Founders%20Field&query_place_id=12355887
+usa_rx_91265_prem,facebook,https://linktr.ee/pghquins
+usa_rx_91265_prem,"stadium, venue_source",https://opensiderugby.com/club/133-pittsburgh-harlequins
+usa_rx_91265_prem,website,https://pittsburghharlequins.org/
+usa_rx_91267_prem,"facebook, instagram, website",https://www.potomacexilesrugbyclub.com/
+usa_rx_91268_prem,website,https://riverlandsrugby.com/
+usa_rx_91269_prem,"city, facebook, instagram, state, website",https://raleighrugby.org/vipers/
+usa_rx_91270_prem,instagram,https://gondola.cc/rrfc_golden_boars
+usa_rx_91271_prem,"city, state",https://richmondrugby.org/
+usa_rx_91272_prem,"city, founded_date, founded_source, state, website",https://www.roanokerugby.com/
+usa_rx_91272_prem,"facebook, instagram",https://linktr.ee/RoanokeRugby
+usa_rx_91273_prem,"city, state, website",https://rockygorgerugby.com/contact
+usa_rx_91273_prem,facebook,https://www.mdxyouthrugby.org/videos/a-day-in-my-life--my-first-rugby-match-what-i-eat-in-a-day--relaxing-on-a-saturday-191317.html
+usa_rx_91275_prem,"city, state",https://meredith-mcalister-tnas.squarespace.com/
+usa_rx_91275_prem,"facebook, founded_date, founded_source, instagram, website",https://www.severnriverrugby.org/mens-about-us
+usa_rx_91276_prem,"city, state",https://www.localgymsandfitness.com/US/Virginia-Beach/466310216575922/UA-RISE-Flag
+usa_rx_91277_prem,"city, state",https://virginiarugby.org/about/
+usa_rx_91277_prem,website,https://virginiarugby.org/
+usa_rx_91278_prem,"city, state",https://www.dcrugby.com/coach
+usa_rx_91278_prem,"facebook, founded_date, founded_source, instagram, website",https://www.dcrugby.com/about
+usa_rx_91280_prem,"city, state",https://www.washingtonirishrfc.org/donate
+usa_rx_91280_prem,"founded_date, founded_source, website",https://www.washingtonirishrfc.org/
+usa_rx_91282_prem,"city, state, website",https://washingtonrugby.org/faq
+usa_rx_91283_prem,"city, state",https://www.scandalsrfc.org/about/whoweare
+usa_rx_91283_prem,"facebook, instagram",https://igrugby.org/club/washington-scandals/
+usa_rx_91283_prem,website,https://www.scandalsrfc.org/
+usa_rx_91284_prem,"city, state",https://www.evepla.com/US/Washington/1557185291163323/Landmark-Music-Festival
+usa_rx_91284_prem,"facebook, instagram, website",https://westpotrugby.com/contact-us/
+usa_rx_91285_prem,website,https://www.rugbyfootball.com/
+usa_rx_91287_prem,"city, state",https://www.bayonnerugby.com/?doc=privacy
+usa_rx_91287_prem,"founded_date, founded_source, website",https://www.bayonnerugby.com/?doc=aboutus
+usa_rx_91288_prem,"city, state",https://www.causeiq.com/organizations/binghamton-barbarians-rugby-football-club%2C611800160/
+usa_rx_91290_prem,"city, state",https://www.brooklynrugby.com/
+usa_rx_91290_prem,"facebook, founded_date, founded_source, instagram, website",https://www.brooklynrugby.com/about/
+usa_rx_91292_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Delaware%20Park&query_place_id=560098
+usa_rx_91292_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/ny/erie-county-36029/parks/delaware-park-948267/
+usa_rx_91292_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91293_prem,"city, state",https://www.danburyrugby.org/tournament
+usa_rx_91293_prem,"facebook, instagram, website",https://www.danburyrugby.org/team
+usa_rx_91294_prem,"city, state",https://fairfieldyankeesrugby.org/donate/
+usa_rx_91294_prem,website,https://fairfieldyankeesrugby.org/contact/
+usa_rx_91296_prem,"facebook, instagram",https://linktr.ee/geneseerugbyclub
+usa_rx_91296_prem,website,https://www.geneseerugbyclub.com/home-2
+usa_rx_91297_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91297_prem,"founded_date, founded_source, instagram, website",https://gothamrfc.org/
+usa_rx_91297_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91298_prem,"city, state",https://www.gamereadygreenwich.com/about
+usa_rx_91299_prem,"facebook, instagram, website",https://www.hudsonvalleyrugbyclub.com/matches
+usa_rx_91300_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Mang%20Park&query_place_id=ChIJs3iU4B9t04kRPCBIeuQeBSk
+usa_rx_91300_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91301_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91301_prem,"facebook, instagram, website",https://lansdownerfcny.com/
+usa_rx_91301_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91302_prem,"city, stadium, state, venue_source",https://opensiderugby.com/club/102-long-island
+usa_rx_91302_prem,"facebook, website",https://www.lirugby.com/adult-men-s-rugby
+usa_rx_91302_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/ny/nassau-county-36059/beaches/centre-island-beach-946330/
+usa_rx_91302_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Centre%20Island%20Beach&query_place_id=ChIJt68KFOucwokRjUyrmAdeQKw
+usa_rx_91304_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Thompson%20Park&query_place_id=4580346
+usa_rx_91304_prem,"latitude, location_source, longitude",https://monmouthpickleball.org/locations/thompson-park/
+usa_rx_91304_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91305_prem,"city, state, website",https://www.montclairrugby.org/
+usa_rx_91305_prem,instagram,https://www.montclairrugby.org/contact.html
+usa_rx_91307_prem,"city, state",https://www.newhavenrugby.com/teams
+usa_rx_91307_prem,website,https://www.newhavenrugby.com/
+usa_rx_91308_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91308_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91308_prem,website,https://www.newyorkrugby.com/mens-team
+usa_rx_91309_prem,website,https://northjerseyrugby.com/
+usa_rx_91313_prem,"city, state",https://www.princetonacrugby.com/about-pac-rugby.html
+usa_rx_91313_prem,"founded_date, founded_source, website",https://www.princetonacrugby.com/
+usa_rx_91314_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91314_prem,"founded_date, founded_source, instagram, website",https://queensrugbyclub.org/about/
+usa_rx_91314_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91315_prem,"city, founded_date, founded_source, state, website",https://rochesteraardvarks.org/content.aspx?club_id=277706&page_id=4
+usa_rx_91316_prem,"city, facebook, instagram, state",https://linktr.ee/rochestercolonialsrfc
+usa_rx_91318_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91318_prem,"facebook, founded_date, founded_source, website",https://rockawayrugby.nyc/club-history
+usa_rx_91318_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91319_prem,"city, state, website",https://www.saratogarugby.com/
+usa_rx_91320_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Tim%20Russert%20Childrens%20Park&query_place_id=27077829
+usa_rx_91320_prem,"latitude, location_source, longitude",https://mapcarta.com/W91133419
+usa_rx_91320_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91320_prem,website,https://sbrfc.weebly.com/
+usa_rx_91322_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91322_prem,"facebook, founded_date, founded_source, instagram, website",https://www.suffolkrugby.com/coaches
+usa_rx_91322_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91323_prem,"city, state",https://www.cnyrugby.com/
+usa_rx_91323_prem,"facebook, instagram, website",https://www.cnyrugby.com/adult-teams
+usa_rx_91328_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Randall%27s%20Island%20Park&query_place_id=y25bYrhN7qeF9B_bzNugsg
+usa_rx_91328_prem,"facebook, instagram, website",https://www.villagelions.org/
+usa_rx_91328_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json
+usa_rx_91332_prem,"city, state",https://www.ashevillerugby.org/schedule
+usa_rx_91332_prem,website,https://www.ashevillerugby.org/join
+usa_rx_91334_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Old%20White%20Rugby%20Pitch&query_place_id=ChIJSy6PxjEc9YgRNgzEXQamUbI
+usa_rx_91334_prem,"instagram, website",https://www.atlantarugby.com/men
+usa_rx_91334_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91335_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Silverbacks%20Park&query_place_id=ChIJJ6vsrXan9YgRtrjvaK2woT8
+usa_rx_91335_prem,instagram,https://linktr.ee/atlantarenegadesrugby
+usa_rx_91335_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Atlanta_Silverbacks_Park
+usa_rx_91335_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_91335_prem,website,https://atlantarenegades.com/about-us/
+usa_rx_91336_prem,"city, state",https://fearrugby.com/schedule/
+usa_rx_91336_prem,"facebook, founded_date, founded_source, website",https://fearrugby.com/contact-us/
+usa_rx_91336_prem,instagram,https://fearrugby.com/wp-content/uploads/2024/09/RugbySponsorshipPackages_2024-2025.pdf#page=1
+usa_rx_91339_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Coach%20Stanley%20Chisolm%20Park&query_place_id=ChIJQSFJe-B6_ogRJsKgUlXNL0Y
+usa_rx_91339_prem,"founded_date, founded_source, website",https://charlestonrugby.com/about-us/
+usa_rx_91339_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_91340_prem,"city, state",https://www.charlottebarbariansrfc.com/join-the-barbarians
+usa_rx_91340_prem,"facebook, founded_date, founded_source, website",https://www.charlottebarbariansrfc.com/general-6-1
+usa_rx_91342_prem,"facebook, instagram",https://linktr.ee/charlotteroyalsrugby
+usa_rx_91343_prem,"city, state",https://claytonrfc.com/sheetz-signs-on-as-program-sponsor/
+usa_rx_91343_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-carolinas/2025.json
+usa_rx_91343_prem,website,https://claytonrfc.com/membership/
+usa_rx_91345_prem,"city, facebook, founded_date, founded_source, instagram, state, website",https://www.fayettevillearearugbyassociation.com/about
+usa_rx_91347_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Martha%20Rivers%20Park&query_place_id=8522221
+usa_rx_91347_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-carolinas/2027.json
+usa_rx_91347_prem,website,https://www.gastoncountyrugby.com/gcrfc-schedule
+usa_rx_91348_prem,"city, state",https://gvlrugby.com/our-club
+usa_rx_91348_prem,"facebook, founded_date, founded_source, instagram, website",https://gvlrugby.com/
+usa_rx_91349_prem,"city, state",https://www.johnsoncityrugby.com/men
+usa_rx_91349_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-carolinas/2026.json
+usa_rx_91349_prem,website,https://www.johnsoncityrugby.com/league-schedule
+usa_rx_91351_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Daffin%20Park%20Public%20Swimming%20Pool&query_place_id=ChIJ-VgWnwOe-4gRa7OFlqP0GAM
+usa_rx_91351_prem,"facebook, founded_date, founded_source, instagram, website",https://rugbysavannah.com/
+usa_rx_91351_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-georgia/2026.json
+usa_rx_91352_prem,"city, state",https://www.caromedia.rugby/event-details/southern-pines-big-cones-vs-onslow-misfits
+usa_rx_91354_prem,"facebook, instagram",https://www.tobaccoroadrugby.com/schedule
+usa_rx_91354_prem,"founded_date, founded_source, website",https://www.tobaccoroadrugby.com/
+usa_rx_91355_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Northeast%20Park&query_place_id=15582721
+usa_rx_91355_prem,instagram,https://www.reddit.com/r/winstonsalem/comments/1rut7hy/touch_rugby/
+usa_rx_91355_prem,"latitude, location_source, longitude",https://www.latlong.net/place/northeast-park-gibsonville-nc-usa-19987.html
+usa_rx_91355_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-carolinas/2027.json
+usa_rx_91356_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Founders%20Field%20Home%20of%20the%20Blackthorn%20Rugby%20Football%20Club%20at%20College%20Settlement.&query_place_id=ChIJexf9XeavxokR5OjxP6GHAlY
+usa_rx_91356_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2026.json
+usa_rx_91356_prem,website,https://www.blackthornrugbyclub.com/blackthorn/senior/mens/rugby
+usa_rx_91357_prem,website,https://www.pitchero.com/clubs/brandywinemensrugbyfootballclub/contact
+usa_rx_91359_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Maennerchor%20Field&query_place_id=27071420
+usa_rx_91359_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91359_prem,website,https://doylestownrugby.com/
+usa_rx_91360_prem,"city, state",https://statecollegerugby.com/nlra/
+usa_rx_91360_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91360_prem,website,https://statecollegerugby.com/
+usa_rx_91361_prem,"city, state",https://www.harrisburgrugby.com/contact/
+usa_rx_91361_prem,"facebook, instagram",https://linktr.ee/harrisburgrugby
+usa_rx_91361_prem,"founded_date, founded_source, website",https://www.harrisburgrugby.com/rugby-complex/
+usa_rx_91362_prem,website,https://hiborugby.wixsite.com/mysite
+usa_rx_91363_prem,website,https://jerseyshorerugby.com/
+usa_rx_91364_prem,"city, state",https://www.discoverlehighvalley.com/directory/lehigh-valley-rugby-club/
+usa_rx_91364_prem,"facebook, instagram, website",https://lvrugby.wordpress.com/
+usa_rx_91365_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Media%20Rugby%20Football%20Club%20Match%20Pitch&query_place_id=ChIJC_XUCnjpxokReuhIifSK_8E
+usa_rx_91365_prem,"founded_date, founded_source, instagram, website",https://www.mediarugby.com/
+usa_rx_91365_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91366_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=American%20Legion&query_place_id=ChIJTZ2eLoWhxokRN-0U8jMm6hU
+usa_rx_91366_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91366_prem,website,https://mbrugby.org/
+usa_rx_91367_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Pleasant%20Hill%20Park&query_place_id=27042653
+usa_rx_91367_prem,"founded_date, founded_source, website",https://neprugby.com/
+usa_rx_91367_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2026.json
+usa_rx_91369_prem,"city, state",https://www.charitynavigator.org/ein/030600773
+usa_rx_91369_prem,website,https://oldgaelicrugby.com/about/
+usa_rx_91370_prem,"city, state, website",https://www.phillygryphons.org/visitors
+usa_rx_91372_prem,"city, state",https://en.wikipedia.org/wiki/Philadelphia_Whitemarsh_RFC
+usa_rx_91373_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=White%20Horse%20Rugby%20Football%20Club&query_place_id=ChIJZ6ys-eaRxokRKry1X-HoAVU
+usa_rx_91373_prem,"founded_date, founded_source, website",https://www.whitehorserugby.com/men
+usa_rx_91373_prem,"latitude, location_source, longitude",https://www.goodforpa.com/park/friendship-field/
+usa_rx_91373_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json
+usa_rx_91375_prem,"city, state",https://www.localgymsandfitness.com/US/Reading/616983031754501/Reading-Raptors
+usa_rx_91378_prem,"city, state",https://www.skillrugby.com/contact-us
+usa_rx_91378_prem,website,https://www.skillrugby.com/
+usa_rx_91379_prem,facebook,https://linktr.ee/SJRFC
+usa_rx_91379_prem,"instagram, website",https://www.southjerseyrugby.org/mens-rugby
+usa_rx_91381_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Kirby%20Park&query_place_id=12350840
+usa_rx_91381_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2026.json
+usa_rx_91381_prem,website,https://www.wbrfc.com/
+usa_rx_91382_prem,"city, state, website",https://www.wilmingtonrugby.com/rfc
+usa_rx_91383_prem,"city, state",https://justapedia.org/Roses_Rugby_Football_Club
+usa_rx_91384_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Puryear%20Park&query_place_id=27016174
+usa_rx_91384_prem,"facebook, instagram, website",https://www.pelicanrugby.com/join-pelicans
+usa_rx_91384_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91385_prem,"city, state",https://www.bocarugby.com/staff/bobby-brown/
+usa_rx_91385_prem,"facebook, website",https://www.bocarugby.com/
+usa_rx_91386_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Provost%20Park&query_place_id=27003982
+usa_rx_91386_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91386_prem,website,https://www.brevardrugby.com/
+usa_rx_91387_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Barnett%20Park&query_place_id=14083568
+usa_rx_91387_prem,facebook,https://rugbyfl.com/Season/Championships/Game_Detail.asp?Away_Team_ID=5020&Championship_ID=203&Game_ID=13760&Home_Team_ID=4975
+usa_rx_91387_prem,"latitude, longitude",https://www.dgcoursereview.com/courses/gordon-barnett-park-parkside.9273
+usa_rx_91387_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2025.json
+usa_rx_91387_prem,website,https://www.claymoresrfc.com/
+usa_rx_91388_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Richard%20Petty%20Field&query_place_id=ChIJE5VNbkLZ5ogR3VLRGT9hfmI
+usa_rx_91388_prem,"facebook, website",https://daytonabeachrugby.org/
+usa_rx_91388_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91389_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Mills%20Pond%20Park&query_place_id=ChIJv3bQ9xsB2YgRYG-1f-n4nfk
+usa_rx_91389_prem,instagram,https://ufdcimages.uflib.ufl.edu/AA/00/06/85/31/00056/08-13-2019.pdf#page=28
+usa_rx_91389_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91391_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Squirrel%20Ridge%20Park&query_place_id=27024851
+usa_rx_91391_prem,facebook,https://rugbyfl.com/Season/Championships/Game_Detail.asp?Away_Team_ID=5020&Game_ID=13879&Home_Team_ID=4978
+usa_rx_91391_prem,"founded_date, founded_source, website",https://www.hogsrugby.org/
+usa_rx_91391_prem,"latitude, location_source, longitude",https://opengovny.com/place/ChIJpQHlSVWi6IgRYzZfzYMPpNg
+usa_rx_91391_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91392_prem,"city, state",https://www.xwhos.com/person/jacksonville_rugby_football_club-whois.html
+usa_rx_91395_prem,"city, state",https://falconyouthrugby.org/
+usa_rx_91395_prem,facebook,https://rugbyfl.com/Season/Championships/Game_Detail.asp?Away_Team_ID=4988&Championship_ID=198&Game_ID=13868&Home_Team_ID=4980
+usa_rx_91396_prem,"city, state, website",https://www.miamirugby.com/
+usa_rx_91396_prem,facebook,https://rugbyfl.com/Clubs/Club.asp?Club_ID=1&Season_ID=27
+usa_rx_91399_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Tequesta%20Trace%20Park&query_place_id=ChIJ7xRSl3EK2YgRb3zyQQdc6IE
+usa_rx_91399_prem,instagram,https://www.localgymsandfitness.com/US/Weston/223410417826863/OKAPI-WANDERERS-RUGBY
+usa_rx_91399_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2023.json
+usa_rx_91399_prem,website,https://www.okapiwanderersrugby.com/contact
+usa_rx_91401_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Barnett%20Park&query_place_id=14083568
+usa_rx_91401_prem,facebook,https://rugbyfl.com/Clubs/Club.asp?Club_ID=11&Season_ID=27
+usa_rx_91401_prem,"latitude, location_source, longitude",https://www.dgcoursereview.com/courses/gordon-barnett-park-parkside.9273
+usa_rx_91401_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91403_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Dyer%20Park&query_place_id=560947
+usa_rx_91403_prem,"latitude, location_source, longitude",https://opengovny.com/place/ChIJrcdWQ4sq2YgRQBfEKlcqLrM
+usa_rx_91403_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json
+usa_rx_91405_prem,"city, state",https://www.sarasotarugbyclub.com/trainings/mens-practice-paddf-pxzb7-xwe4s-lwa3a-x2tbw
+usa_rx_91405_prem,facebook,https://rugbyfl.com/Season/Championships/Game_Detail.asp?Away_Team_ID=4974&Game_ID=13910&Home_Team_ID=4986
+usa_rx_91405_prem,instagram,https://linktr.ee/SarasotaRugbyClub
+usa_rx_91405_prem,website,https://www.sarasotarugbyclub.com/mens-team
+usa_rx_91408_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Estero%20Community%20Park&query_place_id=ChIJ1ftuQucW24gR2oFMQllhBhg
+usa_rx_91408_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2024.json
+usa_rx_91410_prem,"city, facebook, instagram, state, website",https://krewerugby.org/
+usa_rx_91411_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lakewood%20Park%20Regional%20Park&query_place_id=ChIJ0TNEv_703ogRtJdl7xm7eCU
+usa_rx_91411_prem,facebook,https://linktr.ee/treasurecoastarmada
+usa_rx_91411_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2024.json
+usa_rx_91411_prem,website,https://tcrugby.org/
+usa_rx_91413_prem,instagram,https://linktr.ee/ArkansasGryphons
+usa_rx_91413_prem,website,https://gryphonsrugby.com/
+usa_rx_91414_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Jaycee%20Park&query_place_id=4292584
+usa_rx_91414_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2026.json
+usa_rx_91416_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Gans%20Creek%20Recreation%20Area&query_place_id=12882873
+usa_rx_91416_prem,"latitude, location_source, longitude",https://mapcarta.com/N8014255376
+usa_rx_91416_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2025.json
+usa_rx_91422_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Kansas%20City%20Rugby&query_place_id=ChIJR4OjKhSPwIcRh-zlN44KYzA
+usa_rx_91422_prem,"founded_date, founded_source, website",https://www.kcrugby.org/
+usa_rx_91422_prem,"latitude, location_source, longitude",https://mapcarta.com/W469531421
+usa_rx_91422_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json
+usa_rx_91425_prem,"city, state",https://opensiderugby.com/club/268-lincoln-wolves
+usa_rx_91425_prem,"facebook, instagram",https://linktr.ee/lincolnwolves
+usa_rx_91426_prem,website,https://www.mercenariesrugby.com/
+usa_rx_91428_prem,"city, state",https://www.goatsrugby.com/join
+usa_rx_91428_prem,website,https://www.goatsrugby.com/
+usa_rx_91431_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Springfield%20Rugby%20Football%20Club&query_place_id=ChIJD45fxD5ez4cRCatrpDLVSNk
+usa_rx_91431_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json
+usa_rx_91431_prem,website,https://www.springfieldrugby.com/about
+usa_rx_91432_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Kennedy%20Park&query_place_id=ChIJjQG7ygY3dYgRfuvLIA_gtv8
+usa_rx_91432_prem,facebook,https://www.findglocal.com/US/Springfield/108673452483612/Springfield-Celts-Rugby-Football-Club
+usa_rx_91432_prem,instagram,https://linktr.ee/springfieldceltsrugby
+usa_rx_91432_prem,"latitude, location_source, longitude",https://mapcarta.com/W401651802
+usa_rx_91432_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json
+usa_rx_91436_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Emerson%20Central%20Fields&query_place_id=ChIJwTUjhkq12IcR785AJ3__GAM
+usa_rx_91436_prem,"instagram, website",https://www.stlhornetsrugby.com/directions
+usa_rx_91436_prem,"latitude, location_source, longitude",https://gaapitchfinder.com/clubs/st-louis-gaelic-athletic-club-united-states.html
+usa_rx_91436_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2026.json
+usa_rx_91437_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=McNair%20Park&query_place_id=ChIJGVLOSTUv34cRC1ERHnmNrR8
+usa_rx_91437_prem,"stadium, venue_source",https://opensiderugby.com/club/147-royal-ramblers
+usa_rx_91438_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Emerson%20Central%20Fields&query_place_id=ChIJwTUjhkq12IcR785AJ3__GAM
+usa_rx_91438_prem,"facebook, instagram, website",https://sundaymorningrugby.org/contact
+usa_rx_91438_prem,"latitude, location_source, longitude",https://gaapitchfinder.com/clubs/st-louis-gaelic-athletic-club-united-states.html
+usa_rx_91438_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json
+usa_rx_91439_prem,"city, state",https://texasrugbyunion.com/2014/06/17/dii-mens-head-coach-needed-at-tulsa-rugby-club/
+usa_rx_91440_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Harrison%20Park&query_place_id=10240064
+usa_rx_91440_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/ks/sedgwick-county-20173/parks/harrison-park-484106/
+usa_rx_91440_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2025.json
+usa_rx_91440_prem,website,https://www.wichitarugby.com/barbarians
+usa_rx_91441_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Rugby%20Pitch&query_place_id=ChIJ4c8VxUSlJoYRovl9DfdQv0o
+usa_rx_91441_prem,"founded_date, founded_source, website",https://brrugby.wixsite.com/red-stick-rugby/about-us-club-history
+usa_rx_91441_prem,instagram,https://www.reddit.com/r/batonrouge/comments/z4mya8
+usa_rx_91441_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2024.json
+usa_rx_91442_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=USS%20ALABAMA%20Battleship%20Memorial%20Park&query_place_id=109107
+usa_rx_91442_prem,facebook,https://truesouthrugby.com/contact-us/member-organizations/
+usa_rx_91442_prem,"latitude, location_source, longitude",https://api2.roadtrippers.com/us/mobile-al/attractions/uss-alabama-battleship-memorial-park
+usa_rx_91442_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91442_prem,website,https://battleshiprugby.org/
+usa_rx_91444_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Birmingham%20Vulcans%20Rugby%20Club&query_place_id=ChIJR7adJToaiYgRjt-jwxHzIdo
+usa_rx_91444_prem,"facebook, instagram, website",https://www.birminghamrugby.org/mens
+usa_rx_91444_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91446_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Montague%20Park&query_place_id=10257071
+usa_rx_91446_prem,"founded_date, founded_source, website",https://www.noogarugby.com/blank-1
+usa_rx_91446_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/tn/hamilton-county-47065/parks/montague-park-1294180/
+usa_rx_91446_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91447_prem,"city, state",https://www.headhuntersrugby.com/news-updates
+usa_rx_91447_prem,facebook,https://www.pitchero.com/clubs/headhuntersrugby
+usa_rx_91447_prem,website,https://www.headhuntersrugby.com/
+usa_rx_91449_prem,"city, state",https://www.google.com/maps/search/?api=1&query=New%20Orleans%20City%20Park&query_place_id=108045
+usa_rx_91449_prem,"founded_date, founded_source, website",https://www.crescentcitybluesrugby.org/
+usa_rx_91449_prem,instagram,https://linktr.ee/ccbluesrfc
+usa_rx_91449_prem,"latitude, location_source, longitude",https://www.latlong.net/poi/new-orleans-city-park-municipal-training-academy-39216
+usa_rx_91449_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2025.json
+usa_rx_91453_prem,"city, founded_date, founded_source, state, website",https://www.huntsvillerugbyclub.org/
+usa_rx_91453_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91458_prem,"city, state, website",https://www.knoxvillerugby.com/contact
+usa_rx_91458_prem,facebook,https://music.amazon.de/podcasts/f9bcfc78-edfb-42c5-84a3-f2d3aeb3a343/episodes/248a0fc3-5169-4dd3-b21e-2cc675a997b4/big-orange-business-119---the-knoxville-sports-community-most-locals-don%27t-know-exists
+usa_rx_91458_prem,instagram,https://music.amazon.com/podcasts/ddebd795-1460-497a-81f7-3a2830118e81/episodes/1f8c80b5-e15c-4445-bdc4-ea913385a5b1/knox-brew-stories-knox-brew-stories-08-31-26-nathan-morgan-knoxville-possums-rugby-club
+usa_rx_91461_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Athens%20Regional%20Park&query_place_id=ChIJEWX3aHoVXogRO1p9cVeZXu0
+usa_rx_91461_prem,"stadium, venue_source",https://opensiderugby.com/club/296-mcminn-highlanders
+usa_rx_91462_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Tobey%20Park&query_place_id=ChIJV4oSvc2Af4gRCzSu-Bzd76M
+usa_rx_91462_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91462_prem,website,https://www.memphisbluesrugbyclub.com/
+usa_rx_91465_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Montgomery%20Yellowhammers%20Rugby%20Football%20Club&query_place_id=ChIJj3Ef68UrjIgRSsO_Ku5HQk0
+usa_rx_91465_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91466_prem,"city, state",https://truesouthrugby.com/contact-us/member-organizations/
+usa_rx_91468_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Hendersonville%20Rugby%20Complex&query_place_id=ChIJIayNP-1HZIgRXsNNTT86bPk
+usa_rx_91468_prem,"stadium, venue_source",https://opensiderugby.com/club/225-nashville-stone-lions
+usa_rx_91468_prem,website,https://nashvillerugby.com/players-portal
+usa_rx_91471_prem,"city, location_source, state",https://www.google.com/maps/search/?api=1&query=New%20Orleans%20City%20Park&query_place_id=108045
+usa_rx_91471_prem,"latitude, longitude",https://www.latlong.net/poi/new-orleans-city-park-municipal-training-academy-39216
+usa_rx_91471_prem,"stadium, venue_source",https://opensiderugby.com/club/226-new-orleans-halfmoons
+usa_rx_91471_prem,website,https://www.nolarugby.com/new-player-info
+usa_rx_91472_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Okaloosa%20Rugby%20Football%20Club&query_place_id=ChIJ6501h_A_kYgRI-t10lZUWsY
+usa_rx_91472_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91472_prem,website,https://www.okaloosarugby.com/
+usa_rx_91473_prem,"city, state",https://sports.yahoo.com/articles/panama-city-beach-hurricanes-rugby-174747073.html
+usa_rx_91473_prem,"facebook, instagram",https://www.aol.com/articles/panama-city-beach-hurricanes-rugby-174747000.html
+usa_rx_91474_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Pensacola%20Aviators/Aviatrix%20Rugby%20Pitch&query_place_id=ChIJC-jZ546VkIgRdgZIglY7Iiw
+usa_rx_91474_prem,facebook,https://truesouthrugby.com/contact-us/member-organizations/
+usa_rx_91474_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json
+usa_rx_91474_prem,website,https://pcolarugby.com/
+usa_rx_91478_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Rainier%20Vista%20Community%20Park&query_place_id=27079251
+usa_rx_91478_prem,"facebook, instagram, website",https://buddbayrugby.com/
+usa_rx_91478_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2026.json
+usa_rx_91484_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Marymoor%20Park&query_place_id=tdo3eSeTbRnItC-OSFziyA
+usa_rx_91484_prem,"facebook, instagram, website",https://eastsideaxemenrugby.wordpress.com/
+usa_rx_91484_prem,"latitude, longitude",https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/marymoor-park-fields
+usa_rx_91484_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2026.json
+usa_rx_91487_prem,"city, facebook, state, website",https://www.eugenerugbyclub.com/
+usa_rx_91488_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Anderson%20Hill%20Athletic%20Field&query_place_id=ChIJfRmI4a06kFQRkkegkikS6Vc
+usa_rx_91488_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2025.json
+usa_rx_91488_prem,website,https://www.kitsaprugby.com/senior-men
+usa_rx_91490_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Northgate%20Park&query_place_id=563953
+usa_rx_91490_prem,"facebook, instagram, website",https://www.lumberjacksrugby.com/join
+usa_rx_91490_prem,"latitude, location_source, longitude",https://mapcarta.com/23832698
+usa_rx_91490_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2023.json
+usa_rx_91491_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Northgate%20Park&query_place_id=563953
+usa_rx_91491_prem,"founded_date, founded_source, website",https://portlandrugby.org/men
+usa_rx_91491_prem,"latitude, location_source, longitude",https://mapcarta.com/23832698
+usa_rx_91491_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2026.json
+usa_rx_91493_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Claggett%20Creek%20Park&query_place_id=27038102
+usa_rx_91493_prem,"latitude, longitude",https://www.anyplaceamerica.com/directory/or/marion-county-41047/parks/claggett-creek-park-1162900/
+usa_rx_91493_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2026.json
+usa_rx_91494_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Magnuson%20Park%20Field%205&query_place_id=ChIJg8OjRDcTkFQRdV5ySggZ6D4
+usa_rx_91494_prem,"facebook, instagram",https://linktr.ee/seattlequake
+usa_rx_91494_prem,"founded_date, founded_source, website",https://www.quakerugby.org/
+usa_rx_91494_prem,"latitude, location_source, longitude",https://www.latlong.net/place/warren-g-magnuson-park-seattle-wa-usa-19034.html
+usa_rx_91494_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2027.json
+usa_rx_91497_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Andrew%20Rypien%20Field&query_place_id=27058054
+usa_rx_91497_prem,facebook,https://fliphtml5.com/ajffv/enld/03.20.2014_Inlander/
+usa_rx_91497_prem,"founded_date, founded_source, website",https://www.spokanerugby.club/index.html
+usa_rx_91497_prem,"latitude, location_source, longitude",https://opengovny.com/place/ChIJyalcpC4fnlQRcIduD-W2GQ8
+usa_rx_91497_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2025.json
+usa_rx_93051_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Pleasant%20View%20Fields%20Sports%20Complex&query_place_id=ChIJiRoIuGvua4cRJBVsCiwyTJI
+usa_rx_93051_prem,"facebook, instagram",https://opensiderugby.com/club/36-boulder
+usa_rx_93051_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93051_prem,website,https://www.boulderrugby.com/teams
+usa_rx_93055_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Infinity%20Park%20Turf%20Field&query_place_id=ChIJZ2BK4tZ9bIcRMXTk0Rjpu1o
+usa_rx_93055_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Infinity_Park
+usa_rx_93055_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2024.json
+usa_rx_93055_prem,website,https://coloradorushrfc.com/
+usa_rx_93056_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Flanagan%20Park&query_place_id=ChIJAQAA5I9PE4cR8385CWOw5OA
+usa_rx_93056_prem,facebook,https://linktr.ee/springsrugby
+usa_rx_93056_prem,"founded_date, founded_source, instagram, website",https://www.springsrugby.com/about-mens/
+usa_rx_93056_prem,"latitude, location_source, longitude",https://mapcarta.com/W192890244
+usa_rx_93056_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93059_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Infinity%20Park%20Turf%20Field&query_place_id=ChIJZ2BK4tZ9bIcRMXTk0Rjpu1o
+usa_rx_93059_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Infinity_Park
+usa_rx_93059_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93059_prem,website,https://www.denverbarbariansrugby.com/
+usa_rx_93060_prem,"city, postcode, state",https://www.google.com/maps/search/?api=1&query=Cook%20Park&query_place_id=ChIJtWmM6zx9bIcRiPXu4AvbCxg
+usa_rx_93060_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/co/denver-county-08031/parks/cook-park-184827/
+usa_rx_93060_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93060_prem,website,https://www.harlequins.org/
+usa_rx_93061_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Frances%20Weisbart%20Jacobs%20Park&query_place_id=ChIJneF65bp9bIcRTKweoanYZG0
+usa_rx_93061_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93061_prem,website,https://www.denverhighlandersrfc.com/
+usa_rx_93063_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Wagner%20Park&query_place_id=559945
+usa_rx_93063_prem,"founded_date, founded_source, website",https://www.aspenrugby.com/about-us/
+usa_rx_93063_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93065_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Infinity%20Park%20Turf%20Field&query_place_id=ChIJZ2BK4tZ9bIcRMXTk0Rjpu1o
+usa_rx_93065_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Infinity_Park
+usa_rx_93065_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93065_prem,website,https://www.denverwaterdogs.com/
+usa_rx_93068_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Park%20City%20Sports%20Complex&query_place_id=ChIJ31CG_SITUocRPWFRDnCyHw4
+usa_rx_93068_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93071_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Sheridan%20Community%20Park&query_place_id=ChIJF05OXgKAbIcRqgbqGgIYEJ4
+usa_rx_93071_prem,"facebook, instagram",https://lnk.bio/littletonscotsrugbyclub
+usa_rx_93071_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93071_prem,website,https://www.littletonscotsrugby.com/mens-d4
+usa_rx_93073_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Greenbriar%20Park&query_place_id=ChIJMV1B_p1KaYcR-86FPZ-k7Ww
+usa_rx_93073_prem,"instagram, website",https://www.nocorugby.com/
+usa_rx_93073_prem,"latitude, location_source, longitude",https://www.theskilledpickle.com/courts/colorado/fort-collins/greenbriar-park
+usa_rx_93073_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2026.json
+usa_rx_93076_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Infinity%20Park%20Turf%20Field&query_place_id=ChIJZ2BK4tZ9bIcRMXTk0Rjpu1o
+usa_rx_93076_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/Infinity_Park
+usa_rx_93076_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_93083_prem,"city, state",https://www.beaumontca.gov/1294/Sports-Activities
+usa_rx_93087_prem,"city, state",https://www.fullertonrfc.com/
+usa_rx_93089_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Emerald%20Cove%20Park&query_place_id=27029140
+usa_rx_93089_prem,facebook,https://www.kcrugby.com/pdf/KCRFC%20Newsletter%20Aug%202012.pdf#page=7
+usa_rx_93089_prem,"latitude, location_source, longitude",https://recplanet.com/ca/bakersfield/emerald-cove-park
+usa_rx_93089_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/scrfu-socal-d1/2026.json
+usa_rx_93090_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=John%20Ferraro%20Athletic%20Fields&query_place_id=ChIJtZ8GuW7AwoARht7uqGj_rTk
+usa_rx_93090_prem,"facebook, instagram, website",https://rebellionrugby.org/playrugby/
+usa_rx_93090_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/scrfu-socal-d1/2026.json
+usa_rx_93091_prem,"city, state",https://www.larugby.com/teams/men
+usa_rx_93091_prem,"instagram, website",https://www.larugby.com/about
+usa_rx_93092_prem,"founded_date, founded_source, website",https://www.gurkharugby.com/about-us
+usa_rx_93098_prem,"city, state",https://www.pasadenarfc.com/page/show/3329891-club-by-laws
+usa_rx_93098_prem,"founded_date, founded_source, website",https://www.pasadenarfc.com/mensrugby
+usa_rx_93098_prem,instagram,https://xplorer.rugby/pasadena-rugby/contact
+usa_rx_93100_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Reid%20Park-Ruth%20H%20Lewis%20Center&query_place_id=ChIJ6ww34PCt3IARtOSCF8F5a74
+usa_rx_93100_prem,"facebook, instagram",https://linktr.ee/riversiderugbyfc
+usa_rx_93100_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/scrfu-socal-d1/2024.json
+usa_rx_93101_prem,"city, state",https://www.google.com/maps/search/?api=1&query=Robb%20Field%20Recreation%20Center&query_place_id=ChIJe0M4F2Sr3oARxtBFVWJRy9E; https://mapcarta.com/W366070012
+usa_rx_93101_prem,"latitude, location_source, longitude",https://mapcarta.com/W366070012
+usa_rx_93101_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Robb%20Field%20Recreation%20Center&query_place_id=ChIJe0M4F2Sr3oARxtBFVWJRy9E
+usa_rx_93101_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/scrfu-socal-d1/2024.json
+usa_rx_93101_prem,website,https://www.sdarmada.com/
+usa_rx_93102_prem,instagram,https://linktr.ee/sfvrugby
+usa_rx_93102_prem,website,https://www.sfvrugby.com/
+usa_rx_93103_prem,"city, founded_date, founded_source, state, website",https://slorugby.org/slo-mens-rugby
+usa_rx_93104_prem,"city, facebook, instagram, state, website",https://grunionrugby.com/
+usa_rx_93108_prem,"city, state",https://www.southlasoulrugby.com/photo_gallery/show/4556192
+usa_rx_93108_prem,"founded_date, founded_source, website",https://www.southlasoulrugby.com/
+usa_rx_93109_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Alta%20Murrieta%20Sports%20Park&query_place_id=27078475
+usa_rx_93109_prem,"latitude, longitude",https://www.anyplaceamerica.com/directory/ca/riverside-county-06065/parks/alta-murrieta-sports-park-1849571/
+usa_rx_93109_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/scrfu-socal-d1/2026.json
+usa_rx_93109_prem,website,https://www.mountainlionsrugby.com/mens
+usa_rx_93110_prem,"instagram, website",https://www.venturacountyrugbyclub.com/
+usa_rx_93112_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Owens%20Field%20Park&query_place_id=ChIJrZvHdcG7-IgRg8Sa87p2cYo
+usa_rx_93112_prem,"instagram, website",https://columbiarhinos.rugby/
+usa_rx_93112_prem,"latitude, location_source, longitude",https://www.dgcoursereview.com/courses/owens-field-park.914
+usa_rx_93112_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-carolinas/2027.json
+usa_rx_93113_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Phil%20Chacon%20Park&query_place_id=ChIJH1LM814KIocR6uPl_9vGANI
+usa_rx_93113_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93113_prem,website,https://www.abqrugby.org/
+usa_rx_93115_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Phil%20Chacon%20Park&query_place_id=ChIJH1LM814KIocR6uPl_9vGANI
+usa_rx_93115_prem,facebook,https://www.oneabqvolunteers.com/agency/detail/?agency_id=118906
+usa_rx_93115_prem,"founded_date, founded_source, website",https://www.brujosrugby.com/about-us
+usa_rx_93115_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93116_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Westside%20Sports%20Complex&query_place_id=28180821
+usa_rx_93116_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2025.json
+usa_rx_93116_prem,website,https://camelbackrugby.org/
+usa_rx_93117_prem,"city, state, website",https://www.elpasorugby.com/teams-1
+usa_rx_93119_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=South%20Campus%20Recreation%20Complex%20%E2%80%94%20NAU&query_place_id=ChIJgdkKjHmPLYcRuDwl1Nx2_4Y
+usa_rx_93119_prem,"founded_date, founded_source, website",https://www.northernarizonarugby.com/landsharks
+usa_rx_93119_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93123_prem,"city, stadium, state, venue_source",https://opensiderugby.com/club/251-phoenix
+usa_rx_93123_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/az/maricopa-county-04013/parks/royal-palm-park-14991/
+usa_rx_93123_prem,"postcode, street_address",https://www.google.com/maps/search/?api=1&query=Royal%20Palm%20Park&query_place_id=28172817
+usa_rx_93123_prem,website,https://www.phoenixrugby.com/
+usa_rx_93124_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Monterey%20Park&query_place_id=27013224
+usa_rx_93124_prem,"facebook, instagram, website",https://www.phoenixstorm.org/
+usa_rx_93124_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93126_prem,"city, state",https://thunderbirdrugby.wordpress.com/tag/prescott/
+usa_rx_93127_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lehi%20Sports%20Park&query_place_id=ChIJ8f4jqeunK4cRsolpu-ZP1U0
+usa_rx_93127_prem,"latitude, longitude",https://www.mesaaz.gov/Activities-Culture/Parks-Recreation-and-Community-Facilities/Parks-Facilities/Lehi-Sports-Park
+usa_rx_93127_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93129_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Santa%20Fe%20Youth%20Rugby%20Fields&query_place_id=ChIJMWMO2P9dGIcRa1qat_NIuUo
+usa_rx_93129_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93129_prem,website,https://www.santafelossantos.com/
+usa_rx_93130_prem,"city, state",https://www.scottsdaleazrugby.com/schedule
+usa_rx_93130_prem,"facebook, instagram",https://linktr.ee/Scottsdale_Rugby_Club
+usa_rx_93130_prem,"latitude, location_source, longitude",https://www.geonames.org/5316520/sweetwater-park.html
+usa_rx_93130_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93131_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Tempe%20Sports%20Complex&query_place_id=ChIJlzjODoAGK4cRgUWAME5DSEw
+usa_rx_93131_prem,"facebook, founded_date, founded_source, instagram, website",https://www.temperugby.com/
+usa_rx_93131_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93133_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Estevan%20Park&query_place_id=ChIJcSf7kTxx1oYRPuKNnq-szY8
+usa_rx_93133_prem,"founded_date, founded_source, website",https://www.tucsonplayrugby.com/tucson-magpies-rfc
+usa_rx_93133_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93134_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Charlie%20Frias%20Park&query_place_id=27025126
+usa_rx_93134_prem,"latitude, location_source, longitude",https://opendatany.com/place.php?id=ChIJAeBvNI3GyIAR0qZqJjAeg10
+usa_rx_93134_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json
+usa_rx_93134_prem,website,https://www.lvirishrfc.com/
+usa_rx_93136_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Brooks%20Park&query_place_id=ChIJB9-nlJT1XIYR7bb-eQCqZ30
+usa_rx_93136_prem,"facebook, instagram, website",https://alamocityrugby.com/
+usa_rx_93136_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/tx/bexar-county-48029/parks/brooks-park-1376940/
+usa_rx_93136_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json
+usa_rx_93137_prem,website,https://alliancerugbyclub.org/
+usa_rx_93138_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Burr%20Field&query_place_id=28186777
+usa_rx_93138_prem,"facebook, founded_date, founded_source, instagram, website",https://austinrugby.com/
+usa_rx_93138_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/tx/travis-county-48453/parks/burr-field-2027500/
+usa_rx_93138_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json
+usa_rx_93139_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Huns%20Rugby%20Ranch&query_place_id=ChIJZYH2lq23RIYRsANFIhXt1r0
+usa_rx_93139_prem,"founded_date, founded_source, website",https://www.hunsrugby.com/
+usa_rx_93139_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json
+usa_rx_93141_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Walter%20Hall%20Park&query_place_id=8470109
+usa_rx_93141_prem,"founded_date, founded_source, website",https://www.bayarearugby.com/
+usa_rx_93141_prem,"latitude, location_source, longitude",https://www.athleteguild.com/route/league-city-tx/walter-hall-park-1k
+usa_rx_93141_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2025.json
+usa_rx_93142_prem,"city, state",https://corpuschristicrabs.com/7s
+usa_rx_93142_prem,"facebook, instagram, website",https://corpuschristicrabs.com/contact
+usa_rx_93143_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=The%20Rugby%20Garden&query_place_id=ChIJB-VtzgkDTIYRwKqsab49kgA
+usa_rx_93143_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json
+usa_rx_93143_prem,website,https://www.darc-rugby.com/dallasrugby
+usa_rx_93144_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Glencoe%20Park&query_place_id=ChIJ59R52RafToYRRbwQaQXu62w
+usa_rx_93144_prem,facebook,https://rugbydome.com/dallas-harlequins-rugby-club-the-texas-quins/
+usa_rx_93144_prem,"latitude, location_source, longitude",https://www.itouchmap.com/?d=2028252&f=park&s=TX
+usa_rx_93144_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json
+usa_rx_93145_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Lake%20Highlands%20Park&query_place_id=28183430
+usa_rx_93145_prem,facebook,https://rugbydome.com/dallas-reds-a-big-texas-rugby-club/
+usa_rx_93145_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json
+usa_rx_93145_prem,website,https://dallasrugby.org/dallas-men/
+usa_rx_93147_prem,"city, state",https://www.dentonrugbyclub.com/contact.html
+usa_rx_93147_prem,"facebook, website",https://www.dentonrugbyclub.com/home_bu.html
+usa_rx_93149_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Harmon%20Field%20Park&query_place_id=28185521
+usa_rx_93149_prem,instagram,https://www.fortworthrugbyclub.com/schedule
+usa_rx_93149_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/tx/tarrant-county-48439/parks/harmon-field-park-2029183/
+usa_rx_93149_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json
+usa_rx_93149_prem,website,https://www.fortworthrugbyclub.com/
+usa_rx_93150_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Sandhill%20Crane%20Soccer%20Complex&query_place_id=ChIJg5bR8qKcP4YR0yUaIcGpnOo
+usa_rx_93150_prem,"latitude, location_source, longitude",https://www.texassoccerfields.com/fields/field-detail.php?fid=2147483825
+usa_rx_93150_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json
+usa_rx_93151_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Prairie%20Park&query_place_id=ChIJU8W2rVSEToYRhTIjWa3cQA8
+usa_rx_93151_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2024.json
+usa_rx_93152_prem,"city, state",https://www.arrowsrugby.com/teams/
+usa_rx_93152_prem,"facebook, instagram, website",https://www.arrowsrugby.com/
+usa_rx_93153_prem,"city, state",https://www.houston.rugby/teams.html
+usa_rx_93153_prem,facebook,https://rugbydome.com/houston-athletic-rugby-club-harc-in-texas/
+usa_rx_93153_prem,"founded_date, founded_source, website",https://www.houston.rugby/about-us.html
+usa_rx_93154_prem,"city, state",https://www.americanosports.com/guides/best-rugby-in-texas/
+usa_rx_93155_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=River%20Grove%20Park&query_place_id=27058660
+usa_rx_93155_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/tx/harris-county-48201/parks/river-grove-park-2029447/
+usa_rx_93155_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2023.json
+usa_rx_93156_prem,"city, state, website",https://www.lascolinasrugbyfootballclub.com/
+usa_rx_93157_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Greater%20Little%20Rock%20Rugby%20Complex&query_place_id=ChIJZXtfvKqx0ocRO-Pu977TvdE
+usa_rx_93157_prem,"facebook, website",https://www.littlerockrugby.com/
+usa_rx_93157_prem,instagram,https://linktr.ee/arrugbyfoundation
+usa_rx_93157_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json
+usa_rx_93160_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Westside%20Park%20and%20Field&query_place_id=27038610
+usa_rx_93160_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2025.json
+usa_rx_93160_prem,website,https://mcallenrugby.com/
+usa_rx_93161_prem,"city, state",https://www.okcrusaders.com/home
+usa_rx_93161_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json
+usa_rx_93163_prem,"city, state",https://www.littlerockrugby.com/
+usa_rx_93163_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2023.json
+usa_rx_93166_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Sabercats%20Stadium%20&query_place_id=uSwcylxLSkdLqG6AEVm-IQ
+usa_rx_93166_prem,"latitude, location_source, longitude",https://en.wikipedia.org/wiki/SaberCats_Stadium
+usa_rx_93166_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2023.json
+usa_rx_93168_prem,"city, state",https://www.sanantoniorugby.com/partnerships
+usa_rx_93168_prem,"facebook, instagram",https://solo.to/sanantoniorugby
+usa_rx_93168_prem,website,https://www.sanantoniorugby.com/
+usa_rx_93169_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=A%20C%20Steere%20Park&query_place_id=10253824
+usa_rx_93169_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json
+usa_rx_93169_prem,website,https://shreveportrugby.wordpress.com/
+usa_rx_93170_prem,"city, founded_date, founded_source, state, website",https://www.westhoustonrugby.com/about
+usa_rx_93171_prem,"city, location_source, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Alden%20Bridge%20Sports%20Park&query_place_id=ChIJQYNP8r8wR4YRwTZp4VlFOWo
+usa_rx_93171_prem,facebook,https://www.chron.com/neighborhood/woodlands/sports/article/RUGBY-The-Woodlands-Rugby-Club-to-host-two-9695334.php
+usa_rx_93171_prem,"founded_date, founded_source, website",https://woodlandsrugby.com/
+usa_rx_93171_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json
+usa_rx_9900021_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Ahtanum%20Youth%20Activities%20Park&query_place_id=15246929
+usa_rx_9900021_prem,instagram,https://linktr.ee/yakimarugby
+usa_rx_9900021_prem,"latitude, location_source, longitude",https://www.geonames.org/5785368/ahtanum-youth-county-park.html
+usa_rx_9900021_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2026.json
+usa_rx_9900192_prem,"founded_date, founded_source, website",https://www.rocktownrfc.com/about-1
+usa_rx_9900264_prem,"city, state, website",https://www.laredorugbyclub.com/
+usa_rx_9900272_prem,"city, state",https://redhawksrugby.com/why-redhawks.html
+usa_rx_9900312_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Akron%20Rugby&query_place_id=ChIJx1Klja_WMIgRJXGKsSZR288
+usa_rx_9900312_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_9900687_prem,"city, state",https://opensiderugby.com/team/269-northside-geese-md4?szn=2027
+usa_rx_9900821_prem,"city, location_source, postcode, state, street_address, website",https://scalliwagsrugbyclub.my.canva.site/
+usa_rx_9900821_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json
+usa_rx_9900857_prem,"city, postcode, state, street_address",https://www.google.com/maps/search/?api=1&query=Mitchell%20Field&query_place_id=ChIJKYj1jmGuPIgRMPTVnTzVgwY
+usa_rx_9900857_prem,"latitude, location_source, longitude",https://www.anyplaceamerica.com/directory/mi/washtenaw-county-26161/parks/mitchell-field-2647589/
+usa_rx_9900857_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+usa_rx_9900857_prem,website,https://www.washtenawrugby.com/home
+usa_rx_9900858_prem,"city, location_source, postcode, state",https://www.google.com/maps/search/?api=1&query=Nashotah%20Park&query_place_id=ChIJadUt6HW0BYgR8tA1DN0ENKE
+usa_rx_9900858_prem,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json
+belmont_shore_xv2,"city, facebook, state, website",Club contact or base from belmont_shore_prem
+charlotte_xv2,"city, facebook, instagram, state, website",Club contact or base from charlotte_prem
+chicago_blaze_xv2,"city, facebook, instagram, state, website",Club contact or base from chicago_blaze_prem
+chicago_blaze_xv2,"location_source, postcode, street_address",Shared venue with chicago_blaze_prem
+chicago_blaze_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L133
+chicago_griffins_xv2,"city, facebook, instagram, state, website",Club contact or base from chicago_griffins_prem
+chicago_griffins_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with chicago_griffins_prem
+chicago_griffins_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L265
+chicago_lions_xv2,"city, facebook, instagram, state, website",Club contact or base from chicago_lions_prem
+chicago_lions_xv2,"location_source, postcode, street_address",Shared venue with chicago_lions_prem
+chicago_lions_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L219
+cincinnati_wolfhounds_xv2,"city, facebook, instagram, state, website",Club contact or base from cincinnati_wolfhounds_prem
+detroit_tradesmen_xv2,"city, facebook, instagram, state, website",Club contact or base from detroit_tradesmen_prem
+detroit_tradesmen_xv2,"latitude, location_source, longitude, postcode, street_address, suburb",Shared venue with detroit_tradesmen_prem
+detroit_tradesmen_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L232
+eagle_rock_xv2,"city, instagram, state, website",Club contact or base from eagle_rock_prem
+east_palo_alto_xv2,"city, state, website",Club contact or base from east_palo_alto_prem
+indianapolis_impalas_xv2,"city, facebook, instagram, state, website",Club contact or base from indianapolis_impalas_prem
+kansas_city_blues_xv2,"city, facebook, instagram, state, website",Club contact or base from kansas_city_blues_prem
+kansas_city_blues_xv2,"location_source, postcode, street_address",Shared venue with kansas_city_blues_prem
+kansas_city_blues_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2024.json#L43
+life_west_xv2,"city, facebook, state, website",Club contact or base from life_west_prem
+metropolis_xv2,"city, state, website",Club contact or base from metropolis_prem
+metropolis_xv2,"location_source, postcode, street_address",Shared venue with metropolis_prem
+metropolis_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L174
+miami_tridents_xv2,"city, facebook, instagram, state, website",Club contact or base from miami_tridents_prem
+miami_tridents_xv2,"location_source, postcode, street_address",Shared venue with miami_tridents_prem
+miami_tridents_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2023.json#L14
+mystic_river_xv2,"city, state, website",Club contact or base from mystic_river_prem
+mystic_river_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with mystic_river_prem
+mystic_river_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2024.json#L54
+nyac_xv2,"city, state, website",Club contact or base from nyac_prem
+nyac_xv2,"latitude, location_source, longitude, postcode, suburb",Shared venue with nyac_prem
+nyac_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json#L138
+old_aztecs_xv2,"city, instagram, state, website",Club contact or base from old_aztecs_prem
+old_blue_xv2,"city, instagram, state, website",Club contact or base from old_blue_prem
+old_blue_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with old_blue_prem
+old_blue_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json#L137
+olympic_club_xv2,"city, state",Club contact or base from olympic_club_prem
+ombac_xv2,"city, facebook, instagram, state, website",Club contact or base from ombac_prem
+orsu_jesters_xv2,"city, state, website",Club contact or base from orsu_jesters_prem
+pittsburgh_forge_xv2,"city, facebook, instagram, state, website",Club contact or base from pittsburgh_forge_prem
+pittsburgh_forge_xv2,"location_source, postcode",Shared venue with pittsburgh_forge_prem
+pittsburgh_forge_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L216
+sacramento_xv2,"city, state, website",Club contact or base from sacramento_prem
+san_jose_xv2,"city, facebook, instagram, state, website",Club contact or base from san_jose_prem
+santa_monica_xv2,"city, facebook, state, website",Club contact or base from santa_monica_prem
+santa_rosa_xv2,"city, facebook, state, website",Club contact or base from santa_rosa_prem
+silicon_valley_xv2,"city, facebook, state, website",Club contact or base from silicon_valley_prem
+st_louis_bombers_xv2,"city, state, website",Club contact or base from st_louis_bombers_prem
+st_louis_bombers_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with st_louis_bombers_prem
+st_louis_bombers_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json#L28
+usa_rx_105192_xv2,"city, instagram, state, website",Club contact or base from usa_rx_105192_prem
+usa_rx_91052_xv2,"city, state, website",Club contact or base from usa_rx_91052_prem
+usa_rx_91057_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91057_prem
+usa_rx_91057_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91057_prem
+usa_rx_91057_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L62
+usa_rx_91061_xv2,"city, state, website",Club contact or base from usa_rx_91061_prem
+usa_rx_91061_xv2,"location_source, postcode",Shared venue with usa_rx_91061_prem
+usa_rx_91061_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L48
+usa_rx_91063_xv2,"city, state",Club contact or base from usa_rx_91063_prem
+usa_rx_91063_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91063_prem
+usa_rx_91063_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L120
+usa_rx_91064_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91064_prem
+usa_rx_91064_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91064_prem
+usa_rx_91064_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L126
+usa_rx_91070_xv2,"city, state, website",Club contact or base from usa_rx_91070_prem
+usa_rx_91070_xv2,"latitude, location_source, longitude, postcode",Shared venue with usa_rx_91070_prem
+usa_rx_91070_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L262
+usa_rx_91075_xv2,"city, state, website",Club contact or base from usa_rx_91075_prem
+usa_rx_91075_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91075_prem
+usa_rx_91075_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L230
+usa_rx_91079_xv2,"city, state",Club contact or base from usa_rx_91079_prem
+usa_rx_91082_xv2,"city, state",Club contact or base from usa_rx_91082_prem
+usa_rx_91086_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91086_prem
+usa_rx_91086_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91086_prem
+usa_rx_91086_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L275
+usa_rx_91095_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91095_prem
+usa_rx_91099_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91099_prem
+usa_rx_91099_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91099_prem
+usa_rx_91099_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L187
+usa_rx_91113_xv2,"city, state, website",Club contact or base from usa_rx_91113_prem
+usa_rx_91113_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L34
+usa_rx_91125_xv2,"city, state, website",Club contact or base from usa_rx_91125_prem
+usa_rx_91125_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91125_prem
+usa_rx_91125_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2024.json#L195
+usa_rx_91127_xv2,"city, state, website",Club contact or base from usa_rx_91127_prem
+usa_rx_91131_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91131_prem
+usa_rx_91131_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91131_prem
+usa_rx_91131_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L199
+usa_rx_91134_xv2,"city, instagram, state, website",Club contact or base from usa_rx_91134_prem
+usa_rx_91134_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91134_prem
+usa_rx_91134_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L32
+usa_rx_91138_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91138_prem
+usa_rx_91141_xv2,"city, state, website",Club contact or base from usa_rx_91141_prem
+usa_rx_91143_xv2,"city, state",Club contact or base from usa_rx_91143_prem
+usa_rx_91148_xv2,"city, state, website",Club contact or base from usa_rx_91148_prem
+usa_rx_91148_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91148_prem
+usa_rx_91148_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L261
+usa_rx_91151_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91151_prem
+usa_rx_91151_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91151_prem
+usa_rx_91151_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L221
+usa_rx_91160_xv2,"city, state, website",Club contact or base from usa_rx_91160_prem
+usa_rx_91160_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91160_prem
+usa_rx_91160_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L208
+usa_rx_91188_xv2,"city, state, website",Club contact or base from usa_rx_91188_prem
+usa_rx_91188_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91188_prem
+usa_rx_91188_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json#L73
+usa_rx_91189_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91189_prem
+usa_rx_91189_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91189_prem
+usa_rx_91189_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json#L64
+usa_rx_91202_xv2,"city, state",Club contact or base from usa_rx_91202_prem
+usa_rx_91203_xv2,"city, state",Club contact or base from usa_rx_91203_prem
+usa_rx_91203_xv2,"location_source, postcode",Shared venue with usa_rx_91203_prem
+usa_rx_91203_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-new-england/2027.json#L75
+usa_rx_91212_xv2,"city, instagram, state, website",Club contact or base from usa_rx_91212_prem
+usa_rx_91227_xv2,facebook,Club contact or base from usa_rx_91227_prem
+usa_rx_91246_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91246_prem
+usa_rx_91254_xv2,"city, instagram, state, website",Club contact or base from usa_rx_91254_prem
+usa_rx_91254_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91254_prem
+usa_rx_91254_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-capital/2027.json#L34
+usa_rx_91259_xv2,"city, facebook, state, website",Club contact or base from usa_rx_91259_prem
+usa_rx_91259_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91259_prem
+usa_rx_91259_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-capital/2023.json#L99
+usa_rx_91261_xv2,"city, state, website",Club contact or base from usa_rx_91261_prem
+usa_rx_91267_xv2,"facebook, instagram, website",Club contact or base from usa_rx_91267_prem
+usa_rx_91268_xv2,website,Club contact or base from usa_rx_91268_prem
+usa_rx_91269_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91269_prem
+usa_rx_91273_xv2,"city, facebook, state, website",Club contact or base from usa_rx_91273_prem
+usa_rx_91275_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91275_prem
+usa_rx_91278_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91278_prem
+usa_rx_91280_xv2,"city, state, website",Club contact or base from usa_rx_91280_prem
+usa_rx_91282_xv2,"city, state, website",Club contact or base from usa_rx_91282_prem
+usa_rx_91284_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91284_prem
+usa_rx_91290_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91290_prem
+usa_rx_91292_xv2,"city, state",Club contact or base from usa_rx_91292_prem
+usa_rx_91292_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91292_prem
+usa_rx_91292_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2027.json#L12
+usa_rx_91304_xv2,"city, state",Club contact or base from usa_rx_91304_prem
+usa_rx_91308_xv2,"city, state, website",Club contact or base from usa_rx_91308_prem
+usa_rx_91308_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91308_prem
+usa_rx_91308_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json#L128
+usa_rx_91315_xv2,"city, state, website",Club contact or base from usa_rx_91315_prem
+usa_rx_91320_xv2,"city, state, website",Club contact or base from usa_rx_91320_prem
+usa_rx_91320_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91320_prem
+usa_rx_91320_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json#L15
+usa_rx_91323_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91323_prem
+usa_rx_91334_xv2,"city, instagram, state, website",Club contact or base from usa_rx_91334_prem
+usa_rx_91334_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91334_prem
+usa_rx_91334_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2026.json#L36
+usa_rx_91340_xv2,"city, facebook, state, website",Club contact or base from usa_rx_91340_prem
+usa_rx_91365_xv2,"city, instagram, state, website",Club contact or base from usa_rx_91365_prem
+usa_rx_91365_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91365_prem
+usa_rx_91365_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2027.json#L49
+usa_rx_91369_xv2,"city, state, website",Club contact or base from usa_rx_91369_prem
+usa_rx_91372_xv2,"city, state",Club contact or base from usa_rx_91372_prem
+usa_rx_91373_xv2,"city, state, website",Club contact or base from usa_rx_91373_prem
+usa_rx_91373_xv2,"latitude, location_source, longitude, postcode",Shared venue with usa_rx_91373_prem
+usa_rx_91373_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-eastern-pennsylvania/2024.json#L62
+usa_rx_91375_xv2,"city, state",Club contact or base from usa_rx_91375_prem
+usa_rx_91378_xv2,"city, state, website",Club contact or base from usa_rx_91378_prem
+usa_rx_91379_xv2,"facebook, instagram, website",Club contact or base from usa_rx_91379_prem
+usa_rx_91384_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91384_prem
+usa_rx_91384_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91384_prem
+usa_rx_91384_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2025.json#L77
+usa_rx_91389_xv2,"city, instagram, state",Club contact or base from usa_rx_91389_prem
+usa_rx_91389_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_91389_prem
+usa_rx_91389_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2026.json#L54
+usa_rx_91392_xv2,"city, state",Club contact or base from usa_rx_91392_prem
+usa_rx_91396_xv2,"city, facebook, state, website",Club contact or base from usa_rx_91396_prem
+usa_rx_91401_xv2,"city, facebook, state",Club contact or base from usa_rx_91401_prem
+usa_rx_91401_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91401_prem
+usa_rx_91401_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-florida/2025.json#L65
+usa_rx_91408_xv2,"city, state",Club contact or base from usa_rx_91408_prem
+usa_rx_91410_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91410_prem
+usa_rx_91422_xv2,"city, state, website",Club contact or base from usa_rx_91422_prem
+usa_rx_91422_xv2,"latitude, location_source, longitude, postcode",Shared venue with usa_rx_91422_prem
+usa_rx_91422_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-mid-america/2027.json#L21
+usa_rx_91446_xv2,"city, state, website",Club contact or base from usa_rx_91446_prem
+usa_rx_91446_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91446_prem
+usa_rx_91446_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2025.json#L34
+usa_rx_91471_xv2,"city, state, website",Club contact or base from usa_rx_91471_prem
+usa_rx_91471_xv2,"latitude, location_source, longitude",Shared venue with usa_rx_91471_prem
+usa_rx_91471_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-true-south/2024.json#L41
+usa_rx_91491_xv2,"city, state, website",Club contact or base from usa_rx_91491_prem
+usa_rx_91491_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91491_prem
+usa_rx_91491_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2027.json#L12
+usa_rx_91494_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91494_prem
+usa_rx_91494_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_91494_prem
+usa_rx_91494_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/pnw-rugby-premiership/2026.json#L66
+usa_rx_93051_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93051_prem
+usa_rx_93051_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_93051_prem
+usa_rx_93051_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2025.json#L51
+usa_rx_93056_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93056_prem
+usa_rx_93056_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93056_prem
+usa_rx_93056_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json#L46
+usa_rx_93059_xv2,"city, state, website",Club contact or base from usa_rx_93059_prem
+usa_rx_93059_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93059_prem
+usa_rx_93059_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2025.json#L54
+usa_rx_93065_xv2,"city, state, website",Club contact or base from usa_rx_93065_prem
+usa_rx_93065_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93065_prem
+usa_rx_93065_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json#L44
+usa_rx_93071_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93071_prem
+usa_rx_93071_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_93071_prem
+usa_rx_93071_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json#L38
+usa_rx_93073_xv2,"city, instagram, state, website",Club contact or base from usa_rx_93073_prem
+usa_rx_93076_xv2,"city, state",Club contact or base from usa_rx_93076_prem
+usa_rx_93076_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93076_prem
+usa_rx_93076_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-rocky-mountain/2027.json#L20
+usa_rx_93112_xv2,"city, instagram, state, website",Club contact or base from usa_rx_93112_prem
+usa_rx_93130_xv2,"city, facebook, instagram, state",Club contact or base from usa_rx_93130_prem
+usa_rx_93130_xv2,"latitude, location_source, longitude",Shared venue with usa_rx_93130_prem
+usa_rx_93130_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-southwest/2026.json#L22
+usa_rx_93134_xv2,"city, state, website",Club contact or base from usa_rx_93134_prem
+usa_rx_93138_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93138_prem
+usa_rx_93138_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93138_prem
+usa_rx_93138_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json#L159
+usa_rx_93139_xv2,"city, state, website",Club contact or base from usa_rx_93139_prem
+usa_rx_93139_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_93139_prem
+usa_rx_93139_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json#L41
+usa_rx_93141_xv2,"city, state, website",Club contact or base from usa_rx_93141_prem
+usa_rx_93143_xv2,"city, state, website",Club contact or base from usa_rx_93143_prem
+usa_rx_93144_xv2,"city, facebook, state",Club contact or base from usa_rx_93144_prem
+usa_rx_93144_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93144_prem
+usa_rx_93144_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json#L26
+usa_rx_93145_xv2,"city, facebook, state, website",Club contact or base from usa_rx_93145_prem
+usa_rx_93145_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_93145_prem
+usa_rx_93145_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json#L139
+usa_rx_93149_xv2,"city, instagram, state, website",Club contact or base from usa_rx_93149_prem
+usa_rx_93149_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93149_prem
+usa_rx_93149_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json#L9
+usa_rx_93151_xv2,"city, state",Club contact or base from usa_rx_93151_prem
+usa_rx_93152_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93152_prem
+usa_rx_93153_xv2,"city, facebook, state, website",Club contact or base from usa_rx_93153_prem
+usa_rx_93154_xv2,"city, state",Club contact or base from usa_rx_93154_prem
+usa_rx_93166_xv2,"city, state",Club contact or base from usa_rx_93166_prem
+usa_rx_93166_xv2,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93166_prem
+usa_rx_93166_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2024.json#L77
+usa_rx_93168_xv2,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93168_prem
+usa_rx_93171_xv2,"city, facebook, state, website",Club contact or base from usa_rx_93171_prem
+usa_rx_93171_xv2,"location_source, postcode, street_address",Shared venue with usa_rx_93171_prem
+usa_rx_93171_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json#L2
+usa_rx_9900312_xv2,"city, state",Club contact or base from usa_rx_9900312_prem
+usa_rx_9900312_xv2,"location_source, postcode",Shared venue with usa_rx_9900312_prem
+usa_rx_9900312_xv2,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L202
+white_plains_xv2,"city, facebook, instagram, state, website",Club contact or base from white_plains_prem
+chicago_griffins_xv3,"city, facebook, instagram, state, website",Club contact or base from chicago_griffins_prem
+chicago_griffins_xv3,"latitude, location_source, longitude, postcode, street_address",Shared venue with chicago_griffins_prem
+chicago_griffins_xv3,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2026.json#L91
+pittsburgh_forge_xv3,"city, facebook, instagram, state, website",Club contact or base from pittsburgh_forge_prem
+pittsburgh_forge_xv3,"location_source, postcode",Shared venue with pittsburgh_forge_prem
+pittsburgh_forge_xv3,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/mwru-mens-premiership/2027.json#L103
+san_jose_xv3,"city, facebook, instagram, state, website",Club contact or base from san_jose_prem
+silicon_valley_xv3,"city, facebook, state, website",Club contact or base from silicon_valley_prem
+usa_rx_91113_xv3,"city, state, website",Club contact or base from usa_rx_91113_prem
+usa_rx_91308_xv3,"city, state, website",Club contact or base from usa_rx_91308_prem
+usa_rx_91308_xv3,"location_source, postcode, street_address",Shared venue with usa_rx_91308_prem
+usa_rx_91308_xv3,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-empire/2026.json#L100
+usa_rx_93138_xv3,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93138_prem
+usa_rx_93138_xv3,"latitude, location_source, longitude, postcode, street_address",Shared venue with usa_rx_93138_prem
+usa_rx_93138_xv3,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json#L157
+usa_rx_93139_xv3,"city, state, website",Club contact or base from usa_rx_93139_prem
+usa_rx_93139_xv3,"location_source, postcode, street_address",Shared venue with usa_rx_93139_prem
+usa_rx_93139_xv3,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2027.json#L11
+usa_rx_93145_xv3,"city, facebook, state, website",Club contact or base from usa_rx_93145_prem
+usa_rx_93145_xv3,"location_source, postcode, street_address",Shared venue with usa_rx_93145_prem
+usa_rx_93145_xv3,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2026.json#L134
+usa_rx_93138_xv4,"city, facebook, instagram, state, website",Club contact or base from usa_rx_93138_prem
+usa_rx_93145_xv4,"city, facebook, state, website",Club contact or base from usa_rx_93145_prem
+usa_rx_93145_xv4,"location_source, postcode, street_address",Shared venue with usa_rx_93145_prem
+usa_rx_93145_xv4,"stadium, venue_source",https://github.com/Valor-rich/club-rugby/blob/main/data/matches/usa-club-texas/2025.json#L145
+washington_state_uni,"facebook, instagram",https://linktr.ee/wsu_rugby
+ubc_uni,instagram,https://linktr.ee/ubcmrugby
+ubc_uni,website,https://gothunderbirds.ca/sports/mens-rugby
+california_development_uni,website,Club contact or base from california_uni
+michigan_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from michigan_uni
+bowling_green_xv2_uni,"city, instagram, state, website",Club contact or base from bowling_green_uni
+notre_dame_xv2_uni,"city, state, website",Club contact or base from notre_dame_uni
+western_michigan_xv2_uni,"city, state, website",Club contact or base from western_michigan_uni
+illinois_xv2_uni,"city, instagram, state, website",Club contact or base from illinois_uni
+michigan_state_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from michigan_state_uni
+ohio_state_xv2_uni,"city, instagram, state, website",Club contact or base from ohio_state_uni
+wisconsin_xv2_uni,"city, state, website",Club contact or base from wisconsin_uni
+hillsdale_uni,website,https://studentlife.hillsdale.edu/club-rugby
+hillsdale_xv2_uni,"city, state, website",Club contact or base from hillsdale_uni
+cincinnati_xv2_uni,"city, state, website",Club contact or base from cincinnati_uni
+maryland_xv2_uni,"city, state",Club contact or base from maryland_uni
+bowling_green_xv3_uni,"city, instagram, state, website",Club contact or base from bowling_green_uni
+indiana_xv2_uni,"city, instagram, state, website",Club contact or base from indiana_uni
+purdue_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from purdue_uni
+minnesota_xv2_uni,"city, instagram, state, website",Club contact or base from minnesota_uni
+central_michigan_xv2_uni,"city, state",Club contact or base from central_michigan_uni
+lindenwood_xv2_uni,"city, facebook, state, website",Club contact or base from lindenwood_uni
+wilfrid_laurier_uni,"city, state",https://laurierathletics.com/sports/2021/6/24/65_132690173719120850.aspx
+wilfrid_laurier_uni,website,https://laurierathletics.com/sports/mens-rugby
+oakland_uni,"city, state",https://www.schoolandcollegelistings.com/US/Rochester/16479682578/Oakland-University
+eastern_michigan_uni,"city, state",https://mapcarta.com/W93672039
+davenport_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from davenport_uni
+john_carroll_uni,"city, state",https://web3.ncaa.org/directory/orgDetail?id=320
+michigan_xv3_uni,"city, facebook, instagram, state, website",Club contact or base from michigan_uni
+iowa_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from iowa_uni
+humber_uni,"city, state",https://www.prepsportswear.com/college/ca/ontario/toronto/humber-college-hawks?schoolid=2776240
+spring_arbor_uni,"city, state",https://www.monsterpreps.com/colleges/spring-arbor-university.htm
+wheeling_xv2_uni,"city, facebook, state, website",Club contact or base from wheeling_uni
+oakland_xv2_uni,"city, state",Club contact or base from oakland_uni
+air_force_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from air_force_uni
+miami_ohio_xv2_uni,"city, state, website",Club contact or base from miami_ohio_uni
+grand_valley_state_xv2_uni,"city, state, website",Club contact or base from grand_valley_state_uni
+pittsburgh_uni,"founded_date, founded_source, website",https://pittmensrugbyclub.com/our-club
+hope_uni,"city, state",https://www.monsterpreps.com/colleges/hope-college.htm
+ferris_state_xv2_uni,"city, facebook, instagram, state, website",Club contact or base from ferris_state_uni
+saint_johns_mn_uni,instagram,https://hometeamrecruiting.com/colleges/saint-johns-university/mens-rugby
+saint_johns_mn_uni,website,https://www.csbsju.edu/sju-club-sports/sju-rugby/
+ohio_university_uni,facebook,https://ohiourugby.wordpress.com/
+ohio_university_uni,"founded_date, founded_source, website",https://ohio.campuslabs.com/engage/organization/ohio-university-mens-club-rugby
+ohio_northern_uni,"city, state",https://www.onu.edu/about/onu-glance
+slippery_rock_uni,"city, state",https://www.slipperyrockuniversityrugbyclub.org/schedule
+slippery_rock_uni,"facebook, instagram",https://ncr.rugby/clubs/slippery-rock-university-men/
+slippery_rock_uni,website,https://www.slipperyrockuniversityrugbyclub.org/
+ball_state_uni,"city, state",https://www.monsterpreps.com/colleges/ball-state-university.htm
+northern_michigan_xv2_uni,"city, facebook, state, website",Club contact or base from northern_michigan_uni
+san_fernando_valley_prem,"founded_date, founded_source, website",https://www.sfvrugby.com/about
+sarnia_saints_prem,"city, state",https://sarniarugby.com/contact/
+sarnia_saints_prem,facebook,https://www.rugbyontario.com/clubprofile/55801/?competition_id=200540&team_id=340687
+sarnia_saints_prem,website,https://sarniarugby.com/men/
+towson_uni,instagram,https://linktr.ee/tumensclubrugby
+michigan_historical_xv2,"city, state, website",Club contact or base from michigan_historical_prem
+usa_rx_91105_xv2,"city, facebook, state, website",Club contact or base from usa_rx_91105_prem
+michigan_historical_xv3,"city, state, website",Club contact or base from michigan_historical_prem
+usa_rx_91105_xv3,"city, facebook, state, website",Club contact or base from usa_rx_91105_prem
+usa_rx_91127_xv3,"city, state, website",Club contact or base from usa_rx_91127_prem
+lawrence_tech_uni,"city, state",https://ltu.edu/about/campus-map/
+usa_rx_91133_xv2,"city, state, website",Club contact or base from usa_rx_91133_prem
+southside_irish_prem,"city, state",https://www.taxexemptworld.com/organization.asp?tn=3255249
+southside_irish_prem,website,https://ssirugby.com/
+usa_rx_91104_xv2,"city, state, website",Club contact or base from usa_rx_91104_prem
+notre_dame_xv3_uni,"city, state, website",Club contact or base from notre_dame_uni
+sarnia_saints_xv2,"city, facebook, state, website",Club contact or base from sarnia_saints_prem
+southside_irish_xv2,"city, state, website",Club contact or base from southside_irish_prem
+toronto_saracens_prem,"city, state",https://www.torontosaracens.com/teams/
+toronto_saracens_prem,website,https://www.torontosaracens.com/
+toronto_saracens_xv2,"city, state, website",Club contact or base from toronto_saracens_prem
+cincinnati_xv3_uni,"city, state, website",Club contact or base from cincinnati_uni
+michigan_historical_xv4,"city, state, website",Club contact or base from michigan_historical_prem
+notre_dame_xv4_uni,"city, state, website",Club contact or base from notre_dame_uni
+scioto_valley_prem,"city, state",https://www.localgymsandfitness.com/US/Obetz/1440702992856790/The-Columbus-Rugby-Club
+ohio_state_xv3_uni,"city, instagram, state, website",Club contact or base from ohio_state_uni
+northwestern_xv2_uni,"city, state",Club contact or base from northwestern_uni
+usa_rx_91102_xv2,"city, facebook, state, website",Club contact or base from usa_rx_91102_prem
+usa_rx_91107_xv3,"city, state, website",Club contact or base from usa_rx_91107_prem
+chicago_lions_xv3,"city, facebook, instagram, state, website",Club contact or base from chicago_lions_prem
+detroit_tradesmen_xv3,"city, facebook, instagram, state, website",Club contact or base from detroit_tradesmen_prem
+victoria_uni,"city, state",https://govikesgo.com/story.aspx?file_date=8%2F26%2F2026&filename=uvic-set-to-host-2027-canadian-university-mens-rugby-championship
+victoria_uni,website,https://govikesgo.com/sports/mens-rugby
+victoria_xv2_uni,"city, state, website",Club contact or base from victoria_uni
+alberta_uni,"city, state",https://www.siuxy.com/en/clubs/details/university-of-alberta
+calgary_uni,"city, state",https://www.dinosrugby.com/support-us
+calgary_uni,website,https://www.dinosrugby.com/recruiting
+michigan_state_xv3_uni,"city, facebook, instagram, state, website",Club contact or base from michigan_state_uni
+usa_rx_91099_xv3,"city, facebook, instagram, state, website",Club contact or base from usa_rx_91099_prem
+scioto_valley_xv2,"city, state",Club contact or base from scioto_valley_prem
+miami_ohio_xv3_uni,"city, state, website",Club contact or base from miami_ohio_uni
+miami_ohio_xv4_uni,"city, state, website",Club contact or base from miami_ohio_uni
+usa_rx_91107_xv2,"city, state, website",Club contact or base from usa_rx_91107_prem
+toronto_uni,"city, state",https://varsityblues.ca/staff-directory/josh-allan/1467
+toronto_uni,website,https://varsityblues.ca/sports/mens-rugby
+toronto_xv2_uni,"city, state, website",Club contact or base from toronto_uni
+london_st_georges_prem,"city, state",https://londonrugbyclub.com/senior-rugby
+london_st_georges_prem,"founded_date, founded_source, website",https://londonrugbyclub.com/
+london_st_georges_prem,instagram,https://www.localgymsandfitness.com/CA/Thames-Centre/1744844019179298/London-St.-George%27s-RFC
+toronto_nomads_prem,"city, state",https://torontonomads.com/teams/senior-mens/
+toronto_nomads_prem,"facebook, founded_date, founded_source, instagram, website",https://torontonomads.com/
+san_diego_legion_academy,website,https://legion.rugby/contact-us
+weber_state_uni,facebook,https://ncr.rugby/clubs/weber-state-university-men/
+boston_uni,"facebook, instagram",https://ncr.rugby/clubs/boston-university-men/
+western_oregon_uni,"founded_date, founded_source, instagram",https://ncr.rugby/clubs/western-oregon-university-men/
+st_josephs_uni,instagram,https://ncr.rugby/clubs/st-josephs-university-men/
+st_josephs_uni,website,https://www.sjumensrugby.com/
+temple_uni,"facebook, instagram, website",https://www.temple.edu/campus-recreation/rec-sports/sport-clubs/mens-rugby-club
+rowan_uni,website,https://rowan.campuslabs.com/engage/organization/rowanmensrugby
+george_mason_uni,"facebook, website",https://recreation.gmu.edu/mens-club-sports/rugby/
+millersville_uni,website,https://www.millersville.edu/campusrec/clubsports/mens-rugby-2025.php
+george_washington_uni,website,https://gwu.campuslabs.com/engage/organization/gwrfc
+villanova_uni,"founded_date, founded_source, website",https://www.vurugby.com/about
+salisbury_uni,website,https://salisburysharkrugby.com/
+pennsylvania_uni,instagram,https://pennclubs.com/club/mens-rugby/
+pennsylvania_uni,website,https://upennrugby.org/
+drexel_uni,website,https://dragonlink.drexel.edu/organization/drexel-university-rugby-football-club
+west_chester_xv2_uni,"instagram, website",Club contact or base from west_chester_uni
+bucknell_uni,website,https://mensrugby.clubs.bucknell.edu/
+susquehanna_uni,website,https://suriverhawks.com/sports/mens-rugby
+loyola_maryland_uni,"facebook, instagram, website",https://www.loyolarugbymd.com/
+georgetown_uni,"facebook, founded_date, founded_source, instagram, website",https://getinvolved.georgetown.edu/club-rugby-mens/
+umbc_uni,"instagram, website",https://www.umbcmensrugby.com/alumni.html
+alfred_uni,website,https://gosaxons.com/sports/mens-rugby
+usmma_kings_point_uni,instagram,https://linktr.ee/KPRFC
+middlebury_uni,website,https://www.themcrc.com/
+franciscan_uni,website,https://franciscanathletics.com/sports/mens-rugby
+new_mexico_tech_uni,"founded_date, founded_source, instagram, website",https://www.nmt.edu/physrec/clubs/rugby/
+bentley_uni,"founded_date, founded_source, website",https://bentley.campusgroups.com/mensrugby/home/
+rochester_uni,website,https://ccc.rochester.edu/mrugby/home/
+keene_state_uni,"founded_date, founded_source, website",https://www.keene.edu/life/recsports/club-sports/men-s-rugby-club/
+plymouth_state_uni,instagram,https://www.plymouth.edu/student-life/campus-recreation/intramural-sports-sport-clubs
+merrimack_uni,website,https://merrimackrugby.weebly.com/index.html
+wesleyan_uni,"founded_date, founded_source, website",https://www.wesleyanrugby.com/about-us
+worcester_polytechnic_uni,website,https://mywpi.wpi.edu/mensrugby/home/
+mass_maritime_uni,website,https://www.maritime.edu/clubs-orgs/intercollegiate/rugby
+salve_regina_uni,website,https://seahawkconnection.salve.edu/mrugby/home/
+wentworth_uni,website,https://wit.edu/student-life/health-wellness/club-sports
+curry_uni,"instagram, website",https://www.curry.edu/student-life/fitness-and-recreation/club-sports/mens-rugby-club
+wheaton_ma_uni,"founded_date, founded_source, website",https://engage.wheatoncollege.edu/organization/MensRugby
+sacred_heart_uni,instagram,https://shuclubsports.com/news/2018/8/6/mens-rugby-about-us.aspx
+sacred_heart_uni,website,https://shuclubsports.com/sports/mens-rugby
+eastern_connecticut_uni,website,https://www.easternct.edu/clubs/mens-rugby.html
+central_connecticut_uni,website,https://ccsu.campuslabs.com/engage/organization/mensrugbyclub
+quinnipiac_uni,"instagram, website",https://www.qu.edu/student-life/athletics-and-recreation/club-sports/rugby-mens
+hartford_uni,website,https://hartfordhawks.com/sports/mrugby/roster
+umass_lowell_uni,"facebook, instagram, website",https://www.uml.edu/campusrecreation/programs/club-sports/active-clubs/rugby/mens-rugby.aspx
+new_hampshire_uni,website,https://campusrec.unh.edu/programs/sport-clubs/rugby-men
+maine_orono_uni,website,https://umaine.edu/campusrecreation/mens-rugby/
+endicott_uni,instagram,https://linktr.ee/endicottrugby
+colby_uni,"founded_date, founded_source, website",https://mulelife.colby.edu/crfc/home/
+bates_uni,"facebook, founded_date, founded_source, instagram, website",https://batesrugby.com/
+bowdoin_uni,"facebook, instagram, website",https://students.bowdoin.edu/rugby/about/
+thomas_college_uni,website,https://athletics.thomas.edu/sports/mens-rugby
+roger_williams_uni,website,https://rwuhawks.com/sports/mens-rugby
+bryant_uni,website,https://bryantmensrugby.yolasite.com/about-us.php
+springfield_college_uni,instagram,https://www.givecampus.com/schools/SpringfieldCollege/giving-day-2026/pages/clubsports/m_rugby
+maine_farmington_uni,"founded_date, founded_source, website",https://umfrfc.weebly.com/
+umass_dartmouth_uni,website,https://www.umassd.edu/student-engagement/organizations/rugby.html
+maryville_uni,website,https://playmaryville.com/sports/mcr/roster
+pittsburg_state_uni,website,https://pittstate.campuslabs.com/engage/organization/rugby
+north_dakota_state_uni,website,https://myndsu.ndsu.edu/organization/rugbyclubmens
+st_thomas_mn_uni,website,https://stthomas.campuslabs.com/engage/organization/rugby
+minnesota_state_mankato_uni,website,https://mankatorugby.yolasite.com/
+winona_state_uni,website,https://winonastaterugby.com/contact.html
+st_scholastica_uni,"facebook, founded_date, founded_source, instagram, website",https://saintslife.css.edu/rugby/home/
+north_dakota_uni,website,https://involvement.und.edu/organization/mensrugby
+south_dakota_state_uni,website,https://sdstate.campuslabs.com/engage/organization/sdsumensrugby
+carleton_uni,"founded_date, founded_source, website",https://carletonmensrugby.com/
+st_thomas_mn_xv2_uni,website,Club contact or base from st_thomas_mn_uni
+southwest_minnesota_state_uni,website,https://mysmsuapp.smsu.edu/mrugby/home/
+ithaca_uni,"founded_date, founded_source, website",https://icbombersrugby.wixsite.com/icrugby/about
+buffalo_state_uni,instagram,https://honors.buffalostate.edu/sites/honors/files/documents/March_2023_Newsletter_WEB.pdf#page=8
+buffalo_state_uni,website,https://www.bengalconnect.com/organization/mensrugby
+le_moyne_uni,website,https://lemoyneclubsports.com/sports/mens-rugby
+gonzaga_uni,website,https://gonzaga.campuslabs.com/engage/organization/MRUGBY
+central_oregon_community_college_uni,instagram,https://www.bendrugby.org/central-oregon-community-college
+central_oregon_community_college_uni,website,https://cocc.edu/departments/sports/mens-rugby
+tennessee_xv3_uni,website,Club contact or base from tennessee_uni
+south_carolina_xv2_uni,"facebook, instagram, website",Club contact or base from south_carolina_uni
+hofstra_uni,"facebook, instagram",https://ncr.rugby/clubs/hofstra-university-men/
+hofstra_uni,website,https://hofstra.campuslabs.com/engage/organization/mensrugby
+vassar_uni,website,https://www.vassarathletics.com/sports/mens-rugby
+suny_new_paltz_uni,website,https://newpaltzrfc.wixsite.com/nprfc
+fairfield_xv2_uni,"instagram, website",Club contact or base from fairfield_uni
+suny_oneonta_uni,website,https://oneonta.campuslabs.com/engage/organization/mrfc
+bard_uni,"founded_date, founded_source, stadium, venue_source",https://bardathletics.com/sports/2021/4/5/rugby-at-bard
+bard_uni,website,https://bardathletics.com/sports/mens-rugby
+clarkson_uni,instagram,https://www.clarkson.edu/student-life/clubs-activities/mens-club-rugby
+clarkson_uni,website,https://knightlife.clarkson.edu/organization/mrugby
+suny_potsdam_uni,website,https://getinvolved.potsdam.edu/organization/mensrugby
