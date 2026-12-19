@@ -1,0 +1,4077 @@
+{
+  "source": "User-submitted Rugby Xplorer and RugbyHawk results",
+  "review_date": "2026-12-19",
+  "baseline": "274b647af3020f22b8f428b48caad9c1ce44fdf7",
+  "notes": [
+    "155 already recorded; do not duplicate. Air Force Blue is the academy first XV (not reserves). Two additional scored rows already existed with incorrect dates; corrected dates against linked reports.",
+    "12 conflicts or administrative discrepancies retained as existing: zero/partial scores not used to overwrite known completed results; UC Santa Cruz/American River has three conflicting tallies, no definitive correction.",
+    "Source displayed times have uncertain timezone; confirmed local dates used where corroborated, otherwise original displayed date retained.",
+    "Historical Colorado results are not exhaustive. 2023 and 2024 Rocky Mountain membership based on dated Goff conference standings; 2022 classified from historical conference schedule context, no new membership asserted. Cross-conference results retain pending canonical competition; known memberships linked.",
+    "28–0 Colorado–Wyoming potentially administrative: score retained, not rated. Unscored Colorado Mesa listing kept here only, no team ID or fixture fabricated."
+  ],
+  "memberships_added": [
+    "2023,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2023,colorado_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2023,byu_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2023,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2023,wyoming_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2023,utah_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2023,utah_valley_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,colorado_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,colorado_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,byu_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,air_force_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,wyoming_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,utah_state_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,utah_valley_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain",
+    "2024,utah_uni,craa-d1a-rocky-mountain,D1A,,CRAA,Rocky Mountain"
+  ],
+  "listings": [
+    {
+      "index": 0,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "CRAA Fall Classic",
+        "date": "2026-12-07",
+        "time": "Mon, Dec 7, 2026, 5:00 AM",
+        "venue": "Spartanburg Regional Field at County University Stadium",
+        "flags": [],
+        "home": "St. Thomas D1A",
+        "away": "Mount St. Mary's D1A",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "st_thomas_fl_uni",
+      "away_team_id": "mount_st_marys_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0001"
+    },
+    {
+      "index": 1,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "CRAA Fall Classic",
+        "date": "2026-12-06",
+        "time": "Sun, Dec 6, 2026, 11:00 AM",
+        "venue": "Spartanburg Regional Field at County University Stadium",
+        "flags": [],
+        "home": "Air Force D1A",
+        "away": "FSU D1AA",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "florida_state_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0002"
+    },
+    {
+      "index": 2,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "CRAA Fall Classic",
+        "date": "2026-12-06",
+        "time": "Sun, Dec 6, 2026, 8:00 AM",
+        "venue": "Spartanburg Regional Field at County University Stadium",
+        "flags": [],
+        "home": "Iowa State D1AA",
+        "away": "Loyola New Orleans D1AA",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "iowa_state_uni",
+      "away_team_id": "loyola_new_orleans_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0003"
+    },
+    {
+      "index": 3,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "13",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 10:00 AM",
+        "venue": "Saint Marys College Stadium",
+        "flags": [],
+        "home": "Saint Mary's D1A",
+        "away": "San Jose State D1AA",
+        "hs": 107,
+        "as_": 5
+      },
+      "home_team_id": "saint_marys_uni",
+      "away_team_id": "san_jose_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0001"
+    },
+    {
+      "index": 4,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "13",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 7:00 AM",
+        "venue": "The Fields at Southern Virginia",
+        "flags": [],
+        "home": "Southern Virginia D1A",
+        "away": "Mount St. Mary's D1A",
+        "hs": 41,
+        "as_": 21
+      },
+      "home_team_id": "southern_virginia_uni",
+      "away_team_id": "mount_st_marys_uni",
+      "match_id": "CRAA-FALL-2026-0004",
+      "existing_score": [
+        48,
+        21
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Both university reports confirm 48–21: https://knightathletics.com/news/2026/11/21/mens-rugby-southern-virginia-mens-rugby-closes-fall-season-with-win-over-mount-saint-mary-s.aspx"
+    },
+    {
+      "index": 5,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "13",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 7:00 AM",
+        "venue": "Davenport University",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "Penn State D1A",
+        "hs": 27,
+        "as_": 19
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "penn_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0003"
+    },
+    {
+      "index": 6,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "4",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 7:00 AM",
+        "venue": "BYU",
+        "flags": [
+          "Forfeit"
+        ],
+        "home": "BYU D1A",
+        "away": "Utah State D1A",
+        "hs": 28,
+        "as_": 0
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "utah_state_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0001"
+    },
+    {
+      "index": 7,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "13",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 7:00 AM",
+        "venue": "Life University Lupo Field",
+        "flags": [],
+        "home": "Life D1A",
+        "away": "Loyola New Orleans D1AA",
+        "hs": 80,
+        "as_": 7
+      },
+      "home_team_id": "life_uni",
+      "away_team_id": "loyola_new_orleans_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0001"
+    },
+    {
+      "index": 8,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "13",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 7:00 AM",
+        "venue": "UC Davis",
+        "flags": [],
+        "home": "UC Davis D1A",
+        "away": "American River D1AA",
+        "hs": 24,
+        "as_": 31
+      },
+      "home_team_id": "uc_davis_uni",
+      "away_team_id": "american_river_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0005"
+    },
+    {
+      "index": 9,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "13",
+        "date": "2026-11-22",
+        "time": "Sun, Nov 22, 2026, 6:00 AM",
+        "venue": "SDSU",
+        "flags": [],
+        "home": "San Diego State D1A",
+        "away": "Grand Canyon D1A",
+        "hs": 22,
+        "as_": 22
+      },
+      "home_team_id": "san_diego_state_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0006"
+    },
+    {
+      "index": 10,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "12",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 10:00 AM",
+        "venue": "Robert S. Harrington Field - South College Drive - WWU Campus",
+        "flags": [
+          "Cancelled"
+        ],
+        "home": "Western Washington D1A",
+        "away": "BYU D1A",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "western_washington_uni",
+      "away_team_id": "byu_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0011"
+    },
+    {
+      "index": 11,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "12",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 10:00 AM",
+        "venue": "Harder Stadium UC Santa Barbara",
+        "flags": [],
+        "home": "UC Santa Barbara D1A",
+        "away": "Stanford D2",
+        "hs": 19,
+        "as_": 5
+      },
+      "home_team_id": "uc_santa_barbara_uni",
+      "away_team_id": "stanford_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0008"
+    },
+    {
+      "index": 12,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "12",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 10:00 AM",
+        "venue": "Cal Poly San Luis Obispo",
+        "flags": [
+          "Cancelled"
+        ],
+        "home": "Cal Poly D1A",
+        "away": "Colorado D1A",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "cal_poly_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0013"
+    },
+    {
+      "index": 13,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "12",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 10:00 AM",
+        "venue": "San Jose State University",
+        "flags": [],
+        "home": "San Jose State D1AA",
+        "away": "UC Santa Cruz D1A",
+        "hs": 49,
+        "as_": 52
+      },
+      "home_team_id": "san_jose_state_uni",
+      "away_team_id": "uc_santa_cruz_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0007"
+    },
+    {
+      "index": 14,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "10",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 9:00 AM",
+        "venue": "University of Utah",
+        "flags": [],
+        "home": "Utah D1A",
+        "away": "Utah Valley D1A",
+        "hs": 48,
+        "as_": 12
+      },
+      "home_team_id": "utah_uni",
+      "away_team_id": "utah_valley_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0002"
+    },
+    {
+      "index": 15,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "12",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [
+          "Cancelled"
+        ],
+        "home": "Arizona D1A",
+        "away": "Santa Clara D1A",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "santa_clara_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0016"
+    },
+    {
+      "index": 16,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "12",
+        "date": "2026-11-15",
+        "time": "Sun, Nov 15, 2026, 8:00 AM",
+        "venue": "Curt Huckaby Field",
+        "flags": [
+          "Cancelled"
+        ],
+        "home": "Arkansas State D1A",
+        "away": "St. Thomas D1A",
+        "hs": null,
+        "as_": null
+      },
+      "home_team_id": "arkansas_state_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2026-0017"
+    },
+    {
+      "index": 17,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "11",
+        "date": "2026-11-09",
+        "time": "Mon, Nov 9, 2026, 9:00 AM",
+        "venue": "Harder Stadium UC Santa Barbara",
+        "flags": [],
+        "home": "UC Santa Barbara D1A",
+        "away": "USC D1AA",
+        "hs": 50,
+        "as_": 17
+      },
+      "home_team_id": "uc_santa_barbara_uni",
+      "away_team_id": "usc_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0002"
+    },
+    {
+      "index": 18,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "11",
+        "date": "2026-11-08",
+        "time": "Sun, Nov 8, 2026, 10:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "Western Washington D1A",
+        "hs": 103,
+        "as_": 5
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "western_washington_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0010"
+    },
+    {
+      "index": 19,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "9",
+        "date": "2026-11-08",
+        "time": "Sun, Nov 8, 2026, 9:00 AM",
+        "venue": "USU NERF",
+        "flags": [],
+        "home": "Utah State D1A",
+        "away": "Utah Valley D1A",
+        "hs": 38,
+        "as_": 41
+      },
+      "home_team_id": "utah_state_uni",
+      "away_team_id": "utah_valley_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0004"
+    },
+    {
+      "index": 20,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "8",
+        "date": "2026-11-08",
+        "time": "Sun, Nov 8, 2026, 9:00 AM",
+        "venue": "Air Force Academy",
+        "flags": [],
+        "home": "Air Force D1A",
+        "away": "Wyoming D1A",
+        "hs": 55,
+        "as_": 14
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "wyoming_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0003"
+    },
+    {
+      "index": 21,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "11",
+        "date": "2026-11-08",
+        "time": "Sun, Nov 8, 2026, 9:00 AM",
+        "venue": "Arizona State University",
+        "flags": [],
+        "home": "Arizona State D1AA",
+        "away": "Grand Canyon D1A",
+        "hs": 8,
+        "as_": 50
+      },
+      "home_team_id": "arizona_state_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0012"
+    },
+    {
+      "index": 22,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "11",
+        "date": "2026-11-08",
+        "time": "Sun, Nov 8, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Lindenwood D1A",
+        "hs": 37,
+        "as_": 33
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "lindenwood_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0011"
+    },
+    {
+      "index": 23,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "11",
+        "date": "2026-11-08",
+        "time": "Sun, Nov 8, 2026, 7:00 AM",
+        "venue": "Cal Poly San Luis Obispo",
+        "flags": [],
+        "home": "Cal Poly D1A",
+        "away": "San Jose State D1AA",
+        "hs": 47,
+        "as_": 24
+      },
+      "home_team_id": "cal_poly_uni",
+      "away_team_id": "san_jose_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0013"
+    },
+    {
+      "index": 24,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "10",
+        "date": "2026-11-01",
+        "time": "Sun, Nov 1, 2026, 9:00 AM",
+        "venue": "UC Santa Cruz",
+        "flags": [],
+        "home": "UC Santa Cruz D1A",
+        "away": "American River D1AA",
+        "hs": 45,
+        "as_": 15
+      },
+      "home_team_id": "uc_santa_cruz_uni",
+      "away_team_id": "american_river_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0014"
+    },
+    {
+      "index": 25,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "7",
+        "date": "2026-11-01",
+        "time": "Sun, Nov 1, 2026, 8:00 AM",
+        "venue": "USU NERF",
+        "flags": [],
+        "home": "Utah State D1A",
+        "away": "Utah D1A",
+        "hs": 15,
+        "as_": 47
+      },
+      "home_team_id": "utah_state_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0005"
+    },
+    {
+      "index": 26,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "7",
+        "date": "2026-11-01",
+        "time": "Sun, Nov 1, 2026, 8:00 AM",
+        "venue": "Utah Valley University",
+        "flags": [],
+        "home": "Utah Valley D1A",
+        "away": "BYU D1A",
+        "hs": 0,
+        "as_": 64
+      },
+      "home_team_id": "utah_valley_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0006"
+    },
+    {
+      "index": 27,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "10",
+        "date": "2026-11-01",
+        "time": "Sun, Nov 1, 2026, 7:00 AM",
+        "venue": "Wisconsin Rugby Sports Complex",
+        "flags": [],
+        "home": "Wisconsin M15",
+        "away": "Illinois D1A",
+        "hs": 31,
+        "as_": 22
+      },
+      "home_team_id": "wisconsin_uni",
+      "away_team_id": "illinois_uni",
+      "decision": "corrected existing date",
+      "match_id": "B10-2026-0039",
+      "note": "https://www.goffrugbyreport.com/matches/2026-fall-university-illinois-men-v-university-wisconsin-men"
+    },
+    {
+      "index": 28,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "7",
+        "date": "2026-10-31",
+        "time": "Sat, Oct 31, 2026, 9:30 AM",
+        "venue": "Air Force Academy",
+        "flags": [],
+        "home": "Air Force D1A",
+        "away": "Colorado D1A",
+        "hs": 39,
+        "as_": 5
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0007"
+    },
+    {
+      "index": 29,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "9",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 12:00 PM",
+        "venue": "Kuntz Stadium - Stadium Side",
+        "flags": [],
+        "home": "Purdue M15",
+        "away": "Illinois D1A",
+        "hs": 17,
+        "as_": 13
+      },
+      "home_team_id": "purdue_uni",
+      "away_team_id": "illinois_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0037"
+    },
+    {
+      "index": 30,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "9",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 12:00 PM",
+        "venue": "Clark Field",
+        "flags": [],
+        "home": "Indiana D1A",
+        "away": "Wisconsin M15",
+        "hs": 55,
+        "as_": 3
+      },
+      "home_team_id": "indiana_uni",
+      "away_team_id": "wisconsin_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0036"
+    },
+    {
+      "index": 31,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "9",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 9:00 AM",
+        "venue": "Grand Canyon University",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "Long Beach State University D1A",
+        "hs": 26,
+        "as_": 12
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "cal_state_long_beach_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0018"
+    },
+    {
+      "index": 32,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "9",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 9:00 AM",
+        "venue": "SDSU",
+        "flags": [],
+        "home": "San Diego State D1A",
+        "away": "Arizona D1A",
+        "hs": 17,
+        "as_": 57
+      },
+      "home_team_id": "san_diego_state_uni",
+      "away_team_id": "arizona_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0019"
+    },
+    {
+      "index": 33,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "6",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 8:00 AM",
+        "venue": "Utah Valley University",
+        "flags": [],
+        "home": "Utah Valley D1A",
+        "away": "Air Force D1A",
+        "hs": 5,
+        "as_": 45
+      },
+      "home_team_id": "utah_valley_uni",
+      "away_team_id": "air_force_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0008"
+    },
+    {
+      "index": 34,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "6",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 5:00 AM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Utah D1A",
+        "hs": 61,
+        "as_": 10
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0009"
+    },
+    {
+      "index": 35,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "9",
+        "date": "2026-10-25",
+        "time": "Sun, Oct 25, 2026, 4:00 AM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "Saint Mary's D1A",
+        "hs": 30,
+        "as_": 28
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "saint_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0020"
+    },
+    {
+      "index": 36,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "9",
+        "date": "2026-10-24",
+        "time": "Sat, Oct 24, 2026, 12:00 PM",
+        "venue": "Lincoln Tower Park",
+        "flags": [],
+        "home": "Ohio State D1A",
+        "away": "Michigan M15",
+        "hs": 45,
+        "as_": 14
+      },
+      "home_team_id": "ohio_state_uni",
+      "away_team_id": "michigan_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0033"
+    },
+    {
+      "index": 37,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "8",
+        "date": "2026-10-19",
+        "time": "Mon, Oct 19, 2026, 8:00 AM",
+        "venue": "University of Colorado",
+        "flags": [],
+        "home": "Colorado D1A",
+        "away": "Grand Canyon D1A",
+        "hs": 12,
+        "as_": 53
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0022"
+    },
+    {
+      "index": 38,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "8",
+        "date": "2026-10-18",
+        "time": "Sun, Oct 18, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Western Washington D1A",
+        "hs": 52,
+        "as_": 7
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "western_washington_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0023"
+    },
+    {
+      "index": 39,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "8",
+        "date": "2026-10-18",
+        "time": "Sun, Oct 18, 2026, 9:00 AM",
+        "venue": "UC Santa Cruz",
+        "flags": [],
+        "home": "UC Santa Cruz D1A",
+        "away": "USC D1AA",
+        "hs": 33,
+        "as_": 5
+      },
+      "home_team_id": "uc_santa_cruz_uni",
+      "away_team_id": "usc_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0004"
+    },
+    {
+      "index": 40,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "8",
+        "date": "2026-10-17",
+        "time": "Sat, Oct 17, 2026, 1:00 PM",
+        "venue": "St Thomas University",
+        "flags": [],
+        "home": "St. Thomas D1A",
+        "away": "Queens Charlotte M15",
+        "hs": 29,
+        "as_": 33
+      },
+      "home_team_id": "st_thomas_fl_uni",
+      "away_team_id": "queens_charlotte_uni",
+      "decision": "already recorded",
+      "match_id": "ARC-2026-0029"
+    },
+    {
+      "index": 41,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "8",
+        "date": "2026-10-17",
+        "time": "Sat, Oct 17, 2026, 12:00 PM",
+        "venue": "Lincoln Tower Park",
+        "flags": [],
+        "home": "Ohio State D1A",
+        "away": "Indiana D1A",
+        "hs": 42,
+        "as_": 25
+      },
+      "home_team_id": "ohio_state_uni",
+      "away_team_id": "indiana_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0030"
+    },
+    {
+      "index": 42,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "5",
+        "date": "2026-10-11",
+        "time": "Sun, Oct 11, 2026, 8:00 AM",
+        "venue": "University of Wyoming",
+        "flags": [],
+        "home": "Wyoming D1A",
+        "away": "Utah State D1A",
+        "hs": 25,
+        "as_": 24
+      },
+      "home_team_id": "wyoming_uni",
+      "away_team_id": "utah_state_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0010"
+    },
+    {
+      "index": 43,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "5",
+        "date": "2026-10-11",
+        "time": "Sun, Oct 11, 2026, 8:00 AM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Colorado D1A",
+        "hs": 50,
+        "as_": 7
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0011"
+    },
+    {
+      "index": 44,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "7",
+        "date": "2026-10-11",
+        "time": "Sun, Oct 11, 2026, 7:00 AM",
+        "venue": "Curt Huckaby Field",
+        "flags": [],
+        "home": "Arkansas State D1A",
+        "away": "Loyola New Orleans D1AA",
+        "hs": 41,
+        "as_": 12
+      },
+      "home_team_id": "arkansas_state_uni",
+      "away_team_id": "loyola_new_orleans_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0005"
+    },
+    {
+      "index": 45,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "7",
+        "date": "2026-10-11",
+        "time": "Sun, Oct 11, 2026, 7:00 AM",
+        "venue": "Florida & Lincoln Playfields",
+        "flags": [],
+        "home": "Illinois D1A",
+        "away": "Michigan State D1A",
+        "hs": 71,
+        "as_": 28
+      },
+      "home_team_id": "illinois_uni",
+      "away_team_id": "michigan_state_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0027"
+    },
+    {
+      "index": 46,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "1",
+        "date": "2026-10-11",
+        "time": "Sun, Oct 11, 2026, 2:00 AM",
+        "venue": "San Jose State University",
+        "flags": [],
+        "home": "San Jose State D1AA",
+        "away": "Sacramento State D1A",
+        "hs": 33,
+        "as_": 47
+      },
+      "home_team_id": "san_jose_state_uni",
+      "away_team_id": "sacramento_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0029"
+    },
+    {
+      "index": 47,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "4",
+        "date": "2026-10-04",
+        "time": "Sun, Oct 4, 2026, 8:00 AM",
+        "venue": "University of Utah",
+        "flags": [],
+        "home": "Utah D1A",
+        "away": "Wyoming D1A",
+        "hs": 78,
+        "as_": 12
+      },
+      "home_team_id": "utah_uni",
+      "away_team_id": "wyoming_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0012"
+    },
+    {
+      "index": 48,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "6",
+        "date": "2026-10-04",
+        "time": "Sun, Oct 4, 2026, 6:00 AM",
+        "venue": "Davenport University",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "St. Thomas D1A",
+        "hs": 33,
+        "as_": 25
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0030"
+    },
+    {
+      "index": 49,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "6",
+        "date": "2026-10-04",
+        "time": "Sun, Oct 4, 2026, 6:00 AM",
+        "venue": "Lincoln Tower Park",
+        "flags": [],
+        "home": "Ohio State D1A",
+        "away": "Notre Dame M15",
+        "hs": 31,
+        "as_": 24
+      },
+      "home_team_id": "ohio_state_uni",
+      "away_team_id": "notre_dame_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0023"
+    },
+    {
+      "index": 50,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "3",
+        "date": "2026-09-27",
+        "time": "Sun, Sep 27, 2026, 8:00 AM",
+        "venue": "University of Colorado",
+        "flags": [],
+        "home": "Colorado D1A",
+        "away": "Utah Valley D1A",
+        "hs": 63,
+        "as_": 19
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_valley_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0014"
+    },
+    {
+      "index": 51,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "3",
+        "date": "2026-09-27",
+        "time": "Sun, Sep 27, 2026, 8:00 AM",
+        "venue": "Air Force Academy",
+        "flags": [],
+        "home": "Air Force D1A",
+        "away": "BYU D1A",
+        "hs": 17,
+        "as_": 57
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0013"
+    },
+    {
+      "index": 52,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "5",
+        "date": "2026-09-27",
+        "time": "Sun, Sep 27, 2026, 7:00 AM",
+        "venue": "Florida & Lincoln Playfields",
+        "flags": [],
+        "home": "Illinois D1A",
+        "away": "Indiana D1A",
+        "hs": 10,
+        "as_": 71
+      },
+      "home_team_id": "illinois_uni",
+      "away_team_id": "indiana_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0020"
+    },
+    {
+      "index": 53,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "5",
+        "date": "2026-09-27",
+        "time": "Sun, Sep 27, 2026, 7:00 AM",
+        "venue": "Doral Meadow Park",
+        "flags": [],
+        "home": "MAU D1AA",
+        "away": "Life D1A",
+        "hs": 35,
+        "as_": 33
+      },
+      "home_team_id": "millennia_atlantic_uni",
+      "away_team_id": "life_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0007"
+    },
+    {
+      "index": 54,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "5",
+        "date": "2026-09-27",
+        "time": "Sun, Sep 27, 2026, 7:00 AM",
+        "venue": "Curt Huckaby Field",
+        "flags": [],
+        "home": "Arkansas State D1A",
+        "away": "Loyola New Orleans D1AA",
+        "hs": 48,
+        "as_": 10
+      },
+      "home_team_id": "arkansas_state_uni",
+      "away_team_id": "loyola_new_orleans_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0006"
+    },
+    {
+      "index": 55,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain D1A 2026-2027",
+        "round": "2",
+        "date": "2026-09-20",
+        "time": "Sun, Sep 20, 2026, 7:00 AM",
+        "venue": "University of Wyoming",
+        "flags": [],
+        "home": "Wyoming D1A",
+        "away": "Colorado D1A",
+        "hs": 5,
+        "as_": 33
+      },
+      "home_team_id": "wyoming_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0015"
+    },
+    {
+      "index": 56,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "4",
+        "date": "2026-09-20",
+        "time": "Sun, Sep 20, 2026, 6:00 AM",
+        "venue": "Leemon Field",
+        "flags": [],
+        "home": "McKendree D1A",
+        "away": "Illinois D1A",
+        "hs": 89,
+        "as_": 5
+      },
+      "home_team_id": "mckendree_uni",
+      "away_team_id": "illinois_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0016"
+    },
+    {
+      "index": 57,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "4",
+        "date": "2026-09-20",
+        "time": "Sun, Sep 20, 2026, 5:00 AM",
+        "venue": "Vet Med Field",
+        "flags": [],
+        "home": "Michigan State D1A",
+        "away": "Ohio State D1A",
+        "hs": 0,
+        "as_": 49
+      },
+      "home_team_id": "michigan_state_uni",
+      "away_team_id": "ohio_state_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0015"
+    },
+    {
+      "index": 58,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "4",
+        "date": "2026-09-19",
+        "time": "Sat, Sep 19, 2026, 11:00 AM",
+        "venue": "Clark Field",
+        "flags": [],
+        "home": "Indiana D1A",
+        "away": "Purdue M15",
+        "hs": 43,
+        "as_": 12
+      },
+      "home_team_id": "indiana_uni",
+      "away_team_id": "purdue_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0013"
+    },
+    {
+      "index": 59,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "3",
+        "date": "2026-09-14",
+        "time": "Mon, Sep 14, 2026, 6:00 AM",
+        "venue": "Stinson Rugby Field",
+        "flags": [],
+        "home": "Notre Dame M15",
+        "away": "Michigan State D1A",
+        "hs": 50,
+        "as_": 10
+      },
+      "home_team_id": "notre_dame_uni",
+      "away_team_id": "michigan_state_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0010"
+    },
+    {
+      "index": 60,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "3",
+        "date": "2026-09-13",
+        "time": "Sun, Sep 13, 2026, 8:00 AM",
+        "venue": "Penn State University Field",
+        "flags": [],
+        "home": "Penn State D1A",
+        "away": "Ohio State D1A",
+        "hs": 14,
+        "as_": 7
+      },
+      "home_team_id": "penn_state_uni",
+      "away_team_id": "ohio_state_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0008"
+    },
+    {
+      "index": 61,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "3",
+        "date": "2026-09-12",
+        "time": "Sat, Sep 12, 2026, 11:00 AM",
+        "venue": "Anderson Rugby Complex",
+        "flags": [],
+        "home": "Army D1A",
+        "away": "St. Thomas D1A",
+        "hs": 73,
+        "as_": 17
+      },
+      "home_team_id": "army_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0040"
+    },
+    {
+      "index": 62,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "3",
+        "date": "2026-09-12",
+        "time": "Sat, Sep 12, 2026, 9:00 AM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "Air Force D1A",
+        "hs": 78,
+        "as_": 0
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "air_force_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0041"
+    },
+    {
+      "index": 63,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "2",
+        "date": "2026-09-06",
+        "time": "Sun, Sep 6, 2026, 5:00 AM",
+        "venue": "Davenport University",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "Mount St. Mary's D1A",
+        "hs": 33,
+        "as_": 3
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "mount_st_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-FALL-2026-0042"
+    },
+    {
+      "index": 64,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "2",
+        "date": "2026-09-06",
+        "time": "Sun, Sep 6, 2026, 1:00 AM",
+        "venue": "Curt Huckaby Field",
+        "flags": [],
+        "home": "Arkansas State D1A",
+        "away": "Indiana D1A",
+        "hs": 38,
+        "as_": 26
+      },
+      "home_team_id": "arkansas_state_uni",
+      "away_team_id": "indiana_uni",
+      "decision": "already recorded",
+      "match_id": "B10-2026-0004"
+    },
+    {
+      "index": 65,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "2",
+        "date": "2026-09-05",
+        "time": "Sat, Sep 5, 2026, 10:00 AM",
+        "venue": "Queens University of Charlotte",
+        "flags": [],
+        "home": "Queens Charlotte M15",
+        "away": "Southern Virginia D1A",
+        "hs": 45,
+        "as_": 3
+      },
+      "home_team_id": "queens_charlotte_uni",
+      "away_team_id": "southern_virginia_uni",
+      "decision": "already recorded",
+      "match_id": "ARC-2026-0007"
+    },
+    {
+      "index": 66,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "1",
+        "date": "2026-08-30",
+        "time": "Sun, Aug 30, 2026, 4:00 AM",
+        "venue": "Anderson Rugby Complex",
+        "flags": [],
+        "home": "Army D1A",
+        "away": "Queens Charlotte M15",
+        "hs": 75,
+        "as_": 7
+      },
+      "home_team_id": "army_uni",
+      "away_team_id": "queens_charlotte_uni",
+      "decision": "already recorded",
+      "match_id": "ARC-2026-0002"
+    },
+    {
+      "index": 67,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2026-2027",
+        "round": "1",
+        "date": "2026-08-30",
+        "time": "Sun, Aug 30, 2026, 3:00 AM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "St. Bonaventure M15",
+        "hs": 50,
+        "as_": 0
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "st_bonaventure_uni",
+      "decision": "already recorded",
+      "match_id": "ARC-2026-0006"
+    },
+    {
+      "index": 68,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Challenger Cup Final",
+        "date": "2026-05-04",
+        "time": "Mon, May 4, 2026, 7:00 AM",
+        "venue": "Kuntz Stadium, Field 1",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "Utah D1A",
+        "hs": 0,
+        "as_": 0
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "utah_uni",
+      "match_id": "CRAA-SPR-2026-0001",
+      "existing_score": [
+        37,
+        17
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Davenport official confirms 37–17: https://dupanthers.com/news/2026/5/5/mens-rugby-davenport-mens-rugby-captures-d1a-challenger-championship-ahead-of-nationals.aspx"
+    },
+    {
+      "index": 69,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A National Championship",
+        "date": "2026-05-03",
+        "time": "Sun, May 3, 2026, 11:00 AM",
+        "venue": "Kuntz Stadium, Field 1",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "Navy D1A",
+        "hs": 0,
+        "as_": 0
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "navy_uni",
+      "match_id": "CRAA-NAT-2026-0015",
+      "existing_score": [
+        36,
+        22
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Navy official confirms 36–22: https://navysports.com/news/2026/5/3/no-2-mens-rugby-falls-to-no-1-california-in-craa-national-championship.aspx"
+    },
+    {
+      "index": 70,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Challenger Cup Semifinal",
+        "date": "2026-05-02",
+        "time": "Sat, May 2, 2026, 10:30 AM",
+        "venue": "Kuntz Stadium, Field 1",
+        "flags": [],
+        "home": "Utah D1A",
+        "away": "Santa Clara D1A",
+        "hs": 0,
+        "as_": 0
+      },
+      "home_team_id": "utah_uni",
+      "away_team_id": "santa_clara_uni",
+      "match_id": "CRAA-SPR-2026-0002",
+      "existing_score": [
+        42,
+        28
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Zero or partial score conflicts with existing completed result; do not overwrite with incomplete data."
+    },
+    {
+      "index": 71,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Challenger Cup Semifinal",
+        "date": "2026-05-02",
+        "time": "Sat, May 2, 2026, 8:00 AM",
+        "venue": "Kuntz Stadium, Field 1",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "St. Thomas D1A",
+        "hs": 0,
+        "as_": 23
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "match_id": "CRAA-SPR-2026-0003",
+      "existing_score": [
+        30,
+        23
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Davenport official confirms 30–23: https://dupanthers.com/news/2026/5/5/mens-rugby-davenport-mens-rugby-captures-d1a-challenger-championship-ahead-of-nationals.aspx"
+    },
+    {
+      "index": 72,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Semifinals",
+        "date": "2026-04-26",
+        "time": "Sun, Apr 26, 2026, 5:00 AM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "Life D1A",
+        "hs": 35,
+        "as_": 21
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "life_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0013"
+    },
+    {
+      "index": 73,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Semifinals",
+        "date": "2026-04-26",
+        "time": "Sun, Apr 26, 2026, 5:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "Saint Mary's D1A",
+        "hs": 59,
+        "as_": 19
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "saint_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0014"
+    },
+    {
+      "index": 74,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Quarterfinals",
+        "date": "2026-04-19",
+        "time": "Sun, Apr 19, 2026, 5:00 AM",
+        "venue": "Saint Mary's College",
+        "flags": [],
+        "home": "Saint Mary's D1A",
+        "away": "Arizona D1A",
+        "hs": 48,
+        "as_": 19
+      },
+      "home_team_id": "saint_marys_uni",
+      "away_team_id": "arizona_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0011"
+    },
+    {
+      "index": 75,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Quarterfinals",
+        "date": "2026-04-19",
+        "time": "Sun, Apr 19, 2026, 4:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "BYU D1A",
+        "hs": 96,
+        "as_": 12
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0012"
+    },
+    {
+      "index": 76,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Quarterfinals",
+        "date": "2026-04-19",
+        "time": "Sun, Apr 19, 2026, 4:00 AM",
+        "venue": "Lindenwood University Pitch",
+        "flags": [],
+        "home": "Lindenwood D1A",
+        "away": "Life D1A",
+        "hs": 24,
+        "as_": 31
+      },
+      "home_team_id": "lindenwood_uni",
+      "away_team_id": "life_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0010"
+    },
+    {
+      "index": 77,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Quarterfinals",
+        "date": "2026-04-19",
+        "time": "Sun, Apr 19, 2026, 3:00 AM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "Army West Point D1A",
+        "hs": 38,
+        "as_": 10
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "army_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0009"
+    },
+    {
+      "index": 78,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 3:00 PM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "Mary Washington D1A",
+        "hs": 40,
+        "as_": 11
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "mary_washington_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0002"
+    },
+    {
+      "index": 79,
+      "source": {
+        "src": "RX",
+        "header": "West Regionals",
+        "round": "West Regionals",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 2:00 PM",
+        "venue": "Arizona State University",
+        "flags": [],
+        "home": "ASU M15",
+        "away": "San Jose State M15",
+        "hs": 40,
+        "as_": 31
+      },
+      "home_team_id": "arizona_state_uni",
+      "away_team_id": "san_jose_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0008"
+    },
+    {
+      "index": 80,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 7:00 AM",
+        "venue": "Lindenwood University Pitch",
+        "flags": [],
+        "home": "Lindenwood D1A",
+        "away": "Penn State D1A",
+        "hs": 31,
+        "as_": 10
+      },
+      "home_team_id": "lindenwood_uni",
+      "away_team_id": "penn_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0004"
+    },
+    {
+      "index": 81,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 5:00 AM",
+        "venue": "Life University Lupo Field",
+        "flags": [],
+        "home": "Life D1A",
+        "away": "Mount St. Mary's D1A",
+        "hs": 61,
+        "as_": 5
+      },
+      "home_team_id": "life_uni",
+      "away_team_id": "mount_st_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0003"
+    },
+    {
+      "index": 82,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 5:00 AM",
+        "venue": "Saint Mary's College",
+        "flags": [],
+        "home": "Saint Mary's D1A",
+        "away": "Colorado State D1A",
+        "hs": 69,
+        "as_": 10
+      },
+      "home_team_id": "saint_marys_uni",
+      "away_team_id": "colorado_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0007"
+    },
+    {
+      "index": 83,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 5:00 AM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Cal Poly D1A",
+        "hs": 36,
+        "as_": 0
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "cal_poly_uni",
+      "match_id": "CRAA-NAT-2026-0005",
+      "existing_score": [
+        36,
+        19
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Zero or partial score conflicts with existing completed result; do not overwrite with incomplete data."
+    },
+    {
+      "index": 84,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Challenger Cup Playoffs",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 5:00 AM",
+        "venue": "Lincoln Tower Park",
+        "flags": [],
+        "home": "Ohio State D1A",
+        "away": "St. Thomas D1A",
+        "hs": 24,
+        "as_": 47
+      },
+      "home_team_id": "ohio_state_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0004"
+    },
+    {
+      "index": 85,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 5:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "San Diego D1A",
+        "hs": 88,
+        "as_": 5
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "san_diego_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-NAT-2026-0008"
+    },
+    {
+      "index": 86,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-12",
+        "time": "Sun, Apr 12, 2026, 4:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Grand Canyon D1A",
+        "hs": 41,
+        "as_": 0
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "grand_canyon_uni",
+      "match_id": "CRAA-NAT-2026-0006",
+      "existing_score": [
+        41,
+        35
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Zero or partial score conflicts with existing completed result; do not overwrite with incomplete data."
+    },
+    {
+      "index": 87,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Challenger Cup Playoffs",
+        "date": "2026-04-11",
+        "time": "Sat, Apr 11, 2026, 11:00 AM",
+        "venue": "Santa Clara University",
+        "flags": [],
+        "home": "Santa Clara D1A",
+        "away": "UC Santa Cruz D1A",
+        "hs": 41,
+        "as_": 17
+      },
+      "home_team_id": "santa_clara_uni",
+      "away_team_id": "uc_santa_cruz_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0005"
+    },
+    {
+      "index": 88,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "D1A Playoffs - Round of 16",
+        "date": "2026-04-11",
+        "time": "Sat, Apr 11, 2026, 11:00 AM",
+        "venue": "Anderson Rugby Complex",
+        "flags": [],
+        "home": "Army West Point D1A",
+        "away": "Arkansas State D1A",
+        "hs": 0,
+        "as_": 17
+      },
+      "home_team_id": "army_uni",
+      "away_team_id": "arkansas_state_uni",
+      "match_id": "CRAA-NAT-2026-0001",
+      "existing_score": [
+        42,
+        17
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Army confirms 42–17: https://goarmywestpoint.com/news/2026/4/10/mens-rugby-mens-rugby-advances-to-craa-d1a-quarterfinals-with-playoff-win-over-arkansas-state"
+    },
+    {
+      "index": 89,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "26",
+        "date": "2026-03-29",
+        "time": "Sun, Mar 29, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Colorado State D1A",
+        "hs": 47,
+        "as_": 0
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "colorado_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0006"
+    },
+    {
+      "index": 90,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "26",
+        "date": "2026-03-29",
+        "time": "Sun, Mar 29, 2026, 9:00 AM",
+        "venue": "Saint Marys College Stadium",
+        "flags": [],
+        "home": "Saint Mary's D1A",
+        "away": "Cal D1A",
+        "hs": 35,
+        "as_": 66
+      },
+      "home_team_id": "saint_marys_uni",
+      "away_team_id": "california_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0007"
+    },
+    {
+      "index": 91,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "26",
+        "date": "2026-03-29",
+        "time": "Sun, Mar 29, 2026, 6:00 AM",
+        "venue": "Hanover Recreation Field",
+        "flags": [],
+        "home": "Mary Washington D1A",
+        "away": "Penn State D1A",
+        "hs": 5,
+        "as_": 20
+      },
+      "home_team_id": "mary_washington_uni",
+      "away_team_id": "penn_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0009"
+    },
+    {
+      "index": 92,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "26",
+        "date": "2026-03-29",
+        "time": "Sun, Mar 29, 2026, 6:00 AM",
+        "venue": "Echo Field",
+        "flags": [],
+        "home": "Mount St. Mary's D1A",
+        "away": "St. Thomas D1A",
+        "hs": 48,
+        "as_": 12
+      },
+      "home_team_id": "mount_st_marys_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0008"
+    },
+    {
+      "index": 93,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "26",
+        "date": "2026-03-29",
+        "time": "Sun, Mar 29, 2026, 6:00 AM",
+        "venue": "Leemon Field",
+        "flags": [],
+        "home": "McKendree D1A",
+        "away": "Ohio State D1A",
+        "hs": 14,
+        "as_": 34
+      },
+      "home_team_id": "mckendree_uni",
+      "away_team_id": "ohio_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0010"
+    },
+    {
+      "index": 94,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "25",
+        "date": "2026-03-22",
+        "time": "Sun, Mar 22, 2026, 9:00 AM",
+        "venue": "Sacramento State University",
+        "flags": [],
+        "home": "Sacramento State D1A",
+        "away": "Utah D1A",
+        "hs": 24,
+        "as_": 38
+      },
+      "home_team_id": "sacramento_state_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0011"
+    },
+    {
+      "index": 95,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "25",
+        "date": "2026-03-22",
+        "time": "Sun, Mar 22, 2026, 8:00 AM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Saint Mary's D1A",
+        "hs": 12,
+        "as_": 45
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "saint_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0012"
+    },
+    {
+      "index": 96,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "25",
+        "date": "2026-03-22",
+        "time": "Sun, Mar 22, 2026, 6:00 AM",
+        "venue": "Life University Lupo Field",
+        "flags": [],
+        "home": "Life D1A",
+        "away": "Arkansas State D1A",
+        "hs": 31,
+        "as_": 14
+      },
+      "home_team_id": "life_uni",
+      "away_team_id": "arkansas_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0013"
+    },
+    {
+      "index": 97,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "25",
+        "date": "2026-03-22",
+        "time": "Sun, Mar 22, 2026, 6:00 AM",
+        "venue": "Penn State Rugby Pitch (West Fields)",
+        "flags": [],
+        "home": "Penn State D1A",
+        "away": "St. Thomas D1A",
+        "hs": 41,
+        "as_": 40
+      },
+      "home_team_id": "penn_state_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0014"
+    },
+    {
+      "index": 98,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "25",
+        "date": "2026-03-22",
+        "time": "Sun, Mar 22, 2026, 6:00 AM",
+        "venue": "University of San Diego",
+        "flags": [],
+        "home": "San Diego D1A",
+        "away": "Air Force D1A Blue",
+        "hs": 40,
+        "as_": 12
+      },
+      "home_team_id": "san_diego_uni",
+      "away_team_id": "air_force_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0015",
+      "note": "Air Force Blue is first XV (A) per https://zoomierugby.com/mens-team"
+    },
+    {
+      "index": 99,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "25",
+        "date": "2026-03-21",
+        "time": "Sat, Mar 21, 2026, 9:00 AM",
+        "venue": "UC Davis",
+        "flags": [],
+        "home": "UC Davis D1A",
+        "away": "Utah D1A",
+        "hs": 12,
+        "as_": 44
+      },
+      "home_team_id": "uc_davis_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0016"
+    },
+    {
+      "index": 100,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "24",
+        "date": "2026-03-15",
+        "time": "Sun, Mar 15, 2026, 7:00 AM",
+        "venue": "Curt Huckaby Field",
+        "flags": [],
+        "home": "Arkansas State D1A",
+        "away": "Penn State D1A",
+        "hs": 32,
+        "as_": 17
+      },
+      "home_team_id": "arkansas_state_uni",
+      "away_team_id": "penn_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0017"
+    },
+    {
+      "index": 101,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "24",
+        "date": "2026-03-15",
+        "time": "Sun, Mar 15, 2026, 6:00 AM",
+        "venue": "Davenport University",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "Life D1A",
+        "hs": 19,
+        "as_": 45
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "life_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0020"
+    },
+    {
+      "index": 102,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "24",
+        "date": "2026-03-15",
+        "time": "Sun, Mar 15, 2026, 6:00 AM",
+        "venue": "Echo Field",
+        "flags": [],
+        "home": "Mount St. Mary's D1A",
+        "away": "Mary Washington D1A",
+        "hs": 34,
+        "as_": 25
+      },
+      "home_team_id": "mount_st_marys_uni",
+      "away_team_id": "mary_washington_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0019"
+    },
+    {
+      "index": 103,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "24",
+        "date": "2026-03-15",
+        "time": "Sun, Mar 15, 2026, 6:00 AM",
+        "venue": "Anderson Rugby Complex",
+        "flags": [],
+        "home": "Army West Point D1A",
+        "away": "Cal D1A",
+        "hs": 18,
+        "as_": 70
+      },
+      "home_team_id": "army_uni",
+      "away_team_id": "california_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0018"
+    },
+    {
+      "index": 104,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "24",
+        "date": "2026-03-14",
+        "time": "Sat, Mar 14, 2026, 1:00 PM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Navy D1A",
+        "hs": 28,
+        "as_": 54
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "navy_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0021"
+    },
+    {
+      "index": 105,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "23",
+        "date": "2026-03-08",
+        "time": "Sun, Mar 8, 2026, 9:00 AM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Arizona D1A",
+        "hs": 31,
+        "as_": 39
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "arizona_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0022"
+    },
+    {
+      "index": 106,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "23",
+        "date": "2026-03-08",
+        "time": "Sun, Mar 8, 2026, 8:00 AM",
+        "venue": "Harlen C. Hunter Stadium",
+        "flags": [],
+        "home": "Lindenwood D1A",
+        "away": "Penn State D1A",
+        "hs": 71,
+        "as_": 17
+      },
+      "home_team_id": "lindenwood_uni",
+      "away_team_id": "penn_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0023"
+    },
+    {
+      "index": 107,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "23",
+        "date": "2026-03-08",
+        "time": "Sun, Mar 8, 2026, 7:00 AM",
+        "venue": "Orem Community Park 1",
+        "flags": [],
+        "home": "Utah Valley D1A",
+        "away": "Grand Canyon D1A",
+        "hs": 0,
+        "as_": 71
+      },
+      "home_team_id": "utah_valley_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0025"
+    },
+    {
+      "index": 108,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "23",
+        "date": "2026-03-08",
+        "time": "Sun, Mar 8, 2026, 7:00 AM",
+        "venue": "St Thomas University",
+        "flags": [],
+        "home": "St. Thomas D1A",
+        "away": "Life D1A",
+        "hs": 7,
+        "as_": 49
+      },
+      "home_team_id": "st_thomas_fl_uni",
+      "away_team_id": "life_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0024"
+    },
+    {
+      "index": 109,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "23",
+        "date": "2026-03-08",
+        "time": "Sun, Mar 8, 2026, 7:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "Navy D1A",
+        "hs": 52,
+        "as_": 45
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "navy_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0026"
+    },
+    {
+      "index": 110,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "22",
+        "date": "2026-03-01",
+        "time": "Sun, Mar 1, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "UCLA D1A",
+        "hs": 38,
+        "as_": 29
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "ucla_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0027"
+    },
+    {
+      "index": 111,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "22",
+        "date": "2026-03-01",
+        "time": "Sun, Mar 1, 2026, 8:30 AM",
+        "venue": "Echo Field",
+        "flags": [],
+        "home": "Mount St. Mary's D1A",
+        "away": "Southern Virginia D1A",
+        "hs": 48,
+        "as_": 17
+      },
+      "home_team_id": "mount_st_marys_uni",
+      "away_team_id": "southern_virginia_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0028"
+    },
+    {
+      "index": 112,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "22",
+        "date": "2026-03-01",
+        "time": "Sun, Mar 1, 2026, 7:00 AM",
+        "venue": "St Thomas University",
+        "flags": [],
+        "home": "St. Thomas D1A",
+        "away": "Army West Point D1A",
+        "hs": 14,
+        "as_": 57
+      },
+      "home_team_id": "st_thomas_fl_uni",
+      "away_team_id": "army_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0030"
+    },
+    {
+      "index": 113,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "22",
+        "date": "2026-03-01",
+        "time": "Sun, Mar 1, 2026, 7:00 AM",
+        "venue": "Life University Lupo Field",
+        "flags": [],
+        "home": "Life D1A",
+        "away": "Lindenwood D1A",
+        "hs": 15,
+        "as_": 18
+      },
+      "home_team_id": "life_uni",
+      "away_team_id": "lindenwood_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0029"
+    },
+    {
+      "index": 114,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "22",
+        "date": "2026-02-28",
+        "time": "Sat, Feb 28, 2026, 2:00 PM",
+        "venue": "Mecklenburg/Matthews",
+        "flags": [],
+        "home": "Queens M15",
+        "away": "Ohio State D1A",
+        "hs": 24,
+        "as_": 20
+      },
+      "home_team_id": "queens_charlotte_uni",
+      "away_team_id": "ohio_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0031"
+    },
+    {
+      "index": 115,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-22",
+        "time": "Sun, Feb 22, 2026, 10:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "BYU D1A",
+        "hs": 64,
+        "as_": 21
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0032"
+    },
+    {
+      "index": 116,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-22",
+        "time": "Sun, Feb 22, 2026, 9:00 AM",
+        "venue": "Grand Canyon University Stadium",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "Utah D1A",
+        "hs": 55,
+        "as_": 5
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0033"
+    },
+    {
+      "index": 117,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-22",
+        "time": "Sun, Feb 22, 2026, 8:00 AM",
+        "venue": "Harlen C. Hunter Stadium",
+        "flags": [],
+        "home": "Lindenwood D1A",
+        "away": "Mary Washington D1A",
+        "hs": 22,
+        "as_": 13
+      },
+      "home_team_id": "lindenwood_uni",
+      "away_team_id": "mary_washington_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0034"
+    },
+    {
+      "index": 118,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-22",
+        "time": "Sun, Feb 22, 2026, 7:00 AM",
+        "venue": "Lincoln Tower Park",
+        "flags": [],
+        "home": "Ohio State D1A",
+        "away": "Illinois D1A",
+        "hs": 60,
+        "as_": 19
+      },
+      "home_team_id": "ohio_state_uni",
+      "away_team_id": "illinois_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0036"
+    },
+    {
+      "index": 119,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-22",
+        "time": "Sun, Feb 22, 2026, 7:00 AM",
+        "venue": "Charlotte Royals - Shopton Rd",
+        "flags": [],
+        "home": "Queens M15",
+        "away": "St. Thomas D1A",
+        "hs": 36,
+        "as_": 48
+      },
+      "home_team_id": "queens_charlotte_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0035"
+    },
+    {
+      "index": 120,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-22",
+        "time": "Sun, Feb 22, 2026, 5:00 AM",
+        "venue": "Prusmack Rugby Center",
+        "flags": [],
+        "home": "Navy D1A",
+        "away": "Mount St. Mary's D1A",
+        "hs": 52,
+        "as_": 8
+      },
+      "home_team_id": "navy_uni",
+      "away_team_id": "mount_st_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0037"
+    },
+    {
+      "index": 121,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "21",
+        "date": "2026-02-17",
+        "time": "Tue, Feb 17, 2026, 9:00 AM",
+        "venue": "Grand Canyon University Stadium",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "Cal D1A",
+        "hs": 14,
+        "as_": 76
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "california_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0038"
+    },
+    {
+      "index": 122,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "20",
+        "date": "2026-02-15",
+        "time": "Sun, Feb 15, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Cal D1A",
+        "hs": 51,
+        "as_": 57
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "california_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0039"
+    },
+    {
+      "index": 123,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "20",
+        "date": "2026-02-15",
+        "time": "Sun, Feb 15, 2026, 8:30 AM",
+        "venue": "The Fields at Southern Virginia",
+        "flags": [],
+        "home": "Southern Virginia D1A",
+        "away": "Queens M15",
+        "hs": 26,
+        "as_": 32
+      },
+      "home_team_id": "southern_virginia_uni",
+      "away_team_id": "queens_charlotte_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0040"
+    },
+    {
+      "index": 124,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "20",
+        "date": "2026-02-13",
+        "time": "Fri, Feb 13, 2026, 12:00 PM",
+        "venue": "UCLA",
+        "flags": [],
+        "home": "UCLA D1A",
+        "away": "BYU D1A",
+        "hs": 24,
+        "as_": 47
+      },
+      "home_team_id": "ucla_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0041"
+    },
+    {
+      "index": 125,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "19",
+        "date": "2026-02-08",
+        "time": "Sun, Feb 8, 2026, 10:00 AM",
+        "venue": "UCLA",
+        "flags": [],
+        "home": "UCLA D1A",
+        "away": "Grand Canyon D1A",
+        "hs": 24,
+        "as_": 31
+      },
+      "home_team_id": "ucla_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0042"
+    },
+    {
+      "index": 126,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "19",
+        "date": "2026-02-08",
+        "time": "Sun, Feb 8, 2026, 8:00 AM",
+        "venue": "University of Utah",
+        "flags": [],
+        "home": "Utah D1A",
+        "away": "Utah Valley D1A",
+        "hs": 38,
+        "as_": 0
+      },
+      "home_team_id": "utah_uni",
+      "away_team_id": "utah_valley_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0043"
+    },
+    {
+      "index": 127,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "18",
+        "date": "2026-02-01",
+        "time": "Sun, Feb 1, 2026, 10:00 AM",
+        "venue": "UCLA",
+        "flags": [],
+        "home": "UCLA D1A",
+        "away": "Cal D1A",
+        "hs": 14,
+        "as_": 60
+      },
+      "home_team_id": "ucla_uni",
+      "away_team_id": "california_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0044"
+    },
+    {
+      "index": 128,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "18",
+        "date": "2026-02-01",
+        "time": "Sun, Feb 1, 2026, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "St. Thomas D1A",
+        "hs": 66,
+        "as_": 40
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0045"
+    },
+    {
+      "index": 129,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "17",
+        "date": "2026-01-25",
+        "time": "Sun, Jan 25, 2026, 9:00 AM",
+        "venue": "Grand Canyon University Stadium",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "BYU D1A",
+        "hs": 26,
+        "as_": 29
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0046"
+    },
+    {
+      "index": 130,
+      "source": {
+        "src": "RX",
+        "header": "BYU D1A",
+        "round": "D1A 2025-2026",
+        "date": "2026-01-18",
+        "time": "Sun, Jan 18, 2026, 10:00 AM",
+        "venue": "Palo, Alto",
+        "flags": [],
+        "home": "Stanford M15",
+        "away": "UC Santa Barbara D1A",
+        "hs": 21,
+        "as_": 48
+      },
+      "home_team_id": "stanford_uni",
+      "away_team_id": "uc_santa_barbara_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0047"
+    },
+    {
+      "index": 131,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "16",
+        "date": "2026-01-18",
+        "time": "Sun, Jan 18, 2026, 10:00 AM",
+        "venue": "Saint Marys College Stadium",
+        "flags": [],
+        "home": "Saint Mary's D1A",
+        "away": "Arizona D1A",
+        "hs": 68,
+        "as_": 15
+      },
+      "home_team_id": "saint_marys_uni",
+      "away_team_id": "arizona_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0048"
+    },
+    {
+      "index": 132,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "16",
+        "date": "2026-01-18",
+        "time": "Sun, Jan 18, 2026, 7:00 AM",
+        "venue": "Grand Canyon University",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "ASU M15",
+        "hs": 94,
+        "as_": 0
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "arizona_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0049"
+    },
+    {
+      "index": 133,
+      "source": {
+        "src": "RX",
+        "header": "ASU M15",
+        "round": "D1AA - SouthWest - Friendlies",
+        "date": "2026-01-18",
+        "time": "Sun, Jan 18, 2026, 5:13 AM",
+        "venue": "Grand Canyon University",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "ASU M15",
+        "hs": 0,
+        "as_": 0
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "arizona_state_uni",
+      "match_id": "CRAA-SPR-2026-0049",
+      "existing_score": [
+        94,
+        0
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Zero or partial score conflicts with existing completed result; do not overwrite with incomplete data."
+    },
+    {
+      "index": 134,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "15",
+        "date": "2026-01-11",
+        "time": "Sun, Jan 11, 2026, 9:00 AM",
+        "venue": "Grand Canyon University Stadium",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "Saint Mary's D1A",
+        "hs": 0,
+        "as_": 53
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "saint_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0050"
+    },
+    {
+      "index": 135,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "15",
+        "date": "2026-01-11",
+        "time": "Sun, Jan 11, 2026, 7:00 AM",
+        "venue": "UC Santa Cruz",
+        "flags": [],
+        "home": "UC Santa Cruz D1A",
+        "away": "American River College M15",
+        "hs": 17,
+        "as_": 45
+      },
+      "home_team_id": "uc_santa_cruz_uni",
+      "away_team_id": "american_river_uni",
+      "match_id": "CRAA-SPR-2026-0051",
+      "existing_score": [
+        17,
+        57
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Three different scores (RX 45–17, existing 57–17, GRR 55–17 https://www.goffrugbyreport.com/news/d1a-roundup-bears-gaels-beavers-and-gauchos-win); retain existing pending authoritative clarification."
+    },
+    {
+      "index": 136,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "15",
+        "date": "2026-01-11",
+        "time": "Sun, Jan 11, 2026, 7:00 AM",
+        "venue": "Witter Field",
+        "flags": [],
+        "home": "Cal D1A",
+        "away": "Cal Poly D1A",
+        "hs": 101,
+        "as_": 0
+      },
+      "home_team_id": "california_uni",
+      "away_team_id": "cal_poly_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0052"
+    },
+    {
+      "index": 137,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "13",
+        "date": "2025-12-08",
+        "time": "Mon, Dec 8, 2025, 8:30 AM",
+        "venue": "Spartanburg Regional Field at County University Stadium",
+        "flags": [],
+        "home": "Mary Washington D1A",
+        "away": "St. Thomas D1A",
+        "hs": 24,
+        "as_": 16
+      },
+      "home_team_id": "mary_washington_uni",
+      "away_team_id": "st_thomas_fl_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0053"
+    },
+    {
+      "index": 138,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "13",
+        "date": "2025-12-08",
+        "time": "Mon, Dec 8, 2025, 6:00 AM",
+        "venue": "Spartanburg Regional Field at County University Stadium",
+        "flags": [],
+        "home": "Mount St. Mary's D1A",
+        "away": "Arkansas State D1A",
+        "hs": 27,
+        "as_": 33
+      },
+      "home_team_id": "mount_st_marys_uni",
+      "away_team_id": "arkansas_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0054"
+    },
+    {
+      "index": 139,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "13",
+        "date": "2025-12-07",
+        "time": "Sun, Dec 7, 2025, 7:30 AM",
+        "venue": "Spartanburg Regional Field at County University Stadium",
+        "flags": [],
+        "home": "Southern Virginia D1A",
+        "away": "FSU 1st XV M15",
+        "hs": 73,
+        "as_": 0
+      },
+      "home_team_id": "southern_virginia_uni",
+      "away_team_id": "florida_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0009"
+    },
+    {
+      "index": 140,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain 2025",
+        "round": "11",
+        "date": "2025-11-23",
+        "time": "Sun, Nov 23, 2025, 9:00 AM",
+        "venue": "BYU",
+        "flags": [],
+        "home": "BYU D1A",
+        "away": "Wyoming D1A",
+        "hs": 28,
+        "as_": 0
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "wyoming_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0001"
+    },
+    {
+      "index": 141,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "12",
+        "date": "2025-11-23",
+        "time": "Sun, Nov 23, 2025, 7:00 AM",
+        "venue": "Davenport University",
+        "flags": [],
+        "home": "Davenport D1A",
+        "away": "Penn State D1A",
+        "hs": 17,
+        "as_": 40
+      },
+      "home_team_id": "davenport_uni",
+      "away_team_id": "penn_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0055"
+    },
+    {
+      "index": 142,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "12",
+        "date": "2025-11-23",
+        "time": "Sun, Nov 23, 2025, 6:30 AM",
+        "venue": "University of San Diego",
+        "flags": [],
+        "home": "San Diego D1A",
+        "away": "Grand Canyon D1A",
+        "hs": 23,
+        "as_": 26
+      },
+      "home_team_id": "san_diego_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0056"
+    },
+    {
+      "index": 143,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "12",
+        "date": "2025-11-21",
+        "time": "Fri, Nov 21, 2025, 7:00 AM",
+        "venue": "UC Santa Cruz",
+        "flags": [],
+        "home": "UC Santa Cruz D1A",
+        "away": "Cal D1A",
+        "hs": 0,
+        "as_": 99
+      },
+      "home_team_id": "uc_santa_cruz_uni",
+      "away_team_id": "california_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0057"
+    },
+    {
+      "index": 144,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "11",
+        "date": "2025-11-16",
+        "time": "Sun, Nov 16, 2025, 10:00 AM",
+        "venue": "Cal Poly San Luis Obispo",
+        "flags": [],
+        "home": "Cal Poly D1A",
+        "away": "BYU D1A",
+        "hs": 12,
+        "as_": 21
+      },
+      "home_team_id": "cal_poly_uni",
+      "away_team_id": "byu_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0058"
+    },
+    {
+      "index": 145,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "11",
+        "date": "2025-11-16",
+        "time": "Sun, Nov 16, 2025, 9:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Lindenwood D1A",
+        "hs": 21,
+        "as_": 34
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "lindenwood_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0059"
+    },
+    {
+      "index": 146,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "11",
+        "date": "2025-11-16",
+        "time": "Sun, Nov 16, 2025, 7:00 AM",
+        "venue": "San Jose State University",
+        "flags": [],
+        "home": "San Jose State M15",
+        "away": "Santa Clara D1A",
+        "hs": 69,
+        "as_": 21
+      },
+      "home_team_id": "san_jose_state_uni",
+      "away_team_id": "santa_clara_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0062"
+    },
+    {
+      "index": 147,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "11",
+        "date": "2025-11-16",
+        "time": "Sun, Nov 16, 2025, 7:00 AM",
+        "venue": "Hanover Recreation Field",
+        "flags": [],
+        "home": "Mary Washington D1A",
+        "away": "Ohio State D1A",
+        "hs": 25,
+        "as_": 17
+      },
+      "home_team_id": "mary_washington_uni",
+      "away_team_id": "ohio_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0060"
+    },
+    {
+      "index": 148,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "11",
+        "date": "2025-11-16",
+        "time": "Sun, Nov 16, 2025, 7:00 AM",
+        "venue": "St Thomas University",
+        "flags": [],
+        "home": "St. Thomas D1A",
+        "away": "Mount St. Mary's D1A",
+        "hs": 19,
+        "as_": 46
+      },
+      "home_team_id": "st_thomas_fl_uni",
+      "away_team_id": "mount_st_marys_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0061"
+    },
+    {
+      "index": 149,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain 2025",
+        "round": "10",
+        "date": "2025-11-16",
+        "time": "Sun, Nov 16, 2025, 6:00 AM",
+        "venue": "Air Force Academy",
+        "flags": [],
+        "home": "Air Force D1A Blue",
+        "away": "Utah D1A",
+        "hs": 0,
+        "as_": 28
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0002",
+      "note": "Air Force Blue is first XV (A) per https://zoomierugby.com/mens-team"
+    },
+    {
+      "index": 150,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain 2025",
+        "round": "9",
+        "date": "2025-11-09",
+        "time": "Sun, Nov 9, 2025, 8:00 AM",
+        "venue": "University of Colorado",
+        "flags": [],
+        "home": "Colorado D1A",
+        "away": "Utah State D1A",
+        "hs": 25,
+        "as_": 20
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_state_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0003"
+    },
+    {
+      "index": 151,
+      "source": {
+        "src": "RX",
+        "header": "Rocky Mountain 2025",
+        "round": "9",
+        "date": "2025-11-09",
+        "time": "Sun, Nov 9, 2025, 7:00 AM",
+        "venue": "Utah Valley University",
+        "flags": [],
+        "home": "Utah Valley D1A",
+        "away": "Utah D1A",
+        "hs": 19,
+        "as_": 33
+      },
+      "home_team_id": "utah_valley_uni",
+      "away_team_id": "utah_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0004"
+    },
+    {
+      "index": 152,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "10",
+        "date": "2025-11-09",
+        "time": "Sun, Nov 9, 2025, 7:00 AM",
+        "venue": "Allyson Felix Field (USC)",
+        "flags": [],
+        "home": "USC 1st XV M15",
+        "away": "UC Santa Barbara D1A",
+        "hs": 20,
+        "as_": 22
+      },
+      "home_team_id": "usc_uni",
+      "away_team_id": "uc_santa_barbara_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0014"
+    },
+    {
+      "index": 153,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "10",
+        "date": "2025-11-09",
+        "time": "Sun, Nov 9, 2025, 7:00 AM",
+        "venue": "Arizona State University",
+        "flags": [],
+        "home": "ASU M15",
+        "away": "Arizona D1A",
+        "hs": 14,
+        "as_": 58
+      },
+      "home_team_id": "arizona_state_uni",
+      "away_team_id": "arizona_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0063"
+    },
+    {
+      "index": 154,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "10",
+        "date": "2025-11-09",
+        "time": "Sun, Nov 9, 2025, 7:00 AM",
+        "venue": "Life University Lupo Field",
+        "flags": [],
+        "home": "Life D1A",
+        "away": "MAU 1st XV M15",
+        "hs": 54,
+        "as_": 7
+      },
+      "home_team_id": "life_uni",
+      "away_team_id": "millennia_atlantic_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-ADD-2026-0015"
+    },
+    {
+      "index": 155,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "10",
+        "date": "2025-11-09",
+        "time": "Sun, Nov 9, 2025, 6:00 AM",
+        "venue": "Grand Canyon University Stadium",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "Colorado State D1A",
+        "hs": 26,
+        "as_": 54
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "colorado_state_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0064"
+    },
+    {
+      "index": 156,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "9",
+        "date": "2025-11-02",
+        "time": "Sun, Nov 2, 2025, 10:30 AM",
+        "venue": "Greenbrier Park",
+        "flags": [],
+        "home": "Colorado State D1A",
+        "away": "Santa Clara D1A",
+        "hs": 86,
+        "as_": 26
+      },
+      "home_team_id": "colorado_state_uni",
+      "away_team_id": "santa_clara_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0065"
+    },
+    {
+      "index": 157,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "9",
+        "date": "2025-11-02",
+        "time": "Sun, Nov 2, 2025, 6:00 AM",
+        "venue": "Penn State Rugby Pitch (West Fields)",
+        "flags": [],
+        "home": "Penn State D1A",
+        "away": "St. Bonaventure M15",
+        "hs": 45,
+        "as_": 38
+      },
+      "home_team_id": "penn_state_uni",
+      "away_team_id": "st_bonaventure_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0067"
+    },
+    {
+      "index": 158,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "9",
+        "date": "2025-11-02",
+        "time": "Sun, Nov 2, 2025, 6:00 AM",
+        "venue": "University of Arizona",
+        "flags": [],
+        "home": "Arizona D1A",
+        "away": "Cal Poly D1A",
+        "hs": 46,
+        "as_": 22
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "cal_poly_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0066"
+    },
+    {
+      "index": 159,
+      "source": {
+        "src": "RX",
+        "header": "D1A 2025-2026",
+        "round": "9",
+        "date": "2025-11-02",
+        "time": "Sun, Nov 2, 2025, 5:00 AM",
+        "venue": "Grand Canyon University Stadium",
+        "flags": [],
+        "home": "Grand Canyon D1A",
+        "away": "Colorado D1A",
+        "hs": 31,
+        "as_": 7
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0068"
+    },
+    {
+      "index": 160,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2026-10-31",
+        "home": "Air Force",
+        "away": "Colorado",
+        "hs": 39,
+        "as_": 7,
+        "neutral": false
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "colorado_uni",
+      "match_id": "RM-2026-0007",
+      "existing_score": [
+        39,
+        5
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Rugby Xplorer row 28 corroborates existing 39–5; RugbyHawk differs."
+    },
+    {
+      "index": 161,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2026-10-17",
+        "home": "Colorado",
+        "away": "Grand Canyon",
+        "hs": 12,
+        "as_": 53,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "corrected existing date",
+      "match_id": "CRAA-FALL-2026-0022",
+      "note": "https://gcuclubsports.com/sports/mens-rugby/schedule/2026-27"
+    },
+    {
+      "index": 162,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2026-10-10",
+        "home": "BYU",
+        "away": "Colorado",
+        "hs": 50,
+        "as_": 7,
+        "neutral": false
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0011"
+    },
+    {
+      "index": 163,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2026-09-26",
+        "home": "Colorado",
+        "away": "Utah Valley",
+        "hs": 63,
+        "as_": 19,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_valley_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0014"
+    },
+    {
+      "index": 164,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2026-09-19",
+        "home": "Wyoming",
+        "away": "Colorado",
+        "hs": 5,
+        "as_": 33,
+        "neutral": false
+      },
+      "home_team_id": "wyoming_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2026-0015"
+    },
+    {
+      "index": 165,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-11-08",
+        "home": "Colorado",
+        "away": "Utah State",
+        "hs": 25,
+        "as_": 20,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_state_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0003"
+    },
+    {
+      "index": 166,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-11-01",
+        "home": "Grand Canyon",
+        "away": "Colorado",
+        "hs": 48,
+        "as_": 7,
+        "neutral": false
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "colorado_uni",
+      "match_id": "CRAA-SPR-2026-0068",
+      "existing_score": [
+        31,
+        7
+      ],
+      "decision": "corrected",
+      "note": "https://gcuclubsports.com/news/2025/11/6/mens-rugby-gcu-mens-rugby-opens-usa-rugby-season-with-48-7-rout-of-colorado.aspx"
+    },
+    {
+      "index": 167,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-10-26",
+        "home": "Colorado State",
+        "away": "Colorado",
+        "hs": 45,
+        "as_": 21,
+        "neutral": false
+      },
+      "home_team_id": "colorado_state_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0005"
+    },
+    {
+      "index": 168,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-10-17",
+        "home": "Colorado",
+        "away": "Arizona",
+        "hs": 0,
+        "as_": 45,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "arizona_uni",
+      "decision": "already recorded",
+      "match_id": "CRAA-SPR-2026-0078"
+    },
+    {
+      "index": 169,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-10-04",
+        "home": "Utah",
+        "away": "Colorado",
+        "hs": 26,
+        "as_": 14,
+        "neutral": false
+      },
+      "home_team_id": "utah_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0012"
+    },
+    {
+      "index": 170,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-09-28",
+        "home": "Colorado",
+        "away": "Air Force",
+        "hs": 32,
+        "as_": 17,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "air_force_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0014"
+    },
+    {
+      "index": 171,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-09-21",
+        "home": "Colorado",
+        "away": "Wyoming",
+        "hs": 17,
+        "as_": 24,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "wyoming_uni",
+      "decision": "already recorded",
+      "match_id": "RM-2025-0018"
+    },
+    {
+      "index": 172,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-09-13",
+        "home": "Colorado",
+        "away": "Colorado Mesa",
+        "hs": null,
+        "as_": null,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "UNKNOWN_uni",
+      "decision": "audit only: no confirmed team ID and no score"
+    },
+    {
+      "index": 173,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-03-29",
+        "home": "Long Beach State",
+        "away": "Colorado",
+        "hs": null,
+        "as_": null,
+        "neutral": false
+      },
+      "home_team_id": "cal_state_long_beach_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2025-0174"
+    },
+    {
+      "index": 174,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-03-15",
+        "home": "Air Force",
+        "away": "Colorado",
+        "hs": null,
+        "as_": null,
+        "neutral": false
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2025-0175"
+    },
+    {
+      "index": 175,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-03-01",
+        "home": "Colorado",
+        "away": "Colorado State",
+        "hs": null,
+        "as_": null,
+        "neutral": true
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "colorado_state_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2025-0176"
+    },
+    {
+      "index": 176,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2025-02-22",
+        "home": "Colorado",
+        "away": "Utah",
+        "hs": 12,
+        "as_": 15,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2025-0177"
+    },
+    {
+      "index": 177,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2024-11-02",
+        "home": "Utah Valley",
+        "away": "Colorado",
+        "hs": 43,
+        "as_": 19,
+        "neutral": false
+      },
+      "home_team_id": "utah_valley_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2024-0178"
+    },
+    {
+      "index": 178,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2024-10-27",
+        "home": "Colorado",
+        "away": "Colorado State",
+        "hs": 21,
+        "as_": 25,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "colorado_state_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2024-0179"
+    },
+    {
+      "index": 179,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2024-10-18",
+        "home": "Colorado",
+        "away": "Grand Canyon",
+        "hs": 25,
+        "as_": 15,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2024-0180"
+    },
+    {
+      "index": 180,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2024-10-10",
+        "home": "Colorado",
+        "away": "BYU",
+        "hs": 27,
+        "as_": 69,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "byu_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2024-0181"
+    },
+    {
+      "index": 181,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2024-10-05",
+        "home": "Wyoming",
+        "away": "Colorado",
+        "hs": 14,
+        "as_": 36,
+        "neutral": false
+      },
+      "home_team_id": "wyoming_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2024-0182"
+    },
+    {
+      "index": 182,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2024-09-21",
+        "home": "Air Force",
+        "away": "Colorado",
+        "hs": 45,
+        "as_": 29,
+        "neutral": false
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2024-0183"
+    },
+    {
+      "index": 183,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-11-11",
+        "home": "Grand Canyon",
+        "away": "Colorado",
+        "hs": 77,
+        "as_": 21,
+        "neutral": false
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0184"
+    },
+    {
+      "index": 184,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-11-04",
+        "home": "BYU",
+        "away": "Colorado",
+        "hs": 92,
+        "as_": 10,
+        "neutral": false
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0185"
+    },
+    {
+      "index": 185,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-10-21",
+        "home": "Colorado",
+        "away": "Wyoming",
+        "hs": 28,
+        "as_": 0,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "wyoming_uni",
+      "decision": "added non-rated potential administrative result",
+      "match_id": "CRAA-DEC19-2023-0186"
+    },
+    {
+      "index": 186,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-10-09",
+        "home": "Colorado",
+        "away": "Texas A&M",
+        "hs": 12,
+        "as_": 29,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "texas_am_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0187"
+    },
+    {
+      "index": 187,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-09-30",
+        "home": "Utah State",
+        "away": "Colorado",
+        "hs": 50,
+        "as_": 13,
+        "neutral": false
+      },
+      "home_team_id": "utah_state_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0188",
+      "note": "https://www.goffrugbyreport.com/news/rocky-mountain-coming-head-challenges-await"
+    },
+    {
+      "index": 188,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-09-23",
+        "home": "Colorado",
+        "away": "Utah Valley",
+        "hs": 22,
+        "as_": 17,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_valley_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0189",
+      "note": "https://www.goffrugbyreport.com/news/rocky-mountain-coming-head-challenges-await"
+    },
+    {
+      "index": 189,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-09-16",
+        "home": "Colorado State",
+        "away": "Colorado",
+        "hs": 40,
+        "as_": 18,
+        "neutral": false
+      },
+      "home_team_id": "colorado_state_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0190",
+      "note": "https://www.goffrugbyreport.com/news/rocky-mountain-coming-head-challenges-await"
+    },
+    {
+      "index": 190,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2023-03-18",
+        "home": "Arizona",
+        "away": "Colorado",
+        "hs": 56,
+        "as_": 12,
+        "neutral": false
+      },
+      "home_team_id": "arizona_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2023-0191"
+    },
+    {
+      "index": 191,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-11-12",
+        "home": "Colorado",
+        "away": "Air Force",
+        "hs": 57,
+        "as_": 17,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "air_force_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2022-0192"
+    },
+    {
+      "index": 192,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-11-05",
+        "home": "Utah Valley",
+        "away": "Colorado",
+        "hs": null,
+        "as_": null,
+        "neutral": false
+      },
+      "home_team_id": "utah_valley_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added non-rated fixture",
+      "match_id": "CRAA-DEC19-2022-0193"
+    },
+    {
+      "index": 193,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-10-22",
+        "home": "Colorado",
+        "away": "Colorado State",
+        "hs": 32,
+        "as_": 18,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "colorado_state_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2022-0194"
+    },
+    {
+      "index": 194,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-10-08",
+        "home": "Colorado",
+        "away": "Grand Canyon",
+        "hs": 36,
+        "as_": 31,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "grand_canyon_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2022-0195"
+    },
+    {
+      "index": 195,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-09-29",
+        "home": "Colorado",
+        "away": "BYU",
+        "hs": 5,
+        "as_": 41,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "byu_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2022-0196"
+    },
+    {
+      "index": 196,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-09-24",
+        "home": "Wyoming",
+        "away": "Colorado",
+        "hs": 0,
+        "as_": 77,
+        "neutral": false
+      },
+      "home_team_id": "wyoming_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2022-0197"
+    },
+    {
+      "index": 197,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2022-09-17",
+        "home": "Colorado",
+        "away": "Utah State",
+        "hs": 53,
+        "as_": 0,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "utah_state_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2022-0198"
+    },
+    {
+      "index": 198,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-10-23",
+        "home": "BYU",
+        "away": "Colorado",
+        "hs": 65,
+        "as_": 3,
+        "neutral": false
+      },
+      "home_team_id": "byu_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "COL-2021-10-23-byu_uni-colorado_uni"
+    },
+    {
+      "index": 199,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-10-16",
+        "home": "Air Force",
+        "away": "Colorado",
+        "hs": 43,
+        "as_": 48,
+        "neutral": false
+      },
+      "home_team_id": "air_force_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "COL-2021-10-16-air_force_uni-colorado_uni"
+    },
+    {
+      "index": 200,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-10-10",
+        "home": "Colorado State",
+        "away": "Colorado",
+        "hs": 30,
+        "as_": 14,
+        "neutral": false
+      },
+      "home_team_id": "colorado_state_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "already recorded",
+      "match_id": "COL-2021-10-10-colorado_state_uni-colorado_uni"
+    },
+    {
+      "index": 201,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-10-03",
+        "home": "UCLA",
+        "away": "Colorado",
+        "hs": 46,
+        "as_": 19,
+        "neutral": false
+      },
+      "home_team_id": "ucla_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2021-0202"
+    },
+    {
+      "index": 202,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-10-01",
+        "home": "Grand Canyon",
+        "away": "Colorado",
+        "hs": 20,
+        "as_": 26,
+        "neutral": false
+      },
+      "home_team_id": "grand_canyon_uni",
+      "away_team_id": "colorado_uni",
+      "decision": "added result",
+      "match_id": "CRAA-DEC19-2021-0203"
+    },
+    {
+      "index": 203,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-09-25",
+        "home": "Colorado",
+        "away": "Wyoming",
+        "hs": 72,
+        "as_": 5,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "wyoming_uni",
+      "decision": "already recorded",
+      "match_id": "COL-2021-09-25-colorado_uni-wyoming_uni"
+    },
+    {
+      "index": 204,
+      "source": {
+        "src": "RH",
+        "header": "Colorado 15s",
+        "date": "2021-09-11",
+        "home": "Colorado",
+        "away": "New Mexico",
+        "hs": 1,
+        "as_": 0,
+        "neutral": false
+      },
+      "home_team_id": "colorado_uni",
+      "away_team_id": "new_mexico_uni",
+      "match_id": "COL-2021-09-11-colorado_uni-new_mexico_uni",
+      "existing_score": [
+        null,
+        null
+      ],
+      "decision": "retain existing; conflicting listing",
+      "note": "Existing unscored walkover retained; 1–0 is administrative, not played score."
+    }
+  ]
+}
