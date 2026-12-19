@@ -167,7 +167,7 @@
 /* Centered crests, scoped to team directories and profile headers. */
 #clubGrid .card,#proClubGrid .card{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
 #clubGrid .card>div:first-child,#proClubGrid .card>.teamcell{display:flex;flex-direction:column;align-items:center;gap:12px}
-#clubGrid .badge,#proClubGrid .badge{width:96px;height:96px;position:relative;font-size:22px;background:#fff}
+#clubGrid .badge,#proClubGrid .badge{width:144px;height:144px;position:relative;font-size:30px;background:#fff}
 #clubGrid .badge img,#proClubGrid .badge img{position:absolute;inset:0;object-fit:contain;padding:5px}
 .club-hero{flex-direction:column;text-align:center;align-items:center}
 .club-hero .badge{width:clamp(128px,20vw,180px);height:clamp(128px,20vw,180px);font-size:32px}
@@ -270,3 +270,9 @@
 #clubProfile #club-rankings .rating-chart-plot .chart{position:absolute;inset:0;width:100%;height:100%;display:block}
 #clubProfile #club-rankings .chart-note{margin:10px 0 0}
 @media(max-width:850px){#clubProfile #club-rankings .rating-chart-plot{flex-basis:clamp(280px,55vw,420px);min-height:280px}}
+
+#clubCompetition,#clubCountry{max-width:100%;text-overflow:ellipsis}
+@media(max-width:600px){
+ #clubSearch,#clubCompetition,#clubCountry{width:100%}
+ #clubGrid .badge,#proClubGrid .badge{width:124px;height:124px}
+}
