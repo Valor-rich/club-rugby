@@ -1,0 +1,476 @@
+{
+  "review_date": "2026-12-20",
+  "baseline": "8e04047d4d1f4d83574ee0eca29830e52b3ab127",
+  "scope": "User-pasted completed fixtures. 18 existing scheduled fixtures completed, 2 new Japan results. No duplicate records. Remaining 9 listed fixtures preserved below but not imported into current male top-tier ranking scope.",
+  "records": [
+    {
+      "competition": "prem-rugby",
+      "round": 7,
+      "match_id": "fixture-abbdb1b0ceede1a78408fa3c",
+      "prior_status": "scheduled",
+      "home": "pro_newcastle",
+      "away": "pro_bath",
+      "score": [
+        17,
+        77
+      ],
+      "display_date": "2026-12-19",
+      "utc_date": "2026-12-18",
+      "source_url": "https://www.skysports.com/rugby-union/news/13625394/gallagher-prem-newcastle-17-77-bath-finn-russell-scores-twice-as-visitors-run-riot-vs-red-bulls-to-jump-to-second",
+      "venue": "Kingston Park",
+      "verification": "Score corroborated with linked source"
+    },
+    {
+      "competition": "prem-rugby",
+      "round": 7,
+      "match_id": "fixture-06637c8a92425d892b4a05e1",
+      "prior_status": "scheduled",
+      "home": "pro_gloucester",
+      "away": "pro_saracens",
+      "score": [
+        24,
+        37
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/",
+      "venue": "Kingsholm Stadium",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "prem-rugby",
+      "round": 7,
+      "match_id": "fixture-1dd882d320a94ee5d67d66b1",
+      "prior_status": "scheduled",
+      "home": "pro_leicester",
+      "away": "pro_sale",
+      "score": [
+        24,
+        31
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/",
+      "venue": "Mattioli Woods Welford Road",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "prem-rugby",
+      "round": 7,
+      "match_id": "fixture-56732ce6aed1edcae42e443f",
+      "prior_status": "scheduled",
+      "home": "pro_northampton",
+      "away": "pro_exeter_chiefs",
+      "score": [
+        19,
+        19
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/premiership-rugby/fixtures-results/",
+      "venue": "DPD Stadium at Franklin's Gardens",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-d39088e3c277eff6c2205764",
+      "prior_status": "scheduled",
+      "home": "pro_ulster",
+      "away": "pro_ospreys",
+      "score": [
+        50,
+        14
+      ],
+      "display_date": "2026-12-19",
+      "utc_date": "2026-12-18",
+      "source_url": "https://www.skysports.com/rugby-union/competitions/united-rugby-championship/results",
+      "venue": "Affidea Stadium",
+      "verification": "Score corroborated with linked source"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-519429ab1ead6e79d9f30dd9",
+      "prior_status": "scheduled",
+      "home": "pro_munster",
+      "away": "pro_scarlets",
+      "score": [
+        10,
+        0
+      ],
+      "display_date": "2026-12-19",
+      "utc_date": "2026-12-18",
+      "source_url": "https://www.skysports.com/rugby-union/competitions/united-rugby-championship/results",
+      "venue": "Virgin Media Park",
+      "verification": "Score corroborated with linked source"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-54965f803a8e7f78cd964348",
+      "prior_status": "scheduled",
+      "home": "pro_zebre",
+      "away": "pro_benetton",
+      "score": [
+        17,
+        21
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+      "venue": "Stadio Sergio Lanfranchi",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-914d056b264ee90f014996e9",
+      "prior_status": "scheduled",
+      "home": "pro_stormers",
+      "away": "pro_lions",
+      "score": [
+        57,
+        15
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+      "venue": "DHL Stadium",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-e22f7b1cf09b471b99d787a7",
+      "prior_status": "scheduled",
+      "home": "pro_cardiff_rugby",
+      "away": "pro_dragons_rfc",
+      "score": [
+        26,
+        15
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+      "venue": "Cardiff Arms Park",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-2d11f75b2772a73e135f337d",
+      "prior_status": "scheduled",
+      "home": "pro_leinster",
+      "away": "pro_glasgow",
+      "score": [
+        39,
+        14
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+      "venue": "Laya Arena",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-de76f45a9133975fde4e98d5",
+      "prior_status": "scheduled",
+      "home": "pro_sharks",
+      "away": "pro_bulls",
+      "score": [
+        14,
+        23
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+      "venue": "Hollywoodbets Kings Park",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "united-rugby-championship",
+      "round": 7,
+      "match_id": "fixture-58456c62df298bb954e9722f",
+      "prior_status": "scheduled",
+      "home": "pro_connacht",
+      "away": "pro_edinburgh",
+      "score": [
+        31,
+        28
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/united-rugby-championship/fixtures-results/",
+      "venue": "Dexcom Stadium",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "top-14",
+      "round": 12,
+      "match_id": "fixture-28408092018c871545c111f4",
+      "prior_status": "scheduled",
+      "home": "pro_lyon",
+      "away": "pro_toulon",
+      "score": [
+        28,
+        15
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+      "venue": "Matmut Stadium",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "top-14",
+      "round": 12,
+      "match_id": "fixture-c83b65bc72cc7593cde8ac8f",
+      "prior_status": "scheduled",
+      "home": "pro_racing_92",
+      "away": "pro_vannes",
+      "score": [
+        44,
+        34
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+      "venue": "Plenitude Arena",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "top-14",
+      "round": 12,
+      "match_id": "fixture-74065dbd110f62a89c12673f",
+      "prior_status": "scheduled",
+      "home": "pro_clermont",
+      "away": "pro_montpellier",
+      "score": [
+        20,
+        16
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+      "venue": "Stade Marcel Michelin",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "top-14",
+      "round": 12,
+      "match_id": "fixture-8ca44fdb391bab6158f95c34",
+      "prior_status": "scheduled",
+      "home": "pro_bayonne",
+      "away": "pro_perpignan",
+      "score": [
+        68,
+        27
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+      "venue": "Stade Jean Dauger",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "top-14",
+      "round": 12,
+      "match_id": "fixture-175811a7e3cec3b98c7d039b",
+      "prior_status": "scheduled",
+      "home": "pro_stade_rochelais",
+      "away": "pro_castres",
+      "score": [
+        12,
+        25
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+      "venue": "Stade Marcel Deflandre",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "top-14",
+      "round": 12,
+      "match_id": "fixture-7ef5b7677fb7b039d1fa55a3",
+      "prior_status": "scheduled",
+      "home": "pro_stade_francais",
+      "away": "pro_toulouse",
+      "score": [
+        32,
+        28
+      ],
+      "display_date": "2026-12-20",
+      "utc_date": "2026-12-19",
+      "source_url": "https://www.rugbypass.com/top-14/fixtures-results/",
+      "venue": "Stade de France",
+      "verification": "Submitted final score; existing fixture and league date matched; independent score check pending"
+    },
+    {
+      "competition": "japan-league-one-d1",
+      "round": 2,
+      "match_id": "japan-league-one-d1-2026-12-19-pro_toyota_verblitz-pro_kubota_spears",
+      "prior_status": null,
+      "home": "pro_toyota_verblitz",
+      "away": "pro_kubota_spears",
+      "score": [
+        33,
+        43
+      ],
+      "display_date": "2026-12-19",
+      "utc_date": "2026-12-19",
+      "source_url": "https://league-one.jp/en/match/31141/print",
+      "venue": "Toyota Stadium",
+      "verification": "Score corroborated with linked source"
+    },
+    {
+      "competition": "japan-league-one-d1",
+      "round": 2,
+      "match_id": "japan-league-one-d1-2026-12-19-pro_toshiba_brave_lupus_tokyo-pro_saitama_wild_knights",
+      "prior_status": null,
+      "home": "pro_toshiba_brave_lupus_tokyo",
+      "away": "pro_saitama_wild_knights",
+      "score": [
+        19,
+        31
+      ],
+      "display_date": "2026-12-19",
+      "utc_date": "2026-12-19",
+      "source_url": "https://league-one.jp/en/match/31142/print",
+      "venue": "Chichibunomiya",
+      "verification": "Score corroborated with linked source"
+    }
+  ],
+  "pro_d2_pending": [
+    {
+      "date_source": "2026-12-18",
+      "local_date": "2026-12-17",
+      "round": 15,
+      "home": "Dax",
+      "away": "Grenoble",
+      "score": [
+        24,
+        17
+      ],
+      "venue": "Stade Maurice Boyau",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "USON Nevers",
+      "away": "Provence Rugby",
+      "score": [
+        29,
+        31
+      ],
+      "venue": "Stade Pre-Fleuri",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "Oyonnax",
+      "away": "Colomiers",
+      "score": [
+        33,
+        10
+      ],
+      "venue": "Stade Charles Mathon",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "US Montauban",
+      "away": "Nice",
+      "score": [
+        19,
+        34
+      ],
+      "venue": "Stade Sapiac",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "Aurillac",
+      "away": "Narbonne",
+      "score": [
+        57,
+        35
+      ],
+      "venue": "Stade Jean Alric",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "Valence Romans",
+      "away": "Agen",
+      "score": [
+        59,
+        3
+      ],
+      "venue": "Stade Georges Pompidou",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "Beziers",
+      "away": "Biarritz",
+      "score": [
+        22,
+        28
+      ],
+      "venue": "Stade Raoul-Barriere (Mediterranee)",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    },
+    {
+      "date_source": "2026-12-19",
+      "local_date": "2026-12-18",
+      "round": 15,
+      "home": "Brive",
+      "away": "Soyaux Angouleme",
+      "score": [
+        13,
+        17
+      ],
+      "venue": "Stadium de Brive",
+      "source_url": "https://prod2.lnr.fr/calendrier-et-resultats",
+      "decision": "Not currently a WCR competition; pending decision on second-tier professional coverage and calibration"
+    }
+  ],
+  "excluded_women": [
+    {
+      "date_source": "2026-12-20",
+      "competition": "PWR",
+      "round": 5,
+      "home": "Exeter Chiefs Women",
+      "away": "Sale Sharks Women",
+      "score": [
+        12,
+        29
+      ],
+      "venue": "Sandy Park",
+      "decision": "Outside existing men's XVs import scope"
+    }
+  ]
+}
