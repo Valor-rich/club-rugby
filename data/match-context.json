@@ -4630,6 +4630,19 @@
         "Rocky Mountain",
         "Midwest"
       ]
-    }
+    },
+    "supplemental_imports": [
+      {
+        "date": "2026-12-20",
+        "season": "2026/27",
+        "new_matches": 18,
+        "eligible": 10,
+        "nonrated_friendly_social": 7,
+        "nonrated_administrative": 1,
+        "existing_stage_corrections": 11,
+        "source_archive_commit": "ac8c16ebf05820778276941b99e4e21fad7df628",
+        "audit": "audits/USA-club-2026-12-20-followup.json"
+      }
+    ]
   }
 }
