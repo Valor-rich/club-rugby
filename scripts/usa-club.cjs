@@ -17,11 +17,39 @@ const localUnions=[
   ['Wisconsin Rugby Union','https://www.wisconsin.rugby/']
 ];
 
-function usaClub(competitions,esc,link){
+function usaClub(competitions,esc,link,teams,memberships){
   const active=[...competitions.values()].filter(c=>c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical');
   const ids=new Set(active.map(c=>c.competition_id));
   const regional=active.filter(c=>c.competition_id.endsWith('-super-regional'));
   const unions=active.filter(c=>c.governing_body==='USA Club Rugby'&&!regional.includes(c)&&c.competition_id!==nationals&&!qualifiers[c.competition_id]);
+  // Read the home union from club metadata. A trip to a different league
+  // never adds a synthetic membership or a second copy of the match.
+  const byUnion=new Map(unions.map(c=>[c.union,c.competition_id]));
+  const visitors=new Map(), hosts=new Map();
+  for(const m of memberships){
+    const id=m.competition_id;
+    if(!ids.has(id)||id===nationals||id.endsWith('-super-regional'))continue;
+    const team=teams.get(m.team_id);
+    const home=byUnion.get(team?.geographic_union);
+    if(!home)throw Error('Unknown USA union for '+m.team_id);
+    if(home===id)continue;
+    if(!visitors.has(home))visitors.set(home,new Map());
+    if(!hosts.has(id))hosts.set(id,new Set());
+    hosts.get(id).add(home);
+    const key=id+'|'+m.season,entries=visitors.get(home);
+    if(!entries.has(key))entries.set(key,{id,season:String(m.season),sides:new Set()});
+    entries.get(key).sides.add(team.team_name);
+  }
+  function shared(id){
+    const records=visitors.get(id);
+    if(!records)return '';
+    const list=[...records.values()].sort((a,b)=>Number(b.season)-Number(a.season)||a.id.localeCompare(b.id));
+    const rows=list.map(row=>'<li>'+link(row.id+'.html?season='+encodeURIComponent(row.season),
+      row.season+' · '+competitions.get(row.id).name)+'<span>'+esc([...row.sides].sort().join(', '))+'</span></li>');
+    return '<details class="usa-shared"><summary>Where else do these clubs play?</summary>'+
+      '<p>Follow each side to its competition for that season. Home union affiliations stay the same.</p>'+
+      '<ul>'+rows.join('')+'</ul></details>';
+  }
   const group=region=>unions.filter(c=>c.region===region);
   const route=(id,dir='',label)=>link(dir+id+'.html',label||competitions.get(id).name);
   const locals=localUnions.map(([name,url])=>link(url,name)).join('');
@@ -56,6 +84,10 @@ function usaClub(competitions,esc,link){
       related.add(nationals);
       if(id==='usa-club-atlantic-north-d1')related.add(arp);
     }
+    // Include reciprocal routes for cross-union leagues and the fall ARP.
+    // The formal D1 paths above remain visible even between seasons.
+    for(const entry of visitors.get(id)?.values()||[])related.add(entry.id);
+    for(const home of hosts.get(id)||[])related.add(home);
     const links=[...related].map(k=>route(k)).join('');
     return '<nav class="usa-related" aria-label="Related competitions">'+links+'</nav>'+
       (id===midwest?'<details class="usa-local"><summary>Midwest local area unions</summary><div class="usa-related">'+locals+'</div></details>':'');
@@ -75,7 +107,7 @@ function usaClub(competitions,esc,link){
         <p id="competitionDescription">${esc(c.description)}</p>
         <div class="usa-meta">${esc([c.union,c.format].filter(Boolean).join(' · '))}</div>
       </section>
-      ${navigation(c)}
+      ${navigation(c)}${shared(id)}
       <section class="competition-map-section">
         <div class="section-head"><h2>Club grounds</h2>
           <div class="usa-controls">
@@ -89,13 +121,13 @@ function usaClub(competitions,esc,link){
         <div class="small" id="competitionMapMissing"></div>
       </section>
       <section class="section"><div class="section-head"><div><h2>Participating teams</h2><p id="seasonNote" class="small" role="status"></p></div></div>
-        <div class="table-wrap"><table><thead><tr><th>Global rank</th><th>Club</th><th>Division</th><th>${id===midwest?'Local area union':'Union'}</th><th>WCR rating</th></tr></thead>
+        <div class="table-wrap"><table><thead><tr><th>Global rank</th><th>Club</th><th>Division</th><th>${id===midwest?'Home / local union':'Union'}</th><th>WCR rating</th></tr></thead>
         <tbody id="leagueRows" data-competition="${esc(id)}"><tr><td colspan="5" class="empty">Loading teams…</td></tr></tbody></table></div>
       </section>
       <section class="competition-history"><h2>Competition history</h2><div id="competitionHistory" class="competition-history-list"></div>${archive}</section>
-      <script src="../assets/match-store.js?v=unified-1"></script><script src="../assets/team-data.js?v=unified-1"></script>
+      <script src="../assets/match-store.js?v=unified-1"></script><script src="../assets/team-data.js?v=20261220-squads"></script>
       <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-      <script src="../assets/pro-competition-map.js?v=2"></script><script src="../assets/league.js?v=20261220-usa"></script>
+      <script src="../assets/pro-competition-map.js?v=2"></script><script src="../assets/league.js?v=20261220-squads"></script>
     </main>`;
     const styles='<link rel="stylesheet" href="../assets/levels.css?v=20261214-map"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><link rel="stylesheet" href="../assets/usa-club.css">';
     return s.replace(/<link\b[^>]*href="(?:\.\.\/assets\/(?:levels|usa-club)\.css|https:\/\/unpkg\.com\/leaflet@)[^>]*>/g,'')

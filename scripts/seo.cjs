@@ -76,7 +76,7 @@ function generate(d,read,listRoot) {
   if(excluded(s))throw Error('Unexpected exclusion of flagship '+path);
   const a=team(t,false);add(path,head(host(s,'clubProfile',a.body),a.title,a.desc,a.url,a.graph));
  }
- const usa=require('./usa-club.cjs').usaClub(cc,esc,link);
+ const usa=require('./usa-club.cjs').usaClub(cc,esc,link,tm,memberships);
  for(const c of cc.values()){
   const path=cl(c.competition_id),a=comp(c,false);let s=read(path)||league.replaceAll('aru-gallaher-shield',c.competition_id);
   if(excluded(s))throw Error('Unexpected public competition exclusion '+path);

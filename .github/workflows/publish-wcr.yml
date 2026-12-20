@@ -8,6 +8,10 @@ on:
       - data/match-context.json
       - data/match-order.json
       - wcr_season_store.py
+      - usa_club_identity.py
+      - data/usa-club-identities.json
+      - scripts/usa-club.cjs
+      - scripts/test-usa-club.cjs
       - scripts/test-season-store.py
       - league_strengths.csv
       - teams_meta.csv

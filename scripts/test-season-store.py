@@ -21,4 +21,58 @@ class Contract(unittest.TestCase):
             with self.assertRaises(ValueError): s.migrate(p)
             (p/"data/matches/super-rugby-12/1998.json").write_text(s.dumps([row("z"),row("new")]))
             self.assertEqual([r["match_id"] for r in s.load_sources(p)[0]],["z","a","new"])
+
+class USASquads(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from usa_club_identity import Registry
+        root = Path(__file__).resolve().parents[1]
+        cls.registry = Registry(root)
+        cls.teams = {m["team_id"]: m for m in s.csvrows(root / "teams_meta.csv")}
+        cls.comps = {c["competition_id"]: c for c in s.csvrows(root / "competitions_meta.csv")}
+        cls.members = s.csvrows(root / "team_competitions.csv")
+        cls.empire = s.read(root / "data/matches/usa-club-empire/2027.json")
+
+    def test_permanent_identity(self):
+        resolve = self.registry.resolve
+        self.assertEqual(resolve("91311", "  Old Blue   md2 ", "2027/2028"), "old_blue_xv2")
+        self.assertEqual(resolve("91311", "New York Old Blue MD1"), "old_blue_prem")
+        self.assertEqual(resolve("91292", "Buffalo MD2"), "usa_rx_91292_prem")
+        # In 2022/23 one registration represented *both* Buffalo XVs.
+        for name, suffix in [("D2","prem"), ("D3 Upstate West","xv2")]:
+            self.assertEqual(resolve("91292","Buffalo M","2022/2023","Empire Men's "+name),
+                             "usa_rx_91292_"+suffix)
+        for club, name in [("91292","Buffalo M"), ("91311","Unreviewed MD2"), ("91310","Old Blue MD2")]:
+            with self.assertRaises(ValueError):
+                resolve(club, name)
+
+    def test_played_and_forfeited(self):
+        rows = [r for r in self.empire if "Old Blue MD2" in (r.get("home_team_source"),r.get("away_team_source"))]
+        self.assertGreaterEqual(len(rows), 7)
+        for r in rows:
+            side = "home" if r.get("home_team_source") == "Old Blue MD2" else "away"
+            self.assertEqual(r[side+"_team_id"], "old_blue_xv2")
+            if r["match_status"] == "scored-forfeit":
+                self.assertFalse(r["rating_eligible"])
+        self.assertEqual(sum(r["rating_eligible"] for r in rows if r['date_utc'] <= '2026-11-14'), 5)
+        sample = dict(next(r for r in rows if r["source_match_id"] == "b9ca4031f682d22f3"))
+        sample["home_team_source_id"] = "rotated-team-key"
+        check = lambda rr, teams=self.teams, members=self.members: self.registry.validate(rr, teams, self.comps, members)
+        check([sample])
+        with self.assertRaisesRegex(ValueError, "belongs to old_blue_xv2"):
+            check([dict(sample, home_team_id="old_blue_prem")])
+        with self.assertRaisesRegex(ValueError, "missing USA season membership"):
+            check([sample], members=[])
+        with self.assertRaisesRegex(ValueError, "home union"):
+            check([sample], dict(self.teams, old_blue_xv2=dict(self.teams["old_blue_xv2"],geographic_union="")))
+        with self.assertRaisesRegex(ValueError, "Duplicate rated"):
+            check([sample,dict(sample, match_id="other", source_match_id="different")])
+
+    def test_arp_provenance(self):
+        root = Path(__file__).resolve().parents[1]
+        arp = s.read(root / 'data/matches/american-rugby-premiership/2025.json')
+        tridents = [r for r in arp if "miami_tridents_prem" in (r["home_team_id"], r["away_team_id"])]
+        self.assertTrue(all('miami_tridents_xv2' not in (r["home_team_id"],r["away_team_id"]) for r in arp))
+        self.assertEqual(len({r.get("source_match_id") for r in tridents if r.get("source_match_id")}), 4)
+
 if __name__=="__main__": unittest.main()

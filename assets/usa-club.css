@@ -40,3 +40,11 @@
  .usa-top a:last-child{text-align:right}
  #usaCompetition .competition-hero p{font-size:14px}
 }
+
+.usa-shared{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 18px;font-size:14px}
+.usa-shared p,.usa-shared span{color:var(--muted)}
+.usa-shared ul{margin:0;padding:0;list-style:none}
+.usa-shared li{display:grid;grid-template-columns:minmax(180px,2fr) 3fr;gap:6px 16px;padding:10px 0;border-top:1px solid var(--line)}
+.usa-shared summary:focus-visible,.usa-shared a:focus-visible{outline:2px solid #056965;outline-offset:3px}
+#usaCompetition .home-union{color:#056965;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.usa-shared li{grid-template-columns:1fr}}

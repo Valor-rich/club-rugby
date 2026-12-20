@@ -60,6 +60,10 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     const meta=new Map();
     for(const row of metaRows){ const k=key(row.team_id); if(!k) continue; if(meta.has(k)) throw new Error(`Duplicate team_id in teams_meta.csv: ${row.team_id}`); meta.set(k,row); }
     const competitionsById=new Map([...sourceCompetitions,...competitions].map(c=>[c.competition_id,c]));
+    const homeUnions=new Map(sourceCompetitions
+      .filter(c=>c.country==="USA"&&c.rugby_category==="club"&&c.governing_body==="USA Club Rugby"&&
+        c.status!=="historical"&&c.union&&!c.union.includes(" / ")&&!/-(super-regional|nationals)$/.test(c.competition_id))
+      .map(c=>[c.union,c.competition_id]));
     const currentSeason=Math.max(0,...teamCompetitions.map(m=>Number(m.season)||0));
     const currentMembershipByTeam=new Map();
     for(const membership of [...sourceMemberships].sort((a,b)=>Number(a.season)-Number(b.season))) {const prev=currentMembershipByTeam.get(key(membership.team_id));if(!prev||Number(membership.season)>Number(prev.season)||prev.competition_id==="usa-collegiate-pending")currentMembershipByTeam.set(key(membership.team_id),{...membership,competition_id:competitionKey(membership.competition_id)});}
@@ -72,11 +76,13 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       const membership=currentMembershipByTeam.get(key(base.team_id));
       const competition=competitionsById.get(membership?.competition_id);
       const affiliations=[...new Set(teamCompetitions.filter(x=>key(x.team_id)===key(base.team_id)&&x.season===membership?.season).map(x=>competitionsById.get(x.competition_id)?.competition_name).filter(Boolean))];
-      return {...base, affiliations, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:wcrRating(base.global_rating),
+      const usaClub=m.country==="USA"&&m.rugby_category==="club";
+      const home=usaClub?meta.get(key(m.parent_team_id))||m:m;
+      return {...base, affiliations, home_union_id:usaClub?homeUnions.get(home.geographic_union):undefined, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:wcrRating(base.global_rating),
         name:m.team_name || base.name, league:competition?.competition_name || m.league_id,
         competition_name:competition?.competition_name || '',
         competition_id:membership?.competition_id || '', division:membership?.division ? (/^D1A|^D1-AA/i.test(membership.division) ? membership.division : `Division ${String(membership.division).replace(/^D/i,'')}`) : '', division_code:membership?.division || '',
-        club_type:m.club_type || competition?.club_type || "Traditional", governing_body:membership?.governing_body || competition?.governing_body || m.governing_body || "", institution:m.institution || "", nickname:m.nickname || "", conference:membership?.conference || competition?.conference || "", geographic_union:m.geographic_union || competition?.union || '', local_area_union:m.local_area_union || '', regional_pro_team:m.regional_pro_team || '',
+        club_type:m.club_type || competition?.club_type || "Traditional", governing_body:membership?.governing_body || competition?.governing_body || m.governing_body || "", institution:m.institution || "", nickname:m.nickname || "", conference:membership?.conference || competition?.conference || "", geographic_union:home.geographic_union || (usaClub?'':competition?.union) || '', local_area_union:m.local_area_union || home.local_area_union || '', regional_pro_team:m.regional_pro_team || '',
         logo:m.logo, city:m.city, state:m.state, country:m.country, stadium:m.stadium,
         primary_color:m.primary_color||'', secondary_color:m.secondary_color||'', text_color:m.text_color||'',
         founded_date:m.founded_date||'', founded_source:m.founded_source||'', founded_note:m.founded_note||'',

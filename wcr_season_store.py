@@ -1,5 +1,6 @@
 """Canonical competition/season JSON -> disposable SQLite -> legacy site export."""
 from pathlib import Path
+import usa_club_identity
 from collections import defaultdict
 from datetime import date
 import argparse, csv, hashlib, json, re, sqlite3, tempfile, os
@@ -117,7 +118,7 @@ CREATE VIEW championships AS SELECT match_id,competition_id,season,date_utc, CAS
 """
 _cache={}
 def fingerprint(root):
-    paths=source_paths(root)+[root/"data/match-context.json",root/"data/match-order.json",root/"teams_meta.csv",root/"competitions_meta.csv",root/"team_competitions.csv"]
+    paths=source_paths(root)+[root/usa_club_identity.PATH,root/"data/match-context.json",root/"data/match-order.json",root/"teams_meta.csv",root/"competitions_meta.csv",root/"team_competitions.csv"]
     h=hashlib.sha256()
     for p in paths: h.update(str(p.relative_to(root)).encode()); h.update(b"\0"); h.update(p.read_bytes()); h.update(b"\0")
     return h.hexdigest()
@@ -128,6 +129,7 @@ def build(root,export=True):
     require(len(cm)==len(comps),"Duplicate competition metadata")
     for c in catalog["competitions"]: cm[c["competition_id"]]={**cm.get(c["competition_id"],{}),**c}
     tm={t["team_id"]:t for t in teams}; require(len(tm)==len(teams),"Duplicate team metadata")
+    usa_club_identity.Registry(root).validate(rows, tm, cm, members)
     target=root/"data/wcr.sqlite"
     fd,tmp=tempfile.mkstemp(prefix="wcr-",suffix=".sqlite",dir=target.parent); os.close(fd)
     try:

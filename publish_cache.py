@@ -4,7 +4,8 @@ import hashlib
 import json
 from pathlib import Path
 
-INPUTS = ('data/match-context.json', 'data/match-order.json', 'teams_meta.csv',
+INPUTS = ('usa_club_identity.py', 'data/usa-club-identities.json',
+          'data/match-context.json', 'data/match-order.json', 'teams_meta.csv',
           'competitions_meta.csv', 'team_competitions.csv', 'league_strengths.csv',
           'rugby_rankings.py', 'nz_divisions.py', 'wcr_store.py', 'wcr_season_store.py',
           'publish_wcr.py', 'publish_cache.py', '.github/workflows/publish-wcr.yml')

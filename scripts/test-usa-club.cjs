@@ -5,7 +5,7 @@ const tick=()=>new Promise(resolve=>setImmediate(resolve));
 const Option=function(text,value){this.text=text;this.value=value;};
 
 // Exercise the page scripts and pro map with the real feed, without downloading third-party tiles in CI.
-function page(XVN,api,id){
+function page(XVN,api,id,query=''){
  const elements=new Map(),markers=[];
  function element(){
   return {value:'',innerHTML:'',textContent:'',dataset:{},parentNode:{querySelector:()=>null},options:[],classList:{contains:c=>c==='wcr-interactive-map'},
@@ -23,7 +23,7 @@ function page(XVN,api,id){
   layerGroup:()=>({addTo(){return this;},clearLayers(){markers.length=0;}}),
   circleMarker:coords=>({coords,bindTooltip(){},bindPopup(s){this.popup=s;},addTo(){markers.push(this);}})
  };
- const window={WCRMatchStore:api,L};
+ const window={WCRMatchStore:api,L,location:{href:'https://www.worldclubrugby.com/leagues/'+id+'.html'+query}};
  const sandbox={window,XVN,Option,URL,document:{getElementById:get,createElement:element},console};
  return {get,markers,window,run:file=>vm.runInNewContext(read('assets/'+file+'.js'),sandbox)};
 }
@@ -34,7 +34,38 @@ async function run(){
  for(const f of ['match-store','team-data'])vm.runInNewContext(read('assets/'+f+'.js'),loader);
  const data=await window.XVN.load(''),XVN={...window.XVN,load:async()=>data};
  const competitions=new Map(data.competitions.map(c=>[c.competition_id,{...c,name:c.competition_name}]));
- const usa=require('./usa-club.cjs').usaClub(competitions,XVN.escape,(url,text)=>'<a href="'+url+'">'+text+'</a>');
+ const usa=require('./usa-club.cjs').usaClub(competitions,XVN.escape,(url,text)=>'<a href="'+url+'">'+text+'</a>',data.metaById,data.teamCompetitions);
+ const profile=id=>usa.profile('<head></head><main></main>',competitions.get(id),'');
+ const atlantic='usa-club-atlantic-north-d1',empire='usa-club-empire',nerfu='usa-club-new-england';
+ for(const [id,home] of [['old_blue_prem',empire],['old_blue_xv2',empire],['mystic_river_prem',nerfu],
+                         ['st_louis_bombers_prem','usa-club-mid-america'],['usa_rx_91334_xv2','usa-club-georgia']]){
+  assert.equal(data.byId.get(id).home_union_id,home);
+ }
+ for(const [id,shared] of [[empire,atlantic],[nerfu,atlantic],['usa-club-capital','usa-club-mid-atlantic-d1'],
+    ['usa-club-eastern-pennsylvania','usa-club-mid-atlantic-d1'],['usa-club-georgia','usa-club-true-south'],
+    ['usa-club-mid-america','mwru-mens-premiership'],[empire,'american-rugby-premiership']]){
+  assert(profile(id).includes('href="'+shared+'.html"'),id);
+  assert(profile(shared).includes('href="'+id+'.html"'),shared);
+  assert(profile(id).includes('href="'+shared+'.html?season='),id);
+ }
+ assert(profile(empire).includes( atlantic+'.html?season=2026'));
+ const requested=page(XVN,window.WCRMatchStore,empire,'?season=2026');
+ requested.run('pro-competition-map');requested.run('league');await tick();
+ assert.equal(requested.get('competitionSeason').value,'2026');
+ assert(requested.get('conferenceResults').innerHTML.includes('old-blue-rfc.html?team=old_blue_xv2'));
+ assert(!requested.get('leagueRows').innerHTML.includes('>Old Blue RFC</a>'));
+ // Render both sides under the canonical club URL and exercise the home link.
+ for(const team of ['old_blue_prem','old_blue_xv2']){
+  const host={dataset:{slug:'old-blue-rfc'},style:{setProperty(){}},querySelector:()=>null};
+  const location={search:'?team='+team,hash:'',replace:()=>assert.fail('Unexpected redirect')};
+  const sandbox={window:{location,WCRMatchStore:window.WCRMatchStore},location,XVN,URL,URLSearchParams,console,
+   document:{getElementById:()=>host}};
+  vm.runInNewContext(read('assets/profile.js'),sandbox);
+  await tick();
+  assert(host.innerHTML?.includes('href="../leagues/usa-club-empire.html"'),host.textContent||team);
+  assert(host.innerHTML.includes('Home union'));
+  assert(host.innerHTML.includes(team==='old_blue_prem'?'Atlantic North':'Empire Club Rugby'));
+ }
  const regions={'pacific':4,'atlantic':4,'gulf-coast':5,'northern':3};
  const directory=usa.directory();
  const counts=s=>(s.match(/<tr>/g)||[]).length;
@@ -70,6 +101,8 @@ async function run(){
    const fixtures=data.matches.filter(m=>m.competition_id===id&&String(m.season)===year);
    assert.equal(counts(p.get('conferenceResults').innerHTML),fixtures.length?fixtures.length+1:0,id+' '+year);
    if(id==='usa-club-atlantic-north-d1'&&year==='2026'){
+    assert(p.get('leagueRows').innerHTML.includes('href="'+empire+'.html"'));
+    assert(p.get('leagueRows').innerHTML.includes('href="'+nerfu+'.html"'));
     assert.equal(fixtures.length,12);assert.equal(p.markers.length,4);
     assert(p.markers.some(m=>m.popup.includes('Old Blue RFC')&&m.popup.includes('../clubs/')&&m.popup.includes('maps/search')));
     const search=p.get('competitionSearch');

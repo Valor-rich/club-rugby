@@ -239,3 +239,9 @@ Reconciled 150 supplemental Rugby Fan Central results with the current Rugby Xpl
 ### 20 December 2026 — USA men's club XVs directory
 
 The [competition review](audits/USA-club-xvs-2026-12-20.md) maps 15 geographic unions, the Midwest territorial union and its eight local area unions, four Super Regionals, Nationals, two Atlantic D1 qualifiers and the separate American Rugby Premiership. Preserve the 24 public IDs and all original season labels. Rugby Xplorer confirms Atlantic North Men's D1 Spring in 2026. Earlier Empire D1 records stay under Empire. The publisher uses `scripts/usa-club.cjs` from the SEO generator to build the pages and directory links. The pro ground map follows season, division and club search. At review, 144 of 556 participating team entries had recorded coordinates across 93 grounds. Continue to leave unverified locations blank.
+
+### 20 December 2026 — USA club affiliations and XV identities
+
+The [squad audit](audits/USA-club-squads-2026-12-20.md) covers 417 clubs and 559 sides. Use `usa_club_identity.Registry` and `data/usa-club-identities.json` to resolve Rugby Xplorer names before import. Permanent home unions are validated separately from season memberships. Source keys may change annually or cover several grades. Review ambiguous labels by source season and group. The publisher validates each assignment before replay.
+
+The 24 competition pages now cross-link participating unions and shared seasons. Old Blue MD2 maps to `old_blue_xv2`, including 2026–27. The archive has 7,247 USA records after consolidating four duplicated ARP results. The local replay corrected 117 fixtures' side assignments and recalculated 413 existing USA team ratings. No ranking-method change. Check publication and Pages status separately.
