@@ -4,30 +4,78 @@ const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loadin
 const initials=s=>String(s||'XV').trim().split(' ').filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
 const safeUrl=v=>{const s=String(v||'').trim();if(!s)return '';try{const u=new URL(s.startsWith('http://')||s.startsWith('https://')?s:'https://'+s);return ['http:','https:'].includes(u.protocol)?u.href:'';}catch{return '';}};
 const divisionLabel=v=>{const n=String(v||'').replace(/^D/i,'');return n?'Division '+n:'—';};
+const usaPage=!!document.getElementById('usaCompetition');
 XVN.load('../').then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
  const archives=id==='aru-gallaher-shield'?data.seasonArchives:{};
  const comp=data.competitionsById.get(id);if(!comp)throw Error('Competition not found in competitions_meta.csv');
  document.title=comp.competition_name+' | World Club Rugby';
  const heading=document.getElementById('competitionName');
- if(heading)heading.textContent=comp.competition_name; const conf=heading?.parentNode.querySelector('.eyebrow'); if(conf)conf.textContent=[comp.city,comp.country].filter(Boolean).join(', ');
+ if(heading)heading.textContent=comp.competition_name; const conf=heading?.parentNode.querySelector('.eyebrow'); if(conf&&!usaPage)conf.textContent=[comp.city,comp.country].filter(Boolean).join(', ');
  const description=document.getElementById('competitionDescription');if(description){description.textContent=comp.description||'Competition information will be added soon.';if(['craa-d1a-california','craa-d1a-rocky-mountain'].includes(id)){const a=document.createElement('a');a.href='craa-d1a-pac.html';a.textContent=' Historical PAC Rugby archive';description.append(a);}}
  const website=safeUrl(comp.website);
  const fields=[['Union',comp.union],['City',comp.city],['Region',comp.region],['State',comp.state],['Country',comp.country],['Format',comp.format],['Official website',website?'<a href="'+esc(website)+'" target="_blank" rel="noopener noreferrer">Visit website ↗</a>':'']];
  const map=document.getElementById('competitionMap');const interactive=map?.classList.contains('wcr-interactive-map');if(map&&!interactive){const query=[comp.city,comp.country].filter(Boolean).join(', ');map.innerHTML='<iframe title="Map of '+esc(query)+'" src="https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';} const facts=document.getElementById('competitionFacts');if(facts)facts.innerHTML=fields.filter(([,v])=>String(v||'').trim()).map(([k,v])=>'<div class="competition-fact"><span>'+esc(k)+'</span><strong>'+(k==='Official website'?v:esc(v))+'</strong></div>').join('');
  const seasons=[...new Set(data.teamCompetitions.filter(m=>m.competition_id===id).map(m=>String(m.season)))].sort((a,b)=>Number(b)-Number(a));
  const select=document.getElementById('competitionSeason');if(select){select.innerHTML=seasons.map(s=>'<option value="'+esc(s)+'">'+esc(s)+' season</option>').join('');select.value=seasons[0]||"";}
+ const division=document.getElementById('competitionDivision'),search=document.getElementById('competitionSearch');
+ const members=data.teamCompetitions.filter(m=>m.competition_id===id);
+ const metaFor=m=>data.metaById.get(XVN.key(m.team_id))||{};
+ const matchesSearch=m=>{
+  const t=metaFor(m),q=search?.value.trim().toLowerCase();
+  return !q||[t.team_name,t.city,t.state,t.stadium,t.geographic_union,t.local_area_union].join(' ').toLowerCase().includes(q);
+ };
+ function setDivisions(){
+  if(!usaPage)return;
+  const previous=division.value;
+  const codes=[...new Set(members.filter(m=>String(m.season)===select.value).map(m=>m.division).filter(Boolean))].sort();
+  division.replaceChildren(new Option('All divisions',''),...codes.map(d=>new Option(divisionLabel(d),d)));
+  division.value=codes.includes(previous)?previous:'';
+ }
+ const links=new Map();
+ if(interactive)for(const group of XVN.clubGroups(data.teams)){
+  for(const team of group.teams)if(group.club.slug)links.set(XVN.key(team.team_id),'../clubs/'+XVN.clubProfilePath(group,team));
+ }
  const history=document.getElementById('competitionHistory');
- if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return '<div class="competition-history-item"><strong>'+esc(s)+'</strong> · '+new Set(rows.map(m=>XVN.key(m.team_id))).size+' clubs · '+esc(divisions.map(divisionLabel).join(', ')||'Division not set')+'</div>';}).join('');}
+ if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return '<div class="competition-history-item"><strong>'+esc(s)+'</strong> · '+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(divisionLabel).join(', ')||'Division not set')+'</div>';}).join('');}
  function draw(season){
- const aucklandArchive=archives[season];const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===String(season)).sort((a,b)=>{const rank=m=>{const r=data.byId.get(XVN.key(m.team_id))?.rank;return r!=null&&Number.isFinite(Number(r))&&Number(r)>0?Number(r):Infinity;};return rank(a)-rank(b)||String(data.metaById.get(XVN.key(a.team_id))?.team_name||a.team_id).localeCompare(String(data.metaById.get(XVN.key(b.team_id))?.team_name||b.team_id));});
+ const aucklandArchive=archives[season];const rows=members.filter(m=>String(m.season)===String(season)&&
+  (!usaPage||((!division.value||m.division===division.value)&&matchesSearch(m)))).sort((a,b)=>{const rank=m=>{const r=data.byId.get(XVN.key(m.team_id))?.rank;return r!=null&&Number.isFinite(Number(r))&&Number(r)>0?Number(r):Infinity;};return rank(a)-rank(b)||String(data.metaById.get(XVN.key(a.team_id))?.team_name||a.team_id).localeCompare(String(data.metaById.get(XVN.key(b.team_id))?.team_name||b.team_id));});
   if(interactive){
    const teams=[...new Set(rows.map(m=>XVN.key(m.team_id)))].map(team_id=>{const t=data.byId.get(team_id),meta=data.metaById.get(team_id)||{};return {...meta,team_id,name:meta.team_name||t?.name||team_id};});
-   const groups=XVN.clubGroups(data.teams),links=new Map();for(const group of groups)for(const team of group.teams)if(group.club.slug)links.set(XVN.key(team.team_id),'../clubs/'+XVN.clubProfilePath(group,team));
-   if(window.WCRProMap){if(!map.dataset.initialized){map.replaceChildren();map.dataset.initialized='true';}window.WCRProMap.render(map,teams,document.getElementById('competitionMapNote'),document.getElementById('competitionMapMissing'),{profile:t=>links.get(t.team_id)||'',locationNote:'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'});}else{map.textContent='Interactive map unavailable.';}
+   const note=document.getElementById('competitionMapNote'),missing=document.getElementById('competitionMapMissing');
+   if(window.WCRProMap){
+    if(!map.dataset.initialized){map.replaceChildren();map.dataset.initialized='true';}
+    if(usaPage)map.hidden=false;
+    window.WCRProMap.render(map,teams,note,missing,{
+     profile:t=>links.get(t.team_id)||'',
+     locationNote:usaPage?'Pins show recorded grounds or sports complexes. Venues can change between seasons.':'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'
+    });
+    if(usaPage&&!window.WCRProMap.locations(teams).groups.length){
+     map.hidden=true;
+     note.textContent=teams.length?'No mapped grounds for this selection.':'No teams match these filters.';
+    }
+   }else{map.textContent='Interactive map unavailable.';}
   }
-  body.innerHTML=rows.map(m=>{const t=data.byId.get(XVN.key(m.team_id)),meta=data.metaById.get(XVN.key(m.team_id))||{},name=meta.team_name||m.team_id,rank=t?.rank??'—';let logo=String(meta.logo||'');if(logo.startsWith('./'))logo=logo.slice(2);if(logo.startsWith('/'))logo=logo.slice(1);logo=logo?'../'+logo:'';const club=t?'<a class="teamcell" href="../clubs/'+encodeURIComponent(t.slug)+'.html"><span class="badge">'+(logo?'<img '+smallLogoAttrs(logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove();this.parentElement.textContent=\''+esc(initials(name))+'\'">':initials(name))+'</span>'+esc(name)+'</a>':'<span class="teamcell"><span class="badge">'+(logo?'<img '+smallLogoAttrs(logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove();this.parentElement.textContent=\''+esc(initials(name))+'\'">':initials(name))+'</span>'+esc(name)+'</span>';return '<tr><td>'+rank+'</td><td>'+club+'</td><td>'+esc(divisionLabel(m.division))+'</td><td>'+esc([m.movement,XVN.competitionHistoryLabel(m.source_competition_id)].filter(Boolean).join(' · ')||'—')+'</td><td>'+(t?.rank!=null?Number(t.wcr_rating).toFixed(1):'—')+'</td></tr>';}).join('')||'<tr><td colspan="5" class="empty">No club membership recorded for this season.</td></tr>';
-  const old=document.getElementById('conferenceResults');if(old)old.remove();const isConference=type=>['CONFERENCE','CONFERENCE_PLAYOFF','CONFERENCE_FINAL'].includes(type);
+  body.innerHTML=rows.map(m=>{const t=data.byId.get(XVN.key(m.team_id)),meta=data.metaById.get(XVN.key(m.team_id))||{},name=meta.team_name||m.team_id,rank=t?.rank??'—';let logo=String(meta.logo||'');if(logo.startsWith('./'))logo=logo.slice(2);if(logo.startsWith('/'))logo=logo.slice(1);logo=logo?'../'+logo:'';const url=usaPage&&links.get(XVN.key(m.team_id))||t&&'../clubs/'+encodeURIComponent(t.slug)+'.html';const club=t?'<a class="teamcell" href="'+esc(url)+'"><span class="badge">'+(logo?'<img '+smallLogoAttrs(logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove();this.parentElement.textContent=\''+esc(initials(name))+'\'">':initials(name))+'</span>'+esc(name)+'</a>':'<span class="teamcell"><span class="badge">'+(logo?'<img '+smallLogoAttrs(logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove();this.parentElement.textContent=\''+esc(initials(name))+'\'">':initials(name))+'</span>'+esc(name)+'</span>';return '<tr><td>'+rank+'</td><td>'+club+'</td><td>'+esc(divisionLabel(m.division))+'</td><td>'+esc((usaPage?(id==='mwru-mens-premiership'?meta.local_area_union:meta.geographic_union):[m.movement,XVN.competitionHistoryLabel(m.source_competition_id)].filter(Boolean).join(' · '))||'—')+'</td><td>'+(t?.rank!=null?Number(t.wcr_rating).toFixed(1):'—')+'</td></tr>';}).join('')||'<tr><td colspan="5" class="empty">'+(usaPage?'No teams match these filters.':'No club membership recorded for this season.')+'</td></tr>';
+  const old=document.getElementById('conferenceResults');if(old)old.remove();if(usaPage){
+   const teamIds=new Set(rows.map(m=>XVN.key(m.team_id)));
+   const fixtures=data.matches.filter(m=>m.competition_id===id&&String(m.season)===String(season)&&
+    (!division.value||[m.level,m.home_source_division,m.away_source_division].some(d=>String(d||'').split('/').includes(division.value)))&&
+    (!search.value.trim()||teamIds.has(XVN.key(m.home_team_id))||teamIds.has(XVN.key(m.away_team_id))));
+   document.getElementById('seasonNote').textContent=teamIds.size+(teamIds.size===1?' team · ':' teams · ')+season+' season. Rankings and ratings are current.';
+   const section=document.createElement('section');section.id='conferenceResults';section.className='section';
+   const results=fixtures.map(m=>{
+    const stage=m.is_grand_final?'Final':m.source_round||m.round||'';
+    const label=[m.level==='UNVERIFIED'?'':m.level,stage].filter(Boolean).join(' · ');
+    return '<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id)+'</td><td><strong>'+esc(m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id)+'</td></tr>';
+   }).join('');
+   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings</span></div>'+
+    (results?'<div class="table-wrap"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+results+'</tbody></table></div>':'<p class="small">No rated results for this selection.</p>');
+   body.closest('.table-wrap').after(section);
+   return;
+  }
+  const isConference=type=>['CONFERENCE','CONFERENCE_PLAYOFF','CONFERENCE_FINAL'].includes(type);
   const assoc=new Set(data.matchCompetitions.filter(x=>x.competition_id===id&&isConference(x.match_type)).map(x=>x.match_id));
   const fixtures=data.matches.filter(m=>String(m.season)===String(season)&&(assoc.has(m.match_id)||(isConference(m.match_type)&&(m.league_id===comp.competition_name||XVN.competitionKey(XVN.sourceLeagueIds[m.league_id])===id))));if(fixtures.length){const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';section.innerHTML='<h2>'+(id==='aru-gallaher-shield'&&!!aucklandArchive?'Division 1 · Gallaher Shield results':'Conference results')+'</h2>'+(aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+'<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+fixtures.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+(aucklandArchive?.rounds?.[m.match_id]?'<div class="small">Round '+esc(aucklandArchive.rounds[m.match_id])+(aucklandArchive.pools?.[m.match_id]?' · '+esc(aucklandArchive.pools[m.match_id]):'')+'</div>':'')+(aucklandArchive?.trophy_rounds?.[m.match_id]?'<div class="small">Trophy round '+esc(aucklandArchive.trophy_rounds[m.match_id])+' · '+esc(aucklandArchive.pools[m.match_id])+'</div>':'')+(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id])?'<div class="small">'+esc(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id]))+'</div>':'')+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}
   document.getElementById('arCupResults')?.remove();
@@ -53,5 +101,10 @@ XVN.load('../').then(async data=>{
   }
   const note=document.getElementById('seasonNote');if(note)note.textContent='Showing '+rows.length+' club memberships for the '+season+' season.';
  }
- select?.addEventListener('change',()=>draw(select.value));draw(select?.value||data.currentSeason);
-}).catch(e=>{const b=document.getElementById('leagueRows');if(b)b.innerHTML='<tr><td colspan="5" class="empty">'+esc(e.message)+'</td></tr>';});
+ if(usaPage){
+  setDivisions();
+  division.addEventListener('change',()=>draw(select.value));
+  search.addEventListener('input',()=>draw(select.value));
+ }
+ select?.addEventListener('change',()=>{setDivisions();draw(select.value);});draw(select?.value||data.currentSeason);
+}).catch(e=>{if(usaPage){document.getElementById('competitionMap').hidden=true;document.getElementById('competitionMapNote').textContent='Club grounds unavailable. See the recorded teams below.';}const b=document.getElementById('leagueRows');if(b)b.innerHTML='<tr><td colspan="5" class="empty">'+esc(e.message)+'</td></tr>';});

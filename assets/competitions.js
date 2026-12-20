@@ -1,5 +1,7 @@
 const esc=s=>XVN.escape(s);
 XVN.load('',{includeMatches:false}).then(data=>{
+ const directory=document.getElementById('usa-xvs');
+ if(directory&&typeof location!=='undefined'&&location.hash==='#usa-xvs')directory.open=true;
  const host=document.getElementById('competitionGrid');if(!host)return;
  const competitions=data.competitions.slice().sort((a,b)=>String(a.competition_name||'').localeCompare(String(b.competition_name||''),'en',{sensitivity:'base'}) || String(a.competition_id||'').localeCompare(String(b.competition_id||'')));
  const heroCount=document.getElementById('heroCompetitionCount');
@@ -13,14 +15,21 @@ XVN.load('',{includeMatches:false}).then(data=>{
   const all=data.teamCompetitions.filter(m=>m.competition_id===c.competition_id);
   const season=Math.max(0,...all.map(m=>Number(m.season)||0));
   const divisions=new Set(all.filter(m=>Number(m.season)===season).flatMap(m=>String(m.division||'').trim().split('/').map(d=>d.trim()).filter(Boolean)));
-  return {c,divisions};
+  const usa=c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical';
+  const terms=[c.competition_name,c.country,c.city,c.union];
+  if(usa){
+   const former={'mwru-mens-premiership':'Midwest Premiership MWRU MWRFU','pnw-rugby-premiership':'PNW Rugby Premiership PNWRFU','scrfu-socal-d1':'SoCal Championship','usa-club-true-south':'True South Geographical Union TSGU','usa-club-empire':'Empire Rugby Football Union','usa-club-mid-america':'Mid-America Rugby Football Union MARFU'};
+   terms.push(c.region,c.description,former[c.competition_id]);
+   if(c.competition_id==='mwru-mens-premiership')terms.push(...all.map(m=>data.metaById.get(XVN.key(m.team_id))?.local_area_union));
+  }
+  return {c,divisions,terms:terms.join(' ').toLowerCase().replaceAll('’',"'")};
  });
  const label=d=>/^D[0-9]+$/.test(d)?'Division '+d.slice(1):d==='D1A'?'Division 1A':d==='D1AA'?'Division 1AA':d;
  function options(select,values,format){for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=format(v);select.append(o);}}
  options(countryFilter,[...new Set(competitions.map(c=>c.country).filter(Boolean))].sort(),v=>v);
  options(divisionFilter,[...new Set(entries.flatMap(e=>[...e.divisions]))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true})),label);
  function draw(){
- const q=(document.getElementById('competitionSearch')?.value||'').toLowerCase(),type=document.getElementById('competitionType')?.value||'';const filtered=entries.filter(({c,divisions})=>(!q||[c.competition_name,c.country,c.city,c.union].join(' ').toLowerCase().includes(q))&&(!type||c.club_type===type)&&(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value)));
+ const q=(document.getElementById('competitionSearch')?.value||'').toLowerCase(),type=document.getElementById('competitionType')?.value||'';const filtered=entries.filter(({c,divisions,terms})=>(!q||terms.includes(q.replaceAll('’',"'")))&&(!type||c.club_type===type)&&(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value)));
  status.textContent='Showing '+filtered.length+' of '+competitions.length+' competitions';
  host.innerHTML=filtered.map(({c},i)=>{
   const all=data.teamCompetitions.filter(m=>m.competition_id===c.competition_id); const season=Math.max(0,...all.map(m=>Number(m.season))); const members=all.filter(m=>Number(m.season)===season); const memberIds=new Set(members.map(m=>XVN.key(m.team_id)));

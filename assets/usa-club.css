@@ -1,0 +1,42 @@
+/* USA men's XVs directory and competition pages */
+.usa-directory,.usa-local{scroll-margin-top:95px;background:white;padding:16px 20px;border-radius:12px;border:1px solid var(--line);margin:0 0 24px}
+.usa-directory summary,.usa-local summary,#usaCompetition summary{cursor:pointer;font-weight:750;color:#056965}
+.usa-directory a,.usa-top a,#usaCompetition details a{color:#006b67;font-weight:650}
+.usa-directory a:hover,.usa-top a:hover,#usaCompetition details a:hover{text-decoration:underline}
+.usa-regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.usa-regions>div{padding:15px 18px;background:var(--paper);border-radius:10px}
+.usa-regions a{display:block;font-size:14px;padding:3px 0}
+.usa-regions strong a{color:var(--ink);font-size:16px;font-weight:800;margin-bottom:6px}
+.usa-directory p{font-size:14px}
+.usa-top{display:flex;justify-content:space-between;gap:16px;margin-top:24px;font-size:14px}
+#usaCompetition .competition-hero{padding:clamp(20px,3vw,36px);margin-top:12px}
+#usaCompetition h1{font-size:clamp(29px,4vw,48px);line-height:1.08;letter-spacing:-.035em;margin:10px 0 12px}
+#usaCompetition .eyebrow{color:#92f5e5}
+#usaCompetition .competition-hero p{color:#f3fffc;max-width:85ch}
+.usa-meta{font-size:13px;font-weight:650;color:#b8eee7;margin-top:16px}
+.usa-related{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.usa-related a{font-weight:700;font-size:13px;line-height:1.4;color:#006b67;border-radius:8px;padding:8px 12px;background:white;border:1px solid #c6deda}
+.usa-related a:hover,.usa-related a:focus-visible{border-color:#007f7f;background:#e2f9f5}
+.usa-local .usa-related{margin-bottom:0}
+#usaCompetition .section-head{flex-wrap:wrap;gap:12px}
+.usa-controls{display:flex;flex-wrap:wrap;gap:12px}
+.usa-controls label{display:grid;gap:4px;color:#48635f;font-size:12px;font-weight:700}
+.usa-controls .input,.usa-controls .select{width:100%;min-width:0;color:var(--ink);font-size:14px}
+#usaCompetition .competition-history details{margin-top:18px}
+#usaCompetition .competition-history ul,#competitionMapMissing ul{columns:3 250px}
+#usaCompetition li{break-inside:avoid}
+#usaCompetition .table-wrap th,#usaCompetition .table-wrap td{white-space:normal}
+#usaCompetition .teamcell{min-width:140px}
+#usaCompetition .competition-map[hidden]{display:none}
+#usaCompetition .wcr-map-popup{line-height:1.5}
+#usaCompetition .leaflet-popup-content{max-height:230px;overflow:auto}
+#usaCompetition small{display:block;color:var(--muted)}
+@media(max-width:640px){
+ .usa-controls{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ .usa-controls label:last-child{grid-column:1/-1}
+ .usa-controls .input,.usa-controls .select{font-size:16px}
+ #usaCompetition .section-head{align-items:stretch}
+ .usa-top{font-size:12px}
+ .usa-top a:last-child{text-align:right}
+ #usaCompetition .competition-hero p{font-size:14px}
+}

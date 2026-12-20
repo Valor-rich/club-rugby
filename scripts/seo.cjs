@@ -76,13 +76,15 @@ function generate(d,read,listRoot) {
   if(excluded(s))throw Error('Unexpected exclusion of flagship '+path);
   const a=team(t,false);add(path,head(host(s,'clubProfile',a.body),a.title,a.desc,a.url,a.graph));
  }
+ const usa=require('./usa-club.cjs').usaClub(cc,esc,link);
  for(const c of cc.values()){
   const path=cl(c.competition_id),a=comp(c,false);let s=read(path)||league.replaceAll('aru-gallaher-shield',c.competition_id);
   if(excluded(s))throw Error('Unexpected public competition exclusion '+path);
   // Static content remains accessible even when the interactive league UI fails.
   // Native disclosure limits duplication of the interactive team table.
   const fallback=a.body.replace('<h2>Recorded teams</h2>','<details><summary>Recorded teams</summary>').replace('</ul>','</ul></details>');
-  s=s.replace(/<!-- WCR SEO COMPETITION -->[\s\S]*?<!-- \/WCR SEO COMPETITION -->/g,'').replace(/(<main\b[^>]*>)/i,(_,tag)=>tag+'<!-- WCR SEO COMPETITION -->'+fallback+'<!-- /WCR SEO COMPETITION -->');
+  if(usa.ids.has(c.competition_id))s=usa.profile(s,c,fallback);
+  else s=s.replace(/<!-- WCR SEO COMPETITION -->[\s\S]*?<!-- \/WCR SEO COMPETITION -->/g,'').replace(/(<main\b[^>]*>)/i,(_,tag)=>tag+'<!-- WCR SEO COMPETITION -->'+fallback+'<!-- /WCR SEO COMPETITION -->');
   add(path,head(s,a.title,a.desc,a.url,a.graph));
  }
  const championshipLegacy=cl('craa-d1aa-national-championship'),championshipTarget=cl('craa-d1a-national-championship');
@@ -110,7 +112,11 @@ function generate(d,read,listRoot) {
  }
  const directories=[['club-directory.html',ct.filter(t=>parent(t)===t).map(t=>[cp(t),t.name]),'Club and collegiate teams'],['club-competitions.html',[...cc.values()].map(c=>[cl(c.competition_id),c.name]),'Club and collegiate competitions'],['pro-clubs.html',pt.map(t=>[pp(t),t.name]),'Professional teams'],['pro-competitions.html',[...pc.values()].map(c=>[pl(c.competition_id),c.name]),'Professional competitions']];
  for(const [path,items,label] of directories){
-  const s=read(path);if(!s)continue;
+  let s=read(path);if(!s)continue;
+  if(path==='club-competitions.html'){
+   s=s.replace(/<!-- USA XVS -->[\s\S]*?<!-- \/USA XVS -->/g,'')
+      .replace('<section class="competition-list-section">',tag=>tag+'<!-- USA XVS -->'+usa.directory()+'<!-- /USA XVS -->');
+  }
   const block='<!-- WCR SEO DIRECTORY --><details class="section"><summary>Browse all '+esc(label.toLowerCase())+'</summary>'+links(items.sort((a,b)=>a[1].localeCompare(b[1],'en')))+'</details><!-- /WCR SEO DIRECTORY -->';
   add(path,marker(s.replace(/<!-- WCR SEO DIRECTORY -->[\s\S]*?<!-- \/WCR SEO DIRECTORY -->/g,'').replace(/<\/main>/i,()=>block+'</main>')));
  }

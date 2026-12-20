@@ -1,7 +1,7 @@
 # WCR — Current State and New-Chat Handover
 
-**Reviewed:** 19 December 2026 (New Zealand)  
-**Verified repository baseline:** [637c3239d13af4dff2036bfcb34ef8a1ea3375a9](https://github.com/Valor-rich/club-rugby/commit/637c3239d13af4dff2036bfcb34ef8a1ea3375a9)
+**Reviewed:** 20 December 2026 (New Zealand)<br>
+**Verified repository baseline:** [f502ead02c9d32e226fdbedef3d4eecb11d47dbb](https://github.com/Valor-rich/club-rugby/commit/f502ead02c9d32e226fdbedef3d4eecb11d47dbb)
 
 This is the short, living entry point for new WCR work sessions. It supersedes outdated architecture descriptions in older chats, uploads and historical documentation. The latest committed code and data on `main` take precedence over this snapshot. Inspect them before making changes; do not treat snapshot counts as permanently current.
 
@@ -95,12 +95,12 @@ Snapshot as of the baseline commit above (re-read `data/summary.json` for curren
 
 | Category | Rating-eligible matches | Published team entries | Ranked teams |
 |---|---:|---:|---:|
-| Club | 9,730 | 684 | 555 |
-| Collegiate | 3,686 | 380 | 345 |
-| Professional | 17,666 | 167 | 79 |
-| Total | 31,082 | 1,231 | 979 |
+| Club | 9,740 | 684 | 554 |
+| Collegiate | 3,708 | 380 | 345 |
+| Professional | 17,686 | 167 | 79 |
+| Total | 31,134 | 1,231 | 978 |
 
-Total records: **33,436**, including 2,354 non-eligible records; 1,352 team metadata entries; 587 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
+Total records: **33,490**, including 2,356 non-eligible records; 1,352 team metadata entries; 592 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
 
 - Super 14 archive completed for 2006–2010: 470 eligible matches, all five seasons, 91 unique regular-season pairings and three finals per season. See [canonical season archive](data/matches/super-rugby-14); individual historical verification remains pending.
 - Super 12 archive completed through 2005 after the baseline; see [canonical season archive](data/matches/super-rugby-12) and [coverage catalog](data/match-context.json). Publication is validated separately by workflow.
@@ -235,3 +235,7 @@ Imported 20 supplied men's top-flight results (18 scheduled fixtures completed i
 ### 20 December 2026 — USA senior club follow-up
 
 Reconciled 150 supplemental Rugby Fan Central results with the current Rugby Xplorer archive and official reports: 18 new matches (10 eligible played results, seven non-rated friendly/social fixtures, one possible administrative 28–0), 116 previously recorded listings, 13 conflicting listed scores retained from higher-priority evidence, two duplicates in the submission and one unknown opposition held in audit. Two new match scores corrected from official reports (Hartford and Charleston); 11 existing playoff/final classifications corrected. Eight confirmed union finals added/updated in total. All source divisions map to existing union competition IDs, including Texas D4; no extra competition page created. Six season memberships added. See [reconciliation audit](audits/USA-club-2026-12-20-followup.json). Coverage remains partial.
+
+### 20 December 2026 — USA men's club XVs directory
+
+The [competition review](audits/USA-club-xvs-2026-12-20.md) maps 15 geographic unions, the Midwest territorial union and its eight local area unions, four Super Regionals, Nationals, two Atlantic D1 qualifiers and the separate American Rugby Premiership. Preserve the 24 public IDs and all original season labels. Rugby Xplorer confirms Atlantic North Men's D1 Spring in 2026. Earlier Empire D1 records stay under Empire. The publisher uses `scripts/usa-club.cjs` from the SEO generator to build the pages and directory links. The pro ground map follows season, division and club search. At review, 144 of 556 participating team entries had recorded coordinates across 93 grounds. Continue to leave unverified locations blank.
