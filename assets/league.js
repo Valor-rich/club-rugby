@@ -15,7 +15,7 @@ XVN.load('../').then(async data=>{
  const description=document.getElementById('competitionDescription');if(description){description.textContent=comp.description||'Competition information will be added soon.';if(['craa-d1a-california','craa-d1a-rocky-mountain'].includes(id)){const a=document.createElement('a');a.href='craa-d1a-pac.html';a.textContent=' Historical PAC Rugby archive';description.append(a);}}
  const website=safeUrl(comp.website);
  const fields=[['Union',comp.union],['City',comp.city],['Region',comp.region],['State',comp.state],['Country',comp.country],['Format',comp.format],['Official website',website?'<a href="'+esc(website)+'" target="_blank" rel="noopener noreferrer">Visit website ↗</a>':'']];
- const map=document.getElementById('competitionMap');const interactive=map?.classList.contains('wcr-interactive-map');if(map&&!interactive){const query=[comp.city,comp.country].filter(Boolean).join(', ');map.innerHTML='<iframe title="Map of '+esc(query)+'" src="https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';} const facts=document.getElementById('competitionFacts');if(facts)facts.innerHTML=fields.filter(([,v])=>String(v||'').trim()).map(([k,v])=>'<div class="competition-fact"><span>'+esc(k)+'</span><strong>'+(k==='Official website'?v:esc(v))+'</strong></div>').join('');
+ const map=document.getElementById('competitionMap');const interactive=map?.classList.contains('wcr-interactive-map'),includeCampus=map?.dataset.campusReferences==='true';if(map&&!interactive){const query=[comp.city,comp.country].filter(Boolean).join(', ');map.innerHTML='<iframe title="Map of '+esc(query)+'" src="https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';} const facts=document.getElementById('competitionFacts');if(facts)facts.innerHTML=fields.filter(([,v])=>String(v||'').trim()).map(([k,v])=>'<div class="competition-fact"><span>'+esc(k)+'</span><strong>'+(k==='Official website'?v:esc(v))+'</strong></div>').join('');
  const seasons=[...new Set(data.teamCompetitions.filter(m=>m.competition_id===id).map(m=>String(m.season)))].sort((a,b)=>Number(b)-Number(a));
  const select=document.getElementById('competitionSeason');if(select){select.innerHTML=seasons.map(s=>'<option value="'+esc(s)+'">'+esc(s)+' season</option>').join('');const requested=usaPage&&window.location?.href?new URL(window.location.href).searchParams.get('season'):null;
  select.value=seasons.includes(requested)?requested:seasons[0]||"";}
@@ -57,6 +57,7 @@ XVN.load('../').then(async data=>{
     if(usaPage)map.hidden=false;
     window.WCRProMap.render(map,teams,note,missing,{
      profile:t=>links.get(t.team_id)||'',
+     includeCampus,
      locationNote:usaPage?'Pins show recorded grounds or sports complexes. Venues can change between seasons.':'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'
     });
     if(usaPage&&!window.WCRProMap.locations(teams).groups.length){

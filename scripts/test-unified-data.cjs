@@ -247,3 +247,33 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert.equal(calls.filter(p=>p==='data/ranking-history.json').length,1);
  console.log('PASS: unified record schema, ranking snapshots, eligibility, source season data and category feeds, cache and compatibility fallback');
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
+
+// Collegiate competition maps distinguish sourced grounds and campus references.
+{
+ const mapContext={};
+ vm.runInNewContext(fs.readFileSync('assets/pro-competition-map.js','utf8'),mapContext);
+ const map=mapContext.WCRProMap;
+ const field={team_id:'field',name:'Field team',stadium:'Ground',latitude:'40',longitude:'-80'};
+ const campus={team_id:'campus',name:'Campus team',stadium:'Known venue',campus_latitude:'40',campus_longitude:'-80',campus_location_source:'https://example.org/campus'};
+ const invalid={team_id:'invalid',name:'Invalid',stadium:'Invalid',latitude:'',longitude:'-80',campus_latitude:'40',campus_longitude:'-80'};
+ const standard=map.locations([field,campus,invalid]);
+ assert.equal(standard.groups.length,1);assert.equal(standard.missing.length,2);
+ const collegiate=map.locations([field,campus,invalid],{includeCampus:true});
+ assert.equal(collegiate.groups.length,2);assert.equal(collegiate.missing.length,1);
+ assert.equal(collegiate.groups.find(g=>g.kind==='campus').teams[0].team_id,'campus');
+ const el={},note={},list={};map.render(el,[field,campus,invalid],note,list,{includeCampus:true,profile:t=>'../clubs/'+t.team_id+'.html'});
+ assert(note.textContent.includes('2 of 3 teams mapped')&&note.textContent.includes('1 campus reference.'));
+ assert(list.innerHTML.includes('Campus reference (not a rugby ground)')&&list.innerHTML.includes('Invalid'));
+ // Scope remains the public pages, with all historical competition aliases preserved.
+ const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2'];
+ for(const id of target){
+  const html=fs.readFileSync('leagues/'+id+'.html','utf8');
+  assert(html.includes('data-campus-references="true"')&&html.includes('competitionMapNote')&&html.includes('competitionMapMissing')&&html.includes('leaflet.css')&&html.includes('leaflet.js')&&html.indexOf('pro-competition-map.js')<html.indexOf('assets/league.js'),id+' shared map assets');
+ }
+ const actual=summary.metadata.teams.filter(t=>t.campus_location_source);
+ for(const t of actual){
+  assert.equal(t.rugby_category,'collegiate');
+  assert(Number.isFinite(Number(t.campus_latitude))&&Number.isFinite(Number(t.campus_longitude))&&String(t.campus_latitude).trim()&&String(t.campus_longitude).trim(),t.team_id+' valid campus reference');
+ }
+}
