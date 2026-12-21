@@ -42,9 +42,16 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     return ['additional','development'].includes(row.team_role)&&parent&&key(parent.team_id)!==key(row.team_id)&&parent.rugby_category===row.rugby_category&&parent.country===row.country&&parent.logo?{...row,logo:parent.logo}:row;
   });
 }
-  async function load(root='', {includeMatches=true,includeHistory=false,includeUnratedMatches=false}={}) {
-    const {summary,teams:baseTeams,matches,matchCount,seasonArchives}=await window.WCRMatchStore.view(root,{category:'club_collegiate',includeMatches,includeHistory,includeUnratedMatches});
-    const metaRows=inheritTeamLogos(summary.metadata.teams.filter(t=>t.rugby_category!=='professional')), sourceCompetitions=summary.metadata.competitions.filter(c=>c.rugby_category!=='professional'), sourceMemberships=cleanMemberships(summary.metadata.memberships);
+  // Profiles keep their permanent URLs. Their generated HTML identifies the ladder.
+  const pageCategory=()=>window.document?.body?.dataset.wcrCategory || 'club_collegiate';
+  async function load(root='', {category=pageCategory(),includeMatches=true,includeHistory=false,includeUnratedMatches=false}={}) {
+    const {summary,teams:baseTeams,matches,matchCount,seasonArchives}=await window.WCRMatchStore.view(root,{category,includeMatches,includeHistory,includeUnratedMatches});
+    const belongs=row=>window.WCRMatchStore.belongs(row,category);
+    const metaRows=inheritTeamLogos(summary.metadata.teams.filter(belongs));
+    const sourceCompetitions=summary.metadata.competitions.filter(belongs);
+    const teamIds=new Set(metaRows.map(t=>key(t.team_id)));
+    const compIds=new Set(sourceCompetitions.map(c=>c.competition_id));
+    const sourceMemberships=cleanMemberships(summary.metadata.memberships.filter(m=>teamIds.has(key(m.team_id))&&compIds.has(m.competition_id)));
     const competitions=sourceCompetitions.filter(c=>!competitionAliases[c.competition_id]&&!archiveCompetitionIds.has(c.competition_id)).map(c=>{
       if(c.competition_id==='ncr-xvs-nationals-d1')return {...c,competition_name:'NCR National Championship XVs',description:"Annual NCR men's collegiate national knockout championships in D1, D1AA, D2 and D3; historical archive coverage varies by division and year.",format:"Men's D1, D1AA, D2 and D3 national championships"};
       if(c.competition_id==='craa-d1a-national-championship')return {...c,competition_name:'CRAA National Championship XVs',description:"Annual men's collegiate national knockout championships in separate D1A and D1AA divisions; historical D1A archive coverage varies by year.",format:'Men’s D1A and D1AA national championships'};
@@ -56,7 +63,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       return c;
     });
     const teamCompetitions=consolidatedMemberships(sourceMemberships);
-    const matchCompetitions=matches.flatMap(m=>m.competition_associations||[]).map(a=>({...a,source_competition_id:a.competition_id,competition_id:competitionKey(a.competition_id)}));
+    const matchCompetitions=matches.flatMap(m=>m.competition_associations||[]).filter(a=>compIds.has(a.competition_id)).map(a=>({...a,source_competition_id:a.competition_id,competition_id:competitionKey(a.competition_id)}));
     const meta=new Map();
     for(const row of metaRows){ const k=key(row.team_id); if(!k) continue; if(meta.has(k)) throw new Error(`Duplicate team_id in teams_meta.csv: ${row.team_id}`); meta.set(k,row); }
     const competitionsById=new Map([...sourceCompetitions,...competitions].map(c=>[c.competition_id,c]));
@@ -78,7 +85,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       const affiliations=[...new Set(teamCompetitions.filter(x=>key(x.team_id)===key(base.team_id)&&x.season===membership?.season).map(x=>competitionsById.get(x.competition_id)?.competition_name).filter(Boolean))];
       const usaClub=m.country==="USA"&&m.rugby_category==="club";
       const home=usaClub?meta.get(key(m.parent_team_id))||m:m;
-      return {...base, affiliations, home_union_id:usaClub?homeUnions.get(home.geographic_union):undefined, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:wcrRating(base.global_rating),
+      return {...base, affiliations, home_union_id:usaClub?homeUnions.get(home.geographic_union):undefined, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:base.global_rating==null?null:wcrRating(base.global_rating),
         name:m.team_name || base.name, league:competition?.competition_name || m.league_id,
         competition_name:competition?.competition_name || '',
         competition_id:membership?.competition_id || '', division:membership?.division ? (/^D1A|^D1-AA/i.test(membership.division) ? membership.division : `Division ${String(membership.division).replace(/^D/i,'')}`) : '', division_code:membership?.division || '',
@@ -94,7 +101,14 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     });
     const byId=new Map(teams.map(t=>[key(t.team_id),t]));
     const metaById=new Map(metaRows.map(row=>[key(row.team_id),row]));
-    return {teams,byId,metaById,matches,matchCount,seasonArchives,metaRows,competitions,sourceCompetitions,competitionsById,teamCompetitions,matchCompetitions,currentSeason,currentMembershipByTeam};
+    // An institution may also have a separately rated senior side. Keep its
+    // cross-link without including the other programme in this ladder.
+    const profileReference=id=>{
+      const t=summary.teams.find(row=>row.team_id===id);
+      const m=summary.metadata.teams.find(row=>row.team_id===id);
+      return t&&m?{name:m.team_name,slug:t.slug,institution:m.institution}:null;
+    };
+    return {category,profileReference,teams,byId,metaById,matches,matchCount,seasonArchives,metaRows,competitions,sourceCompetitions,competitionsById,teamCompetitions,matchCompetitions,currentSeason,currentMembershipByTeam};
   }
   function teamName(data,id){ return data.byId.get(key(id))?.name || data.metaById.get(key(id))?.team_name || String(id||'Unknown club'); }
   function matchesForTeam(data, teamId){
@@ -111,7 +125,7 @@ function clubGroups(teams){
  const byId=new Map(teams.map(t=>[key(t.team_id),t])), groups=new Map();
  for(const t of teams){
   const id=key(t.team_id),parent=byId.get(key(t.parent_team_id));
-  const anchor=t.team_role==="additional"&&parent&&parent.team_role==="flagship"&&key(parent.parent_team_id)===key(parent.team_id)&&parent.country===t.country?parent:t;
+  const anchor=t.team_role==="additional"&&parent&&parent.rugby_category===t.rugby_category&&parent.team_role==="flagship"&&key(parent.parent_team_id)===key(parent.team_id)&&parent.country===t.country?parent:t;
   const groupId=key(anchor.team_id);
   if(!groups.has(groupId))groups.set(groupId,{club:anchor,teams:[]});
   groups.get(groupId).teams.push(t);

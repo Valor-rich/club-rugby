@@ -42,8 +42,10 @@ def offseason_adjustment(elo, anchor, gap_days, category):
     return (anchor - elo) * (1.0 - OFFSEASON_RETENTION[category] ** exponent)
 
 def match_k(stage, home_category, away_category):
-    """Symmetric exchange even when clubs and collegiate teams meet."""
-    return k_by_stage(stage) * (CATEGORY_K_FACTOR[home_category] + CATEGORY_K_FACTOR[away_category]) / 2.0
+    """An eligible match can only exchange points within a single ladder."""
+    if home_category != away_category:
+        raise ValueError("Cross-ladder fixtures must be marked rating-ineligible")
+    return k_by_stage(stage) * CATEGORY_K_FACTOR[home_category]
 
 def championship_bonus(division):
     return CHAMPIONSHIP_BONUS_BY_DIVISION.get(str(division).strip().upper(), 0.0)
@@ -326,7 +328,7 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
         for tid, before, pre, win_bonus in ((h, before_h, pre_h, bonus_h), (a, before_a, pre_a, bonus_a)):
             last_dates[tid] = match_date
             last[tid] = {"competition": competition, "season": m["season"], **seed_details[tid]}
-            point = {"date": date, "elo": ratings[tid], "wcr_rating": elo_to_wcr(ratings[tid]), "before_elo": before, "delta": ratings[tid]-before, "match_id": m["match_id"], "competition_id": m.get("competition_id", competition), "competition": competition, "pool": "professional" if professional else "club-collegiate", "weight": weight, "season": m["season"]}
+            point = {"date": date, "elo": ratings[tid], "wcr_rating": elo_to_wcr(ratings[tid]), "before_elo": before, "delta": ratings[tid]-before, "match_id": m["match_id"], "competition_id": m.get("competition_id", competition), "competition": competition, "pool": category_for(tid), "weight": weight, "season": m["season"]}
             # before_elo remains the prior published balance for continuous history.
             point.update(pre_match_elo=pre, offseason_delta=adjustment[tid],
                          match_delta=ratings[tid]-pre, championship_bonus=win_bonus,

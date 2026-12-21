@@ -1,11 +1,5 @@
 const esc = s => XVN.escape(s);
 const initials = s => String(s||'XV').split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
-const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loading="lazy" decoding="async"';
-const badge = t => `<span class="badge">${t.logo ? `<img ${smallLogoAttrs(t.logo)} alt="${esc(t.name)} badge" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.remove();this.parentElement.textContent='${initials(t.name)}'">` : initials(t.name)}</span>`;
-const profile = t => `clubs/${encodeURIComponent(t.slug)}.html`;
-const formDots = value => `<span class="form" role="img" aria-label="Recent form: ${esc(value || 'not available')}">${[...(value || '')].map(v=>`<i class="${v}" title="${v==='W'?'Win':v==='L'?'Loss':v==='D'?'Draw':'Draw'}"></i>`).join('')}</span>`;
-
-
 (function(){
  const pageSize=()=>window.matchMedia('(max-width: 850px)').matches?8:9;
  function card(c){
@@ -29,20 +23,21 @@ const formDots = value => `<span class="form" role="img" aria-label="Recent form
  window.WCRHomeCompetitions={render,error};
 })();
 
-XVN.load('',{includeMatches:false}).then(data=>{
- const teams=data.teams.filter(t=>t.rank!=null);
- for(const [id,value] of Object.entries({rankedClubCount:teams.length,competitionCount:data.competitions.length,matchCount:data.matchCount})){
-  const el=document.getElementById(id);if(el)el.textContent=value.toLocaleString('en-US');
+window.WCRMatchStore.view().then(({summary})=>{
+ for(const category of ['professional','club','collegiate']){
+  const teams=summary.teams.filter(t=>t.rugby_category===category&&t.rank!=null);
+  document.getElementById(category+'Count').textContent=teams.length.toLocaleString('en-US');
  }
- const ranked=[...teams].sort((a,b)=>a.rank-b.rank);
- const topClub=document.getElementById('topRankedClub');
- if(topClub && ranked.length) topClub.textContent=ranked[0].name;
+ const total=Object.values(summary.match_counts).reduce((a,b)=>a+b,0);
+ document.getElementById('matchCount').textContent=total.toLocaleString('en-US');
+}).catch(()=>{document.getElementById('homeStats').hidden=true;});
+
+XVN.load('',{includeMatches:false}).then(data=>{
  const cards=data.competitions.slice().sort((a,b)=>String(a.city||'').localeCompare(String(b.city||''))).map(c=>{
   const union=String(c.union||c.governing_body||'').trim();
   const shortUnion=union.match(/\(([A-Z][A-Z0-9&-]{1,11})\)\s*$/)?.[1] || union;
-  return {name:c.competition_name,logo:c.logo,subtitle:[c.country,shortUnion].filter(Boolean).join(' · '),title:[c.country,union].filter(Boolean).join(' · '),href:'leagues/'+encodeURIComponent(c.competition_id)+'.html'};
+  return {category:c.rugby_category,name:c.competition_name,logo:c.logo,subtitle:[c.country,shortUnion].filter(Boolean).join(' · '),title:[c.country,union].filter(Boolean).join(' · '),href:'leagues/'+encodeURIComponent(c.competition_id)+'.html'};
  });
- window.WCRHomeCompetitions.render('homeCompetitionGrid',cards);
- const body=document.getElementById('homeRankingRows');if(!body)return;
- body.innerHTML=ranked.slice(0,20).map(t=>`<tr><td class="rank">${String(t.rank).padStart(2,'0')}</td><td><a class="teamcell" href="${profile(t)}">${badge(t)}${esc(t.name)}</a></td><td>${esc(t.league)}</td><td>${esc(t.country || '—')}</td><td>${t.played}</td><td>${t.won}</td><td>${t.drawn}</td><td>${t.lost}</td><td>${formDots(t.form)}</td><td><strong>${Number(t.wcr_rating).toFixed(1)}</strong></td></tr>`).join('');
-}).catch(()=>window.WCRHomeCompetitions.error('homeCompetitionGrid'));
+ window.WCRHomeCompetitions.render('homeCompetitionGrid',cards.filter(c=>c.category==='club'));
+ window.WCRHomeCompetitions.render('homeCollegiateCompetitionGrid',cards.filter(c=>c.category==='collegiate'));
+}).catch(()=>['homeCompetitionGrid','homeCollegiateCompetitionGrid'].forEach(window.WCRHomeCompetitions.error));

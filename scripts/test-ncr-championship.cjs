@@ -10,10 +10,10 @@ function element(value=''){
   addEventListener:(k,fn)=>handlers.set(k,fn),dispatch:k=>handlers.get(k)?.(),append(o){this.options.push(o);}};
 }
 async function run(){
- const summary=JSON.parse(read('data/summary.json')),feed=JSON.parse(read('data/browser-matches/club-collegiate.json'));
+ const summary=JSON.parse(read('data/summary.json')),feed=JSON.parse(read('data/browser-matches/collegiate.json'));
  const byId=new Map(),handlers=new Map(),tabs=['d1','d1aa','d2','d3'].map(d=>Object.assign(element(),{dataset:{ncrDivision:d}}));
  const get=id=>{if(!byId.has(id))byId.set(id,element());return byId.get(id);};
- const window={location:{hash:''},addEventListener:(k,fn)=>handlers.set(k,fn)};
+ const window={document:{body:{dataset:{wcrCategory:'collegiate'}}},location:{hash:''},addEventListener:(k,fn)=>handlers.set(k,fn)};
  const sandbox={window,URL,console,document:{baseURI:'https://test.invalid/leagues/ncr-xvs-nationals-d1.html',getElementById:get,querySelectorAll:q=>q==='[data-ncr-division]'?tabs:[],createElement:()=>element()},
   fetch:async url=>({ok:true,json:async()=>String(url).endsWith('summary.json')?summary:feed})};
  for(const f of ['assets/match-store.js','assets/team-data.js'])vm.runInNewContext(read(f),sandbox);
@@ -57,7 +57,8 @@ async function run(){
  for(const d of ['d1','d1aa','d2','d3'])assert(main.includes('data-ncr-division="'+d+'"'));
  assert(main.includes('national-championship.css')&&read('leagues/craa-d1a-national-championship.html').includes('national-championship.css'));
  for(const d of ['d1aa','d2','d3']){const html=read('leagues/ncr-xvs-nationals-'+d+'.html');assert(html.includes('noindex,follow')&&html.includes('ncr-xvs-nationals-d1.html#'+d));}
- const directory=read('club-competitions.html');
+ const directory=read('collegiate-competitions.html');
+ assert(!read('club-competitions.html').includes('leagues/ncr-xvs-nationals-d1.html'));
  assert.equal(count(directory,/href="leagues\/ncr-xvs-nationals-d1\.html"/g),1);assert.equal(count(directory,/href="leagues\/ncr-xvs-nationals-(?:d1aa|d2|d3)\.html"/g),0);
  vm.runInNewContext(read('assets/competitions.js'),sandbox);await new Promise(resolve=>setImmediate(resolve));
  const host=get('competitionGrid'),card=/href="leagues\/ncr-xvs-nationals-d1\.html"/g;

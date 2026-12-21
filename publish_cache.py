@@ -10,6 +10,7 @@ INPUTS = ('usa_club_identity.py', 'data/usa-club-identities.json',
           'rugby_rankings.py', 'nz_divisions.py', 'wcr_store.py', 'wcr_season_store.py',
           'publish_wcr.py', 'publish_cache.py', '.github/workflows/publish-wcr.yml')
 OUTPUTS = ('data/matches.json', 'data/summary.json', 'data/ranking-history.json',
+           'data/browser-matches/club.json', 'data/browser-matches/collegiate.json',
            'data/browser-matches/club-collegiate.json', 'data/browser-matches/professional.json',
            'global_rankings.csv', 'league_team_ratings.csv')
 STAMP = 'data/publish-cache.json'

@@ -21,18 +21,35 @@ names = e.compute_team_names(m, meta)
 members = pd.read_csv(root/"team_competitions.csv", dtype=str).fillna("")
 nz.prepare_rating_matches(m, meta, members)
 strengths = e.load_league_strengths(m.competition_id.unique(), str(root))
-ratings, elo_history, snapshots, seeds, last = e.replay_team_elos(m.to_dict("records"), strengths, memberships=members.to_dict("records"), team_categories=meta.set_index("team_id")["rugby_category"].to_dict())
-assert sum(map(len, elo_history.values())) == 2 * len(m), "Incomplete match Elo history"
-assert all(points[-1]["elo"] == ratings[tid] for tid, points in elo_history.items())
-# Preserve compatibility CSV columns; league_rating and global_rating are the SAME balance.
-mean = sum(ratings.values()) / len(ratings)
-sd = max(e.SD_FLOOR, pd.Series(list(ratings.values())).std())
-global_table = pd.DataFrame([{"team_id": tid, "league_id": last[tid]["competition"],
-    "league_rating": elo, "global_rating": elo, "league_mean": mean, "league_sd": sd,
-    "LSI": last[tid]["lsi"], "z": (elo-mean)/sd, "division_adjustment": seeds[tid],
-    "initial_elo": last[tid]["initial_elo"], "seed_competition": last[tid]["seed_competition"],
-    "seed_source": last[tid]["seed_source"], "seed_division": last[tid]["seed_division"]}
-    for tid, elo in ratings.items()])
+# Each replay receives only its own fixtures and memberships. No shared balances,
+# ranking positions, season snapshots or diagnostic baselines across ladders.
+categories = meta.set_index("team_id")["rugby_category"]
+def replay_ladder(category):
+    games = m.loc[m.rugby_category.eq(category)]
+    affiliations = members.loc[members.team_id.map(categories).eq(category)]
+    ratings, history, snapshots, seeds, last = e.replay_team_elos(
+        games.to_dict("records"), strengths, memberships=affiliations.to_dict("records"),
+        team_categories=categories.to_dict())
+    assert sum(map(len, history.values())) == 2 * len(games), "Incomplete match Elo history"
+    assert all(categories[tid] == category and points[-1]["elo"] == ratings[tid]
+               for tid, points in history.items())
+    mean = sum(ratings.values()) / len(ratings)
+    sd = max(e.SD_FLOOR, pd.Series(list(ratings.values())).std())
+    table = pd.DataFrame([{"team_id": tid, "rugby_category": category, "league_id": last[tid]["competition"],
+        "league_rating": elo, "global_rating": elo, "league_mean": mean, "league_sd": sd,
+        "LSI": last[tid]["lsi"], "z": (elo-mean)/sd, "division_adjustment": seeds[tid],
+        "initial_elo": last[tid]["initial_elo"], "seed_competition": last[tid]["seed_competition"],
+        "seed_source": last[tid]["seed_source"], "seed_division": last[tid]["seed_division"]}
+        for tid, elo in ratings.items()])
+    return table, history, snapshots
+
+tables, elo_history, ladder_snapshots = [], {}, {}
+for category in ("club", "collegiate"):
+    table, history, ladder_snapshots[category] = replay_ladder(category)
+    tables.append(table)
+    elo_history.update(history)
+global_table = pd.concat(tables, ignore_index=True)
+assert global_table.team_id.is_unique and sum(map(len, elo_history.values())) == 2 * len(m)
 stats = e.compute_latest_season_stats(m)
 def enrich(frame):
     frame = e.add_team_fields(frame, names, meta).merge(stats, on="team_id", how="left")
@@ -40,11 +57,20 @@ def enrich(frame):
     for col in ("club_type", "governing_body", "institution"):
         frame[col] = frame.team_id.map(meta.set_index("team_id")[col]).fillna("")
     return frame
-g = enrich(global_table).sort_values(["global_rating","team_id"], ascending=[False,True]).reset_index(drop=True)
-g["rank"] = g.index + 1
+g = enrich(global_table).sort_values(["rugby_category","global_rating","team_id"], ascending=[True,False,True]).reset_index(drop=True)
 g["wcr_rating"] = g.global_rating.map(e.elo_to_wcr)
-league = g.drop(columns=["rank","league_mean","league_sd","LSI","z","global_rating","division_adjustment","initial_elo","seed_competition","seed_source","seed_division"]).sort_values(["league_id","league_rating"], ascending=[True,False])
+league = g.drop(columns=["league_mean","league_sd","LSI","z","global_rating","division_adjustment","initial_elo","seed_competition","seed_source","seed_division"]).sort_values(["rugby_category","league_id","league_rating"], ascending=[True,True,False])
 old = store.previous_club_teams(root)
+# Older published profile URLs survive loss of all eligible results. Keep the
+# metadata visible but never carry an obsolete position or Elo into a new ladder.
+legacy_profiles = {
+    "louisiana_uni": "louisiana",
+    "southeastern_louisiana_uni": "southeastern-louisiana-university-lions",
+    "western_kentucky_uni": "western-kentucky-university-hilltoppers",
+}
+for tid, slug in legacy_profiles.items():
+    if tid in categories:
+        old.setdefault(tid, {"slug": slug})
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
 comps = comps.loc[comps.rugby_category.ne("professional")].copy()
 assert not comps.competition_id.duplicated().any()
@@ -68,23 +94,24 @@ missing_members = sorted(set(g.team_id) - set(members.team_id))
 if missing_members:
     print("Rated but unranked; missing season memberships:", ", ".join(missing_members))
 ranked = g[g.team_id.isin(eligible)].copy().reset_index(drop=True)
-ranked["rank"] = ranked.index + 1
+ranked["rank"] = ranked.groupby("rugby_category").cumcount() + 1
 rank_map = dict(zip(ranked.team_id, ranked["rank"]))
 # Calendar-year snapshots from the same chronological replay (no re-fitting or z-scores).
 rank_history = {}
 member_groups = {tid: frame for tid, frame in members.groupby("team_id")}
-for year, balances in sorted(snapshots.items()):
-    # Autumn competitions may use the following calendar year as their season ID.
-    asof = set()
-    for tid in balances:
-        frame = member_groups.get(tid)
-        if frame is None:
-            continue
-        seasons = [int(p["season"]) for p in elo_history[tid] if int(p["date"][:4]) <= year]
-        if seasons and tid in ranked_ids(frame.loc[frame.season.astype(int).le(max(seasons))]):
-            asof.add(tid)
-    for position, tid in enumerate(sorted(asof, key=lambda t: (-balances[t], t)), 1):
-        rank_history.setdefault(tid, []).append({"year": year, "rank": position})
+for snapshots in ladder_snapshots.values():
+    for year, balances in sorted(snapshots.items()):
+        # Autumn competitions may use the following calendar year as their season ID.
+        asof = set()
+        for tid in balances:
+            frame = member_groups.get(tid)
+            if frame is None:
+                continue
+            seasons = [int(p["season"]) for p in elo_history[tid] if int(p["date"][:4]) <= year]
+            if seasons and tid in ranked_ids(frame.loc[frame.season.astype(int).le(max(seasons))]):
+                asof.add(tid)
+        for position, tid in enumerate(sorted(asof, key=lambda t: (-balances[t], t)), 1):
+            rank_history.setdefault(tid, []).append({"year": year, "rank": position})
 m["date_utc"] = m.date_utc.map(lambda x:e.parse_local_date(x).isoformat())
 for col in ("season","home_score","away_score"):
     m[col] = pd.to_numeric(m[col]).astype(int)
@@ -113,6 +140,12 @@ for r in g.to_dict("records"):
     t["history"] = sorted(elo_history.get(tid, []), key=lambda point: point["date"])
     assert t["history"], f"Missing Elo history: {tid}"
     teams.append(t)
+for tid in sorted(set(legacy_profiles).intersection(categories.index) - set(g.team_id)):
+    info = meta.loc[meta.team_id.eq(tid)].iloc[0]
+    teams.append(dict(team_id=tid, name=info.team_name, slug=old[tid]["slug"], rank=None,
+                      league=info.league_id, city=info.city, country=info.country, logo=info.logo,
+                      global_rating=None, league_rating=None, wcr_rating=None,
+                      history=[], rank_history=[]))
 assert len({t["slug"] for t in teams}) == len(teams), "Duplicate profile slug"
 assert len(teams)>=len(old), "Unexpected reduction in ranked clubs"
 club_template=(root/"clubs/brothers.html").read_text()
@@ -130,4 +163,4 @@ league.to_csv(root/"league_team_ratings.csv",index=False)
 store.publish(root, teams)
 season_store.publish_rankings(root)
 season_store.publish_browser_views(root)
-print(f"Published unified WCR rankings for {len(teams)} club/collegiate teams and {len(m)} club/collegiate results")
+print("Public ladder sizes:", ranked.groupby("rugby_category").size().to_dict())

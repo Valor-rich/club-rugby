@@ -64,17 +64,20 @@ function applyClubTheme(host,club,logo){
  if(image.complete){if(image.naturalWidth)read();else failed();}
  else image.addEventListener('load',read,{once:true});
 }
+function ladderName(t){
+ return t.level==='pro'||t.rugby_category==='professional'?'Professional':t.rugby_category==='collegiate'?'Collegiate':'Club';
+}
 function clubHero(club,t,group,location,clubLogo){
  const multi=!!group&&group.teams.length>1;
- const category=t.level==='pro'?'Professional rugby':t.rugby_category==='collegiate'||t.club_type==='University'?'Collegiate rugby':'Club rugby';
+ const category=ladderName(t)+' rugby';
  const year=/^\d{4}/.exec(String(club.founded_date||''))?.[0];
  const place=[club.city,club.state,club.country].filter(Boolean).join(' · ');
  const subtitle=multi?place:location;
- const rank=multi?group.teams.length+' teams':t.rank==null?'Not globally ranked':'#'+t.rank+' '+(t.level==='pro'?'professional rank':'club / collegiate rank');
+ const rank=multi?group.teams.length+' teams':t.rank==null?'Not globally ranked':'#'+t.rank+' '+ladderName(t).toLowerCase()+' rank';
  const crest=clubLogo?'<img src="'+esc(clubLogo)+'" alt="'+esc(club.name)+' crest" decoding="async">':esc(initials(club.name));
  return '<div class="club-hero"><span class="badge">'+crest+'</span><div class="club-hero-copy"><div class="eyebrow">'+esc([club.country,category,year?'Est. '+year:''].filter(Boolean).join(' · '))+'</div><h1>'+esc(club.name)+'</h1>'+(subtitle?'<p>'+esc(subtitle)+'</p>':'')+'<div class="club-hero-tags"><span>'+esc(rank)+'</span>'+(club.nickname&&club.nickname!==club.name?'<span>'+esc(club.nickname)+'</span>':'')+'</div></div></div>';
 }
-function clubProfileNav(){return '<nav class="club-profile-nav" aria-label="Club profile sections"><a href="#club-overview">Overview</a><a href="#club-story">Club story</a><a href="#club-rankings">Rating history</a><a href="#club-results">Results</a><a href="#club-information">Club info</a></nav>';}
+function clubProfileNav(){return '<nav class="club-profile-nav" aria-label="Club profile sections"><a href="#club-overview">Overview</a><a href="#club-story">Club story</a><a href="#club-rankings">Rating history</a><a href="#club-results">Results</a><a href="#club-information">Club info</a><a href="#club-location">Map</a></nav>';}
 
 function chart(history,width=760,height=420){
  const h=(history||[]).filter(p=>p.elo!=null&&p.elo!==''&&Number.isFinite(Number(p.elo))).slice().sort((a,b)=>String(a.date||'').localeCompare(String(b.date||'')));
@@ -134,13 +137,22 @@ function clubLocation(t){
  const latText=clean(t.latitude),lonText=clean(t.longitude),lat=Number(latText),lon=Number(lonText);
  const pinned=latText!==''&&lonText!==''&&Number.isFinite(lat)&&Number.isFinite(lon)&&Math.abs(lat)<=90&&Math.abs(lon)<=180;
  const query=pinned?lat+','+lon:[venue,address].filter(Boolean).join(', ');
- if(!query)return '';
+ if(!query)return '<section id="club-location" class="section panel"><h2>Club location</h2><p>Home ground information is not available yet.</p></section>';
  const link='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query);
  const directions='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(query);
  let map='';
  if(pinned){const d=.006,w=Math.max(-180,lon-d),e=Math.min(180,lon+d),s=Math.max(-90,lat-d),n=Math.min(90,lat+d);const url='https://www.openstreetmap.org/export/embed.html?bbox='+encodeURIComponent([w,s,e,n].join(','))+'&layer=mapnik&marker='+encodeURIComponent(lat+','+lon);map='<iframe title="'+esc(t.name)+' home ground map" src="'+esc(url)+'" loading="lazy" style="width:100%;height:320px;border:1px solid var(--line,#ddd);border-radius:12px" referrerpolicy="no-referrer"></iframe><p class="small">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></p>';}
- else map='<p class="small">Exact map pin not yet verified. Use the venue search below to locate the ground.</p>';
- return '<section class="section panel"><h2>Club location</h2>'+(venue?'<p><strong>'+esc(venue)+'</strong></p>':'')+(address?'<p>'+esc(address)+'</p>':'')+map+'<div class="socials"><a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a><a href="'+esc(directions)+'" target="_blank" rel="noopener noreferrer">Get directions ↗</a></div></section>';
+ else {
+  const area=[t.city,t.state,t.country].map(clean).filter(Boolean).join(', ');
+  // A locality is useful context, but it is not evidence of a home ground.
+  if(clean(t.city)||clean(t.street_address)){
+   const place=clean(t.city)?area:address;
+   const url='https://www.google.com/maps?q='+encodeURIComponent(place)+'&z=11&output=embed';
+   map='<p class="small">Area map of '+esc(place)+'. The exact home ground is unverified.</p>'+
+    '<iframe title="'+esc(t.name)+' area map" src="'+esc(url)+'" loading="lazy" style="width:100%;height:320px;border:1px solid var(--line,#ddd);border-radius:12px" referrerpolicy="no-referrer"></iframe>';
+  }else map='<p class="small">Exact map pin not yet verified.</p>';
+ }
+ return '<section id="club-location" class="section panel"><h2>Club location</h2>'+(venue?'<p><strong>'+esc(venue)+'</strong></p>':'')+(address?'<p>'+esc(address)+'</p>':'')+map+'<div class="socials"><a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>'+(pinned||venue||clean(t.street_address)?'<a href="'+esc(directions)+'" target="_blank" rel="noopener noreferrer">Get directions ↗</a>':'')+'</div></section>';
 }
 function profileRecords(matches){
  const valid=matches.filter(m=>['W','D','L'].includes(m.result));
@@ -159,7 +171,7 @@ function performanceCard(title,period,record,rateLabel){
 }
 function profileStats(t,rating,records,extremes){
  const stat=(value,label)=>'<div class="stat"><strong>'+esc(value)+'</strong><span>'+esc(label)+'</span></div>';
- return '<section id="club-overview" class="profile-ranking-summary" aria-label="WCR rankings"><h2>WCR rankings</h2><div class="club-kpis">'+stat(t.rank==null?'—':'#'+t.rank,'Global rank')+stat(rating==null?'—':rating.toFixed(1),'WCR rating / 100')+stat(extremes.best?'#'+extremes.best.rank:'—','Highest global rank'+(extremes.best?' · '+extremes.best.year:''))+stat(extremes.worst?'#'+extremes.worst.rank:'—','Lowest global rank'+(extremes.worst?' · '+extremes.worst.year:''))+'</div></section><section class="profile-playing-summary" aria-label="Playing performance"><h2>Playing performance</h2><div class="profile-performance-grid">'+performanceCard('Latest season',records.season??'No recorded season',records.current,'Season win rate')+performanceCard('All-time record',records.range,records.overall,'All-time win rate')+'</div><p class="small profile-coverage-note">Win rate = wins ÷ all recorded matches (including draws). All-time figures reflect available WCR match coverage.</p></section>';
+ return '<section id="club-overview" class="profile-ranking-summary" aria-label="WCR rankings"><h2>WCR rankings</h2><div class="club-kpis">'+stat(t.rank==null?'—':'#'+t.rank,ladderName(t)+' rank')+stat(rating==null?'—':rating.toFixed(1),'WCR rating / 100')+stat(extremes.best?'#'+extremes.best.rank:'—','Best year-end rank'+(extremes.best?' · '+extremes.best.year:''))+stat(extremes.worst?'#'+extremes.worst.rank:'—','Lowest year-end rank'+(extremes.worst?' · '+extremes.worst.year:''))+'</div></section><section class="profile-playing-summary" aria-label="Playing performance"><h2>Playing performance</h2><div class="profile-performance-grid">'+performanceCard('Latest season',records.season??'No recorded season',records.current,'Season win rate')+performanceCard('All-time record',records.range,records.overall,'All-time win rate')+'</div><p class="small profile-coverage-note">Win rate = wins ÷ all recorded matches (including draws). All-time figures reflect available WCR match coverage.</p></section>';
 }
 function rankExtremes(history){
  const rows=(history||[]).filter(x=>Number.isInteger(x.rank)&&x.rank>0&&Number.isInteger(x.year));
@@ -172,7 +184,7 @@ function teamSelector(group,selected){
  if(!group||group.teams.length<2)return '';
  const choices=group.teams.map(t=>{
   const active=t.team_id===selected.team_id;
-  const rank=t.rank==null?'Not globally ranked':'#'+t.rank+' world';
+  const rank=t.rank==null?'Not globally ranked':'#'+t.rank+' '+ladderName(t)+' rank';
   const rating=t.wcr_rating==null?'—':Number(t.wcr_rating).toFixed(1);
   return '<a class="club-team-choice'+(active?' selected':'')+'" href="'+XVN.clubProfilePath(group,t)+'"'+(active?' aria-current="page"':'')+'><strong>'+esc(t.name)+'</strong><span>'+esc([t.league,t.division].filter(Boolean).join(' · '))+'</span><small>'+esc(rank)+' · '+esc(rating)+' WCR rating</small></a>';
  }).join('');
@@ -204,10 +216,10 @@ function clubStory(team,club,matches){
  }
  return '<section id="club-story" class="club-story" aria-label="'+esc(label)+'"><div class="club-story-copy"><div class="club-story-kicker">'+esc(label)+'</div><h2>'+esc(title)+'</h2><p>'+esc(body)+'</p><div class="club-story-credit">'+(basis?'<span>'+esc(basis)+'</span>':'')+sources.map((url,i)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+(sources.length===1?'Explore the story':'Source '+(i+1))+' ↗</a>').join('')+'</div></div></section>';
 }
-function render(t,matches,group=null){const club=group?.club||t,multi=!!group&&group.teams.length>1;const clubLogo=assetPath(club.logo);const extremes=rankExtremes(t.rank_history);const records=profileRecords(matches);const host=document.getElementById('clubProfile');const rating=t.wcr_rating==null?null:Number(t.wcr_rating),played=Number(t.played)||0,won=Number(t.won)||0,drawn=Number(t.drawn)||0,lost=Number(t.lost)||0,win=played?Math.round(won/played*100):0;const logo=assetPath(t.logo);const matchRows=matches.map(m=>`<tr><td>${esc(window.WCRMatchStore.formatResultDate(m.date))}</td><td>${opponentLink(m)}${m.match_type?`<div class="small">${esc(m.match_type.startsWith("AR_CUP_")?"AR Cup · "+m.match_type.slice(7).replaceAll("_"," ").toLowerCase()+" — not towards Gallaher Shield standings":m.match_type.replaceAll("_"," ").toLowerCase())}</div>`:""}</td><td>${scoreWithCrests(m.score,logo,assetPath(m.opponent_logo))}</td><td><strong>${esc(m.result)}</strong></td></tr>`).join('');const wld=`${won}-${lost}-${drawn}`;const location=[t.city,t.state,t.country,t.league].filter(Boolean).join(' · ');const info=[['City',t.city],['State',t.state],['Country',t.country],['Home venue',t.stadium],['Club type',t.club_type==='University'?'Collegiate':t.club_type==='Traditional'?'Club':t.club_type],['Institution',t.institution],['Nickname',t.nickname],['Governing body',t.governing_body],['Conference',t.conference],['Current competitions',(t.affiliations||[]).join(' · ')||t.league],[t.home_union_id?'Home union':'Union',t.geographic_union],['Local Area Union',t.local_area_union],['Regional professional team',t.regional_pro_team],['Division',t.division]].filter(([,v])=>String(v||'').trim()).map(([k,v])=>{
+function render(t,matches,group=null){const club=group?.club||t,multi=!!group&&group.teams.length>1;const clubLogo=assetPath(club.logo);const extremes=rankExtremes(t.rank_history);const records=profileRecords(matches);const host=document.getElementById('clubProfile');const rating=t.wcr_rating==null?null:Number(t.wcr_rating),played=Number(t.played)||0,won=Number(t.won)||0,drawn=Number(t.drawn)||0,lost=Number(t.lost)||0,win=played?Math.round(won/played*100):0;const logo=assetPath(t.logo);const matchRows=matches.map(m=>`<tr><td>${esc(window.WCRMatchStore.formatResultDate(m.date))}</td><td>${opponentLink(m)}${m.match_type?`<div class="small">${esc(m.match_type.startsWith("AR_CUP_")?"AR Cup · "+m.match_type.slice(7).replaceAll("_"," ").toLowerCase()+" — not towards Gallaher Shield standings":m.match_type.replaceAll("_"," ").toLowerCase())}</div>`:""}</td><td>${scoreWithCrests(m.score,logo,assetPath(m.opponent_logo))}</td><td><strong>${esc(m.result)}</strong></td></tr>`).join('');const wld=`${won}-${lost}-${drawn}`;const location=[t.city,t.state,t.country,t.league].filter(Boolean).join(' · ');const info=[['City',t.city],['State',t.state],['Country',t.country],['Home venue',t.stadium],['WCR ladder',ladderName(t)],['Institution',t.institution],['Nickname',t.nickname],['Governing body',t.governing_body],['Conference',t.conference],['Current competitions',(t.affiliations||[]).join(' · ')||t.league],[t.home_union_id?'Home union':'Union',t.geographic_union],['Local Area Union',t.local_area_union],['Regional professional team',t.regional_pro_team],['Division',t.division]].filter(([,v])=>String(v||'').trim()).map(([k,v])=>{
  const value=k==='Home union'?'<a href="../leagues/'+encodeURIComponent(t.home_union_id)+'.html">'+esc(v)+'</a>':esc(v);
  return `<span>${k}</span><strong>${value}</strong>`;
-}).join('');if(!host.querySelector('[data-wcr-seo]')||new URLSearchParams(window.location.search).has('team'))document.title=`${multi?club.name+(club===t?'':' — '+t.name):t.name} | World Club Rugby`;host.innerHTML=`<section class="section club-profile-content">${clubHero(club,t,group,location,clubLogo)}${clubProfileNav()}${teamSelector(group,t)}${profileStats(t,rating,records,extremes)}${clubStory(t,club,matches)}<p class="small">${t.level==='pro'?'Professional rankings are provisional. Historical ranks use calendar-year snapshots; the same Elo follows each team across all competitions. Records reflect available match coverage.':'Historical ranks reconstructed at calendar-year end. Each team has one continuous rating across all competitions.'}</p><div class="profile-grid"><section id="club-rankings" class="panel"><h2>Historical WCR rating</h2>${chart(t.history)}</section><section id="club-information" class="panel"><h2>${multi?'Team information':'Club information'}</h2><div class="info-list">${foundedInfo(t,club)}${info}<span>Website</span><strong>${safeUrl(t.website)?`<a href="${esc(safeUrl(t.website))}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`:'<span class="placeholder">Not yet verified</span>'}</strong></div><h2 style="margin-top:22px">Official links</h2><div class="socials">${socials(t)}</div></section></div><section id="club-results" class="section panel"><h2>Recent match history</h2><div class="table-wrap" style="box-shadow:none"><table style="min-width:500px"><thead><tr><th>Date</th><th>Opponent</th><th>Score</th><th>Result</th></tr></thead><tbody>${matchRows||'<tr><td colspan="4" class="empty">No match history available.</td></tr>'}</tbody></table></div></section>${clubLocation(t)}</section>`;applyClubTheme(host,club,clubLogo);fitRatingChart(host,t.history);}
+}).join('');if(!host.querySelector('[data-wcr-seo]')||new URLSearchParams(window.location.search).has('team'))document.title=`${multi?club.name+(club===t?'':' — '+t.name):t.name} | World Club Rugby`;host.innerHTML=`<section class="section club-profile-content">${clubHero(club,t,group,location,clubLogo)}${clubProfileNav()}${teamSelector(group,t)}${profileStats(t,rating,records,extremes)}${clubStory(t,club,matches)}<p class="small">${t.level==='pro'?'Professional rankings are provisional. Historical ranks use calendar-year snapshots; the same Elo follows each team across all competitions. Records reflect available match coverage.':'Historical positions are calculated within WCR '+ladderName(t)+' at the end of each calendar year. Each team carries its rating across eligible competitions.'}</p><div class="profile-grid"><section id="club-rankings" class="panel"><h2>Historical WCR rating</h2>${chart(t.history)}</section><section id="club-information" class="panel"><h2>${multi?'Team information':'Club information'}</h2><div class="info-list">${foundedInfo(t,club)}${info}<span>Website</span><strong>${safeUrl(t.website)?`<a href="${esc(safeUrl(t.website))}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`:'<span class="placeholder">Not yet verified</span>'}</strong></div><h2 style="margin-top:22px">Official links</h2><div class="socials">${socials(t)}</div></section></div><section id="club-results" class="section panel"><h2>Recent match history</h2><div class="table-wrap" style="box-shadow:none"><table style="min-width:500px"><thead><tr><th>Date</th><th>Opponent</th><th>Score</th><th>Result</th></tr></thead><tbody>${matchRows||'<tr><td colspan="4" class="empty">No match history available.</td></tr>'}</tbody></table></div></section>${clubLocation(t)}</section>`;applyClubTheme(host,club,clubLogo);fitRatingChart(host,t.history);}
 const host=document.getElementById('clubProfile'),slug=host?.dataset.slug;
 if(host?.dataset.level==='pro'){
  WCRPro.load().then(data=>{
@@ -233,7 +245,7 @@ if(host?.dataset.level==='pro'){
 
 // Separate senior programs under the same institution; never combine match history.
 const relatedId = {'life_uni':'life_university_prem','life_university_prem':'life_uni'}[base.team_id];
-const related = relatedId && data.byId.get(relatedId);
+const related = relatedId && data.profileReference(relatedId);
 if(related && base.institution && base.institution===related.institution){
   const section=document.createElement('section');
   section.className='section panel';

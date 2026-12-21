@@ -29,8 +29,8 @@ function page(XVN,api,id,query=''){
 }
 
 async function run(){
- const summary=JSON.parse(read('data/summary.json')),feed=JSON.parse(read('data/browser-matches/club-collegiate.json'));
- const window={},loader={window,URL,console,fetch:async path=>({ok:true,json:async()=>path.endsWith('summary.json')?summary:feed})};
+ const summary=JSON.parse(read('data/summary.json')),feed=JSON.parse(read('data/browser-matches/club.json'));
+ const window={document:{body:{dataset:{wcrCategory:'club'}}}},loader={window,URL,console,fetch:async path=>({ok:true,json:async()=>path.endsWith('summary.json')?summary:feed})};
  for(const f of ['match-store','team-data'])vm.runInNewContext(read('assets/'+f+'.js'),loader);
  const data=await window.XVN.load(''),XVN={...window.XVN,load:async()=>data};
  const competitions=new Map(data.competitions.map(c=>[c.competition_id,{...c,name:c.competition_name}]));

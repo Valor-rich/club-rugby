@@ -9,7 +9,8 @@ function clubCard(group){
  const teams=multi?'<div class="club-card-teams"><span class="eyebrow">'+group.teams.length+' teams</span>'+group.teams.map(team=>'<div class="club-card-team"><strong>'+esc(team.name)+'</strong><span>'+competition(team)+'</span><small>'+rank(team)+'</small></div>').join('')+'</div>':'<p style="margin-top:12px">'+competition(t)+'</p><div class="eyebrow" style="margin-top:10px">'+rank(t)+'</div>';
  return '<a class="card" href="clubs/'+XVN.clubProfilePath(group)+'"><div style="display:flex;align-items:center;gap:12px">'+badge(t)+'<div><h3>'+esc(t.name)+'</h3><p>'+esc([t.city,t.state,t.country].filter(Boolean).join(', '))+'</p></div></div>'+teams+'</a>';
 }
-XVN.load('',{includeMatches:false}).then(({teams})=>{
+XVN.load('',{includeMatches:false}).then(({teams,category})=>{
+ const noun=category==='collegiate'?'programmes':'clubs';
  const grid=document.getElementById('clubGrid'), search=document.getElementById('clubSearch');
  const competition=document.getElementById('clubCompetition'), country=document.getElementById('clubCountry');
  const summary=document.getElementById('clubDirectorySummary');
@@ -36,8 +37,8 @@ XVN.load('',{includeMatches:false}).then(({teams})=>{
    filtered.push(group);
    for(const t of selected)matches.push({...t,path:'clubs/'+XVN.clubProfilePath(group,t)});
   }
-  summary.textContent='Showing '+filtered.length+' of '+groups.length+' clubs · '+matches.length+' matching '+(matches.length===1?'team':'teams');
-  grid.innerHTML=filtered.map(clubCard).join('')||'<p class="empty">No clubs match your search.</p>';
+  summary.textContent='Showing '+filtered.length+' of '+groups.length+' '+noun+' · '+matches.length+' matching '+(matches.length===1?'team':'teams');
+  grid.innerHTML=filtered.map(clubCard).join('')||'<p class="empty">No teams match your search.</p>';
   section.hidden=!matches.length||!window.WCRProMap;
   if(section.hidden)return;
   map.hidden=!WCRProMap.locations(matches).groups.length;

@@ -78,7 +78,7 @@
   if(!data.decoded)Object.defineProperty(data,'decoded',{value:validate(unpack(data))});
   return {records:data.decoded,context:data.context||{}};
  }
- const categoryFiles={club_collegiate:'club-collegiate.json',professional:'professional.json'};
+ const categoryFiles={club:'club.json',collegiate:'collegiate.json',club_collegiate:'club-collegiate.json',professional:'professional.json'};
  async function categoryDatabase(rootPath,category,summary){
   const filename=categoryFiles[category],info=summary.match_views?.[category];
   if(filename&&info&&typeof info.revision==='string'){
@@ -116,6 +116,12 @@
   if(summary.schema_version!==1||!Array.isArray(summary.teams)||!summary.metadata)throw Error('Invalid WCR summary');
   const db=includeMatches?await categoryDatabase(rootPath,category,summary):null;
   const teams=summary.teams.filter(t=>belongs(t,category)).map(t=>history?{...t,...history.by_team[t.team_id]}:t);
+  // New pages can be served briefly with the previous combined snapshot.
+  if(!summary.ranking_scope && ['club','collegiate'].includes(category)){
+   const ranked=teams.filter(t=>t.rank!=null).sort((a,b)=>a.rank-b.rank);
+   const ranks=new Map(ranked.map((t,i)=>[t.team_id,i+1]));
+   teams.forEach((t,i)=>{teams[i]={...t,rank:ranks.get(t.team_id)??null,rank_history:[]};});
+  }
   const matches=db?db.records.filter(r=>belongs(r,category)&&(includeUnratedMatches||r.rating_eligible)).slice().sort(order):[];
   return {summary,teams,matches,seasonArchives:db?(db.archives||seasonArchives(db)):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
  }

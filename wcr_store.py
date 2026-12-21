@@ -18,7 +18,7 @@ def database(root):
     from wcr_season_store import database as load
     return load(root)
 
-CLUB_COLUMNS=["match_id","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type","competition_id","home_source_division","away_source_division"]
+CLUB_COLUMNS=["match_id","rugby_category","date_utc","season","league_id","level","home_team_id","home_team_name","away_team_id","away_team_name","venue_name","city","country","home_score","away_score","is_neutral","is_grand_final","forfeit","match_type","competition_id","home_source_division","away_source_division"]
 
 def club_rating_frame(root):
     rows,_=database(root)
@@ -116,6 +116,6 @@ def publish(root,club_teams):
         histories[t["team_id"]]={k:t.get(k,[]) for k in ("history","rank_history")}
         summary_teams.append({k:v for k,v in t.items() if k not in ("history","rank_history","recent_matches","matches")})
     counts={k:sum(m["rugby_category"]==k and m["rating_eligible"] for m in rows) for k in ("club","collegiate","professional")}
-    write_json(root/"data/summary.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
-    write_json(root/"data/ranking-history.json",{"schema_version":1,"rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"by_team":histories})
+    write_json(root/"data/summary.json",{"schema_version":1,"ranking_scope":"rugby_category","rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
+    write_json(root/"data/ranking-history.json",{"schema_version":1,"ranking_scope":"rugby_category","rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"by_team":histories})
     print("WCR match counts:",counts,"total records:",len(rows))

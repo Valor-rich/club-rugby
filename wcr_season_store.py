@@ -158,10 +158,17 @@ def build(root,export=True):
                 db.execute("INSERT OR IGNORE INTO "+table+" ("+",".join(keys)+") VALUES ("+",".join("?" for _ in keys)+")",vals)
                 return db.execute("SELECT "+idcol+" FROM "+table+" WHERE "+" AND ".join(k+"=?" for k in keys),vals).fetchone()[0]
             for m in members:
-                membership(team(m["team_id"]),m["competition_id"],str(m["season"]),"metadata",m)
+                tid, cid = team(m["team_id"]), m["competition_id"]
+                require(tm[tid]["rugby_category"] == cm[cid]["rugby_category"], "Cross-ladder membership: "+tid+" / "+cid)
+                membership(tid,cid,str(m["season"]),"metadata",m)
             for i,r in enumerate(rows):
                 cid=r["competition_id"]; s=str(r["season"]); season(cid,s)
                 h,a=team(r.get("home_team_id")),team(r.get("away_team_id"))
+                if r["rating_eligible"]:
+                    category = r["rugby_category"]
+                    require(tm[h]["rugby_category"] == tm[a]["rugby_category"] == category
+                            and cm[cid].get("rugby_category", "professional") == category,
+                            "Cross-ladder or misclassified eligible match: "+r["match_id"])
                 for side,t in (("home",h),("away",a)):
                     label=r.get(side+"_team_source") or r.get(side+"_team_name")
                     if t and label: db.execute("INSERT OR IGNORE INTO team_aliases VALUES (?,?,?)",(t,label,"match source label"))
@@ -204,7 +211,7 @@ def publish_rankings(root):
                 db.execute("INSERT INTO ranking_snapshots VALUES (?,?,?,?,?)",(tid,i,r.get("year"),r.get("rank"),dumps(r)))
         require(db.execute("PRAGMA foreign_key_check").fetchone() is None,"Ranking foreign-key error")
 # Generated category feeds are website read models, never editable match sources.
-BROWSER_FEEDS={"club_collegiate":"club-collegiate.json","professional":"professional.json"}
+BROWSER_FEEDS={"club":"club.json","collegiate":"collegiate.json","club_collegiate":"club-collegiate.json","professional":"professional.json"}
 def browser_archives(rows,context):
     out={}
     for year,meta in context.get("season_archives",{}).items():
@@ -220,7 +227,8 @@ def browser_archives(rows,context):
 def browser_views(rows,context):
     archives=browser_archives(rows,context)
     for category,filename in BROWSER_FEEDS.items():
-        selected=[r for r in rows if (r["rugby_category"]=="professional")== (category=="professional")]
+        categories = ("club", "collegiate") if category == "club_collegiate" else (category,)
+        selected=[r for r in rows if r["rugby_category"] in categories]
         payload={**pack(selected,{}),"season_archives":archives}
         revision=hashlib.sha256(dumps(payload).encode("utf-8")).hexdigest()
         payload["revision"]=revision

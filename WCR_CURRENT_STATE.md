@@ -1,7 +1,7 @@
 # WCR — Current State and New-Chat Handover
 
-**Reviewed:** 20 December 2026 (New Zealand)<br>
-**Verified repository baseline:** [f502ead02c9d32e226fdbedef3d4eecb11d47dbb](https://github.com/Valor-rich/club-rugby/commit/f502ead02c9d32e226fdbedef3d4eecb11d47dbb)
+**Reviewed:** 21 December 2026 (New Zealand)<br>
+**Verified repository baseline:** [f19cb2fb68d0ba6b21d73902911d0ed1596bb1ad](https://github.com/Valor-rich/club-rugby/commit/f19cb2fb68d0ba6b21d73902911d0ed1596bb1ad)
 
 This is the short, living entry point for new WCR work sessions. It supersedes outdated architecture descriptions in older chats, uploads and historical documentation. The latest committed code and data on `main` take precedence over this snapshot. Inspect them before making changes; do not treat snapshot counts as permanently current.
 
@@ -28,25 +28,25 @@ Canonical season JSON + metadata CSV + archive context
 | `data/match-context.json` | Professional catalog, archive coverage, season evidence, fixture and administrative batch metadata |
 | `data/match-order.json` | Preserves original input order for exact ranking reproducibility; do not reorder or append new IDs |
 | `teams_meta.csv`, `competitions_meta.csv` | Authoritative team and competition metadata |
-| `team_competitions.csv` | Club/collegiate season memberships; publisher can remove stale pending affiliations |
+| `team_competitions.csv` | Club and Collegiate memberships, validated against each team’s category |
 | `league_strengths.csv` | Competition strength offsets; inspect actual values before changes |
 | `data/wcr.sqlite` | Disposable relational database, rebuilt from sources; ignored by Git |
 | `wcr_season_store.py` | Validation, SQLite build, lossless exports, browser feed generation and parity checks |
 | `rugby_rankings.py`, `nz_divisions.py`, `wcr_store.py`, `publish_wcr.py` | Current rating calculations, eligibility and publication |
 | `data/matches.json` | Generated columnar compatibility master; NEVER edit directly |
-| `data/browser-matches/club-collegiate.json`, `professional.json` | Generated browser feeds; revision/count checked against summary, fallback to master |
+| `data/browser-matches/{club,collegiate,professional}.json` | Generated browser feeds; revision/count checked against summary, fallback to master |
 | `data/summary.json`, `data/ranking-history.json` | Generated team, rankings, coverage and history snapshots |
-| `global_rankings.csv`, `league_team_ratings.csv` | Generated club/collegiate reports, not inputs |
+| `global_rankings.csv`, `league_team_ratings.csv` | Generated reports with a rugby_category column and category-specific positions |
 | `assets/match-store.js`, `assets/team-data.js`, `assets/pro-data.js` | Shared cached browser loader and compatibility adapters |
 | `.github/workflows/publish-wcr.yml` | Automatic publication on relevant pushes to main; manual dispatch also supported |
 
 SQLite contains match, team, alias, competition, family, season, venue, source, association, membership, Elo-history and snapshot tables, plus a grand-final winners view. Original row payloads are retained losslessly. Venue labels are not a fully reconciled global venue registry. SQLite is not a separately editable source or a database server. The website stays static; summary-only pages do not request match results.
 
-## 3. Rating methodology (unified Elo with provisional recency adjustment v2, 18 December 2026)
+## 3. Rating methodology (independent ladders, 21 December 2026)
 
-- One persistent rating per stable team ID across all eligible competitions, including domestic, cups, playoffs and national championships. Separate professional and club/collegiate leaderboards remain; distinct reserve XV IDs are not combined.
+- One persistent rating per stable team ID across all eligible competitions, including domestic, cups, playoffs and national championships. Pro, Club and Collegiate have independent replays, rankings and calendar-year positions. No combined leaderboard. The `rugby_category` of the team and competition must agree for an eligible match. Keep separate XV identities.
 - Process all results in calendar-date order, tie-break by match ID when kickoff time is unavailable. No competition resets, season resets, best-pool selection, z-score normalisation or recurring division/LSI offsets.
-- Elo centre 1500, HGA 50 (neutral 0), base K regular 20/playoff 30/final 35, margin multiplier capped at 1.8. Category K multipliers: professional 1.0, club 1.25, collegiate 1.5; mixed-category games use the mean multiplier for a symmetric exchange. Existing stage policies and zero draw exchange retained.
+- Elo centre 1500, HGA 50 (neutral 0), base K regular 20/playoff 30/final 35, margin multiplier capped at 1.8. Category K multipliers: professional 1.0, club 1.25, collegiate 1.5; cross-ladder matches must be rating-ineligible. Existing stage policies and zero draw exchange retained.
 - Competition strength is a one-time starting Elo adjustment, never a match-exchange multiplier. Winner-only grand-final bonuses increased by 50% from the previous 40/30/20/10 schedule: +60 D1/D1A (including professional), +45 D1AA, +30 D2, +15 D2/D3/D3; developmental/unknown grades zero. Existing final eligibility unchanged.
 - At the first eligible match following a gap of over 90 days, regress toward the team's calibrated initial Elo (not global 1500), smoothly reaching full retention of 95% professional, 80% club, 70% collegiate at 180 days (5%, 20%, 30% regression toward seed, respectively). Cap at one adjustment per gap, since historical gaps can reflect missing results. No adjustment merely for a new season, competition or calendar year; no off-field rating changes before return. Formula: adjusted Elo = seed + (prior Elo - seed) * retention ** min(1, max(0, (gap_days-90)/90)). This is not re-seeding; promoted teams retain their balance but their original anchor may be stale. Provisional parameters prioritise titles and seasonal turnover; full available historical replay and 2022–2026 prediction comparison are documented in the v2 audit; the new settings slightly worsen observed prediction error.
 - Each match history point retains before_elo (prior published balance), pre_match_elo (after inactivity adjustment), offseason_delta, match_delta, championship_bonus, gap_days, category and effective_k. Latest chart and leaderboard still match. Full historical replay uses the new rules; no parallel ratings or source data changes. See [recency v2 methodology audit](audits/WCR-recency-methodology-v2.md) and the [prior recency methodology audit](audits/WCR-recency-methodology.md).
@@ -73,7 +73,7 @@ SQLite contains match, team, alias, competition, family, season, venue, source, 
 - Distinct eligible senior first XV programmes at one institution retain independent IDs and ratings (including Life University's varsity `life_uni` and senior club `life_university_prem`). Grand Valley State's canonical ID is `grand_valley_state_uni`; do not recreate the old development ID.
 - NZ and Australian senior men's D2/D3 sides are explicitly approved for the relevant ranking pools. A flagship keeps its ID and unsuffixed name even when changing division. Additional sides require their own permanent IDs, verified parent flagship, and season/division membership; do not merge histories. Other reserve/development eligibility follows existing approved policies.
 - Established public competition lineage aliases consolidate predecessor pages without changing historical results, memberships or rating pools. Pending collegiate affiliations are internal placeholders. See current `assets/team-data.js` for the actual mappings.
-- Stadium photo entries require verified venue identity, source URL, credit and licence; missing photos use placeholders. Do not invent photographs, locations or personal biography. Preserve current WCR Pro and Club/Collegiate site structure (no provincial section).
+- Stadium photo entries require verified venue identity, source URL, credit and licence; missing photos use placeholders. Do not invent photographs, locations or personal biography. Preserve the WCR Pro, Club and Collegiate ladders and the common profile layout.
 
 ## 5. Build, test and publish
 
@@ -91,16 +91,16 @@ The workflow also optimises logos and maintains site metadata. `scripts/seo.cjs`
 
 ## 6. Verified baseline and completed work
 
-Snapshot as of the baseline commit above (re-read `data/summary.json` for current numbers):
+Verified local replay of the baseline above with the three-ladder changes. Read the latest published `data/summary.json` for current counts.
 
 | Category | Rating-eligible matches | Published team entries | Ranked teams |
 |---|---:|---:|---:|
-| Club | 9,740 | 684 | 554 |
-| Collegiate | 3,708 | 380 | 345 |
+| Club | 9,736 | 686 | 553 |
+| Collegiate | 3,708 | 383 | 345 |
 | Professional | 17,686 | 167 | 79 |
-| Total | 31,134 | 1,231 | 978 |
+| Total | 31,130 | 1,236 | 977 |
 
-Total records: **33,490**, including 2,356 non-eligible records; 1,352 team metadata entries; 592 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
+Total records: **33,486**, including 2,356 non-eligible records; 1,355 team metadata entries; 592 competition-season JSON files. Ranked counts are separate category counts, not a cross-category ranking.
 
 - Super 14 archive completed for 2006–2010: 470 eligible matches, all five seasons, 91 unique regular-season pairings and three finals per season. See [canonical season archive](data/matches/super-rugby-14); individual historical verification remains pending.
 - Super 12 archive completed through 2005 after the baseline; see [canonical season archive](data/matches/super-rugby-12) and [coverage catalog](data/match-context.json). Publication is validated separately by workflow.
@@ -245,3 +245,9 @@ The [competition review](audits/USA-club-xvs-2026-12-20.md) maps 15 geographic u
 The [squad audit](audits/USA-club-squads-2026-12-20.md) covers 417 clubs and 559 sides. Use `usa_club_identity.Registry` and `data/usa-club-identities.json` to resolve Rugby Xplorer names before import. Permanent home unions are validated separately from season memberships. Source keys may change annually or cover several grades. Review ambiguous labels by source season and group. The publisher validates each assignment before replay.
 
 The 24 competition pages now cross-link participating unions and shared seasons. Old Blue MD2 maps to `old_blue_xv2`, including 2026–27. The archive has 7,247 USA records after consolidating four duplicated ARP results. The local replay corrected 117 fixtures' side assignments and recalculated 413 existing USA team ratings. No ranking-method change. Check publication and Pages status separately.
+
+### 21 December 2026 — Separate Pro, Club and Collegiate ladders
+
+The global Club ranking remains at `rankings.html`. The other ladders are `pro-rankings.html` and `collegiate-rankings.html`. Each has its own Top 25, results, directory map and competitions. The publisher generates category-specific navigation, static directory links and profile breadcrumbs via `scripts/levels.cjs` and `scripts/seo.cjs`. Keep the shared `assets/profile.js` renderer and existing team URLs. Use the category in team metadata, never the name of an institution, to distinguish student programmes from senior clubs. Life University's two sides retain their cross-link and independent records.
+
+Public rank starts at 1 within each ladder. Both summary and ranking history carry `ranking_scope: rugby_category`. All 31,130 eligible results already paired teams in the same category. Existing Elo balances and professional positions were preserved. Three legacy collegiate profiles with no current eligible results retain their URLs without a rating. The former Portland Jesters URL redirects to the current profile. The combined browser feed remains for compatibility only. Always verify the publisher and Pages deployments separately.

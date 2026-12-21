@@ -59,7 +59,30 @@ for(const t of summary.teams){
 assert(history.by_team.michigan_uni.history.length>1,'Michigan Elo history regression');
 assert(eligible.every(r=>['played','scored-forfeit'].includes(r.match_status)),'Only completed eligible matches may enter Elo');
 assert.equal(summary.professional.match_count,summary.match_counts.professional);
-const feeds={'club_collegiate':'data/browser-matches/club-collegiate.json','professional':'data/browser-matches/professional.json'};
+assert.equal(summary.ranking_scope,'rugby_category');
+assert.equal(history.ranking_scope,summary.ranking_scope);
+const teamCategory=new Map(summary.metadata.teams.map(t=>[t.team_id,t.rugby_category]));
+for(const m of eligible)for(const tid of [m.home_team_id,m.away_team_id])
+ assert.equal(teamCategory.get(canonical(tid)),m.rugby_category,'Cross-ladder match '+m.match_id);
+for(const category of categories){
+ const teams=summary.teams.filter(t=>t.rugby_category===category);
+ const ordered=teams.filter(t=>t.rank!=null).sort((a,b)=>b.global_rating-a.global_rating||(a.team_id<b.team_id?-1:1));
+ assert(ordered.length>0);
+ ordered.forEach((t,i)=>assert.equal(t.rank,i+1,'Ladder position '+t.team_id));
+ const years=new Map();
+ for(const t of teams){
+  const {history:points,rank_history:ranks}=history.by_team[t.team_id];
+  assert(points.every(p=>p.pool===category),'Elo pool '+t.team_id);
+  for(const {year,rank} of ranks){
+   if(!years.has(year))years.set(year,[]);
+   const point=points.findLast(p=>Number(p.date.slice(0,4))<=year);
+   years.get(year).push({rank,elo:point.elo});
+  }
+ }
+ for(const [year,rows] of years)rows.sort((a,b)=>b.elo-a.elo||a.rank-b.rank)
+  .forEach((r,i)=>assert.equal(r.rank,i+1,category+' historical rank '+year));
+}
+const feeds={club:'data/browser-matches/club.json',collegiate:'data/browser-matches/collegiate.json','club_collegiate':'data/browser-matches/club-collegiate.json','professional':'data/browser-matches/professional.json'};
 const archives=store.seasonArchives({records,context:table.context});
 for(const [category,path] of Object.entries(feeds)){
  const feed=read(path), info=summary.match_views[category], expected=records.filter(r=>store.belongs(r,category));
@@ -73,7 +96,7 @@ for(const [category,path] of Object.entries(feeds)){
 const profileSource=fs.readFileSync('assets/profile.js','utf8');
 const profileBoundary=profileSource.indexOf("\nconst host=document.getElementById('clubProfile'),slug=");
 assert(profileBoundary>0);
-const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({crestColors,clubPalette,clubContrast,clubHero,clubProfileNav,chart})');
+const identity=vm.runInNewContext(profileSource.slice(0,profileBoundary)+'\n({crestColors,clubPalette,clubContrast,clubHero,clubProfileNav,clubLocation,chart})');
 // A league/cup/league sequence is one line, and stale pool histories must not be joined.
 const interleaved=[{"date":"2026-01-01","competition":"League","elo":1510,"before_elo":1500,"wcr_rating":51.4},{"date":"2026-01-02","competition":"Cup","elo":1520,"before_elo":1510,"wcr_rating":52.9},{"date":"2026-01-03","competition":"League","elo":1540,"before_elo":1520,"wcr_rating":55.7}];
 const eloMarkup=identity.chart(interleaved);
@@ -123,7 +146,11 @@ const proHero=identity.clubHero({name:'Test <club>',country:'France',founded_dat
 assert(proHero.includes('Test &lt;club&gt;')&&proHero.includes('Professional rugby')&&proHero.includes('#3 professional rank')&&proHero.includes('Est. 1900'));
 const uniHero=identity.clubHero({name:'University',country:'USA'}, {rugby_category:'collegiate',rank:null},null,'USA','');
 assert(uniHero.includes('Collegiate rugby')&&uniHero.includes('Not globally ranked')&&!uniHero.includes('<img'));
-for(const id of ['club-overview','club-story','club-rankings','club-results','club-information'])assert(identity.clubProfileNav().includes('href="#'+id+'"')&&profileSource.includes('id="'+id+'"'));
+const area=identity.clubLocation({name:'Example',city:'Hamilton',country:'New Zealand'});
+assert(area.includes('area map')&&!area.includes('marker=')&&!area.includes('Get directions'));
+const ground=identity.clubLocation({name:'Example',city:'Hamilton',country:'New Zealand',latitude:-37.8,longitude:175.28});
+assert(ground.includes('home ground map')&&ground.includes('marker='));
+for(const id of ['club-overview','club-story','club-rankings','club-results','club-information','club-location'])assert(identity.clubProfileNav().includes('href="#'+id+'"')&&profileSource.includes('id="'+id+'"'));
 
 const calls=[];
 const sandbox={window:{},console,URL,document:{baseURI:'https://test.invalid/'},fetch:async url=>{
@@ -176,6 +203,17 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert.equal(c.matchCount,n);assert.equal(p.match_count,summary.match_counts.professional);
  assert.deepEqual(calls,['data/summary.json']);
  const [full,fullPro]=await Promise.all([XVN.load('',{includeHistory:true}),WCRPro.load()]);
+ for(const category of ['club','collegiate']){
+  const view=await XVN.load('',{category,includeHistory:true});
+  assert.equal(view.matches.length,summary.match_counts[category]);
+  assert.equal(view.matchCount,view.matches.length);
+  for(const rows of [view.matches,view.teams,view.metaRows,view.competitions,view.sourceCompetitions])
+   assert(rows.length&&rows.every(r=>r.rugby_category===category),'Scoped '+category+' feed');
+  assert(view.teamCompetitions.every(m=>teamCategory.get(m.team_id)===category&&view.competitionsById.has(m.competition_id)));
+  assert.equal(view.byId.has('life_uni'),category==='collegiate');
+  assert.equal(view.byId.has('life_university_prem'),category==='club');
+  assert(view.profileReference(category==='club'?'life_uni':'life_university_prem').slug);
+ }
  assert.equal(full.matches.length,n);assert.equal(fullPro.matches.length,summary.match_counts.professional);
  assert.equal(full.matchCompetitions.length,eligible.filter(r=>r.rugby_category!=='professional').reduce((n,r)=>n+(r.competition_associations||[]).length,0));
  assert.equal(full.seasonArchives['2020'].status,'abandoned');
@@ -189,20 +227,20 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert.deepEqual(plain(fullPro.matches),eligible.filter(r=>r.rugby_category==='professional').sort(order));
  assert.deepEqual(plain(full.seasonArchives),archives);
  // Check fallback against an older summary, an absent feed, and a mismatched revision.
- for(const mode of ['old-summary','missing-feed','stale-feed']){
+ for(const category of categories)for(const mode of ['old-summary','missing-feed','stale-feed']){
   const seen=[],fallback={window:{},console:{warn(){}},URL,document:{baseURI:'https://test.invalid/'},fetch:async p=>{
    seen.push(p);
-   if(p===feeds.professional&&mode==='missing-feed')return {ok:false};
+   if(p===feeds[category]&&mode==='missing-feed')return {ok:false};
    return {ok:true,json:async()=>{
     const data=read(p);
     if(p==='data/summary.json'&&mode==='old-summary')delete data.match_views;
-    if(p===feeds.professional&&mode==='stale-feed')data.revision='stale';
+    if(p===feeds[category]&&mode==='stale-feed')data.revision='stale';
     return data;
    }};
   }};
   vm.runInNewContext(fs.readFileSync('assets/match-store.js','utf8'),fallback);
-  const result=await fallback.window.WCRMatchStore.view('',{category:'professional',includeMatches:true});
-  assert.deepEqual(plain(result.matches),plain(fullPro.matches));
+  const result=await fallback.window.WCRMatchStore.view('',{category,includeMatches:true});
+  assert.deepEqual(plain(result.matches),eligible.filter(m=>m.rugby_category===category).sort(order));
   assert.deepEqual(plain(result.seasonArchives),archives);
   assert.equal(seen.filter(p=>p==='data/matches.json').length,1,'Fallback '+mode);
  }

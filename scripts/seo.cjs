@@ -1,4 +1,5 @@
 'use strict';
+const {levels,rootPage,nestedPage}=require('./levels.cjs');
 function generate(d,read,listRoot) {
  const root='https://www.worldclubrugby.com/',out=new Map(),publicPaths=new Set(),redirects=new Map();
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,7 +16,7 @@ function generate(d,read,listRoot) {
  const memberships=d.metadata.memberships, recent=new Map();
  const confirmed=new Set(memberships.filter(m=>m.competition_id!=='usa-collegiate-pending').map(m=>m.season+'|'+key(m.team_id)));
  for(const m of [...memberships].filter(m=>m.competition_id!=='usa-collegiate-pending'||!confirmed.has(m.season+'|'+key(m.team_id))).sort((a,b)=>Number(a.season)-Number(b.season))){const prev=recent.get(key(m.team_id));if(!prev||Number(m.season)>Number(prev.season)||prev.competition_id==='usa-collegiate-pending')recent.set(key(m.team_id),m);}
- const parent=t=>{const m=tm.get(key(t.team_id))||{},p=ci.get(key(m.parent_team_id)),pm=p&&tm.get(key(p.team_id));return m.team_role==='additional'&&p&&pm?.team_role==='flagship'&&key(pm.parent_team_id)===key(p.team_id)&&pm.country===m.country?p:t;};
+ const parent=t=>{const m=tm.get(key(t.team_id))||{},p=ci.get(key(m.parent_team_id)),pm=p&&tm.get(key(p.team_id));return m.team_role==='additional'&&p&&pm?.team_role==='flagship'&&key(pm.parent_team_id)===key(p.team_id)&&pm.country===m.country&&p.rugby_category===t.rugby_category?p:t;};
  const cp=t=>'clubs/'+id(t.slug)+'.html',pp=t=>'pro-team-'+id(t.team_id)+'.html',cl=x=>'leagues/'+id(x)+'.html',pl=x=>'pro-league-'+id(x)+'.html';
  const loc=(...a)=>[...new Set(a.map(x=>String(x??'').trim()).filter(Boolean))].join(', ');
  const link=(p,n)=>'<a href="'+esc(p)+'">'+esc(n)+'</a>';
@@ -39,27 +40,29 @@ function generate(d,read,listRoot) {
  }
  function add(path,s,visible=true){out.set(path,s);if(visible)publicPaths.add(path);}
  function team(t,pro){
+  const level=levels[t.rugby_category];
   const m=pro?t:(tm.get(key(t.team_id))||t),n=m.team_name||t.name,location=loc(m.city,m.state,m.country),member=recent.get(key(t.team_id)),cid=pro?family(t.competition_id):ck(member?.competition_id),c=pro?pc.get(cid):cc.get(cid),comp=c?.name||t.league||'',kind=pro?'Professional rugby team':t.rugby_category==='collegiate'?'Collegiate rugby team':'Rugby club';
   const title=heading(n,kind,location),desc=[n+' is a '+kind.toLowerCase()+(location?' based in '+location:'')+'.',comp?'Competition: '+comp+(!pro&&member?.division?' ('+member.division+')':'')+'.':'',m.stadium?'Recorded ground: '+m.stadium+'.':'','Explore WCR rankings and recorded results.'].filter(Boolean).join(' ');
-  const path=pro?pp(t):cp(t),url=root+path,dir=pro?'pro-clubs.html':'club-directory.html',pre=pro?'':'../';
+  const path=pro?pp(t):cp(t),url=root+path,dir=level.teams,pre=pro?'':'../';
   const related=pro?[...new Set([...(d.professional.membership[t.team_id]||[]),cid])].filter(x=>pc.has(x)).map(x=>[pl(x),pc.get(x).name]):[...new Set(memberships.filter(x=>key(x.team_id)===key(t.team_id)).map(x=>ck(x.competition_id)))].filter(x=>cc.has(x)).map(x=>['../'+cl(x),cc.get(x).name]);
   const extra=pro?[]:ct.filter(x=>x!==t&&parent(x)===t).map(x=>[id(t.slug)+'.html?team='+encodeURIComponent(x.team_id),x.name]);
   const stats=t.played!=null?'Published team record: '+t.played+' played, '+(t.won??0)+' won, '+(t.drawn??0)+' drawn, '+(t.lost??0)+' lost.':'';
   const founded=/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(m.founded_date||'')?m.founded_date:'';
   const story=m.story_title&&m.story_text&&m.story_sources?'<h2>The club story · '+esc(m.story_title)+'</h2><p>'+esc(m.story_text)+'</p><p>'+m.story_sources.split(/\s*;\s*/).filter(u=>/^https?:\/\//i.test(u)).map((u,i)=>link(u,'Source '+(i+1))).join(' · ')+'</p>':'';
-  const body='<p>'+esc(desc)+'</p>'+story+(founded?'<p>Founded: '+esc(founded)+(/^https?:\/\//i.test(m.founded_source||'')?' · '+link(m.founded_source,'Source'):'')+(m.founded_note?' · '+esc(m.founded_note):'')+'</p>':'')+(stats?'<p>'+esc(stats)+'</p>':'')+(t.rank!=null?'<p>Current published '+(pro?'professional':'club/collegiate')+' WCR rank: '+esc(t.rank)+'.</p>':'')+(m.status==='historical'?'<p>Historical team; not in current rankings.</p>':'')+(related.length?'<h2>Recorded competitions</h2>'+links(related):'')+(extra.length?'<h2>Additional teams</h2>'+links(extra):'')+'<p>'+link(pre+dir,'Browse teams')+' · '+link(pre+(pro?'pro-results.html':'club-results.html'),'Results')+' · '+link(pre+'stadiums.html','Stadiums')+'</p>';
+  const body='<p>'+esc(desc)+'</p>'+story+(founded?'<p>Founded: '+esc(founded)+(/^https?:\/\//i.test(m.founded_source||'')?' · '+link(m.founded_source,'Source'):'')+(m.founded_note?' · '+esc(m.founded_note):'')+'</p>':'')+(stats?'<p>'+esc(stats)+'</p>':'')+(t.rank!=null?'<p>Current published '+t.rugby_category+' WCR rank: '+esc(t.rank)+'.</p>':'')+(m.status==='historical'?'<p>Historical team; not in current rankings.</p>':'')+(related.length?'<h2>Recorded competitions</h2>'+links(related):'')+(extra.length?'<h2>Additional teams</h2>'+links(extra):'')+'<p>'+link(pre+dir,'Browse teams')+' · '+link(pre+level.results,'Results')+' · '+link(pre+'stadiums.html','Stadiums')+'</p>';
   const entity={'@type':'SportsTeam',name:n,url,sport:'Rugby union',description:desc};
   if(location)entity.location={'@type':'Place',name:location};
   if(/^https?:\/\//i.test(m.website||''))entity.sameAs=[m.website];
-  return {title,desc,url,body:section(n,body),graph:[entity,breadcrumb(n,url,dir,pro?'Professional teams':'Club and collegiate teams')]};
+  return {title,desc,url,body:section(n,body),graph:[entity,breadcrumb(n,url,dir,level.label+' teams')]};
  }
  function comp(c,pro){
-  const x=c.competition_id,n=c.name,region=pro?c.region:loc(c.city,c.state,c.country),cv=pro?d.professional.coverage[x]:null,url=root+(pro?pl(x):cl(x)),dir=pro?'pro-competitions.html':'club-competitions.html',pre=pro?'':'../';
-  const title=heading(n,pro?'Professional rugby competition':'Rugby competition',region),desc=n+' rugby competition'+(region?' in '+region:'')+'. '+(pro?(cv?.matches?cv.matches+' recorded matches.':'Results coverage is not yet available.'):'Explore participating clubs and recorded competition history.')+' WCR rankings, teams and results.';
+  const level=levels[pro?'professional':c.rugby_category];
+  const x=c.competition_id,n=c.name,region=pro?c.region:loc(c.city,c.state,c.country),cv=pro?d.professional.coverage[x]:null,url=root+(pro?pl(x):cl(x)),dir=level.competitions,pre=pro?'':'../';
+  const title=heading(n,pro?'Professional rugby competition':'Rugby competition',region),desc=n+' rugby competition'+(region?' in '+region:'')+'. '+(pro?(cv?.matches?cv.matches+' recorded matches.':'Results coverage is not yet available.'):'Explore participating teams and recorded competition history.')+' WCR rankings, teams and results.';
   const members=pro?pt.filter(t=>family(t.competition_id)===x||(d.professional.membership[t.team_id]||[]).includes(x)):ct.filter(t=>memberships.some(m=>key(m.team_id)===key(t.team_id)&&ck(m.competition_id)===x));
   const related=[...new Map(members.map(t=>pro?[pp(t),t.name]:['../'+cp(parent(t)),parent(t).name])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'en'));
-  const body='<p>'+esc(desc)+'</p>'+(c.description?'<p>'+esc(c.description)+'</p>':'')+(related.length?'<h2>Recorded teams</h2>'+links(related):'')+'<p>'+link(pre+dir,'Browse competitions')+' · '+link(pre+(pro?'pro-results.html?competition='+encodeURIComponent(x):'club-results.html'),'Results')+'</p>';
-  return {title,desc,url,body:section(n,body),graph:[{'@type':'CollectionPage',name:n,url,description:desc,about:{'@type':'Thing',name:n}},breadcrumb(n,url,dir,pro?'Professional competitions':'Club and collegiate competitions')]};
+  const body='<p>'+esc(desc)+'</p>'+(c.description?'<p>'+esc(c.description)+'</p>':'')+(related.length?'<h2>Recorded teams</h2>'+links(related):'')+'<p>'+link(pre+dir,'Browse competitions')+' · '+link(pre+level.results+'?competition='+encodeURIComponent(x),'Results')+'</p>';
+  return {title,desc,url,body:section(n,body),graph:[{'@type':'CollectionPage',name:n,url,description:desc,about:{'@type':'Thing',name:n}},breadcrumb(n,url,dir,level.label+' competitions')]};
  }
  const base=read('clubs/brothers.html'),league=read('leagues/aru-gallaher-shield.html'),proT=read('pro-club.html'),proC=read('pro-competition.html');
  for(const t of ct){
@@ -74,7 +77,14 @@ function generate(d,read,listRoot) {
    add(path,s,false);redirects.set(path,cp(p));continue;
   }
   if(excluded(s))throw Error('Unexpected exclusion of flagship '+path);
-  const a=team(t,false);add(path,head(host(s,'clubProfile',a.body),a.title,a.desc,a.url,a.graph));
+  const a=team(t,false);add(path,nestedPage(head(host(s,'clubProfile',a.body),a.title,a.desc,a.url,a.graph),path,t.rugby_category,'teams'));
+ }
+ // Preserve the pre-rename Portland Jesters bookmark without a stale combined rank.
+ const jesters=ci.get('orsu_jesters_prem');
+ if(jesters && jesters.slug!=='orsu-jesters'){
+  const path='clubs/orsu-jesters.html',target=cp(jesters),dest=id(jesters.slug)+'.html';
+  add(path,'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Portland Jesters | WCR</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="'+root+target+'"><meta http-equiv="refresh" content="0;url='+dest+'"></head><body>'+link(dest,'Portland Jesters')+'</body></html>',false);
+  redirects.set(path,target);
  }
  const usa=require('./usa-club.cjs').usaClub(cc,esc,link,tm,memberships);
  for(const c of cc.values()){
@@ -85,7 +95,7 @@ function generate(d,read,listRoot) {
   const fallback=a.body.replace('<h2>Recorded teams</h2>','<details><summary>Recorded teams</summary>').replace('</ul>','</ul></details>');
   if(usa.ids.has(c.competition_id))s=usa.profile(s,c,fallback);
   else s=s.replace(/<!-- WCR SEO COMPETITION -->[\s\S]*?<!-- \/WCR SEO COMPETITION -->/g,'').replace(/(<main\b[^>]*>)/i,(_,tag)=>tag+'<!-- WCR SEO COMPETITION -->'+fallback+'<!-- /WCR SEO COMPETITION -->');
-  add(path,head(s,a.title,a.desc,a.url,a.graph));
+  add(path,nestedPage(head(s,a.title,a.desc,a.url,a.graph),path,c.rugby_category,'competitions'));
  }
  const championshipLegacy=cl('craa-d1aa-national-championship'),championshipTarget=cl('craa-d1a-national-championship');
  add(championshipLegacy,"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>CRAA D1AA National Championship | WCR</title><meta name=\"robots\" content=\"noindex,follow\"><link rel=\"canonical\" href=\"https://www.worldclubrugby.com/leagues/craa-d1a-national-championship.html\"><meta http-equiv=\"refresh\" content=\"0;url=craa-d1a-national-championship.html#d1aa\"></head><body><p>The CRAA D1AA championship has moved to the <a href=\"craa-d1a-national-championship.html#d1aa\">D1AA tab of the CRAA National Championship XVs</a>.</p></body></html>",false);redirects.set(championshipLegacy,championshipTarget);
@@ -97,7 +107,7 @@ function generate(d,read,listRoot) {
  }
  // Keep internal/archive-only league pages accessible but never index them.
  for(const x of archives){
-  const path=cl(x),page=read(path);
+  const path=cl(x),source=read(path),page=source&&nestedPage(source,path,'collegiate','competitions');
   if(page){
   if(/<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(page))add(path,page,false);
   else add(path,page.replace(robots,'').replace(/<\/head>/i,'<meta name="robots" content="noindex,follow"></head>'),false);
@@ -110,7 +120,17 @@ function generate(d,read,listRoot) {
   s=s.replace(robots,'').replace(/<\/head>/i,'<meta name="robots" content="noindex,follow"></head>');
   add(path,marker(head(s,label+' lookup | WCR','Legacy WCR profile lookup. Browse '+label.toLowerCase()+'.',root+path)),false);
  }
- const directories=[['club-directory.html',ct.filter(t=>parent(t)===t).map(t=>[cp(t),t.name]),'Club and collegiate teams'],['club-competitions.html',[...cc.values()].map(c=>[cl(c.competition_id),c.name]),'Club and collegiate competitions'],['pro-clubs.html',pt.map(t=>[pp(t),t.name]),'Professional teams'],['pro-competitions.html',[...pc.values()].map(c=>[pl(c.competition_id),c.name]),'Professional competitions']];
+ const directories=[
+  ...['club','collegiate'].flatMap(category=>{
+   const level=levels[category];
+   return [
+    [level.teams,ct.filter(t=>t.rugby_category===category&&parent(t)===t).map(t=>[cp(t),t.name]),level.label+' teams'],
+    [level.competitions,[...cc.values()].filter(c=>c.rugby_category===category).map(c=>[cl(c.competition_id),c.name]),level.label+' competitions']
+   ];
+  }),
+  ['pro-clubs.html',pt.map(t=>[pp(t),t.name]),'Professional teams'],
+  ['pro-competitions.html',[...pc.values()].map(c=>[pl(c.competition_id),c.name]),'Professional competitions']
+ ];
  for(const [path,items,label] of directories){
   let s=read(path);if(!s)continue;
   if(path==='club-competitions.html'){
@@ -120,7 +140,8 @@ function generate(d,read,listRoot) {
   const block='<!-- WCR SEO DIRECTORY --><details class="section"><summary>Browse all '+esc(label.toLowerCase())+'</summary>'+links(items.sort((a,b)=>a[1].localeCompare(b[1],'en')))+'</details><!-- /WCR SEO DIRECTORY -->';
   add(path,marker(s.replace(/<!-- WCR SEO DIRECTORY -->[\s\S]*?<!-- \/WCR SEO DIRECTORY -->/g,'').replace(/<\/main>/i,()=>block+'</main>')));
  }
- for(const path of listRoot.filter(x=>x.endsWith('.html')&&!out.has(x)&&!x.startsWith('pro-team-')&&!x.startsWith('pro-league-'))){const s=read(path);if(s&&/assets\/(?:levels|profile|pro-competition-map|pro-data)\.js/.test(s))out.set(path,marker(s));}
+ for(const path of listRoot.filter(x=>x.endsWith('.html')&&!out.has(x)&&!x.startsWith('pro-team-')&&!x.startsWith('pro-league-'))){const s=read(path);if(s)out.set(path,/assets\/(?:levels|profile|pro-competition-map|pro-data)\.js/.test(s)?marker(s):s);}
+ for(const [path,s] of out)if(!path.includes('/'))out.set(path,rootPage(s,path));
  // Validate the exact generated HTML, not only the data used to construct it.
  const titles=new Set(),descs=new Set();
  for(const path of publicPaths){

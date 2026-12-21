@@ -15,6 +15,8 @@ for(const m of rows)for(const id of ids(m))if(!labels.has(id))labels.set(id,id.s
 const countries=new Map(data.competitions.map(c=>[c.competition_id,String(c.country||'').trim()]));
 const optionLabels=[...labels].filter(([id])=>id!=='usa-collegiate-pending').map(([id,label])=>[id,[countries.get(id),label].filter(Boolean).join(' · ')]);
 for(const [id,label] of optionLabels.sort((a,b)=>a[1].localeCompare(b[1])))select.add(new Option(label,id));
+const requested=XVN.competitionKey(new URL(window.location.href).searchParams.get('competition'));
+if(optionLabels.some(([id])=>id===requested))select.value=requested;
 const search=document.getElementById('resultsSearch'), season=document.getElementById('resultsSeason'), division=document.getElementById('resultsDivision');
 for(const [el,values] of [[season,rows.map(m=>String(m.season||''))],[division,rows.map(m=>String(m.level||''))]])if(el)for(const v of [...new Set(values)].filter(Boolean).sort().reverse())el.add(new Option(v,v));
 let page=0;const PAGE=100,prev=document.getElementById('clubPrev'),next=document.getElementById('clubNext');
