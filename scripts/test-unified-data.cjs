@@ -266,11 +266,24 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert(note.textContent.includes('2 of 3 teams mapped')&&note.textContent.includes('1 campus reference.'));
  assert(list.innerHTML.includes('Campus reference (not a rugby ground)')&&list.innerHTML.includes('Invalid'));
  // Scope remains the public pages, with all historical competition aliases preserved.
- const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2'];
+ const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa'];
  for(const id of target){
   const html=fs.readFileSync('leagues/'+id+'.html','utf8');
   assert(html.includes('data-campus-references="true"')&&html.includes('competitionMapNote')&&html.includes('competitionMapMissing')&&html.includes('leaflet.css')&&html.includes('leaflet.js')&&html.indexOf('pro-competition-map.js')<html.indexOf('assets/league.js'),id+' shared map assets');
  }
+ // Great Plains 2026: all seven requested teams have sourced ground/complex coordinates.
+ const greatPlainsIds=['oklahoma_uni','kansas_state_uni','missouri_uni','arkansas_uni','kansas_uni','oklahoma_state_uni','nebraska_uni'];
+ const greatPlainsMembers=new Set(summary.metadata.memberships.filter(m=>m.competition_id==='ncr-gprc-d1aa'&&String(m.season)==='2026').map(m=>m.team_id));
+ const greatPlainsTeams=greatPlainsIds.map(id=>{
+  assert(greatPlainsMembers.has(id),id+' Great Plains 2026 membership');
+  const team=summary.metadata.teams.find(t=>t.team_id===id);
+  assert(team?.street_address&&team.location_source,id+' sourced Great Plains ground address');
+  return {...team,name:team.team_name};
+ });
+ const greatPlainsLocations=map.locations(greatPlainsTeams,{includeCampus:true});
+ assert.equal(greatPlainsLocations.missing.length,0);
+ assert.equal(greatPlainsLocations.groups.length,7);
+ assert(greatPlainsLocations.groups.every(g=>g.kind==='ground'),'Great Plains pins use actual ground or sports-complex coordinates');
  const actual=summary.metadata.teams.filter(t=>t.campus_location_source);
  for(const t of actual){
   assert.equal(t.rugby_category,'collegiate');
