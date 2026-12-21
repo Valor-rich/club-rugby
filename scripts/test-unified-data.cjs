@@ -266,7 +266,7 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert(note.textContent.includes('2 of 3 teams mapped')&&note.textContent.includes('1 campus reference.'));
  assert(list.innerHTML.includes('Campus reference (not a rugby ground)')&&list.innerHTML.includes('Invalid'));
  // Scope remains the public pages, with all historical competition aliases preserved.
- const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa','craa-d1aa-heart-of-america'];
+ const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa','craa-d1aa-heart-of-america','ncr-high-peaks'];
  for(const id of target){
   const html=fs.readFileSync('leagues/'+id+'.html','utf8');
   assert(html.includes('data-campus-references="true"')&&html.includes('competitionMapNote')&&html.includes('competitionMapMissing')&&html.includes('leaflet.css')&&html.includes('leaflet.js')&&html.indexOf('pro-competition-map.js')<html.indexOf('assets/league.js'),id+' shared map assets');
@@ -297,6 +297,25 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert.equal(hoaLocations.missing.length,0);
  assert.equal(hoaLocations.groups.flatMap(g=>g.teams).length,13);
  assert(hoaLocations.groups.filter(g=>g.kind==='campus').flatMap(g=>g.teams).every(t=>t.team_id==='uhsp_uni'),'Only UHSP may use a campus reference');
+ // High Peaks: every historically recorded membership is mapped using a sourced ground or explicit campus reference.
+ const hpMembers=summary.metadata.memberships.filter(m=>m.competition_id==='ncr-high-peaks');
+ const hpIds=[...new Set(hpMembers.map(m=>m.team_id))];
+ assert.equal(hpIds.length,13,'High Peaks distinct recorded programmes');
+ for(const [season,count] of [['2023',2],['2024',12],['2025',10],['2026',9]]){
+  const ids=[...new Set(hpMembers.filter(m=>String(m.season)===season).map(m=>m.team_id))];
+  assert.equal(ids.length,count,'High Peaks '+season+' membership');
+  const teams=ids.map(id=>{
+   const team=summary.metadata.teams.find(t=>t.team_id===id);
+   assert(team?.street_address&&team.location_source,id+' sourced High Peaks address');
+   return {...team,name:team.team_name};
+  });
+  const locations=map.locations(teams,{includeCampus:true});
+  assert.equal(locations.missing.length,0,'High Peaks '+season+' unmapped teams');
+  assert.equal(locations.groups.flatMap(g=>g.teams).length,count);
+  for(const g of locations.groups.filter(g=>g.kind==='campus')){
+   for(const t of g.teams)assert(!String(t.latitude??'').trim()&&!String(t.longitude??'').trim()&&t.campus_location_source,t.team_id+' campus coordinate not misrepresented as ground');
+  }
+ }
  const actual=summary.metadata.teams.filter(t=>t.campus_location_source);
  for(const t of actual){
   assert.equal(t.rugby_category,'collegiate');
