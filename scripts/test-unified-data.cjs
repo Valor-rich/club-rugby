@@ -266,7 +266,7 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert(note.textContent.includes('2 of 3 teams mapped')&&note.textContent.includes('1 campus reference.'));
  assert(list.innerHTML.includes('Campus reference (not a rugby ground)')&&list.innerHTML.includes('Invalid'));
  // Scope remains the public pages, with all historical competition aliases preserved.
- const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa','craa-d1aa-heart-of-america','ncr-high-peaks'];
+ const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa','craa-d1aa-heart-of-america','ncr-high-peaks','ncr-lake-effect'];
  for(const id of target){
   const html=fs.readFileSync('leagues/'+id+'.html','utf8');
   assert(html.includes('data-campus-references="true"')&&html.includes('competitionMapNote')&&html.includes('competitionMapMissing')&&html.includes('leaflet.css')&&html.includes('leaflet.js')&&html.indexOf('pro-competition-map.js')<html.indexOf('assets/league.js'),id+' shared map assets');
@@ -315,6 +315,23 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
   for(const g of locations.groups.filter(g=>g.kind==='campus')){
    for(const t of g.teams)assert(!String(t.latitude??'').trim()&&!String(t.longitude??'').trim()&&t.campus_location_source,t.team_id+' campus coordinate not misrepresented as ground');
   }
+ }
+ // Lake Effect 2026: every recorded programme maps with a sourced ground or campus point.
+ const lakeIds=['alfred_uni','colgate_uni','rochester_uni','ithaca_uni','suny_brockport_uni','suny_geneseo_uni','buffalo_state_uni','le_moyne_uni'];
+ const lakeMembers=new Set(summary.metadata.memberships.filter(m=>m.competition_id==='ncr-lake-effect'&&String(m.season)==='2026').map(m=>m.team_id));
+ assert.equal(lakeMembers.size,lakeIds.length,'Lake Effect 2026 recorded membership');
+ const lakeTeams=lakeIds.map(id=>{
+  assert(lakeMembers.has(id),id+' Lake Effect membership');
+  const team=summary.metadata.teams.find(t=>t.team_id===id);
+  assert(team?.street_address&&team.location_source,id+' sourced Lake Effect address');
+  return {...team,name:team.team_name};
+ });
+ const lakeLocations=map.locations(lakeTeams,{includeCampus:true});
+ assert.equal(lakeLocations.missing.length,0,'Lake Effect 2026 unmapped teams');
+ assert.equal(lakeLocations.groups.flatMap(g=>g.teams).length,lakeIds.length);
+ for(const id of ['alfred_uni','suny_geneseo_uni','le_moyne_uni'])assert(lakeLocations.groups.some(g=>g.kind==='ground'&&g.teams.some(t=>t.team_id===id)),id+' sourced rugby ground or sports complex');
+ for(const g of lakeLocations.groups.filter(g=>g.kind==='campus')){
+  for(const t of g.teams)assert(!String(t.latitude??'').trim()&&!String(t.longitude??'').trim()&&t.campus_location_source,t.team_id+' campus coordinate not misrepresented as ground');
  }
  const actual=summary.metadata.teams.filter(t=>t.campus_location_source);
  for(const t of actual){
