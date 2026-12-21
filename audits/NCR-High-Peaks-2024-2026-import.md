@@ -1,0 +1,30 @@
+# High Peaks Rugby — autumn 2024–2026 import
+
+## Coverage
+
+| Season | Records | Eligible | Non-eligible |
+|---|---:|---:|---:|
+| 2024 | 16 | 11 | 5 |
+| 2025 | 26 | 12 | 14 |
+| 2026 | 20 | 19 | 1 |
+| Total | 62 | 42 | 20 |
+
+**Partial historical coverage, not a complete three-season archive.** Dates are local calendar dates; no unverified UTC kickoffs. The 2025 official schedule contains 27 rows; 26 imported. The omitted September 27, 2025 Montana State 87–0 fixture is labelled Idaho (University of Idaho) by the conference archive, but Idaho State by the Montana State team archive. Do not resolve that identity by guessing; verify the opponent before import. Consequently MSU's recorded official points/wins are short of the archive standings. 2025 Division III official standings otherwise reconcile with original score entries including the five Apply Credit entries, subject to the Mine/Colorado College direct-report correction below. The 2024 and 2026 results are reconstructed from dated team and media sources rather than complete official conference archives. Undated 2024 Montana State team archive scores (71–12 Idaho State, 41–14 Mines, 24–17 Colorado Mesa) require chronological and duplicate checks before import. 2024 Regis–Western Colorado had no numerical published result; not imported. 2026 unlisted conference fixtures remain to be sourced.
+
+## Primary and secondary sources
+
+- [NCR 2026–27 club directory](https://ncr.rugby/clubs/?conference=high-peaks-collegiate-rugby-conference) — Boise State, Colorado Mesa, Mines, Idaho State, Montana State, Weber State D2; Colorado College, Denver, New Mexico Tech D3.
+- [2025–26 Exposure conference archive](https://rugby.exposureevents.com/247959/high-peaks-mens-collegiate-rugby-conference/divisions/schedulestandingsbrackets/1213684), revised November 10. Administrative 28–0s, explicitly forfeited matches and unconfirmed 0–0 retained with rating_eligible=false. Apply Credit represents the historical Western Colorado slot based on WCU field codes and Denver/New Mexico Tech reports, not a fabricated club; the five are marked administrative. The November 8 New Mexico Tech forfeit is explicitly corroborated. Field codes were used to orient host sides for three D2 fixtures where the displayed home order differed; original scores and order are preserved. Boise was a cross-conference opponent in 2025 and is a D2 member in 2026; Utah Valley and Wyoming are also non-conference opponents. Their actual primary affiliations are not overwritten.
+- [NMT schedule and results](https://www.nmt.edu/physrec/clubs/rugby/mensschedule.php) and [NMT alumni account, p.11](https://www.nmt.edu/advancement/CONTENTS-3.pdf#page=11). NMT's 2024 UNC result is reported 50–0 in schedule and 52–0 in the detailed retrospective; latter retained. Denver 36–17 loss on October 26 is corroborated by Denver and NMT retrospective, rather than conflicting 26–17/October 28 schedule. 2024 NMT title clincher was a league result, not an invented grand final.
+- [Denver 2024 match-by-match records](https://www.pitchero.com/clubs/universityofdenverrugbyclub/teams/19204/player/peter-gray-3323998/90649), [Goff October 4–5](https://goffrugbyreport.com/news/scores-and-notes-mens-d2-college-action), [Goff October 12](https://goffrugbyreport.com/news/d2-games-weekend-standings-and-videos). Unscored L–W and confirmed forfeits without a published numerical score retained without invented points.
+- [Mines 2025 Colorado College match report](https://minesathletics.com/news/2025/10/13/club-mens-rugby-mines-mens-rugby-dominates-colorado-college-75-5-in-golden.aspx) and [opponent history](https://minesathletics.com/sports/club-mens-rugby/opponent-history/colorado-college/64) both support 75–5 rather than official conference archive 79–7; discrepancy preserved. Exposure Weber/Montana 7–52 and Wyoming/Montana 22–17 retained over inconsistent team results because the archived official points reconcile.
+- [Mines 2026 official schedule](https://minesathletics.com/sports/club-mens-rugby/schedule/2026-27?grid=true), [Colorado Mesa 2026 official schedule](https://cmumavericks.com/sports/club-mens-rugby/schedule), [RuckMob Boise](https://ruckmob.com/teams/boise-state-university-mens), [Weber](https://ruckmob.com/teams/weber-state-university-mens), [Denver](https://ruckmob.com/teams/university-of-denver-mens), [Colorado College](https://ruckmob.com/teams/colorado-college-mens), [NCR D2 listing](https://ruckmob.com/competitions/ncr-d2). Official Mines and CMU scores supersede conflicting aggregator scores. Idaho State/NMT 0–28 is unconfirmed (fixture present on Idaho State team page without a score), excluded from Elo. Weber State 41–5 Montana State conference final on November 7 corroborated by [Beehive Athletes](https://www.beehiveathletes.com/stories/weber-state-rugby-beats-grand-valley-state-ncr-semifinal-2026).
+- Excluded national playoffs, preseason/sevens, scrimmages, and reserve fixtures. No changes to the previously recorded national playoffs or the September 11, 2026 Montana State/Montana Friday Night Rugby result.
+
+## Team identities
+
+Eight new university team IDs, five reused current High Peaks member IDs, two reused cross-conference IDs. 31 season-specific conference memberships (12/10/9). Current NCAA/club nicknames used for stable directory display; no invented logos or exact pitch coordinates; city/state and confirmed team websites supplied. University of Idaho is not Idaho State University. Historic teams do not receive fabricated 2026 memberships. Primary league metadata updated for current High Peaks members where applicable; no ranking methodology changes.
+
+## Validation
+
+Canonical shard shapes, season/date alignment, actual WCR season-store match requirements, match IDs against legacy order, same-day team pair duplicates against existing feed, team metadata column shape, known team IDs, membership uniqueness, score eligibility, source fields, and single explicit final checked before committing. Legacy order and generated outputs left unchanged; repository publisher runs the full replay, verification and deployment after commit.
