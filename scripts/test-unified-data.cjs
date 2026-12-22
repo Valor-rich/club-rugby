@@ -200,6 +200,46 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  for(const [id,date] of [['michigan_uni','1959'],['california_uni','1882'],['waiuku_prem','1956-03-05']]){const t=c.teams.find(t=>t.team_id===id);assert.equal(t?.founded_date,date);assert(t?.founded_source?.startsWith('https://'));}
  const bath=p.teams.find(t=>t.team_id==='pro_bath');assert.equal(bath?.founded_date,'1865');assert(bath?.founded_source?.startsWith('https://'));
  for(const t of summary.metadata.teams){assert(!t.founded_date||(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(t.founded_date)&&/^https:\/\//.test(t.founded_source)),'Sourced founding date '+t.team_id);}
+
+ // SRA: verify the same generated professional feed used by both competition and directory maps.
+ {
+  const ctx={};
+  vm.runInNewContext(fs.readFileSync('assets/pro-competition-map.js','utf8'),ctx);
+  const map=ctx.WCRProMap,id='sra',coverage=p.coverage[id];
+  const expected2026=['pro_sra_capibaras','pro_sra_cobras','pro_sra_dogos','pro_sra_pampas','pro_sra_penarol','pro_sra_selknam','pro_sra_tarucas','pro_sra_yacare'];
+  const historical=['pro_sra_cafeteros','pro_sra_jaguares_xv','pro_mlr_colorado_raptors'];
+  const directory=p.teams.filter(t=>WCRPro.family(t.competition_id)===id||(p.membership[t.team_id]||[]).includes(id));
+  assert.deepEqual(Array.from(coverage.seasons['2026'].teams).sort(),expected2026.slice().sort(),'SRA 2026 competition membership');
+  const required=[...expected2026,...historical];
+  for(const teamId of required){
+   const team=directory.find(t=>t.team_id===teamId);
+   assert(team?.stadium&&team.street_address&&/^https:\/\//.test(team.location_source),teamId+' sourced professional ground/complex address');
+   assert(map.locations([team]).groups.length===1,teamId+' professional directory map pin');
+  }
+  for(const teamId of ['pro_sra_cafeteros','pro_sra_jaguares_xv']){
+   const team=directory.find(t=>t.team_id===teamId);
+   assert.equal(team.status,'historical');
+   assert(/historical training base/i.test(team.stadium),teamId+' training base clearly distinguished');
+   const el={},note={},list={};
+   map.render(el,[team],note,list);
+   assert(list.innerHTML.includes('historical training base'),teamId+' training label in map fallback');
+  }
+  for(const [season,stats] of Object.entries(coverage.seasons)){
+   const ids=new Set(stats.teams);
+   const teams=directory.filter(t=>ids.has(t.team_id));
+   assert.equal(teams.length,ids.size,'SRA '+season+' teams available to the map');
+   // Guard the recorded 2020–2026 archive without assuming later seasons use the same venues.
+   if(Number(season)<=2026){
+    const points=map.locations(teams);
+    assert.equal(points.missing.length,0,'SRA '+season+' missing map locations');
+    assert.equal(points.groups.flatMap(g=>g.teams).length,teams.length);
+   }
+  }
+  for(const path of ['pro-clubs.html','pro-league-sra.html']){
+   const html=fs.readFileSync(path,'utf8');
+   assert(html.includes('leaflet.css')&&html.includes('leaflet.js')&&html.indexOf('pro-competition-map.js')<html.indexOf('assets/levels.js'),path+' shared professional map');
+  }
+ }
  assert.equal(c.matchCount,n);assert.equal(p.match_count,summary.match_counts.professional);
  assert.deepEqual(calls,['data/summary.json']);
  const [full,fullPro]=await Promise.all([XVN.load('',{includeHistory:true}),WCRPro.load()]);
