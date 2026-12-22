@@ -250,6 +250,10 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
   for(const rows of [view.matches,view.teams,view.metaRows,view.competitions,view.sourceCompetitions])
    assert(rows.length&&rows.every(r=>r.rugby_category===category),'Scoped '+category+' feed');
   assert(view.teamCompetitions.every(m=>teamCategory.get(m.team_id)===category&&view.competitionsById.has(m.competition_id)));
+  if(category==='club'){
+   assert(!view.competitions.some(c=>c.competition_id==='usa-michigan-historical-xvs'),'Michigan archive is not a public competition');
+   assert(view.competitionsById.has('usa-michigan-historical-xvs'),'Michigan archive source metadata remains available');
+  }
   assert.equal(view.byId.has('life_uni'),category==='collegiate');
   assert.equal(view.byId.has('life_university_prem'),category==='club');
   assert(view.profileReference(category==='club'?'life_uni':'life_university_prem').slug);

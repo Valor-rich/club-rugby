@@ -6,7 +6,7 @@ function generate(d,read,listRoot) {
  const id=v=>{if(!/^[a-zA-Z0-9_-]+$/.test(v))throw Error('Unsafe ID '+v);return v;};
  const key=v=>{const k=String(v??'').trim().toLowerCase();return {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'}[k]||k;};
  const alias={'ncr-xvs-nationals-d1aa':'ncr-xvs-nationals-d1','ncr-xvs-nationals-d2':'ncr-xvs-nationals-d1','ncr-xvs-nationals-d3':'ncr-xvs-nationals-d1','craa-d1aa-national-championship':'craa-d1a-national-championship','craa-d1aa-independent':'craa-d1a-independent','craa-florida-d2':'craa-d1aa-florida','craa-california-d1aa':'craa-d1a-california','craa-d1a-big-ten':'ncr-big-ten-d1','craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
- const archives=new Set(['craa-d1a-pac','usa-collegiate-pending']);
+ const archives=new Set(['craa-d1a-pac','usa-collegiate-pending','usa-michigan-historical-xvs']);
  const ck=x=>alias[x]||x, family=x=>['french-first-division','top-16'].includes(x)?'top-14':/^super-rugby(?:-|$)/.test(x||'')?'super-rugby-pacific':x;
  const names={'ncr-xvs-nationals-d1':'NCR National Championship XVs','craa-d1a-national-championship':'CRAA National Championship XVs','craa-d1a-independent':'Independent Rugby','craa-d1aa-florida':'Florida Rugby','craa-d1a-california':'California'};
  const ct=d.teams.filter(t=>t.rugby_category!=='professional'),pt=d.teams.filter(t=>t.rugby_category==='professional');
@@ -107,7 +107,12 @@ function generate(d,read,listRoot) {
  }
  // Keep internal/archive-only league pages accessible but never index them.
  for(const x of archives){
-  const path=cl(x),source=read(path),page=source&&nestedPage(source,path,'collegiate','competitions');
+  const path=cl(x);
+  if(x==='usa-michigan-historical-xvs'){
+   add(path,"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Club competitions | WCR</title><meta name=\"robots\" content=\"noindex,follow\"><link rel=\"canonical\" href=\"https://www.worldclubrugby.com/club-competitions.html\"><meta http-equiv=\"refresh\" content=\"0;url=../club-competitions.html\"></head><body><p>This archive is no longer a standalone competition. <a href=\"../club-competitions.html\">Browse club competitions</a>.</p></body></html>\n",false);
+   continue;
+  }
+  const source=read(path),page=source&&nestedPage(source,path,'collegiate','competitions');
   if(page){
   if(/<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(page))add(path,page,false);
   else add(path,page.replace(robots,'').replace(/<\/head>/i,'<meta name="robots" content="noindex,follow"></head>'),false);
@@ -166,7 +171,7 @@ if(require.main===module){
   for(const [p,s] of result.out)assert.equal(read(p),s,'SEO generator not idempotent: '+p);
   const xml=read('sitemap.xml'),urls=new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]));
   for(const p of result.publicPaths)assert(urls.has('https://www.worldclubrugby.com/'+p),'Missing public URL: '+p);
-  for(const p of [...result.redirects.keys(),'pro-club.html','pro-competition.html','leagues/craa-d1a-pac.html','leagues/usa-collegiate-pending.html'])assert(!urls.has('https://www.worldclubrugby.com/'+p),'Excluded URL in sitemap: '+p);
+  for(const p of [...result.redirects.keys(),'pro-club.html','pro-competition.html','leagues/craa-d1a-pac.html','leagues/usa-collegiate-pending.html','leagues/usa-michigan-historical-xvs.html'])assert(!urls.has('https://www.worldclubrugby.com/'+p),'Excluded URL in sitemap: '+p);
   for(const url of urls){const p=url.replace('https://www.worldclubrugby.com/','')||'index.html',s=read(decodeURIComponent(p));assert(s,'Missing sitemap page '+p);assert(!/<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(s)&&!/<meta\b(?=[^>]*http-equiv=["']refresh["'])[^>]*>/i.test(s),'Non-indexable sitemap URL '+p);assert(s.includes('<link rel="canonical" href="'+url+'">'),'Canonical mismatch '+p);}
   console.log('PASS SEO: '+result.publicPaths.size+' public profiles/directories, '+result.redirects.size+' legacy team redirects, '+urls.size+' sitemap URLs');
  }else{
