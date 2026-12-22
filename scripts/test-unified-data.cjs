@@ -266,7 +266,7 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  assert(note.textContent.includes('2 of 3 teams mapped')&&note.textContent.includes('1 campus reference.'));
  assert(list.innerHTML.includes('Campus reference (not a rugby ground)')&&list.innerHTML.includes('Invalid'));
  // Scope remains the public pages, with all historical competition aliases preserved.
- const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa','craa-d1aa-heart-of-america','ncr-high-peaks','ncr-lake-effect'];
+ const target=['ncr-allegheny-d2','ncr-arc-d1','ncr-big-ten-d1','ncr-big-rivers-d1','craa-d1a-california','ncr-gateway-d2','ncr-great-lakes','ncr-great-midwest-d2','ncr-gprc-d1aa','craa-d1aa-heart-of-america','ncr-high-peaks','ncr-lake-effect','ncr-liberty-d1'];
  for(const id of target){
   const html=fs.readFileSync('leagues/'+id+'.html','utf8');
   assert(html.includes('data-campus-references="true"')&&html.includes('competitionMapNote')&&html.includes('competitionMapMissing')&&html.includes('leaflet.css')&&html.includes('leaflet.js')&&html.indexOf('pro-competition-map.js')<html.indexOf('assets/league.js'),id+' shared map assets');
@@ -332,6 +332,29 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  for(const id of ['alfred_uni','suny_geneseo_uni','le_moyne_uni'])assert(lakeLocations.groups.some(g=>g.kind==='ground'&&g.teams.some(t=>t.team_id===id)),id+' sourced rugby ground or sports complex');
  for(const g of lakeLocations.groups.filter(g=>g.kind==='campus')){
   for(const t of g.teams)assert(!String(t.latitude??'').trim()&&!String(t.longitude??'').trim()&&t.campus_location_source,t.team_id+' campus coordinate not misrepresented as ground');
+ }
+ // Liberty: all recorded seasons, including the 29 current programmes.
+ const libertyMembers=summary.metadata.memberships.filter(m=>m.competition_id==='ncr-liberty-d1');
+ const libertyIds=[...new Set(libertyMembers.map(m=>m.team_id))];
+ assert.equal(libertyIds.length,35,'Liberty distinct recorded programmes');
+ for(const [season,count] of [['2017',17],['2018',20],['2019',20],['2023',4],['2024',1],['2026',29]]){
+  const ids=[...new Set(libertyMembers.filter(m=>String(m.season)===season).map(m=>m.team_id))];
+  assert.equal(ids.length,count,'Liberty '+season+' membership');
+  const teams=ids.map(id=>{
+   const team=summary.metadata.teams.find(t=>t.team_id===id);
+   assert(team?.street_address&&team.location_source,id+' sourced Liberty address');
+   return {...team,name:team.team_name};
+  });
+  const locations=map.locations(teams,{includeCampus:true});
+  assert.equal(locations.missing.length,0,'Liberty '+season+' unmapped teams');
+  assert.equal(locations.groups.flatMap(g=>g.teams).length,count);
+  for(const g of locations.groups.filter(g=>g.kind==='campus')){
+   for(const t of g.teams)assert(!String(t.latitude??'').trim()&&!String(t.longitude??'').trim()&&t.campus_location_source,t.team_id+' campus coordinate not misrepresented as ground');
+  }
+ }
+ for(const id of ['delaware_uni','tufts_uni','nazareth_uni','syracuse_uni','suny_cortland_uni']){
+  const t=summary.metadata.teams.find(t=>t.team_id===id);
+  assert(map.locations([t],{includeCampus:true}).groups.some(g=>g.kind==='ground'),id+' sourced rugby ground or sports complex');
  }
  const actual=summary.metadata.teams.filter(t=>t.campus_location_source);
  for(const t of actual){
