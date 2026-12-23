@@ -64,7 +64,7 @@ async function run(){
   await tick();
   assert(host.innerHTML?.includes('href="../leagues/usa-club-empire.html"'),host.textContent||team);
   assert(host.innerHTML.includes('Home union'));
-  assert(host.innerHTML.includes(team==='old_blue_prem'?'Atlantic North':'Empire Club Rugby'));
+  assert(host.innerHTML.includes(competitions.get(team==='old_blue_prem'?atlantic:empire).competition_name));
  }
  const regions={'pacific':4,'atlantic':4,'gulf-coast':5,'northern':3};
  const directory=usa.directory();
