@@ -47,11 +47,26 @@ for(const season of ['2025','2026']){
  assert.deepEqual(games.filter(m=>m.is_grand_final).map(m=>m.level).sort(),season==='2025'?['D1A']:['D1A','D2C']);
  for(const m of members)assert(summary.teams.some(t=>t.team_id===m.team_id&&t.rugby_category==='club'&&t.rank>0));
 }
+// BUCS promotion is separate from the ten-team championship.
+{
+ const bucs=x=>x.competition_id==='bucs-super-rugby'&&String(x.season)==='2026';
+ const games=eligible.filter(bucs),members=summary.metadata.memberships.filter(bucs);
+ const league=members.filter(m=>m.division==='D1A').map(m=>m.team_id);
+ assert.equal(league.length,10);
+ assert.equal(games.length,98);
+ assert(games.every(m=>m.rugby_category==='collegiate'));
+ for(const home of league)for(const away of league)if(home!==away)
+  assert.equal(games.filter(m=>m.stage==='regular'&&m.home_team_id===home&&m.away_team_id===away).length,1);
+ assert.equal(games.filter(m=>m.is_grand_final).length,1);
+ assert.equal(history.by_team.bucs_bath_uni.history.filter(x=>String(x.season)==='2026').at(-1).championship_bonus,90);
+ assert.equal(games.filter(m=>m.level==='D1AA'&&m.stage==='playoff'&&!m.is_grand_final).length,1);
+}
 const appearances=new Map();
 const matchesById=new Map(eligible.map(m=>[m.match_id,m]));
 const retention={professional:.95,club:.80,collegiate:.70};
 const finalBonus={D2C:15,D1:60,D1A:60,D1AA:45,"D1-AA":45,D2:30,"D2/D3":15,D3:15};
 const prestige=new Map([
+ ['bucs-super-rugby',1.5],
  ['champions-cup',2],['challenge-cup',1.5],['usa-club-xvs-nationals',1.5],
  ['craa-d1a-national-championship',1.5],['craa-d1aa-national-championship',1.5],
  ['ncr-xvs-nationals-d1',1.5],['ncr-xvs-nationals-d1aa',1.5],['ncr-xvs-nationals-d2',1.5],['ncr-xvs-nationals-d3',1.5],['usa-varsity-cup',1.5],

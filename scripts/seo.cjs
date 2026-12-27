@@ -90,7 +90,8 @@ function generate(d,read,listRoot) {
  }
  const usa=require('./usa-club.cjs').usaClub(cc,esc,link,tm,memberships);
  for(const c of cc.values()){
-  const path=cl(c.competition_id),a=comp(c,false);let s=read(path)||league.replaceAll('aru-gallaher-shield',c.competition_id);
+  const path=cl(c.competition_id),a=comp(c,false);let s=read(path)||league.replaceAll('aru-gallaher-shield',c.competition_id)
+    .replace(/<h2 id="competitionName">[^<]*<\/h2>/,()=>'<h2 id="competitionName">'+esc(c.name)+'</h2>');
   if(excluded(s))throw Error('Unexpected public competition exclusion '+path);
   // Static content remains accessible even when the interactive league UI fails.
   // Native disclosure limits duplication of the interactive team table.

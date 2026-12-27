@@ -51,7 +51,7 @@ def match_k(stage, home_category, away_category):
 CHAMPIONSHIP_PRESTIGE = {
     "champions-cup": 2.0,
     "challenge-cup": 1.5,
-    "usa-club-xvs-nationals": 1.5,
+    "bucs-super-rugby": 1.5, "usa-club-xvs-nationals": 1.5,
     "craa-d1a-national-championship": 1.5,
     "craa-d1aa-national-championship": 1.5,
     "ncr-xvs-nationals-d1": 1.5,
