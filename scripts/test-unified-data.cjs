@@ -25,6 +25,15 @@ assert.equal(history.championship_method,summary.championship_method);
 {
  const ail=m=>m.competition_id==='all-ireland-league-d1a'&&String(m.season)==='2026';
  const games=eligible.filter(ail),members=summary.metadata.memberships.filter(ail);
+ const initial={D1A:1600,D1B:1300,D2A:1200,D2B:1100,D2C:1100,PROVINCIAL:1100};
+ for(const m of members){
+  const first=history.by_team[m.team_id].history[0];
+  if(first.seed.seed_competition!=='all-ireland-league-d1a')continue;
+  const division=first.seed.seed_division;
+  assert.equal(first.seed.initial_elo,initial[division],m.team_id);
+  assert.equal(first.seed.lsi,division==='D1A'?100:0);
+  if(String(first.season)==='2026')assert.equal(division,m.division.toUpperCase());
+ }
  assert.equal(games.length,469);
  assert.equal(new Set(members.map(m=>m.team_id)).size,54);
  for(const d of ['D1A','D1B','D2A','D2B','D2C']){

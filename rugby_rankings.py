@@ -245,7 +245,13 @@ def update_match(rh, ra, hs, as_, stage, neutral, division="D1", competition_id=
 def stage_from_row(row):
     return "final" if str(row.get("is_grand_final","")).strip().upper()=="TRUE" else "regular"
 
-DIVISION_SEED = {"D1B": -100, "D2A": -200, "D2B": -250, "D2C": -300, "PROVINCIAL": -400, "D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400, "D4": -400}
+DIVISION_SEED = {"D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400, "D4": -400}
+# Lower AIL grades share collegiate starting values but retain their own grade
+# labels, Club eligibility, K factors and championship rules.
+AIL_SEED_GRADES = {"D1B": "D2", "D2A": "D3", "D2B": "D4",
+                   "D2C": "DEVELOPMENTAL", "PROVINCIAL": "DEVELOPMENTAL"}
+DIVISION_SEED.update({grade: DIVISION_SEED[base] for grade, base in AIL_SEED_GRADES.items()})
+
 
 # Mixed-grade labels are not public eligibility divisions. Prefer per-side or membership evidence.
 MIXED_SEED = {"D1/D2": -100, "D1/D3": -150, "D2/D4": -300, "D3/D4": -350}
@@ -305,6 +311,8 @@ def initial_team_seeds(ordered, strengths, professional=False, memberships=(), p
             source = "division-only-provisional"
         adjustment = 0 if professional else DIVISION_SEED.get(division, MIXED_SEED.get(division, 0))
         offset = float(strengths.get(cid, 0))
+        if cid == "all-ireland-league-d1a" and division in AIL_SEED_GRADES:
+            offset = 0.0  # Only D1A receives the Tier 1 league adjustment.
         seeds[tid] = {"seed_competition": cid, "seed_source": source, "seed_division": division,
                       "division_adjustment": adjustment, "lsi": offset, "initial_elo": ELO_CENTER + adjustment + offset}
     return seeds
