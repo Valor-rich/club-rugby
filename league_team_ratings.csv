@@ -5,18 +5,60 @@ queanbeyan_prem,club,ACT John I Dent Cup,1562.0173710131412,Queanbeyan Whites,as
 uni_north_prem,club,ACT John I Dent Cup,1546.8299346059912,Uni-North Owls,assets/logos/uni_north_owls.png,,,Canberra,Australia,ANU North Oval,https://www.owlsrugby.com.au/,,,,,15,5,0,10,LLLWL,Traditional,,,56.69885094596595
 gungahlin_prem,club,ACT John I Dent Cup,1527.9004170309686,Gungahlin Eagles,assets/logos/gungahlin_eagles.png,,,Canberra,Australia,Nicholls Enclosed,https://www.gungahlineagles.com.au/,,,,,16,7,0,9,WLLWL,Traditional,,,54.006584040038724
 western_districts_prem,club,ACT John I Dent Cup,1344.9173741514649,Western Districts Lions,assets/logos/western_district.png,,,Canberra,Australia,Jamison Oval,https://www.westslions.com.au/,,,,,15,1,0,14,LLLLL,Traditional,,,29.054731768609226
-irl_st_marys_college_prem,club,All-Ireland League Division 1A,1876.0927662416948,St Mary's College RFC,,,,Dublin,Ireland,Templeville Road,https://stmaryscollegerfc.ie/,,,,,20,15,1,4,LLWWW,Traditional,IRFU,,89.70588491743007
-irl_clontarf_prem,club,All-Ireland League Division 1A,1746.468950969191,Clontarf FC,,,,Dublin,Ireland,Castle Avenue,https://www.clontarfrugby.com/,,,,,20,14,0,6,WLLWL,Traditional,IRFU,,80.51485515361989
-irl_lansdowne_prem,club,All-Ireland League Division 1A,1696.1221356144665,Lansdowne FC,,,,Dublin,Ireland,Aviva Stadium Back Pitch,https://lansdownerugby.com/,,,,,19,11,0,8,WWWLL,Traditional,IRFU,,75.56487227071142
-irl_cork_constitution_prem,club,All-Ireland League Division 1A,1678.633821645731,Cork Constitution FC,,,,Cork,Ireland,Temple Hill,https://www.corkcon.ie/,,,,,18,10,0,8,LLWLW,Traditional,IRFU,,73.65859764213076
-irl_terenure_college_prem,club,All-Ireland League Division 1A,1656.970096662782,Terenure College RFC,,,,Dublin,Ireland,Lakelands Park,https://tcrfc.ie/,,,,,19,11,0,8,WLWWL,Traditional,IRFU,,71.16872050007711
-irl_old_belvedere_prem,club,All-Ireland League Division 1A,1630.1809727380435,Old Belvedere RFC,,,,Dublin,Ireland,Ollie Campbell Park,https://oldbelvedere.ie/,,,,,18,9,0,9,WLWLW,Traditional,IRFU,,67.90440072992598
-irl_young_munster_prem,club,All-Ireland League Division 1A,1602.6300454646719,Young Munster RFC,,,,Limerick,Ireland,Tom Clifford Park,https://www.youngmunster.com/,,,,,18,8,0,10,LLLWW,Traditional,IRFU,,64.35454775924599
-irl_ballynahinch_prem,club,All-Ireland League Division 1A,1592.445754301326,Ballynahinch RFC,,,,Ballynahinch,Northern Ireland,Ballymacarn Park,https://www.hinchrfc.co.uk/,,,,,18,8,1,9,LWLWL,Traditional,IRFU,,62.99868823564923
-irl_ucd_prem,club,All-Ireland League Division 1A,1526.1154696171682,University College Dublin RFC,,,,Dublin,Ireland,UCD Bowl,https://ucdrugby.com/,,,,,18,6,0,12,LLWWL,University,IRFU,,53.75125600618707
-irl_city_of_armagh_prem,club,All-Ireland League Division 1A,1460.7133087925326,City of Armagh RFC,,,,Armagh,Northern Ireland,Palace Grounds,https://cityofarmaghrfc.com/,,,,,18,5,0,13,LLLLL,Traditional,IRFU,,44.370165003111694
-irl_garryowen_prem,club,All-Ireland League Division 1A,1437.2351284486376,Garryowen FC,,,,Limerick,Ireland,Dooradoyle,https://garryowenrugby.com/,,,,,18,3,0,15,LLWWL,Traditional,IRFU,,41.06440271630487
-irl_nenagh_ormond_prem,club,All-Ireland League Division 1A,1367.2447123623783,Nenagh Ormond RFC,,,,Nenagh,Ireland,New Ormond Park,https://www.nenaghormondrfc.com/,,,,,18,0,0,18,LLLLL,Traditional,IRFU,,31.77349084246271
+irl_st_marys_college_prem,club,All-Ireland League,1876.0927662416948,St Mary's College RFC,,,,Dublin,Ireland,Templeville Road,https://stmaryscollegerfc.ie/,,,,,20,15,1,4,LLWWW,Traditional,IRFU,,89.70588491743007
+irl_clontarf_prem,club,All-Ireland League,1746.468950969191,Clontarf FC,,,,Dublin,Ireland,Castle Avenue,https://www.clontarfrugby.com/,,,,,20,14,0,6,WLLWL,Traditional,IRFU,,80.51485515361989
+irl_lansdowne_prem,club,All-Ireland League,1696.1221356144665,Lansdowne FC,,,,Dublin,Ireland,Aviva Stadium Back Pitch,https://lansdownerugby.com/,,,,,19,11,0,8,WWWLL,Traditional,IRFU,,75.56487227071142
+irl_cork_constitution_prem,club,All-Ireland League,1678.633821645731,Cork Constitution FC,,,,Cork,Ireland,Temple Hill,https://www.corkcon.ie/,,,,,18,10,0,8,LLWLW,Traditional,IRFU,,73.65859764213076
+irl_terenure_college_prem,club,All-Ireland League,1656.970096662782,Terenure College RFC,,,,Dublin,Ireland,Lakelands Park,https://tcrfc.ie/,,,,,19,11,0,8,WLWWL,Traditional,IRFU,,71.16872050007711
+irl_dublin_university_prem,club,All-Ireland League,1631.6016505990683,Dublin University FC,,,,,,,,,,,,20,15,0,5,WWWWL,,,,68.08237485164854
+irl_old_belvedere_prem,club,All-Ireland League,1630.1809727380435,Old Belvedere RFC,,,,Dublin,Ireland,Ollie Campbell Park,https://oldbelvedere.ie/,,,,,18,9,0,9,WLWLW,Traditional,IRFU,,67.90440072992598
+irl_old_wesley_prem,club,All-Ireland League,1612.6237700148538,Old Wesley RFC,,,,,,,,,,,,18,14,0,4,LLWWW,,,,65.66305465117843
+irl_young_munster_prem,club,All-Ireland League,1602.6300454646719,Young Munster RFC,,,,Limerick,Ireland,Tom Clifford Park,https://www.youngmunster.com/,,,,,18,8,0,10,LLLWW,Traditional,IRFU,,64.35454775924599
+irl_ballynahinch_prem,club,All-Ireland League,1592.445754301326,Ballynahinch RFC,,,,Ballynahinch,Northern Ireland,Ballymacarn Park,https://www.hinchrfc.co.uk/,,,,,18,8,1,9,LWLWL,Traditional,IRFU,,62.99868823564923
+irl_ucd_prem,club,All-Ireland League,1567.8688710108818,University College Dublin RFC,,,,Dublin,Ireland,UCD Bowl,https://ucdrugby.com/,,,,,20,8,0,12,WWLWW,University,IRFU,,59.64474983602171
+irl_mu_barnhall_prem,club,All-Ireland League,1567.7175508991427,MU Barnhall RFC,,,,,,,,,,,,18,16,0,2,WWLLW,,,,59.62378163960613
+irl_ucc_prem,club,All-Ireland League,1514.063360341888,University College Cork RFC,,,,,,,,,,,,20,9,0,11,LLWWW,,,,52.02277563338356
+irl_galwegians_prem,club,All-Ireland League,1513.9938144497899,Galwegians RFC,,,,,,,,,,,,18,16,0,2,WWLWL,,,,52.012783474528014
+irl_shannon_prem,club,All-Ireland League,1501.9474524101886,Shannon RFC,,,,,,,,,,,,20,13,0,7,WWWWL,,,,50.28025799547662
+irl_clonmel_prem,club,All-Ireland League,1499.6559801558396,Clonmel RFC,,,,,,,,,,,,20,16,0,4,WLWWW,,,,49.9504915808763
+irl_ul_bohemian_prem,club,All-Ireland League,1499.589309456578,UL Bohemian RFC,,,,,,,,,,,,20,15,0,5,WWWWW,,,,49.940896907332856
+irl_garryowen_prem,club,All-Ireland League,1489.811596583372,Garryowen FC,,,,Limerick,Ireland,Dooradoyle,https://garryowenrugby.com/,,,,,19,9,1,9,WWWLL,Traditional,IRFU,,48.534191026551326
+irl_instonians_prem,club,All-Ireland League,1486.2675862081273,Instonians RFC,,,,,,,,,,,,19,10,0,9,WLWLL,,,,48.024775272955246
+irl_blackrock_college_prem,club,All-Ireland League,1486.206557267869,Blackrock College RFC,,,,,,,,,,,,18,8,0,10,WLWWL,,,,48.01600626982643
+irl_highfield_prem,club,All-Ireland League,1474.6491444302376,Highfield RFC,,,,,,,,,,,,18,9,0,9,WLLLL,,,,46.35817932104767
+irl_city_of_armagh_prem,club,All-Ireland League,1474.0423669732343,City of Armagh RFC,,,,Armagh,Northern Ireland,Palace Grounds,https://cityofarmaghrfc.com/,,,,,18,9,0,9,LWWLL,Traditional,IRFU,,46.27133141864328
+irl_wanderers_prem,club,All-Ireland League,1456.0283719961683,Wanderers FC,,,,,,,,,,,,18,11,0,7,LWWWL,,,,43.70554549821926
+irl_naas_prem,club,All-Ireland League,1455.6310978409344,Naas RFC,,,,,,,,,,,,18,7,0,11,WWLLW,,,,43.64928734518072
+irl_clogher_valley_prem,club,All-Ireland League,1445.321720596108,Clogher Valley RFC,,,,,,,,,,,,19,13,0,6,WWLWL,,,,42.195489496529234
+irl_galway_corinthians_prem,club,All-Ireland League,1438.8533878667597,Galway Corinthians RFC,,,,,,,,,,,,19,11,0,8,WWWWL,,,,41.290037239953406
+irl_dungannon_prem,club,All-Ireland League,1405.6970229321214,Dungannon RFC,,,,,,,,,,,,19,11,1,7,LLLWL,,,,36.75244833850397
+irl_ballymena_prem,club,All-Ireland League,1404.5431901642153,Ballymena RFC,,,,,,,,,,,,18,9,0,9,WLLWW,,,,36.59819129750291
+irl_cashel_prem,club,All-Ireland League,1397.7353001177848,Cashel RFC,,,,,,,,,,,,18,7,1,10,LWWWL,,,,35.693710749620976
+irl_bective_rangers_prem,club,All-Ireland League,1390.31862865043,Bective Rangers FC,,,,,,,,,,,,20,13,0,7,WLWWL,,,,34.719843479669386
+irl_sligo_prem,club,All-Ireland League,1390.0775699174956,Sligo RFC,,,,,,,,,,,,20,11,0,9,WWWWL,,,,34.68839893087861
+irl_dolphin_prem,club,All-Ireland League,1371.7679397224838,Dolphin RFC,,,,,,,,,,,,19,11,0,8,WWWWL,,,,32.340595897109566
+irl_nenagh_ormond_prem,club,All-Ireland League,1367.2447123623783,Nenagh Ormond RFC,,,,Nenagh,Ireland,New Ormond Park,https://www.nenaghormondrfc.com/,,,,,18,0,0,18,LLLLL,Traditional,IRFU,,31.77349084246271
+irl_rainey_prem,club,All-Ireland League,1340.2939724096618,Rainey RFC,,,,,,,,,,,,18,9,0,9,LWLLL,,,,28.50920268860405
+irl_thomond_prem,club,All-Ireland League,1337.9057606610552,Thomond RFC,,,,,,,,,,,,19,12,0,7,WLWLL,,,,28.229835306796122
+irl_queens_prem,club,All-Ireland League,1328.0967810736863,Queen’s University Belfast RFC,,,,,,,,,,,,18,2,1,15,LLLLW,,,,27.100008648845506
+irl_malone_prem,club,All-Ireland League,1326.7635969308553,Malone RFC,,,,,,,,,,,,18,9,0,9,WLWWL,,,,26.948660177954093
+irl_greystones_prem,club,All-Ireland League,1323.296696083762,Greystones RFC,,,,,,,,,,,,18,6,0,12,WLLLL,,,,26.557589911013316
+irl_monkstown_prem,club,All-Ireland League,1292.5624111263467,Monkstown RFC,,,,,,,,,,,,18,10,0,8,LLLWL,,,,23.252525159691583
+irl_buccaneers_prem,club,All-Ireland League,1283.4883280807874,Buccaneers RFC,,,,,,,,,,,,18,6,0,12,LLLLW,,,,22.333410757462566
+irl_ballyclare_prem,club,All-Ireland League,1277.106043057996,Ballyclare RFC,,,,,,,,,,,,18,7,1,10,WWWLL,,,,21.702626701390177
+irl_enniscorthy_prem,club,All-Ireland League,1275.193736917876,Enniscorthy RFC,,,,,,,,,,,,18,5,0,13,WWWLW,,,,21.516153035118514
+irl_old_crescent_prem,club,All-Ireland League,1264.6338158889268,Old Crescent RFC,,,,,,,,,,,,19,5,0,14,LWLLL,,,,20.507423990262456
+irl_midleton_prem,club,All-Ireland League,1255.971227898806,Midleton RFC,,,,,,,,,,,,18,7,0,11,WLLWW,,,,19.706462157801806
+irl_enniskillen_prem,club,All-Ireland League,1241.7841597166228,Enniskillen RFC,,,,,,,,,,,,2,2,0,0,WW,,,,18.446119914428202
+irl_navan_prem,club,All-Ireland League,1240.7880022858265,Navan RFC,,,,,,,,,,,,18,4,1,13,WLLWL,,,,18.36001121327106
+irl_malahide_prem,club,All-Ireland League,1218.4043285798364,Malahide RFC,,,,,,,,,,,,19,5,0,14,LLWWW,,,,16.5067694870416
+irl_bruff_prem,club,All-Ireland League,1211.6076962297952,Bruff RFC,,,,,,,,,,,,18,7,0,11,LLLLL,,,,15.974594956716304
+irl_skerries_prem,club,All-Ireland League,1203.6804368824683,Skerries RFC,,,,,,,,,,,,18,4,1,13,LWLLL,,,,15.37154451337432
+irl_banbridge_prem,club,All-Ireland League,1180.9539221225584,Banbridge RFC,,,,,,,,,,,,18,1,0,17,LLLLL,,,,13.745664485374926
+irl_creggs_prem,club,All-Ireland League,1180.7158402833772,Creggs RFC,,,,,,,,,,,,1,0,0,1,L,,,,13.729423482722986
+irl_kilfeacle_district_prem,club,All-Ireland League,1180.7158402833772,Kilfeacle & District RFC,,,,,,,,,,,,1,0,0,1,L,,,,13.729423482722986
+irl_belfast_harlequins_prem,club,All-Ireland League,1178.7326429551738,Belfast Harlequins RFC,,,,,,,,,,,,18,5,1,12,LLWLL,,,,13.594763873402725
+irl_boyne_prem,club,All-Ireland League,1177.75150067886,Boyne RFC,,,,,,,,,,,,3,1,0,2,WLL,,,,13.52855652212343
 old_blue_prem,club,American Rugby Premiership,1929.829648185047,Old Blue RFC,assets/logos/old_blue_rfc.png,,,New York,USA,Baker Athletic Complex,https://www.oldbluerugby.com/,https://www.instagram.com/nyoldbluerfc/,,,,9,9,0,0,WWWWW,Traditional,USA Club Rugby,,92.23202822949979
 life_university_prem,club,American Rugby Premiership,1624.9168942642912,Life U Running Eagles (Club),assets/logos/life_university_eagles.png,,,Marietta,USA,Lupo Family Field,https://liferunningeagles.com/sports/mcrg,https://www.instagram.com/lifeumrugby/,https://www.facebook.com/LifeURugby/,,,1,0,0,1,L,Traditional,USA Club Rugby,Life University,67.24042727083334
 white_plains_prem,club,American Rugby Premiership,1553.6134725819409,White Plains RFC,assets/logos/white_plains_rfc.png,,,White Plains,USA,"Loucks Stadium, White Plains High School",https://www.whiteplainsrugby.club/,https://www.instagram.com/whiteplainsrugby/,https://www.facebook.com/whiteplainsrugby/,,,12,6,0,6,LLWWW,Traditional,USA Club Rugby,,57.654934912909034
