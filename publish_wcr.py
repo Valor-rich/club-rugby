@@ -29,7 +29,8 @@ def replay_ladder(category):
     affiliations = members.loc[members.team_id.map(categories).eq(category)]
     ratings, history, snapshots, seeds, last = e.replay_team_elos(
         games.to_dict("records"), strengths, memberships=affiliations.to_dict("records"),
-        team_categories=categories.to_dict())
+        team_categories=categories.to_dict(),
+        successions=e.SPORTING_SUCCESSIONS if category == "collegiate" else {})
     assert sum(map(len, history.values())) == 2 * len(games), "Incomplete match Elo history"
     assert all(categories[tid] == category and points[-1]["elo"] == ratings[tid]
                for tid, points in history.items())
@@ -89,7 +90,7 @@ rankable_divisions = set(e.DIVISION_SEED) - {"D4"}
 def ranked_ids(frame):
     latest = frame.loc[frame.season.eq(frame.groupby("team_id").season.transform("max"))]
     return set(latest.loc[latest.division.str.strip().str.upper().isin(rankable_divisions), "team_id"])
-eligible = ranked_ids(members)
+eligible = ranked_ids(members) - set(meta.loc[meta.status.eq("historical"), "team_id"])
 missing_members = sorted(set(g.team_id) - set(members.team_id))
 if missing_members:
     print("Rated but unranked; missing season memberships:", ", ".join(missing_members))
@@ -136,6 +137,12 @@ for r in g.to_dict("records"):
         slug = candidate
         used_slugs.add(slug)
     t.update(team_id=tid,name=r["team_name"],slug=slug,rank=int(rank_map[tid]) if tid in rank_map else None,league=r["league_id"],city=r["city"],country=r["country"],global_rating=float(r["global_rating"]),league_rating=float(r["league_rating"]),wcr_rating=float(r["wcr_rating"]),played=int(r["P"]),won=int(r["W"]),drawn=int(r["D"]),lost=int(r["L"]),form=r["form"],logo=r["logo"])
+    t["status"] = meta.loc[meta.team_id.eq(tid), "status"].iloc[0]
+    if tid in e.SPORTING_SUCCESSIONS:
+        t["predecessor_team_id"], t["succession_date"] = e.SPORTING_SUCCESSIONS[tid]
+    for successor, (predecessor, cutoff) in e.SPORTING_SUCCESSIONS.items():
+        if tid == predecessor:
+            t["successor_team_id"], t["succession_date"] = successor, cutoff
     t["rank_history"] = rank_history.get(tid, [])
     t["history"] = sorted(elo_history.get(tid, []), key=lambda point: point["date"])
     assert t["history"], f"Missing Elo history: {tid}"

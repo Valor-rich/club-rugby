@@ -85,7 +85,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       const affiliations=[...new Set(teamCompetitions.filter(x=>key(x.team_id)===key(base.team_id)&&x.season===membership?.season).map(x=>competitionsById.get(x.competition_id)?.competition_name).filter(Boolean))];
       const usaClub=m.country==="USA"&&m.rugby_category==="club";
       const home=usaClub?meta.get(key(m.parent_team_id))||m:m;
-      return {...base, affiliations, home_union_id:usaClub?homeUnions.get(home.geographic_union):undefined, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:base.global_rating==null?null:wcrRating(base.global_rating),
+      return {...base, status:m.status||base.status||"", affiliations, home_union_id:usaClub?homeUnions.get(home.geographic_union):undefined, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:base.global_rating==null?null:wcrRating(base.global_rating),
         name:m.team_name || base.name, league:competition?.competition_name || m.league_id,
         competition_name:competition?.competition_name || '',
         competition_id:membership?.competition_id || '', division:membership?.division ? (/^D1A|^D1-AA/i.test(membership.division) ? membership.division : `Division ${String(membership.division).replace(/^D/i,'')}`) : '', division_code:membership?.division || '',
@@ -94,7 +94,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
         primary_color:m.primary_color||'', secondary_color:m.secondary_color||'', text_color:m.text_color||'',
         founded_date:m.founded_date||'', founded_source:m.founded_source||'', founded_note:m.founded_note||'',
         story_title:m.story_title||'', story_text:m.story_text||'', story_sources:m.story_sources||'',
-        street_address:m.street_address, suburb:m.suburb, postcode:m.postcode, latitude:m.latitude, longitude:m.longitude, location_source:m.location_source, location_verified:m.location_verified,
+        street_address:m.street_address, suburb:m.suburb, postcode:m.postcode, latitude:m.latitude, longitude:m.longitude, location_source:m.location_source, location_verified:m.location_verified, campus_latitude:m.campus_latitude, campus_longitude:m.campus_longitude, campus_location_source:m.campus_location_source,
         website:m.website, instagram:m.instagram, facebook:m.facebook, x:m.x, youtube:m.youtube,
         team_id:key(base.team_id), slug:base.team_id==='grand_valley_state_dev_uni'?'grand-valley-state':base.slug
       };
@@ -119,7 +119,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
         return {season:m.season, match_type:m.match_type || "", date:m.date_utc, opponent:teamName(data,opponentId), opponent_slug:data.byId.get(key(opponentId))?.slug, opponent_logo:data.byId.get(key(opponentId))?.logo||data.metaById.get(key(opponentId))?.logo||'', score:`${own}–${opp}`, result:own===opp?'D':own>opp?'W':'L'};
       });
   }
-  function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>data.teamCompetitions.some(m=>key(m.team_id)===key(t.team_id)&&m.competition_id===competitionId&&m.season===data.currentMembershipByTeam.get(key(t.team_id))?.season)).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}
+  function currentTeamsForCompetition(data,competitionId){return data.teams.filter(t=>t.status!=="historical"&&data.teamCompetitions.some(m=>key(m.team_id)===key(t.team_id)&&m.competition_id===competitionId&&m.season===data.currentMembershipByTeam.get(key(t.team_id))?.season)).sort((a,b)=>Number(b.league_rating)-Number(a.league_rating));}
   function membershipsForCompetition(data,competitionId){return data.teamCompetitions.filter(m=>m.competition_id===competitionId).map(m=>({...m,team_name:data.metaById.get(key(m.team_id))?.team_name || m.team_id}));}
 function clubGroups(teams){
  const byId=new Map(teams.map(t=>[key(t.team_id),t])), groups=new Map();

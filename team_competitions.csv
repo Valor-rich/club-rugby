@@ -487,7 +487,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2026,life_university_prem,american-rugby-premiership,D1,,,
 2021,army_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
 2021,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
-2021,walsh_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
 2021,navy_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
 2021,st_bonaventure_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
 2021,penn_state_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
@@ -524,7 +523,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2022,navy_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
 2022,southern_virginia_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
 2022,st_bonaventure_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
-2022,walsh_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
 2022,queens_charlotte_uni,craa-d1a-rugby-east,D1,,NCR,Rugby East
 2022,mount_st_marys_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East
 2022,mary_washington_uni,craa-d1a-rugby-east,D1A,,CRAA,Rugby East

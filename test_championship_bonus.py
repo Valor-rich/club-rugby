@@ -21,6 +21,27 @@ class UnifiedTeamEloTests(unittest.TestCase):
             self.assertEqual(h["A"][-1]["wcr_rating"],e.elo_to_wcr(r["A"]))
             self.assertEqual(h["A"][1]["weight"],1.0)
 
+    def test_sporting_succession_continues_rating_not_institutional_history(self):
+        old=self.match("old","2023-12-09","League","A","B")
+        old["is_grand_final"]=True
+        new=self.match("new","2024-09-27","League","C","B")
+        categories={tid:"collegiate" for tid in ("A","B","C")}
+        kwargs=dict(team_categories=categories,successions={"C":("A","2024-07-01")})
+        ratings,history,snapshots,_,_=e.replay_team_elos([new,old],{"League":0},**kwargs)
+        a,c=history["A"][0],history["C"][0]
+        self.assertEqual(c["before_elo"],a["elo"])
+        self.assertEqual(c["seed"]["initial_elo"],a["seed"]["initial_elo"])
+        self.assertEqual(c["seed"]["predecessor_team_id"],"A")
+        self.assertEqual(c["gap_days"],293)
+        self.assertAlmostEqual(c["pre_match_elo"],1500+(a["elo"]-1500)*.7)
+        self.assertEqual(ratings["A"],a["elo"])
+        self.assertNotIn("A",snapshots[2024])
+        self.assertNotIn("C",snapshots[2023])
+        self.assertEqual(a["championship_bonus"],60)
+        self.assertEqual(c["championship_bonus"],0)
+        with self.assertRaises(AssertionError):
+            e.replay_team_elos([old,new,{**new,"match_id":"late","home_team_id":"A"}],{"League":0},**kwargs)
+
     def test_strength_changes_seed_not_match_exchange(self):
         m=self.match("1","2026-01-01","League","A","B")
         r0,h0,*_=e.replay_team_elos([m],{"League":0})

@@ -55,7 +55,15 @@ for(const t of summary.teams){
  assert(points.every(p=>[p.pre_match_elo,p.offseason_delta,p.match_delta,p.championship_bonus,p.effective_k,p.gap_days].every(Number.isFinite)&&Math.abs(p.before_elo+p.offseason_delta-p.pre_match_elo)<1e-8&&Math.abs(p.pre_match_elo+p.match_delta-p.elo)<1e-8&&Math.abs(p.delta-p.offseason_delta-p.match_delta)<1e-8&&p.category===t.rugby_category&&(p.gap_days>90||p.offseason_delta===0)),'Recency accounting '+t.team_id);
  if(points.length){
   const seed=points[0].seed;
-  assert(seed&&Number.isFinite(seed.initial_elo)&&Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed evidence '+t.team_id);
+  assert(seed&&Number.isFinite(seed.initial_elo),'Initial seed evidence '+t.team_id);
+  if(seed.predecessor_team_id){
+   const previous=history.by_team[seed.predecessor_team_id].history.at(-1);
+   assert.equal(t.predecessor_team_id,seed.predecessor_team_id);
+   assert.equal(points[0].before_elo,previous.elo);
+   assert.equal(seed.inherited_elo,previous.elo);
+   assert.equal(points[0].gap_days,(Date.parse(points[0].date)-Date.parse(previous.date))/86400000);
+   assert.equal(seed.initial_elo,history.by_team[seed.predecessor_team_id].history[0].seed.initial_elo);
+  }else assert(Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed balance '+t.team_id);
   assert.equal(seed.initial_elo,1500+seed.division_adjustment+seed.lsi);
   if(t.rugby_category==='professional'){
    const cid=seed.seed_competition;
@@ -81,6 +89,17 @@ for(const t of summary.teams){
   assert(Math.abs(t.wcr_rating-points.at(-1).wcr_rating)<1e-9,'Graph/leaderboard rating parity '+t.team_id);
  }
 }
+const falcons=summary.teams.find(t=>t.team_id==='notre_dame_college_uni'),cavaliers=summary.teams.find(t=>t.team_id==='walsh_uni'),irish=summary.teams.find(t=>t.team_id==='notre_dame_uni');
+assert.equal(falcons.status,'historical');assert.equal(falcons.rank,null);
+assert.equal(falcons.successor_team_id,cavaliers.team_id);assert.equal(cavaliers.predecessor_team_id,falcons.team_id);
+assert(cavaliers.rank>0);assert(!irish.predecessor_team_id&&!irish.successor_team_id);
+assert(history.by_team[falcons.team_id].rank_history.every(p=>p.year<2024));
+assert(records.every(m=>![m.home_team_id,m.away_team_id].includes(cavaliers.team_id)||m.date_utc>='2024-07-01'));
+assert(records.every(m=>![m.home_team_id,m.away_team_id].includes(falcons.team_id)||m.date_utc<'2024-07-01'));
+const lineageMatches=records.filter(m=>[m.home_team_id,m.away_team_id].some(id=>id===falcons.team_id||id===cavaliers.team_id));
+assert.equal(new Set(lineageMatches.map(m=>JSON.stringify([m.date_utc,...[m.home_team_id,m.away_team_id].sort()]))).size,lineageMatches.length);
+assert(eligible.some(m=>m.match_id==='RH-2023-0070'&&m.away_team_id===falcons.team_id&&m.is_grand_final));
+assert(eligible.some(m=>m.match_id==='NCR-NAT-2026-D1-12-walsh-st_bonaventure'&&m.home_team_id===cavaliers.team_id&&m.is_grand_final));
 assert(history.by_team.michigan_uni.history.length>1,'Michigan Elo history regression');
 assert(eligible.every(r=>['played','scored-forfeit'].includes(r.match_status)),'Only completed eligible matches may enter Elo');
 assert.equal(summary.professional.match_count,summary.match_counts.professional);

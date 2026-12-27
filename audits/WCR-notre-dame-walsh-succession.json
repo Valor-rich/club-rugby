@@ -1,0 +1,254 @@
+{
+  "sources": [
+    "https://www.walsh.edu/news/2024/04/notre-dame-college-rugby-moving-to-walsh-university.html",
+    "https://notredamefalcons.com/news/2017/5/6/mens-rugby-is-crowned-as-the-national-champions-the-womens-team-finishes-runner-up.aspx",
+    "https://ncr.rugby/news/2023/falcons-soar-to-division-i-national-championship/",
+    "https://ncr.rugby/news/2026/walsh-university-claims-mens-di-throne/",
+    "https://goarmywestpoint.com/sports/mrugby/opponent-history/notre-dame-college-ohio/363",
+    "https://gobonnies.com/sports/mens-rugby/opponent-history/notre-dame-college-ohio-/204"
+  ],
+  "duplicates": [
+    {
+      "retained_id": "COL-2021-09-12-army_uni-notre_dame_college_uni",
+      "removed_original": {
+        "match_id": "RH-2021-0005",
+        "date_utc": "2021-09-12",
+        "season": 2021,
+        "league_id": "CRAA D1A Rugby East",
+        "level": "D1A",
+        "home_team_id": "army_uni",
+        "home_team_name": "Army West Point Black Knights",
+        "away_team_id": "walsh_uni",
+        "away_team_name": "Walsh University Cavaliers",
+        "venue_name": "",
+        "city": "",
+        "country": "USA",
+        "home_score": 40,
+        "away_score": 6,
+        "is_neutral": false,
+        "is_grand_final": false,
+        "forfeit": "NONE",
+        "match_type": "CONFERENCE",
+        "rugby_category": "collegiate",
+        "source_values": {
+          "date_utc": "12/09/2021",
+          "is_neutral": "FALSE",
+          "is_grand_final": "FALSE"
+        },
+        "competition_id": "craa-d1a-rugby-east",
+        "rating_eligible": true,
+        "match_status": "played",
+        "stage": "regular",
+        "competition_associations": [
+          {
+            "match_id": "RH-2021-0005",
+            "competition_id": "craa-d1a-rugby-east",
+            "match_type": "CONFERENCE"
+          }
+        ]
+      }
+    },
+    {
+      "retained_id": "COL-2021-10-16-navy_uni-notre_dame_college_uni",
+      "removed_original": {
+        "match_id": "RH-2021-0012",
+        "date_utc": "2021-10-16",
+        "season": 2021,
+        "league_id": "CRAA D1A Rugby East",
+        "level": "D1A",
+        "home_team_id": "navy_uni",
+        "home_team_name": "Navy Midshipmen",
+        "away_team_id": "walsh_uni",
+        "away_team_name": "Walsh University Cavaliers",
+        "venue_name": "",
+        "city": "",
+        "country": "USA",
+        "home_score": 76,
+        "away_score": 0,
+        "is_neutral": false,
+        "is_grand_final": false,
+        "forfeit": "NONE",
+        "match_type": "CONFERENCE",
+        "rugby_category": "collegiate",
+        "source_values": {
+          "date_utc": "16/10/2021",
+          "is_neutral": "FALSE",
+          "is_grand_final": "FALSE"
+        },
+        "competition_id": "craa-d1a-rugby-east",
+        "rating_eligible": true,
+        "match_status": "played",
+        "stage": "regular",
+        "competition_associations": [
+          {
+            "match_id": "RH-2021-0012",
+            "competition_id": "craa-d1a-rugby-east",
+            "match_type": "CONFERENCE"
+          }
+        ]
+      }
+    },
+    {
+      "retained_id": "RX-CRAA-20261209-0041",
+      "removed_original": {
+        "match_id": "RH-2022-0039",
+        "date_utc": "2022-09-10",
+        "season": 2022,
+        "league_id": "CRAA D1A Rugby East",
+        "level": "D1",
+        "home_team_id": "st_bonaventure_uni",
+        "home_team_name": "St. Bonaventure University Bonnies",
+        "away_team_id": "walsh_uni",
+        "away_team_name": "Walsh University Cavaliers",
+        "venue_name": "",
+        "city": "",
+        "country": "USA",
+        "home_score": 13,
+        "away_score": 10,
+        "is_neutral": false,
+        "is_grand_final": false,
+        "forfeit": "NONE",
+        "match_type": "CONFERENCE",
+        "rugby_category": "collegiate",
+        "source_values": {
+          "date_utc": "10/09/2022",
+          "is_neutral": "FALSE",
+          "is_grand_final": "FALSE"
+        },
+        "competition_id": "craa-d1a-rugby-east",
+        "rating_eligible": true,
+        "match_status": "played",
+        "stage": "regular",
+        "competition_associations": [
+          {
+            "match_id": "RH-2022-0039",
+            "competition_id": "craa-d1a-rugby-east",
+            "match_type": "CONFERENCE"
+          }
+        ]
+      }
+    },
+    {
+      "retained_id": "RX-CRAA-20261209-0036",
+      "removed_original": {
+        "match_id": "RH-2022-0043",
+        "date_utc": "2022-09-24",
+        "season": 2022,
+        "league_id": "CRAA D1A Rugby East",
+        "level": "D1A",
+        "home_team_id": "walsh_uni",
+        "home_team_name": "Walsh University Cavaliers",
+        "away_team_id": "army_uni",
+        "away_team_name": "Army West Point Black Knights",
+        "venue_name": "",
+        "city": "",
+        "country": "USA",
+        "home_score": 15,
+        "away_score": 45,
+        "is_neutral": false,
+        "is_grand_final": false,
+        "forfeit": "NONE",
+        "match_type": "CONFERENCE",
+        "rugby_category": "collegiate",
+        "source_values": {
+          "date_utc": "24/09/2022",
+          "is_neutral": "FALSE",
+          "is_grand_final": "FALSE"
+        },
+        "competition_id": "craa-d1a-rugby-east",
+        "rating_eligible": true,
+        "match_status": "played",
+        "stage": "regular",
+        "competition_associations": [
+          {
+            "match_id": "RH-2022-0043",
+            "competition_id": "craa-d1a-rugby-east",
+            "match_type": "CONFERENCE"
+          }
+        ]
+      }
+    },
+    {
+      "retained_id": "RX-CRAA-20261209-0030",
+      "removed_original": {
+        "match_id": "RH-2022-0048",
+        "date_utc": "2022-10-15",
+        "season": 2022,
+        "league_id": "CRAA D1A Rugby East",
+        "level": "D1A",
+        "home_team_id": "walsh_uni",
+        "home_team_name": "Walsh University Cavaliers",
+        "away_team_id": "navy_uni",
+        "away_team_name": "Navy Midshipmen",
+        "venue_name": "",
+        "city": "",
+        "country": "USA",
+        "home_score": 21,
+        "away_score": 36,
+        "is_neutral": false,
+        "is_grand_final": false,
+        "forfeit": "NONE",
+        "match_type": "CONFERENCE",
+        "rugby_category": "collegiate",
+        "source_values": {
+          "date_utc": "15/10/2022",
+          "is_neutral": "FALSE",
+          "is_grand_final": "FALSE"
+        },
+        "competition_id": "craa-d1a-rugby-east",
+        "rating_eligible": true,
+        "match_status": "played",
+        "stage": "regular",
+        "competition_associations": [
+          {
+            "match_id": "RH-2022-0048",
+            "competition_id": "craa-d1a-rugby-east",
+            "match_type": "CONFERENCE"
+          }
+        ]
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "original": {
+        "match_id": "RH-2021-0016",
+        "date_utc": "2021-10-23",
+        "season": 2021,
+        "league_id": "CRAA D1A Rugby East",
+        "level": "D1",
+        "home_team_id": "walsh_uni",
+        "home_team_name": "Walsh University Cavaliers",
+        "away_team_id": "st_bonaventure_uni",
+        "away_team_name": "St. Bonaventure University Bonnies",
+        "venue_name": "",
+        "city": "",
+        "country": "USA",
+        "home_score": 11,
+        "away_score": 39,
+        "is_neutral": false,
+        "is_grand_final": false,
+        "forfeit": "NONE",
+        "match_type": "CONFERENCE",
+        "rugby_category": "collegiate",
+        "source_values": {
+          "date_utc": "23/10/2021",
+          "is_neutral": "FALSE",
+          "is_grand_final": "FALSE"
+        },
+        "competition_id": "craa-d1a-rugby-east",
+        "rating_eligible": true,
+        "match_status": "played",
+        "stage": "regular",
+        "competition_associations": [
+          {
+            "match_id": "RH-2021-0016",
+            "competition_id": "craa-d1a-rugby-east",
+            "match_type": "CONFERENCE"
+          }
+        ]
+      },
+      "source": "https://gobonnies.com/sports/mens-rugby/opponent-history/notre-dame-college-ohio-/204"
+    }
+  ]
+}

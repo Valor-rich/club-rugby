@@ -309,7 +309,13 @@ def initial_team_seeds(ordered, strengths, professional=False, memberships=(), p
                       "division_adjustment": adjustment, "lsi": offset, "initial_elo": ELO_CENTER + adjustment + offset}
     return seeds
 
-def replay_team_elos(matches, strengths, professional=False, memberships=(), primary_metadata=None, team_categories=None):
+# Confirmed sporting lineages are not ID aliases: retain each institution's own match history.
+# The date is a WCR administrative off-season boundary, not a claimed legal transfer date.
+SPORTING_SUCCESSIONS = {
+    "walsh_uni": ("notre_dame_college_uni", "2024-07-01"),
+}
+
+def replay_team_elos(matches, strengths, professional=False, memberships=(), primary_metadata=None, team_categories=None, successions=None):
     """One persistent rating, calibrated at entry and adjusted for inactivity at return."""
     from collections import defaultdict
     ratings, seeds, last = {}, {}, {}
@@ -320,6 +326,11 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
     history, snapshots = defaultdict(list), {}
     ordered = sorted(matches, key=lambda m: (parse_local_date(m["date_utc"]), m["match_id"]))
     seed_details = initial_team_seeds(ordered, strengths, professional, memberships, primary_metadata)
+    successions = successions or {}
+    retired = {predecessor: (successor, cutoff) for successor, (predecessor, cutoff) in successions.items()}
+    assert len(retired) == len(successions) and not set(retired).intersection(successions), "Invalid succession graph"
+    for successor, (predecessor, cutoff) in successions.items():
+        assert successor in seed_details and predecessor in seed_details and category_for(successor) == category_for(predecessor), "Invalid succession identities"
     for m in ordered:
         match_date = parse_local_date(m["date_utc"])
         date = match_date.isoformat()
@@ -330,9 +341,24 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
         division = "D1" if professional else str(m.get("level", "")).strip().upper()
         weight = 1.0  # compatibility history field; no league-tier multiplier
         for tid in (h, a):
+            if tid in retired:
+                assert date < retired[tid][1], f"Predecessor match after succession: {tid}"
+            if tid in successions:
+                predecessor, cutoff = successions[tid]
+                assert date >= cutoff and predecessor in ratings, f"Successor match before handover: {tid}"
             if tid not in ratings:
+                if tid in successions:
+                    predecessor, cutoff = successions[tid]
+                    # Carry the actual balance, original calibration anchor and last
+                    # match date. Apply the ordinary inactivity policy exactly once.
+                    seed_details[tid] = {**seed_details[predecessor], "seed_source": "sporting-succession",
+                                         "predecessor_team_id": predecessor, "succession_date": cutoff,
+                                         "inherited_elo": ratings[predecessor]}
+                    ratings[tid] = ratings[predecessor]
+                    last_dates[tid] = last_dates[predecessor]
+                else:
+                    ratings[tid] = seed_details[tid]["initial_elo"]
                 seeds[tid] = seed_details[tid]["division_adjustment"]
-                ratings[tid] = seed_details[tid]["initial_elo"]
         hs, aw = int(m["home_score"]), int(m["away_score"])
         neutral = to_bool(m.get("is_neutral", m.get("neutral_venue", False)))
         stage = "final" if to_bool(m.get("is_grand_final", False)) else "playoff" if professional and m.get("stage") == "playoff" else "regular"
@@ -368,7 +394,8 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
     cumulative = {}
     for year, changes in sorted(snapshots.items()):
         cumulative.update(changes)
-        snapshots[year] = dict(cumulative)
+        snapshots[year] = {tid: balance for tid, balance in cumulative.items()
+                           if tid not in retired or str(year) + "-12-31" < retired[tid][1]}
     return ratings, history, snapshots, seeds, last
 
 def compute_team_names(matches, teams_meta=None):
