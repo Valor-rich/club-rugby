@@ -1,8 +1,8 @@
-# WCR approved shield identity
+# World Club Rugby identity
 
-The approved abstract WCR crest is now the public brand mark. It has a solid white shield interior, a thick black inside border and a turquoise outside border. The area outside the shield is transparent. Letterforms have been traced from the approved raster artwork and rendered as SVG paths; the gradient and border curves are reconstructed for clean rendering. The SVG is a close vector interpretation, not a byte-for-byte copy of the PNG.
+The approved abstract rugby ball and italic wordmark replace the shield. The SVGs use redrawn curves and traced lettering. Use assets/wcr-stacked.svg on white and assets/wcr-horizontal.svg for wide light layouts. On dark surfaces the navy becomes white and the blue is brightened for contrast.
 
-All legacy WCR SVG asset names resolve to this new crest to preserve existing links. assets/wcr-shield.svg is the canonical artwork for new uses. Individual club and competition logos are unchanged. The old unused assets/xvn-logo.png is retained for archive compatibility. No ranking, location, DNS or match data changes.
+Keep the established paths shared by static pages and generated profiles. The navigation uses assets/wcr-horizontal-dark.svg, the home and About heroes use assets/wcr-shield.svg (stacked reverse), and the footer uses assets/wcr-mark.svg alongside live text. The browser icon uses assets/wcr-favicon.svg.
 
 ## Ladder badges
 

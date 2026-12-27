@@ -276,3 +276,17 @@
  #clubSearch,#clubCompetition,#clubCountry{width:100%}
  #clubGrid .badge,#proClubGrid .badge{width:124px;height:124px}
 }
+
+/* WCR horizontal logo includes the wordmark. */
+.brand img[src*="wcr-horizontal"]{width:220px;height:auto;max-width:56vw}
+.brand img[src*="wcr-horizontal"] + span{display:none}
+.footer img[src*="wcr-mark"]{width:60px;height:auto}
+.wrap .wcr-hero img[src*="wcr-shield"]{width:154px;height:auto}
+@media(max-width:1020px) and (min-width:851px){
+  .nav .brand img[src*="wcr-horizontal"]{width:166px}
+  .nav .navlinks{gap:12px;font-size:13px}
+}
+@media(max-width:850px){
+  .brand img[src*="wcr-horizontal"]{width:190px}
+  .wrap .wcr-hero img[src*="wcr-shield"]{width:110px}
+}
