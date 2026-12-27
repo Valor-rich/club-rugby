@@ -21,10 +21,27 @@ assert.equal(summary.recency_method,'category-gap-retention-v2');
 assert.equal(history.recency_method,summary.recency_method);
 assert.equal(summary.championship_method,'competition-prestige-v1');
 assert.equal(history.championship_method,summary.championship_method);
+// AIL 2025–26 includes five ten-team divisions and a separate provincial qualifying series.
+{
+ const ail=m=>m.competition_id==='all-ireland-league-d1a'&&String(m.season)==='2026';
+ const games=eligible.filter(ail),members=summary.metadata.memberships.filter(ail);
+ assert.equal(games.length,469);
+ assert.equal(new Set(members.map(m=>m.team_id)).size,54);
+ for(const d of ['D1A','D1B','D2A','D2B','D2C']){
+  const ids=members.filter(m=>m.division===d).map(m=>m.team_id);
+  const regular=games.filter(m=>m.level===d&&m.stage==='regular');
+  assert.equal(ids.length,10);
+  assert.equal(regular.length,90);
+  for(const home of ids)for(const away of ids)if(home!==away)
+   assert(regular.some(m=>m.home_team_id===home&&m.away_team_id===away),home+' v '+away);
+ }
+ assert.deepEqual(games.filter(m=>m.is_grand_final).map(m=>m.level).sort(),['D1A','D2C']);
+ for(const m of members)assert(summary.teams.some(t=>t.team_id===m.team_id&&t.rugby_category==='club'&&t.rank>0));
+}
 const appearances=new Map();
 const matchesById=new Map(eligible.map(m=>[m.match_id,m]));
 const retention={professional:.95,club:.80,collegiate:.70};
-const finalBonus={D1:60,D1A:60,D1AA:45,"D1-AA":45,D2:30,"D2/D3":15,D3:15};
+const finalBonus={D2C:15,D1:60,D1A:60,D1AA:45,"D1-AA":45,D2:30,"D2/D3":15,D3:15};
 const prestige=new Map([
  ['champions-cup',2],['challenge-cup',1.5],['usa-club-xvs-nationals',1.5],
  ['craa-d1a-national-championship',1.5],['craa-d1aa-national-championship',1.5],

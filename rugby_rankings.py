@@ -28,7 +28,7 @@ K_REGULAR = 20.0
 K_PLAYOFF = 30.0
 K_FINAL = 35.0
 CHAMPIONSHIP_WIN_BONUS = 60.0
-CHAMPIONSHIP_BONUS_BY_DIVISION = {"D1": CHAMPIONSHIP_WIN_BONUS, "D1A": CHAMPIONSHIP_WIN_BONUS, "D1AA": 45.0, "D1-AA": 45.0, "D2": 30.0, "D2/D3": 15.0, "D3": 15.0, "DEVELOPMENTAL": 0.0}
+CHAMPIONSHIP_BONUS_BY_DIVISION = {"D2C": 15.0, "D1": CHAMPIONSHIP_WIN_BONUS, "D1A": CHAMPIONSHIP_WIN_BONUS, "D1AA": 45.0, "D1-AA": 45.0, "D2": 30.0, "D2/D3": 15.0, "D3": 15.0, "DEVELOPMENTAL": 0.0}
 # Provisional recency parameters; preserve calibrated seed and continuous identity.
 OFFSEASON_RETENTION = {"professional": .95, "club": .80, "collegiate": .70}
 CATEGORY_K_FACTOR = {"professional": 1.0, "club": 1.25, "collegiate": 1.5}
@@ -245,7 +245,7 @@ def update_match(rh, ra, hs, as_, stage, neutral, division="D1", competition_id=
 def stage_from_row(row):
     return "final" if str(row.get("is_grand_final","")).strip().upper()=="TRUE" else "regular"
 
-DIVISION_SEED = {"D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400, "D4": -400}
+DIVISION_SEED = {"D1B": -100, "D2A": -200, "D2B": -250, "D2C": -300, "PROVINCIAL": -400, "D1": 0, "D1A": 0, "D1AA": -100, "D1-AA": -100, "D2": -200, "D2/D3": -250, "D3": -300, "DEVELOPMENTAL": -400, "D4": -400}
 
 # Mixed-grade labels are not public eligibility divisions. Prefer per-side or membership evidence.
 MIXED_SEED = {"D1/D2": -100, "D1/D3": -150, "D2/D4": -300, "D3/D4": -350}
