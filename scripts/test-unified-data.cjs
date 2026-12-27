@@ -19,10 +19,26 @@ assert.equal(summary.calibration_method,'primary-league-division-seed-v1');
 assert.equal(history.calibration_method,'primary-league-division-seed-v1');
 assert.equal(summary.recency_method,'category-gap-retention-v2');
 assert.equal(history.recency_method,summary.recency_method);
+assert.equal(summary.championship_method,'competition-prestige-v1');
+assert.equal(history.championship_method,summary.championship_method);
 const appearances=new Map();
 const matchesById=new Map(eligible.map(m=>[m.match_id,m]));
 const retention={professional:.95,club:.80,collegiate:.70};
 const finalBonus={D1:60,D1A:60,D1AA:45,"D1-AA":45,D2:30,"D2/D3":15,D3:15};
+const prestige=new Map([
+ ['champions-cup',2],['challenge-cup',1.5],['usa-club-xvs-nationals',1.5],
+ ['craa-d1a-national-championship',1.5],['craa-d1aa-national-championship',1.5],
+ ['ncr-xvs-nationals-d1',1.5],['ncr-xvs-nationals-d1aa',1.5],['ncr-xvs-nationals-d2',1.5],['ncr-xvs-nationals-d3',1.5],['usa-varsity-cup',1.5],
+ ...['pacific','atlantic','gulf-coast','northern'].map(r=>['usa-club-'+r+'-super-regional',1.25])
+]);
+const regionTitleEvidence=read('audits/WCR-super-regional-title-evidence.json');
+assert.equal(regionTitleEvidence.length,36);
+for(const entry of regionTitleEvidence){
+ const regional=matchesById.get(entry.match_id),national=matchesById.get(entry.national_match_id);
+ assert(regional&&regional.is_grand_final&&regional.stage==='final'&&regional.competition_id===entry.competition_id,'Regional title '+entry.match_id);
+ assert(national&&national.competition_id==='usa-club-xvs-nationals'&&String(national.season)===String(regional.season)&&national.level===regional.level&&national.date_utc>regional.date_utc&&[national.home_team_id,national.away_team_id].includes(entry.winner),'National progression '+entry.match_id);
+ assert.equal(regional.home_score>regional.away_score?regional.home_team_id:regional.away_team_id,entry.winner);
+}
 const canonical=id=>id==='queanbeyan_Prem'?'queanbeyan_prem':id;
 for(const m of eligible)for(const raw of [m.home_team_id,m.away_team_id]){
  const id=canonical(raw);
@@ -41,6 +57,13 @@ for(const t of summary.teams){
   const seed=points[0].seed;
   assert(seed&&Number.isFinite(seed.initial_elo)&&Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed evidence '+t.team_id);
   assert.equal(seed.initial_elo,1500+seed.division_adjustment+seed.lsi);
+  if(t.rugby_category==='professional'){
+   const cid=seed.seed_competition;
+   const tier1=['top-14','top-16','french-first-division','united-rugby-championship','prem-rugby'];
+   const offset=cid==='japan-league-one-d1'?150:(tier1.includes(cid)||cid==='super-rugby'||(cid.startsWith('super-rugby-')&&cid!=='super-rugby-trans-tasman'))?300:0;
+   assert.equal(seed.lsi,offset,'Professional tier seed '+t.team_id);
+   assert(!['champions-cup','challenge-cup','super-rugby-trans-tasman'].includes(cid),'Cup cannot seed '+t.team_id);
+  }
   assert(!points.slice(1).some(p=>p.seed),'No repeated seeding '+t.team_id);
   for(const p of points){
    const expectedDecay=(seed.initial_elo-p.before_elo)*(1-retention[t.rugby_category]**Math.min(1,Math.max(0,(p.gap_days-90)/90)));
@@ -48,7 +71,9 @@ for(const t of summary.teams){
    const m=matchesById.get(p.match_id);assert(m,'History match '+p.match_id);
    const winner=m.home_score>m.away_score?canonical(m.home_team_id):m.away_score>m.home_score?canonical(m.away_team_id):null;
    const division=t.rugby_category==='professional'?'D1':String(m.level||'').trim().toUpperCase();
-   assert.equal(p.championship_bonus,m.is_grand_final&&winner===t.team_id?(finalBonus[division]||0):0,'Winner-only grand-final bonus '+t.team_id+' '+p.match_id);
+   const factor=prestige.get(m.competition_id)||1;
+   assert.equal(p.championship_prestige,factor,'Championship prestige '+p.match_id);
+   assert.equal(p.championship_bonus,m.is_grand_final&&winner===t.team_id?(finalBonus[division]||0)*factor:0,'Winner-only grand-final bonus '+t.team_id+' '+p.match_id);
   }
  }
  if(points.length){

@@ -73,7 +73,11 @@ class UnifiedTeamEloTests(unittest.TestCase):
         from pathlib import Path
         strengths=e.load_league_strengths([],str(Path(__file__).resolve().parent))
         self.assertEqual(strengths["top-14"],300)
-        self.assertEqual(strengths["japan-league-one-d1"],0)
+        self.assertEqual(strengths["japan-league-one-d1"],150)
+        for cid in ("major-league-rugby", "sra"):
+            self.assertEqual(strengths[cid],0)
+        for cid in ("super-rugby-pacific", "united-rugby-championship", "prem-rugby"):
+            self.assertEqual(strengths[cid],300)
         self.assertEqual(strengths["aru-gallaher-shield"],100)
         for cid in ("champions-cup","challenge-cup","craa-d1a-national-championship",
                     "ncr-xvs-nationals-d1","usa-club-xvs-nationals","usa-varsity-cup"):
@@ -176,6 +180,39 @@ class ChampionshipBonusTests(unittest.TestCase):
                         self.assertEqual(away["offseason_delta"], 0)
                         self.assertEqual(ratings["A"], home["elo"])
                         self.assertEqual(ratings["B"], away["elo"])
+
+    def test_prestige_replay(self):
+        expected = {
+            "champions-cup": 2, "challenge-cup": 1.5,
+            "usa-club-xvs-nationals": 1.5,
+            "craa-d1a-national-championship": 1.5, "craa-d1aa-national-championship": 1.5,
+            "ncr-xvs-nationals-d1": 1.5, "ncr-xvs-nationals-d1aa": 1.5,
+            "ncr-xvs-nationals-d2": 1.5, "ncr-xvs-nationals-d3": 1.5,
+            "usa-varsity-cup": 1.5,
+            "usa-club-pacific-super-regional": 1.25, "usa-club-atlantic-super-regional": 1.25,
+            "usa-club-gulf-coast-super-regional": 1.25, "usa-club-northern-super-regional": 1.25,
+            "craa-d1a-challenger-cup": 1, "ncr-scholars-cup-d1": 1,
+            "prem-rugby": 1, "french-first-division": 1, "top-16": 1,
+            "super-rugby-12": 1, "super-rugby-trans-tasman": 1, "League": 1,
+        }
+        self.assertEqual(e.CHAMPIONSHIP_PRESTIGE, {k:v for k,v in expected.items() if v != 1})
+        for cid, factor in expected.items():
+            professional = cid in {"champions-cup", "challenge-cup", "prem-rugby", "french-first-division", "top-16", "super-rugby-12", "super-rugby-trans-tasman"}
+            for division, base in (("D1",60),("D1AA",45),("D2",30),("D3",15),("D4",0)):
+                for final in (True, False):
+                    for hs, aw in ((30,10),(10,30),(20,20)):
+                        row = dict(match_id="1", date_utc="2026-07-04", season=2026,
+                                   competition_id=cid, league_id="Legacy label", level=division,
+                                   home_team_id="A", away_team_id="B", home_score=hs, away_score=aw,
+                                   is_neutral=True, is_grand_final=final)
+                        _,h,*_ = e.replay_team_elos([row], {}, professional=professional)
+                        reward = (60 if professional else base)*factor if final and hs!=aw else 0
+                        a,b = h["A"][0],h["B"][0]
+                        self.assertEqual(a["championship_bonus"],reward if hs>aw else 0)
+                        self.assertEqual(b["championship_bonus"],reward if aw>hs else 0)
+                        self.assertEqual(a["championship_prestige"],factor)
+                        self.assertAlmostEqual(a["match_delta"]+b["match_delta"],reward)
+                        self.assertEqual(a["effective_k"],(35 if final else 20)*(1 if professional else 1.25))
 
     def test_final_flag(self):
         self.assertEqual(e.stage_from_row({"is_grand_final":True}),"final")

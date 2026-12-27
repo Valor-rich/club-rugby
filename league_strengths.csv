@@ -56,10 +56,10 @@ super-rugby-pacific,300,primary,1,
 top-14,300,primary,1,
 united-rugby-championship,300,primary,1,
 prem-rugby,300,primary,1,
-japan-league-one-d1,0,primary,2,
+japan-league-one-d1,150,primary,2,
 champions-cup,,cup,,elite-international
 challenge-cup,,cup,,international
-major-league-rugby,0,primary,2,
+major-league-rugby,0,primary,3,
 wrfu-swindale-shield,100,primary,1,
 craa-d1a-red-river,0,primary,unrated,
 usa-club-mid-atlantic-d1,0,primary,3,
@@ -83,7 +83,7 @@ usa-club-gulf-coast-super-regional,,cup,,qualifying-championship
 usa-club-northern-super-regional,,cup,,qualifying-championship
 usa-varsity-cup,,cup,,qualifying-championship
 usa-michigan-historical-xvs,,archive,,
-sra,0,primary,2,
+sra,0,primary,3,
 ncr-xvs-nationals-d1aa,,cup,,qualifying-championship
 ncr-xvs-nationals-d2,,cup,,qualifying-championship
 ncr-xvs-nationals-d3,,cup,,qualifying-championship

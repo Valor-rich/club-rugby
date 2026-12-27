@@ -47,8 +47,30 @@ def match_k(stage, home_category, away_category):
         raise ValueError("Cross-ladder fixtures must be marked rating-ineligible")
     return k_by_stage(stage) * CATEGORY_K_FACTOR[home_category]
 
-def championship_bonus(division):
-    return CHAMPIONSHIP_BONUS_BY_DIVISION.get(str(division).strip().upper(), 0.0)
+# Explicit canonical competition IDs; public aliases never alter the source competition.
+CHAMPIONSHIP_PRESTIGE = {
+    "champions-cup": 2.0,
+    "challenge-cup": 1.5,
+    "usa-club-xvs-nationals": 1.5,
+    "craa-d1a-national-championship": 1.5,
+    "craa-d1aa-national-championship": 1.5,
+    "ncr-xvs-nationals-d1": 1.5,
+    "ncr-xvs-nationals-d1aa": 1.5,
+    "ncr-xvs-nationals-d2": 1.5,
+    "ncr-xvs-nationals-d3": 1.5,
+    "usa-varsity-cup": 1.5,
+    "usa-club-pacific-super-regional": 1.25,
+    "usa-club-atlantic-super-regional": 1.25,
+    "usa-club-gulf-coast-super-regional": 1.25,
+    "usa-club-northern-super-regional": 1.25,
+}
+CHAMPIONSHIP_METHOD = "competition-prestige-v1"
+
+def championship_prestige(competition_id):
+    return CHAMPIONSHIP_PRESTIGE.get(competition_id, 1.0)
+
+def championship_bonus(division, competition_id=""):
+    return CHAMPIONSHIP_BONUS_BY_DIVISION.get(str(division).strip().upper(), 0.0) * championship_prestige(competition_id)
 MARGIN_CAP = 1.8
 SD_FLOOR = 60.0
 SIGMA_GLOBAL = 150.0
@@ -209,15 +231,15 @@ def load_league_strengths(leagues, base_dir):
     return offsets
 
 # ----------------------- ELO -----------------------
-def update_match(rh, ra, hs, as_, stage, neutral, division="D1"):
+def update_match(rh, ra, hs, as_, stage, neutral, division="D1", competition_id=""):
     H = 0 if neutral else HGA
     eh = expected_score(rh+H, ra)
     ea = 1-eh
     sh, sa = (1,0) if hs>as_ else ((0,1) if hs<as_ else (0.5,0.5))
     M = margin_multiplier(hs-as_)
     K = k_by_stage(stage)
-    bonus_h = championship_bonus(division) if stage == "final" and hs > as_ else 0.0
-    bonus_a = championship_bonus(division) if stage == "final" and as_ > hs else 0.0
+    bonus_h = championship_bonus(division, competition_id) if stage == "final" and hs > as_ else 0.0
+    bonus_a = championship_bonus(division, competition_id) if stage == "final" and as_ > hs else 0.0
     return rh + K*M*(sh-eh) + bonus_h, ra + K*M*(sa-ea) + bonus_a
 
 def stage_from_row(row):
@@ -304,6 +326,7 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
         year = match_date.year
         h, a = m["home_team_id"], m["away_team_id"]
         competition = m["competition_id"] if professional else m["league_id"]
+        competition_id = m.get("competition_id", competition)
         division = "D1" if professional else str(m.get("level", "")).strip().upper()
         weight = 1.0  # compatibility history field; no league-tier multiplier
         for tid in (h, a):
@@ -321,7 +344,7 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
         outcome = 1 if hs > aw else 0 if hs < aw else 0.5
         effective_k = match_k(stage, category_for(h), category_for(a))
         exchange = effective_k * margin_multiplier(hs-aw) * (outcome-expected)
-        bonus = championship_bonus(division) if stage == "final" and hs != aw else 0.0
+        bonus = championship_bonus(division, competition_id) if stage == "final" and hs != aw else 0.0
         bonus_h, bonus_a = (bonus if hs > aw else 0.0), (bonus if aw > hs else 0.0)
         ratings[h] = pre_h + exchange + bonus_h
         ratings[a] = pre_a - exchange + bonus_a
@@ -332,6 +355,7 @@ def replay_team_elos(matches, strengths, professional=False, memberships=(), pri
             # before_elo remains the prior published balance for continuous history.
             point.update(pre_match_elo=pre, offseason_delta=adjustment[tid],
                          match_delta=ratings[tid]-pre, championship_bonus=win_bonus,
+                         championship_prestige=championship_prestige(competition_id),
                          gap_days=gaps[tid], category=category_for(tid), effective_k=effective_k)
             if not history[tid]:
                 point["seed"] = dict(seed_details[tid])
@@ -397,7 +421,7 @@ def compute_league_elos_by_season(matches, history=None):
                 h,a = r["home_team_id"], r["away_team_id"]
                 hs,as_ = int(r["home_score"]), int(r["away_score"])
                 stage = stage_from_row(r); neutral = bool(r["is_neutral"])
-                newH, newA = update_match(ratings.get(h,ELO_CENTER), ratings.get(a,ELO_CENTER), hs, as_, stage, neutral, r.get("level", "D1"))
+                newH, newA = update_match(ratings.get(h,ELO_CENTER), ratings.get(a,ELO_CENTER), hs, as_, stage, neutral, r.get("level", "D1"), r.get("competition_id", ""))
                 ratings[h], ratings[a] = newH, newA
                 if history is not None:
                     for tid, value in ((h, newH), (a, newA)):

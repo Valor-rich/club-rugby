@@ -99,7 +99,7 @@ def professional_rankings(rows,context,metadata,root):
             if tid not in c["teams"]:c["teams"].append(tid)
             if tid not in ss["teams"]:ss["teams"].append(tid)
             if cid not in membership.setdefault(tid,[]):membership[tid].append(cid)
-    return pro,{"schema_version":1,"ranking_status":"published","ranking_method":"provisional: one persistent Elo per team; initial primary league and division calibration; category-specific recency and stage-based match exchanges; increased championship bonuses","competitions":comps,"coverage":coverage,"membership":membership,"match_count":len(matches)}
+    return pro,{"schema_version":1,"ranking_status":"published","ranking_method":"provisional: one persistent Elo per team; initial primary league and division calibration; category-specific recency and stage-based match exchanges; competition-prestige championship bonuses","competitions":comps,"coverage":coverage,"membership":membership,"match_count":len(matches)}
 
 def publish(root,club_teams):
     import rugby_rankings as e
@@ -116,6 +116,6 @@ def publish(root,club_teams):
         histories[t["team_id"]]={k:t.get(k,[]) for k in ("history","rank_history")}
         summary_teams.append({k:v for k,v in t.items() if k not in ("history","rank_history","recent_matches","matches")})
     counts={k:sum(m["rugby_category"]==k and m["rating_eligible"] for m in rows) for k in ("club","collegiate","professional")}
-    write_json(root/"data/summary.json",{"schema_version":1,"ranking_scope":"rugby_category","rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
-    write_json(root/"data/ranking-history.json",{"schema_version":1,"ranking_scope":"rugby_category","rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"by_team":histories})
+    write_json(root/"data/summary.json",{"schema_version":1,"ranking_scope":"rugby_category","rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"championship_method":e.CHAMPIONSHIP_METHOD,"teams":summary_teams,"metadata":metadata,"professional":professional,"match_counts":counts,"record_count":len(rows)})
+    write_json(root/"data/ranking-history.json",{"schema_version":1,"ranking_scope":"rugby_category","rating_method":"unified-team-elo-v1","calibration_method":"primary-league-division-seed-v1","recency_method":e.RECENCY_METHOD,"championship_method":e.CHAMPIONSHIP_METHOD,"by_team":histories})
     print("WCR match counts:",counts,"total records:",len(rows))
