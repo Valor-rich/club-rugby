@@ -285,3 +285,11 @@ Ten senior Club identities include UCD and Dublin's Lansdowne FC, separate from 
 ### 28 December 2026 — All-Ireland League Division 1A calibration
 
 AIL Division 1A is a Tier 1 primary Club league alongside Auckland’s Gallaher Shield and Sydney’s Shute Shield. All three have a +100 initial league adjustment, giving D1 and D1A teams a 1600 starting Elo. This applies from the first recorded match. The domestic title bonus and match weights are unchanged.
+
+### 28 December 2026 — All-Ireland League Division 1A, 2024–25
+
+WCR season 2025 adds 90 regular matches, two semi-finals and the neutral Aviva Stadium final. Ten D1A memberships include eight returning identities and new senior Club profiles for City of Armagh RFC and Garryowen FC. The separate promotion series remains outside D1A title coverage. Retain Tier 1 (+100 initial adjustment), the ordinary gap regression between seasons and the domestic +60 title bonus for each champion.
+
+[Leinster Rugby](https://leinsterrugby.sportlomo.com/league/194016/) supplied the fixture list. Final Whistle reports cover [round 16](https://www.finalwhistle.ie/rugby/events-report/ail-round-16/), [17](https://www.finalwhistle.ie/rugby/events-report/ail-round-17/), [18](https://www.finalwhistle.ie/rugby/events-report/ail-round-18/) and the [semi-finals](https://www.finalwhistle.ie/rugby/events-report/ail-semi-finals/). [Irish Rugby](https://www.youtube.com/watch?v=aSzvCouaIhk) confirms Clontarf 22–21 Cork Constitution in the final. The postponed Armagh–Clontarf round 10 match uses 22 February. Ballynahinch retained home designation for the [relocated Terenure fixture](https://downnews.co.uk/ballynahinch-firsts-ice-terenure-as-the-frost-bites/) at [Newforge, Belfast](https://newforge.com/contact-us/).
+
+All ten W/D/L records agree with Leinster. The [two UCD–Clontarf matches](https://www.finalwhistle.ie/rugby/event/university-college-dublin-rugby-v-clontarf-fc/) finished 15–30 and 18–5 (home team first). Match totals give UCD 357 scored and Clontarf 357 conceded, versus 353 each in Leinster’s table. The March report records a UCD try. All other points totals reconcile.
