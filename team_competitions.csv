@@ -1501,7 +1501,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2016,texas_uni,craa-d1a-red-river,D1A,,CRAA,Red River
 2016,oklahoma_uni,craa-d1a-red-river,D1A,,CRAA,Red River
 2016,texas_tech_uni,craa-d1a-red-river,D1A,,CRAA,Red River
-2016,notre_dame_uni,usa-collegiate-pending,,,,
 2016,uc_santa_barbara_uni,craa-d1a-california,D1A,,CRAA,California
 2015,oklahoma_uni,craa-d1a-red-river,D1A,,CRAA,Red River
 2015,tcu_uni,craa-d1a-red-river,D1A,,CRAA,Red River
@@ -4056,7 +4055,6 @@ season,team_id,competition_id,division,movement,governing_body,conference
 2014,arizona_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
 2014,santa_rosa_jc_uni,usa-collegiate-pending,,,,
 2014,utah_uni,craa-d1a-pac,D1A,,USA Rugby,PAC
-2014,dartmouth_uni,usa-collegiate-pending,,,,
 2014,california_uni,usa-varsity-cup,D1A,,Varsity Cup,
 2014,ucla_uni,usa-varsity-cup,D1A,,Varsity Cup,
 2014,central_washington_uni,usa-varsity-cup,D1A,,Varsity Cup,
