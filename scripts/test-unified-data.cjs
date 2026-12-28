@@ -53,7 +53,15 @@ for(const season of ['2025','2026']){
  const games=eligible.filter(bucs),members=summary.metadata.memberships.filter(bucs);
  const league=members.filter(m=>m.division==='D1A').map(m=>m.team_id);
  assert.equal(league.length,10);
- assert.equal(games.length,98);
+ assert.equal(games.length,290);
+ const premier=records.filter(m=>bucs(m)&&m.stage==='regular'&&m.level!=='D1A');
+ assert.equal(premier.length,196);
+ assert.equal(premier.filter(m=>m.match_status==='walkover'&&!m.rating_eligible&&m.home_score==null&&m.away_score==null).length,4);
+ for(const m of members.filter(m=>m.division!=='D1A')){
+  const fixtures=premier.filter(g=>[g.home_team_id,g.away_team_id].includes(m.team_id));
+  assert.equal(fixtures.length,m.division==='D1AA'?14:12,m.team_id);
+  assert(fixtures.every(g=>g.level===m.division&&g.source_values.division===m.conference));
+ }
  assert(games.every(m=>m.rugby_category==='collegiate'));
  for(const home of league)for(const away of league)if(home!==away)
   assert.equal(games.filter(m=>m.stage==='regular'&&m.home_team_id===home&&m.away_team_id===away).length,1);
