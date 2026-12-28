@@ -530,7 +530,8 @@
           "2022/23",
           "2023/24",
           "2024/25",
-          "2025/26"
+          "2025/26",
+          "2026/27"
         ],
         "historical_coverage": {
           "2001/02": {
@@ -701,13 +702,17 @@
             "teams": 24
           }
         },
-        "coverage_status": " 2001/02 Heineken Cup complete supplied schedule: 72 group matches and seven knockout matches; Cardiff and Llanelli mapped to modern professional successors by user approval; other historical Welsh clubs remain distinct. 2002/03–2007/08 complete supplied schedules: 474 matches, each season 72 pool and seven knockout matches. 2008/09–2012/13 complete supplied schedules: 395 matches; 2009 Cardiff–Leicester semi-final retained as 26–26 with Leicester advancement noted. 2013/14–2016/17 complete supplied championship schedules: 280 matches; 2013/14 24 teams, subsequent seasons 20 teams. Separate qualification playoffs not assessed. 1995/96 inaugural season and 2017/18–2021/22 supplied schedules complete; unscored walkovers and cancellations retained as non-rating records. Historical Bordeaux Bègles predecessor kept distinct from later Union Bordeaux Bègles pending explicit lineage decision. 1996/97–1999/00 complete supplied championship schedules: 251 matches. 1997/98 three additional knockout fixtures and Brive's advancement from 22–22 semi-final retained. 2000/01 complete supplied schedule: 79 matches. Continuous 1995/96–2021/22 championship coverage: 1,908 fixtures, including 40 non-rating records. 2022/23–2025/26: 252 existing championship fixtures matched to supplied Rugby Archive schedules; source dates and venues retained separately, stable IDs and original dates/scores preserved. Continuous 1995/96–2025/26 coverage: 2,160 fixtures, 2,120 ranking-eligible."
+        "coverage_status": " 2001/02 Heineken Cup complete supplied schedule: 72 group matches and seven knockout matches; Cardiff and Llanelli mapped to modern professional successors by user approval; other historical Welsh clubs remain distinct. 2002/03–2007/08 complete supplied schedules: 474 matches, each season 72 pool and seven knockout matches. 2008/09–2012/13 complete supplied schedules: 395 matches; 2009 Cardiff–Leicester semi-final retained as 26–26 with Leicester advancement noted. 2013/14–2016/17 complete supplied championship schedules: 280 matches; 2013/14 24 teams, subsequent seasons 20 teams. Separate qualification playoffs not assessed. 1995/96 inaugural season and 2017/18–2021/22 supplied schedules complete; unscored walkovers and cancellations retained as non-rating records. Historical Bordeaux Bègles predecessor kept distinct from later Union Bordeaux Bègles pending explicit lineage decision. 1996/97–1999/00 complete supplied championship schedules: 251 matches. 1997/98 three additional knockout fixtures and Brive's advancement from 22–22 semi-final retained. 2000/01 complete supplied schedule: 79 matches. Continuous 1995/96–2021/22 championship coverage: 1,908 fixtures, including 40 non-rating records. 2022/23–2025/26: 252 existing championship fixtures matched to supplied Rugby Archive schedules; source dates and venues retained separately, stable IDs and original dates/scores preserved. Continuous 1995/96–2025/26 coverage: 2,160 fixtures, 2,120 ranking-eligible. 2026/27: opening two pool rounds complete (24 played); current season partial. December Round 2 fixtures scored in place; UTC dates verified for both rounds."
       },
       {
         "competition_id": "challenge-cup",
         "name": "EPCR Challenge Cup",
         "region": "Europe & South Africa",
-        "status": "planned"
+        "status": "results imported",
+        "imported_seasons": [
+          "2026/27"
+        ],
+        "coverage_status": "2026/27: both completed pool rounds imported (18 played, 18 teams); current season partial. Earlier seasons not imported."
       },
       {
         "competition_id": "super-rugby-aotearoa",
@@ -1143,6 +1148,21 @@
             "champion_team_id": "pro_sra_pampas"
           }
         }
+      },
+      {
+        "competition_id": "queensland-saitama-shield",
+        "name": "Queensland–Saitama Shield",
+        "region": "Australia & Japan",
+        "status": "results imported",
+        "profile_hidden": true,
+        "imported_seasons": [
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "coverage_status": "Five capped annual first-XV challenge fixtures, 2022–2026. User-approved rating-eligible one-off matches, no grand-final bonus and no separate public competition profile. Excludes warm-ups and other tour matches."
       }
     ],
     "teams": [
@@ -1823,10 +1843,10 @@
         "city": "Bloemfontein",
         "country": "South Africa",
         "stadium": "Free State Stadium",
-        "competition_id": "super-rugby-15",
-        "status": "historical",
+        "competition_id": "challenge-cup",
+        "status": "recorded",
         "rank": null,
-        "venue_source": "Supplied historical venue; current venue not verified"
+        "venue_source": "https://embed-rech-01.dialog.cm/epcr/docs/epcr_challenge_cup_tournament_guide_202627 (Toyota Stadium / Free State Stadium; Swansea alternate home venue)"
       },
       {
         "team_id": "pro_mie_honda_heat",
@@ -2459,6 +2479,17 @@
         "competition_id": "sra",
         "rank": null,
         "venue_source": "2021–22 hub competition; no permanent home match venue established"
+      },
+      {
+        "team_id": "pro_black_lion",
+        "name": "Black Lion",
+        "city": "Tbilisi",
+        "country": "Georgia",
+        "stadium": "Avchala Rugby Stadium",
+        "competition_id": "challenge-cup",
+        "status": "active",
+        "venue_source": "https://embed-rech-01.dialog.cm/epcr/docs/epcr_challenge_cup_tournament_guide_202627",
+        "rank": null
       }
     ],
     "archive_metadata": [

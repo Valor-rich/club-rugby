@@ -69,6 +69,19 @@ for(const season of ['2025','2026']){
  assert.equal(history.by_team.bucs_bath_uni.history.filter(x=>String(x.season)==='2026').at(-1).championship_bonus,90);
  assert.equal(games.filter(m=>m.level==='D1AA'&&m.stage==='playoff'&&!m.is_grand_final).length,1);
 }
+// The capped annual sister-club fixture is rated and discoverable, but has no competition profile.
+{
+ const shield='queensland-saitama-shield',cup=summary.professional.competitions.find(c=>c.competition_id===shield);
+ assert(cup?.profile_hidden);
+ const games=eligible.filter(m=>m.competition_id===shield);
+ assert.equal(games.length,5);
+ assert.equal(new Set(games.map(m=>m.season)).size,5);
+ assert(games.every(m=>m.stage==='regular'&&!m.is_grand_final&&[m.home_team_id,m.away_team_id].sort().join(',')==='pro_reds,pro_saitama_wild_knights'));
+ for(const tid of ['pro_reds','pro_saitama_wild_knights']){
+  assert.equal(history.by_team[tid].history.filter(p=>p.competition_id===shield&&p.championship_bonus===0).length,5);
+ }
+ assert.equal(summary.professional.coverage[shield].matches,5);
+}
 const appearances=new Map();
 const matchesById=new Map(eligible.map(m=>[m.match_id,m]));
 const retention={professional:.95,club:.80,collegiate:.70};
