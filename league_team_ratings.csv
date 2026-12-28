@@ -742,18 +742,18 @@ poneke_prem,club,Wellington Club Rugby,1499.5461357258328,Pōneke,,,,Wellington,
 wellington_prem,club,Wellington Club Rugby,1414.5025567568125,Wellington FC Axemen,,,,Wellington,New Zealand,Hataitai Park,https://www.sporty.co.nz/WellingtonFC,,,,,16,5,0,11,LLWWL,Traditional,,,37.93841889901411
 northern_united_prem,club,Wellington Club Rugby,1389.4763375713437,Northern United,,,,Porirua,New Zealand,Porirua Park,https://www.northsrugby.co.nz/history,,https://www.facebook.com/NURFC/,,,14,3,0,11,LLWLL,Traditional,,,34.6100303283971
 avalon_prem,club,Wellington Club Rugby,1269.873703987442,Avalon,,,,Lower Hutt,New Zealand,Fraser Park,https://www.avalonrugby.co.nz/,,,,,14,1,0,13,LLLLL,Traditional,,,21.00351676499408
-bucs_bath_uni,collegiate,BUCS Super Rugby,1863.0257448140278,University of Bath,,,,,United Kingdom,,,,,,,21,18,0,3,WWWWW,University,BUCS,,88.99023629933473
-bucs_loughborough_uni,collegiate,BUCS Super Rugby,1660.1000314731414,Loughborough University,,,,,United Kingdom,,,,,,,21,17,0,4,LWWWL,University,BUCS,,71.53700131301503
-bucs_durham_uni,collegiate,BUCS Super Rugby,1532.2951803439887,Durham University,,,,,United Kingdom,,,,,,,20,10,0,10,LWLWL,University,BUCS,,54.63431051758012
-bucs_exeter_uni,collegiate,BUCS Super Rugby,1503.077484365886,University of Exeter,,,,,United Kingdom,,,,,,,20,11,0,9,LWLWL,University,BUCS,,50.44287401911785
-bucs_hartpury_uni,collegiate,BUCS Super Rugby,1492.4041002352426,Hartpury University,,,,,United Kingdom,,,,,,,19,9,0,10,WWLWL,University,BUCS,,48.90703628488049
-bucs_nottingham_uni,collegiate,BUCS Super Rugby,1490.2725280517407,University of Nottingham,,,,,United Kingdom,,,,,,,19,9,0,10,LWLWL,University,BUCS,,48.600469926492956
-bucs_cardiff_met_uni,collegiate,BUCS Super Rugby,1458.4108994787189,Cardiff Metropolitan University,,,,,United Kingdom,,,,,,,19,8,0,11,LWWLL,University,BUCS,,44.04327114566067
-bucs_brunel_uni,collegiate,BUCS Super Rugby,1427.592032201445,Brunel University of London,,,,,United Kingdom,,,,,,,1,1,0,0,W,University,BUCS,,39.72794382576693
-bucs_cardiff_uni,collegiate,BUCS Super Rugby,1404.35336600255,Cardiff University,,,,,United Kingdom,,,,,,,19,6,0,13,LLWWL,University,BUCS,,36.57283972983668
-bucs_leeds_beckett_uni,collegiate,BUCS Super Rugby,1380.2108880038072,Leeds Beckett University,,,,,United Kingdom,,,,,,,18,6,0,12,LLLLL,University,BUCS,,33.41306137359682
-bucs_newcastle_uni,collegiate,BUCS Super Rugby,1372.407967798555,Newcastle University,,,,,United Kingdom,,,,,,,1,0,0,1,L,University,BUCS,,32.42126608574862
-bucs_swansea_uni,collegiate,BUCS Super Rugby,1305.8497772308965,Swansea University,,,,,United Kingdom,,,,,,,18,3,0,15,LWLLL,University,BUCS,,24.645329043737707
+bucs_bath_uni,collegiate,BUCS Super Rugby,1863.0257448140278,University of Bath,,,,Bath,United Kingdom,,,,,,,21,18,0,3,WWWWW,University,BUCS,University of Bath,88.99023629933473
+bucs_loughborough_uni,collegiate,BUCS Super Rugby,1660.1000314731414,Loughborough University,,,,Loughborough,United Kingdom,,,,,,,21,17,0,4,LWWWL,University,BUCS,Loughborough University,71.53700131301503
+bucs_durham_uni,collegiate,BUCS Super Rugby,1532.2951803439887,Durham University,,,,Durham,United Kingdom,,,,,,,20,10,0,10,LWLWL,University,BUCS,Durham University,54.63431051758012
+bucs_exeter_uni,collegiate,BUCS Super Rugby,1503.077484365886,University of Exeter,,,,Exeter,United Kingdom,,,,,,,20,11,0,9,LWLWL,University,BUCS,University of Exeter,50.44287401911785
+bucs_hartpury_uni,collegiate,BUCS Super Rugby,1492.4041002352426,Hartpury University,,,,Hartpury,United Kingdom,,,,,,,19,9,0,10,WWLWL,University,BUCS,Hartpury University,48.90703628488049
+bucs_nottingham_uni,collegiate,BUCS Super Rugby,1490.2725280517407,University of Nottingham,,,,Nottingham,United Kingdom,,,,,,,19,9,0,10,LWLWL,University,BUCS,University of Nottingham,48.600469926492956
+bucs_cardiff_met_uni,collegiate,BUCS Super Rugby,1458.4108994787189,Cardiff Metropolitan University,,,,Cardiff,United Kingdom,,,,,,,19,8,0,11,LWWLL,University,BUCS,Cardiff Metropolitan University,44.04327114566067
+bucs_brunel_uni,collegiate,BUCS Super Rugby,1427.592032201445,Brunel University of London,,,,Uxbridge,United Kingdom,,,,,,,1,1,0,0,W,University,BUCS,Brunel University of London,39.72794382576693
+bucs_cardiff_uni,collegiate,BUCS Super Rugby,1404.35336600255,Cardiff University,,,,Cardiff,United Kingdom,,,,,,,19,6,0,13,LLWWL,University,BUCS,Cardiff University,36.57283972983668
+bucs_leeds_beckett_uni,collegiate,BUCS Super Rugby,1380.2108880038072,Leeds Beckett University,,,,Leeds,United Kingdom,,,,,,,18,6,0,12,LLLLL,University,BUCS,Leeds Beckett University,33.41306137359682
+bucs_newcastle_uni,collegiate,BUCS Super Rugby,1372.407967798555,Newcastle University,,,,Newcastle upon Tyne,United Kingdom,,,,,,,1,0,0,1,L,University,BUCS,Newcastle University,32.42126608574862
+bucs_swansea_uni,collegiate,BUCS Super Rugby,1305.8497772308965,Swansea University,,,,Swansea,United Kingdom,,,,,,,18,3,0,15,LWLLL,University,BUCS,Swansea University,24.645329043737707
 saint_marys_uni,collegiate,CRAA D1A California,1738.7662535867878,Saint Mary's California Gaels,assets/logos/Saint Mary's College of California Gaels.png,,,Moraga,USA,Pat Vincent Rugby Field,https://www.stmarys-ca.edu/athletics/club-sports/mens-rugby,https://www.instagram.com/gaelrugby/,https://www.facebook.com/GaelRugby/,,,19,16,0,3,LLWWW,University,CRAA,Saint Mary's College of California,79.80980120505097
 cal_poly_uni,collegiate,CRAA D1A California,1589.723030362958,Cal Poly Mustangs,assets/logos/cal_poly_mustangs.png,,,San Luis Obispo,USA,Cal Poly Sports Complex (Lower Fields),https://www.calpolyrugby.com/,https://www.instagram.com/calpolyrugby,https://www.facebook.com/calpolyrugby/,,,16,10,0,6,LLWWW,University,CRAA,"California Polytechnic State University, San Luis Obispo",62.63260088361741
 san_diego_uni,collegiate,CRAA D1A California,1579.2001239023125,University of San Diego Toreros,assets/logos/San Diego Toreros rugby.png,,,San Diego,USA,,https://usdrugby.org/,,,,,12,7,2,3,WLWWD,University,CRAA,University of San Diego,61.204407537251974
