@@ -54,8 +54,25 @@ XVN.load('../').then(async data=>{
   if(home&&home!==id)return '<a class="home-union" href="'+encodeURIComponent(home)+'.html">'+esc(label)+'</a>';
   return esc(id==='mwru-mens-premiership'&&meta.local_area_union||label);
  }
+ const australian=id==='australian-club-championship';
  const history=document.getElementById('competitionHistory');
  if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return '<div class="competition-history-item"><strong>'+esc(s)+'</strong> · '+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</div>';}).join('');}
+ if(australian&&history){
+  const finals=data.matches.filter(m=>m.competition_id===id).sort((a,b)=>b.season-a.season);
+  const club=(m,side)=>{
+   const team=data.byId.get(XVN.key(m[side+'_team_id']));
+   const label=esc(m[side+'_team_name']);
+   return team?.slug?'<a href="../clubs/'+encodeURIComponent(team.slug)+'.html">'+label+'</a>':label;
+  };
+  const cells=finals.map(m=>{
+   const home=m.home_score>m.away_score;
+   const date=m.date_precision==='year'?m.season:window.WCRMatchStore.formatResultDate(m.date_utc);
+   const score=Math.max(m.home_score,m.away_score)+'–'+Math.min(m.home_score,m.away_score);
+   return '<tr><td>'+esc(date)+'</td><td><strong>'+club(m,home?'home':'away')+'</strong></td><td>'+score+(m.source_values?.extra_time?' (AET)':'')+'</td><td>'+club(m,home?'away':'home')+'</td><td>'+esc(m.venue_name)+'</td></tr>';
+  });
+  history.className='table-wrap';
+  history.innerHTML='<table><thead><tr><th>Date</th><th>Champion</th><th>Score</th><th>Runner-up</th><th>Venue</th></tr></thead><tbody>'+cells.join('')+'</tbody></table><p class="small">The 1987 final was tied 10–10 after 80 minutes. The unions did not sanction the 1997 match. The championship was not contested in 2012 or 2022.</p>';
+ }
  function draw(season){
  const aucklandArchive=archives[season];const rows=members.filter(m=>String(m.season)===String(season)&&
   (!filtered||((!division.value||m.division===division.value)&&matchesSearch(m)))).sort((a,b)=>{const rank=m=>{const r=data.byId.get(XVN.key(m.team_id))?.rank;return r!=null&&Number.isFinite(Number(r))&&Number(r)>0?Number(r):Infinity;};return rank(a)-rank(b)||String(data.metaById.get(XVN.key(a.team_id))?.team_name||a.team_id).localeCompare(String(data.metaById.get(XVN.key(b.team_id))?.team_name||b.team_id));});
@@ -77,7 +94,16 @@ XVN.load('../').then(async data=>{
    }else{map.textContent='Interactive map unavailable.';}
   }
   body.innerHTML=rows.map(m=>{const t=data.byId.get(XVN.key(m.team_id)),meta=data.metaById.get(XVN.key(m.team_id))||{},name=meta.team_name||m.team_id,rank=t?.rank??'—';let logo=String(meta.logo||'');if(logo.startsWith('./'))logo=logo.slice(2);if(logo.startsWith('/'))logo=logo.slice(1);logo=logo?'../'+logo:'';const url=usaPage&&links.get(XVN.key(m.team_id))||t&&'../clubs/'+encodeURIComponent(t.slug)+'.html';const club=t?'<a class="teamcell" href="'+esc(url)+'"><span class="badge">'+(logo?'<img '+smallLogoAttrs(logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.parentElement.textContent=\''+esc(initials(name))+'\'">':initials(name))+'</span>'+esc(name)+'</a>':'<span class="teamcell"><span class="badge">'+(logo?'<img '+smallLogoAttrs(logo)+' alt="" onerror="if(this.dataset.original){const original=this.dataset.original;delete this.dataset.original;this.src=original;return;}this.parentElement.textContent=\''+esc(initials(name))+'\'">':initials(name))+'</span>'+esc(name)+'</span>';return '<tr><td>'+rank+'</td><td>'+club+'</td><td>'+esc(gradeLabel(m.division))+'</td><td>'+unionCell(t,meta,m)+'</td><td>'+(t?.rank!=null?Number(t.wcr_rating).toFixed(1):'—')+'</td></tr>';}).join('')||'<tr><td colspan="5" class="empty">'+(usaPage?'No teams match these filters.':'No team membership recorded for this season.')+'</td></tr>';
-  const old=document.getElementById('conferenceResults');if(old)old.remove();if(filtered){
+  const old=document.getElementById('conferenceResults');if(old)old.remove();
+  if(australian){
+   const m=data.matches.find(x=>x.competition_id===id&&String(x.season)===String(season));
+   if(m){
+    const winner=m.home_score>m.away_score?m.home_team_name:m.away_team_name;
+    document.getElementById('seasonNote').textContent=season+' champion · '+winner+' · '+Math.max(m.home_score,m.away_score)+'–'+Math.min(m.home_score,m.away_score)+(m.source_values?.extra_time?' after extra time':'')+' · '+m.venue_name;
+   }
+   return;
+  }
+  if(filtered){
    const teamIds=new Set(rows.map(m=>XVN.key(m.team_id)));
    const fixtures=data.matches.filter(m=>m.competition_id===id&&String(m.season)===String(season)&&
     (!division.value||[m.level,m.home_source_division,m.away_source_division].some(d=>String(d||'').split('/').includes(division.value)))&&

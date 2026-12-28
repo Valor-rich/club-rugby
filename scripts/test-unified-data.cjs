@@ -73,9 +73,13 @@ const appearances=new Map();
 const matchesById=new Map(eligible.map(m=>[m.match_id,m]));
 const retention={professional:.95,club:.80,collegiate:.70};
 const finalBonus={D2C:15,D1:60,D1A:60,D1AA:45,"D1-AA":45,D2:30,"D2/D3":15,D3:15};
+const australianFinals=eligible.filter(m=>m.competition_id==='australian-club-championship'&&Number(m.season)<=2026);
+assert.equal(australianFinals.length,32);
+assert.equal(new Set(australianFinals.map(m=>m.season)).size,32);
+assert(australianFinals.every(m=>m.is_grand_final&&m.stage==='final'&&m.level==='D1'&&m.home_score!==m.away_score&&![2012,2022].includes(+m.season)));
 const prestige=new Map([
  ['bucs-super-rugby',1.5],
- ['champions-cup',2],['challenge-cup',1.5],['usa-club-xvs-nationals',1.5],
+ ['champions-cup',2],['challenge-cup',1.5],['usa-club-xvs-nationals',1.5],['australian-club-championship',1.5],
  ['craa-d1a-national-championship',1.5],['craa-d1aa-national-championship',1.5],
  ['ncr-xvs-nationals-d1',1.5],['ncr-xvs-nationals-d1aa',1.5],['ncr-xvs-nationals-d2',1.5],['ncr-xvs-nationals-d3',1.5],['usa-varsity-cup',1.5],
  ...['pacific','atlantic','gulf-coast','northern'].map(r=>['usa-club-'+r+'-super-regional',1.25])

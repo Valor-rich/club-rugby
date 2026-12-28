@@ -326,3 +326,9 @@ Added 98 Collegiate results in `data/matches/bucs-super-rugby/2026.json`. All 90
 The ten league teams start at D1A (1,500). Seven [championship games](https://rugby.teambath.com/past-results-and-tables/) include [Bath 36–20 Durham](https://rugby.teambath.com/2026/04/13/bucs-super-rugby-milk-championship-final-preview/) and Bath 41–14 Loughborough at neutral Rodney Parade. Only Bath receive the national collegiate title bonus (60 × 1.5). The separate [promotion play-off](https://bucs.playwaze.com/bucs-rugby-union-25-26/xva3fcfo6cdxb/tournament-display/tournaments/sik3blmjo9dab) counts Newcastle 25–29 Brunel at D1AA (1,400), with no title bonus. The new university IDs remain distinct from Club and Professional teams.
 
 Local replay verified 34,591 records, 3,843 eligible Collegiate results, 363 ranked Collegiate teams and unchanged ratings for all existing teams.
+
+## Australian Club Championship · men's XVs
+
+The 32 supplied finals from 1908 through 2026 are stored by year under `data/matches/australian-club-championship/`. This is a qualifying cup. The D1 winner receives the same 60 × 1.5 bonus as USA club nationals. The Shute Shield and Hospital Cup remain primary. Glebe, Newtown and Valley are historical only. Parramatta uses the existing Two Blues identity. The 1987 score includes extra time. The 1997 game is included per the supplied results, with its unofficial status noted. There was no match in 2012 or 2022.
+
+For year-only sources, `date_precision: year` and `source_values.date` preserve the known year. The ISO date of 1 July is a sorting convention for the daily Elo engine, not evidence of a match day. Show only the year for these records. Replace the key and remove the precision note when a dated report is confirmed. See the [results and references](https://en.wikipedia.org/wiki/Australian_Club_Championship).

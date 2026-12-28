@@ -205,7 +205,7 @@ class ChampionshipBonusTests(unittest.TestCase):
     def test_prestige_replay(self):
         expected = {
             "champions-cup": 2, "challenge-cup": 1.5,
-            "bucs-super-rugby": 1.5, "usa-club-xvs-nationals": 1.5,
+            "bucs-super-rugby": 1.5, "usa-club-xvs-nationals": 1.5, "australian-club-championship": 1.5,
             "craa-d1a-national-championship": 1.5, "craa-d1aa-national-championship": 1.5,
             "ncr-xvs-nationals-d1": 1.5, "ncr-xvs-nationals-d1aa": 1.5,
             "ncr-xvs-nationals-d2": 1.5, "ncr-xvs-nationals-d3": 1.5,

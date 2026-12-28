@@ -91,7 +91,7 @@ function chart(history,width=760,height=420){
  const x=i=>h.length===1?center:hasTimeline?timeX(times[i]):left+i*(right-left)/(h.length-1),y=v=>top+(100-v)*(bottom-top)/100;
  const grid=[100,75,50,25,0].map(v=>`<line x1="${left}" y1="${y(v)}" x2="${right}" y2="${y(v)}" stroke="currentColor" opacity=".13"/><text x="${left-7}" y="${y(v)+4}" text-anchor="end" fill="currentColor" font-size="11">${v}</text>`).join('');
  const line=h.length>1?`<polyline points="${vals.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="var(--club-ink,#334155)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`:`<line x1="${center-6}" x2="${center+6}" y1="${y(vals[0])}" y2="${y(vals[0])}" stroke="var(--club-ink,#334155)" stroke-width="3" stroke-linecap="round"/>`;
- const hits=h.map((p,i)=>`<rect x="${x(i)-5}" y="${y(vals[i])-5}" width="10" height="10" fill="transparent" pointer-events="all"><title>${esc(p.date||'Date unknown')}${p.institution?' · '+esc(p.institution):''} · ${esc(p.competition||p.competition_id||'')} · WCR ${vals[i].toFixed(1)}/100</title></rect>`).join('');
+ const hits=h.map((p,i)=>`<rect x="${x(i)-5}" y="${y(vals[i])-5}" width="10" height="10" fill="transparent" pointer-events="all"><title>${esc(p.displayYear||p.date||'Date unknown')}${p.institution?' · '+esc(p.institution):''} · ${esc(p.competition||p.competition_id||'')} · WCR ${vals[i].toFixed(1)}/100</title></rect>`).join('');
  const firstYear=Number(String(h[0].date||'').slice(0,4)),lastYear=Number(String(h.at(-1).date||'').slice(0,4));
  const ticks=[];
  if(firstYear===lastYear)ticks.push({year:firstYear,x:center,anchor:'middle'});
@@ -252,6 +252,8 @@ if(host?.dataset.level==='pro'){
  const successor=base.successor_team_id&&data.byId.get(base.successor_team_id);
  const relatedProgram=predecessor||successor;
  const lineageNotice=relatedProgram?'<section class="section panel"><h2>Sporting succession · 2024</h2><p>'+ (predecessor?'Inherited the men’s competitive Elo from ':'The men’s competitive Elo continued at ')+'<a href="'+encodeURIComponent(relatedProgram.slug)+'.html">'+esc(relatedProgram.name)+'</a>. Institutional match results, records and titles remain separate.</p>'+(predecessor?'<p class="small">The rating chart includes the Falcons era through 2023 and the Cavaliers era from 2024. The normal inactivity adjustment applies at the first recorded Walsh match.</p>':'<p class="small">Historical profile; no current ranking.</p>')+'</section>':'';
+ const yearOnly=new Set(data.matches.filter(m=>m.date_precision==='year').map(m=>m.match_id));
+ if(yearOnly.size&&base.history)base.history=base.history.map(p=>yearOnly.has(p.match_id)?{...p,displayYear:p.season}:p);
  const lineageHistory=predecessor?[...(predecessor.history||[]).map(p=>({...p,institution:predecessor.name})),...(base.history||[]).map(p=>({...p,institution:base.name}))]:base.history;
  render(relatedProgram?{...base,lineageNotice,history:lineageHistory}:base,XVN.matchesForTeam(data,base.team_id),group);
 
