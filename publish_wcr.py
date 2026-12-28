@@ -69,7 +69,12 @@ legacy_profiles = {
     "southeastern_louisiana_uni": "southeastern-louisiana-university-lions",
     "western_kentucky_uni": "western-kentucky-university-hilltoppers",
 }
-for tid, slug in legacy_profiles.items():
+# Publish BUCS directory entries before their first result, without ratings.
+directory_profiles = dict(legacy_profiles)
+bucs_ids = set(members.loc[members.competition_id.eq("bucs-super-rugby"), "team_id"])
+for tid in bucs_ids - set(g.team_id):
+    directory_profiles[tid] = old.get(tid, {}).get("slug") or tid.replace("_", "-")
+for tid, slug in directory_profiles.items():
     if tid in categories:
         old.setdefault(tid, {"slug": slug})
 comps = pd.read_csv(root/"competitions_meta.csv", dtype=str).fillna("")
@@ -147,7 +152,7 @@ for r in g.to_dict("records"):
     t["history"] = sorted(elo_history.get(tid, []), key=lambda point: point["date"])
     assert t["history"], f"Missing Elo history: {tid}"
     teams.append(t)
-for tid in sorted(set(legacy_profiles).intersection(categories.index) - set(g.team_id)):
+for tid in sorted(set(directory_profiles).intersection(categories.index) - set(g.team_id)):
     info = meta.loc[meta.team_id.eq(tid)].iloc[0]
     teams.append(dict(team_id=tid, name=info.team_name, slug=old[tid]["slug"], rank=None,
                       league=info.league_id, city=info.city, country=info.country, logo=info.logo,
