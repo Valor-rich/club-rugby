@@ -48,7 +48,7 @@ const leagueData=()=>XVN.load('../');
   }
   }catch(error){console.warn('Using compact BIG 10 membership data',error);}
  }
- const seasonLabel=s=>splitSeason?(Number(s)-1)+'–'+String(s).slice(-2):s;
+ const seasonLabel=s=>splitSeason||(id==='craa-d1a-california'&&+s>=2019)?(Number(s)-1)+'–'+String(s).slice(-2):s;
  if(splitSeason||(college&&!document.getElementById("competitionDivision"))){
   const label=document.getElementById('competitionSeason').closest('label');
   const noun=college?'Team':'Club';
@@ -93,7 +93,7 @@ const leagueData=()=>XVN.load('../');
  const history=document.getElementById('competitionHistory');
  const resultsPage=comp.rugby_category==='collegiate'?'collegiate-results.html':'club-results.html';
  const resultsUrl=year=>'../'+resultsPage+'?competition='+encodeURIComponent(id)+'&amp;season='+encodeURIComponent(year);
- const historyLink=year=>'<a class="competition-history-item" href="'+resultsUrl(year)+'" title="View '+esc(year)+' results"><strong>'+esc(year)+'</strong> · ';
+ const historyLink=year=>'<a class="competition-history-item" href="'+resultsUrl(year)+'" title="View '+esc(year)+' results"><strong>'+esc(id==='craa-d1a-california'?seasonLabel(year):year)+'</strong> · ';
  if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return historyLink(s)+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</a>';}).join('');}
  if(id==='act-john-i-dent-cup' && history){
   const finals=new Map(data.matches.filter(m=>m.competition_id===id && m.is_grand_final).map(m=>[String(m.season),m]));
@@ -245,7 +245,7 @@ const leagueData=()=>XVN.load('../');
    (!college||(fits(m.level)&&(!search.value.trim()||rows.some(r=>[m.home_team_id,m.away_team_id].includes(r.team_id)))))&&
    ((college&&XVN.competitionKey(m.competition_id)===id&&(/national|cup/.test(id)||isConference(m.match_type)))||assoc.has(m.match_id)||(isConference(m.match_type)&&(m.league_id===comp.competition_name||XVN.competitionKey(XVN.sourceLeagueIds[m.league_id])===id))));if(fixtures.length){const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';section.innerHTML='<h2>'+(/national|cup/.test(id)?'Results':'Conference results')+'</h2>'+(aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+'<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+fixtures.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+(aucklandArchive?.rounds?.[m.match_id]?'<div class="small">Round '+esc(aucklandArchive.rounds[m.match_id])+(aucklandArchive.pools?.[m.match_id]?' · '+esc(aucklandArchive.pools[m.match_id]):'')+'</div>':'')+(aucklandArchive?.trophy_rounds?.[m.match_id]?'<div class="small">Trophy round '+esc(aucklandArchive.trophy_rounds[m.match_id])+' · '+esc(aucklandArchive.pools[m.match_id])+'</div>':'')+(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id])?'<div class="small">'+esc(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id]))+'</div>':'')+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}
   }
-  const note=document.getElementById('seasonNote');if(note)note.textContent='Showing '+rows.length+' team memberships for the '+season+' season.';
+  const note=document.getElementById('seasonNote');if(note)note.textContent='Showing '+rows.length+' team memberships for the '+seasonLabel(season)+' season.';
  }
  if(filtered){
   setDivisions();

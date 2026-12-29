@@ -28,14 +28,22 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
    }
   }
  }
+ // California uses the spring end year. Other US conferences can still
+ // publish by autumn year, so a new California season must not hide them.
+ const california='craa-d1a-california';
+ const yearNow=new Date().getUTCFullYear();
+ const browseYear=m=>m.competition_id===california?Math.min(+m.season,yearNow):+m.season;
  const currentYears=new Map();
- for(const g of groups.values())currentYears.set(g.country,Math.max(currentYears.get(g.country)||0,latest([...g.confs.values()].flat())));
+ for(const g of groups.values())currentYears.set(g.country,Math.max(currentYears.get(g.country)||0,Math.max(...[...g.confs.values()].flat().map(browseYear))));
  const url=g=>home+'?division='+encodeURIComponent(g.slug);
  const title=g=>g.body+' Division '+g.code.slice(1);
  const champ=g=>special.find(({c,rows})=>national(c)&&c.country===g.country&&c.governing_body===g.body&&rows.some(m=>m.division===g.code));
  function roster(g){
-  const rows=[...g.confs.values()].flat(),season=latest(rows);
-  return {season,teams:ids(rows.filter(m=>+m.season===season))};
+  const rows=[...g.confs.values()].flat(),season=Math.max(...rows.map(browseYear));
+  return {season,teams:ids([...g.confs.values()].flatMap(rs=>{
+   const year=latest(rs);
+   return rs.filter(m=>+m.season===year&&browseYear(m)===season);
+  }))};
  }
  function destination(c,g,season){
   if(national(c))return profile(c)+'#'+g.code.toLowerCase();
@@ -83,7 +91,7 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
    const {teams,season}=roster(g);
    if(season<currentYears.get(g.country))continue;
    add(g.country,g.body,[g.code],card(url(g),title(g),'assets/wcr-collegiate.png',
-    season+' · '+teams.size+' teams · '+[...g.confs.values()].filter(r=>latest(r)===season).length+' conferences','Explore division',g.body,g));
+    season+' · '+teams.size+' teams · '+[...g.confs.values()].filter(r=>r.some(m=>browseYear(m)>=season)).length+' conferences','Explore division',g.body,g));
   }
   for(const {c,rows} of special){
    const body=c.governing_body;
@@ -114,9 +122,9 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
    const cards=[];
    for(const [c,rows] of g.confs){
     const year=latest(rows);
-    if((year!==season)!==archive)continue;
+    if((!rows.some(m=>browseYear(m)>=season))!==archive)continue;
     const names=[...ids(rows.filter(m=>+m.season===year))].map(id=>XVN.teamName(data,id)).sort();
-    cards.push(card(destination(c,g,year),c.competition_name,c.logo,year+' · '+names.length+' teams · '+names.join(', '),'View competition',g.body));
+    cards.push(card(destination(c,g,year),c.competition_name,c.logo,(c.competition_id===california?String(year-1)+'–'+String(year).slice(-2):year)+' · '+names.length+' teams · '+names.join(', '),'View competition',g.body));
    }
    return cards.length?'<h2>'+(archive?'Past conferences':'Conferences')+'</h2><div class="col-grid">'+cards.join('')+'</div>':'';
   }
@@ -139,7 +147,7 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
   try{
    const records=await WCRMatchStore.view('',{category:'collegiate',includeMatches:true});
    const compIds=new Set([...g.confs.keys(),...(cup?[cup.c]:[])].flatMap(c=>c.children||[c.competition_id]));
-   const games=records.matches.filter(m=>+m.season===season&&compIds.has(XVN.competitionKey(m.competition_id))&&
+   const games=records.matches.filter(m=>+m.season>=season&&compIds.has(XVN.competitionKey(m.competition_id))&&
     String(m.level).split('/').includes(g.code)&&m.match_type!=='NON_CONFERENCE'&&m.home_score!=null&&m.away_score!=null)
     .sort((a,b)=>String(b.date_utc||'').localeCompare(String(a.date_utc||''))).slice(0,8);
    recent.innerHTML=games.length?'<table><tbody>'+games.map(m=>'<tr><td>'+team(m.home_team_id)+'</td><td>'+e(m.home_score+'–'+m.away_score)+'<br><small>'+e(WCRMatchStore.formatResultDate(m.date_utc))+'</small></td><td>'+team(m.away_team_id)+'</td></tr>').join('')+'</tbody></table>':'No scores recorded this season.';

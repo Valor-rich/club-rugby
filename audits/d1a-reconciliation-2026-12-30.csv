@@ -1,0 +1,68 @@
+action,match_id,date,season,conference,home,home_score,away_score,away,evidence
+Season,CAL-HIST-2026-0001,2026-12-06,2027,California,san_diego_uni,26,26,san_diego_state_uni,Original fixture date
+Season,CAL-HIST-2026-0002,2026-12-05,2027,California,santa_clara_uni,0,93,saint_marys_uni,Original fixture date
+Season,CAL-HIST-2026-0003,2026-12-05,2027,California,cal_poly_uni,50,8,sacramento_state_uni,Original fixture date
+Season,CAL-HIST-2026-0004,2026-11-21,2027,California,uc_santa_cruz_uni,10,53,sacramento_state_uni,Original fixture date
+Season,CAL-HIST-2026-0005,2026-11-21,2027,California,cal_state_long_beach_uni,84,20,santa_clara_uni,Original fixture date
+Season,CAL-HIST-2026-0006,2026-11-21,2027,California,uc_santa_barbara_uni,0,72,san_diego_uni,Original fixture date
+Season,CAL-HIST-2026-0007,2026-11-15,2027,California,san_diego_uni,87,10,uc_davis_uni,Original fixture date
+Season,CAL-HIST-2026-0008,2026-10-31,2027,California,cal_poly_uni,85,12,uc_davis_uni,Original fixture date
+Season,CAL-HIST-2022-0001,2022-11-19,2023,California,cal_state_long_beach_uni,20,48,cal_poly_uni,Original fixture date
+Season,CAL-HIST-2023-0001,2023-12-02,2024,California,sacramento_state_uni,5,88,cal_poly_uni,Original fixture date
+Season,CAL-HIST-2023-0002,2023-11-18,2024,California,cal_poly_uni,69,0,cal_state_long_beach_uni,Original fixture date
+Season,CAL-HIST-2023-0003,2023-11-18,2024,California,uc_davis_uni,36,12,sacramento_state_uni,Original fixture date
+Season,COL-2019-12-07-saint_marys_uni-santa_clara_uni,2019-12-07,2020,California,saint_marys_uni,93,0,santa_clara_uni,Original fixture date
+Reclassify,COL-2017-10-14-iona_uni-army_uni,2017-10-14,2017,Rugby East,iona_uni,13,17,army_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Reclassify,RH-2022-0011,2022-02-26,2022,California,grand_canyon_uni,5,60,saint_marys_uni,https://gcuclubsports.com/sports/mens-rugby/schedule/2021-22
+Reclassify,RH-2025-0059,2025-11-08,2026,California,saint_marys_uni,95,5,uc_santa_cruz_uni,https://www.goffrugbyreport.com/conference/california-collegiate-conference
+Reclassify,RH-2025-0061,2025-11-15,2026,California,cal_state_long_beach_uni,3,53,saint_marys_uni,https://www.goffrugbyreport.com/conference/california-collegiate-conference
+Reclassify,RH-2025-0065,2025-11-22,2026,California,saint_marys_uni,118,0,uc_santa_barbara_uni,https://www.goffrugbyreport.com/conference/california-collegiate-conference
+Reclassify,RH-2025-0067,2025-12-06,2026,California,saint_marys_uni,119,3,santa_clara_uni,https://www.goffrugbyreport.com/conference/california-collegiate-conference
+Reclassify,RH-2026-0004,2026-03-07,2026,California,saint_marys_uni,91,14,ucla_uni,https://www.goffrugbyreport.com/conference/california-collegiate-conference
+Reclassify,RH-2026-0020,2026-11-07,2027,California,uc_santa_cruz_uni,0,96,saint_marys_uni,https://www.goffrugbyreport.com/conference/california-collegiate-conference
+Add,D1A-2022-02-11-uc_davis_uni-grand_canyon_uni,2022-02-11,2022,California,uc_davis_uni,20,43,grand_canyon_uni,https://gcuclubsports.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-02-13-cal_poly_uni-grand_canyon_uni,2022-02-13,2022,California,cal_poly_uni,24,29,grand_canyon_uni,https://gcuclubsports.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-02-19-grand_canyon_uni-santa_clara_uni,2022-02-19,2022,California,grand_canyon_uni,65,29,santa_clara_uni,https://gcuclubsports.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-03-05-uc_santa_barbara_uni-grand_canyon_uni,2022-03-05,2022,California,uc_santa_barbara_uni,14,31,grand_canyon_uni,https://gcuclubsports.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-03-26-grand_canyon_uni-san_diego_state_uni,2022-03-26,2022,California,grand_canyon_uni,57,12,san_diego_state_uni,https://gcuclubsports.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-02-19-uc_santa_barbara_uni-uc_davis_uni,2022-02-19,2022,California,uc_santa_barbara_uni,36,12,uc_davis_uni,https://www.goffrugbyreport.com/news/california-conference-latest-ucsb-and-gcu-win
+Add,D1A-2016-09-09-army_uni-iona_uni,2016-09-09,2016,Rugby East,army_uni,16,5,iona_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-09-17-army_uni-west_virginia_uni,2016-09-17,2016,Rugby East,army_uni,64,0,west_virginia_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-09-23-st_bonaventure_uni-army_uni,2016-09-23,2016,Rugby East,st_bonaventure_uni,12,67,army_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-09-24-buffalo_uni-army_uni,2016-09-24,2016,Rugby East,buffalo_uni,0,50,army_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-10-01-delaware_uni-army_uni,2016-10-01,2016,Rugby East,delaware_uni,5,81,army_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-10-08-army_uni-penn_state_uni,2016-10-08,2016,Rugby East,army_uni,13,29,penn_state_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-10-15-wheeling_uni-army_uni,2016-10-15,2016,Rugby East,wheeling_uni,7,53,army_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2016-10-29-army_uni-kutztown_uni,2016-10-29,2016,Rugby East,army_uni,38,19,kutztown_uni,https://goarmywestpoint.com/documents/download/2025/9/3/2025-26_Men_s_Rugby_Record_Book_.pdf#page=3
+Add,D1A-2023-10-14-davenport_uni-adrian_uni,2023-10-14,2023,Midwest,davenport_uni,34,10,adrian_uni,https://dupanthers.com/sports/mens-rugby/schedule/2023-24
+Add,D1A-2023-10-27-davenport_uni-mckendree_uni,2023-10-27,2023,Midwest,davenport_uni,55,0,mckendree_uni,https://dupanthers.com/sports/mens-rugby/schedule/2023-24
+Add,D1A-2024-03-09-mckendree_uni-davenport_uni,2024-03-09,2024,Midwest,mckendree_uni,0,82,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2023-24
+Add,D1A-2024-03-30-adrian_uni-davenport_uni,2024-03-30,2024,Midwest,adrian_uni,12,39,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2023-24
+Add,D1A-2024-11-02-davenport_uni-adrian_uni,2024-11-02,2024,Midwest,davenport_uni,27,18,adrian_uni,https://dupanthers.com/sports/mens-rugby/schedule/2024-25
+Add,D1A-2024-11-23-mckendree_uni-davenport_uni,2024-11-23,2024,Midwest,mckendree_uni,7,55,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2024-25
+Add,D1A-2025-03-08-davenport_uni-mckendree_uni,2025-03-08,2025,Midwest,davenport_uni,65,13,mckendree_uni,https://dupanthers.com/sports/mens-rugby/schedule/2024-25
+Add,D1A-2024-09-21-life_uni-walsh_uni,2024-09-21,2024,Rugby East,life_uni,41,13,walsh_uni,https://www.goffrugbyreport.com/news/conference-play-earnest-d1-colleges
+Add,D1A-2024-09-21-mary_washington_uni-kutztown_uni,2024-09-21,2024,Rugby East,mary_washington_uni,38,19,kutztown_uni,https://www.goffrugbyreport.com/news/conference-play-earnest-d1-colleges
+Add,D1A-2024-09-21-queens_charlotte_uni-mount_st_marys_uni,2024-09-21,2024,Rugby East,queens_charlotte_uni,36,19,mount_st_marys_uni,https://www.goffrugbyreport.com/news/conference-play-earnest-d1-colleges
+Add,D1A-2024-09-22-colorado_state_uni-wyoming_uni,2024-09-22,2024,Rocky Mountain,colorado_state_uni,74,7,wyoming_uni,https://www.goffrugbyreport.com/news/conference-play-earnest-d1-colleges
+Add,D1A-2023-09-30-mary_washington_uni-life_uni,2023-09-30,2023,Rugby East,mary_washington_uni,21,40,life_uni,https://www.goffrugbyreport.com/news/meat-fall-d1-games-weekend
+Add,D1A-2023-09-30-queens_charlotte_uni-southern_virginia_uni,2023-09-30,2023,Rugby East,queens_charlotte_uni,52,28,southern_virginia_uni,https://www.goffrugbyreport.com/news/meat-fall-d1-games-weekend
+Add,D1A-2023-09-30-air_force_uni-colorado_state_uni,2023-09-30,2023,Rocky Mountain,air_force_uni,24,30,colorado_state_uni,https://www.goffrugbyreport.com/news/meat-fall-d1-games-weekend
+Add,D1A-2023-09-30-utah_valley_uni-byu_uni,2023-09-30,2023,Rocky Mountain,utah_valley_uni,7,86,byu_uni,https://www.goffrugbyreport.com/news/meat-fall-d1-games-weekend
+Add,D1A-2023-10-07-mary_washington_uni-mount_st_marys_uni,2023-10-07,2023,Rugby East,mary_washington_uni,39,20,mount_st_marys_uni,https://www.goffrugbyreport.com/news/rankings-bragging-rights-and-more-d1a-and-ncr-d1-games
+Add,D1A-2023-10-07-penn_state_uni-notre_dame_college_uni,2023-10-07,2023,Rugby East,penn_state_uni,19,24,notre_dame_college_uni,https://www.goffrugbyreport.com/news/rankings-bragging-rights-and-more-d1a-and-ncr-d1-games
+Add,D1A-2023-10-07-colorado_state_uni-utah_state_uni,2023-10-07,2023,Rocky Mountain,colorado_state_uni,43,26,utah_state_uni,https://www.goffrugbyreport.com/news/rankings-bragging-rights-and-more-d1a-and-ncr-d1-games
+Add,D1A-2023-02-25-north_texas_uni-oklahoma_uni,2023-02-25,2023,Red River,north_texas_uni,29,24,oklahoma_uni,https://www.goffrugbyreport.com/news/something-everyone-week-college-rugby-games
+Add,D1A-2023-02-25-baylor_uni-texas_am_uni,2023-02-25,2023,Red River,baylor_uni,5,68,texas_am_uni,https://www.goffrugbyreport.com/news/something-everyone-week-college-rugby-games
+Add,D1A-2023-02-25-texas_uni-texas_tech_uni,2023-02-25,2023,Red River,texas_uni,52,7,texas_tech_uni,https://www.goffrugbyreport.com/news/something-everyone-week-college-rugby-games
+Add,D1A-2017-02-18-baylor_uni-oklahoma_uni,2017-02-18,2017,Red River,baylor_uni,27,10,oklahoma_uni,https://www.goffrugbyreport.com/news/men-di-college-games-feb-17-19
+Add,D1A-2017-02-18-texas_am_uni-tcu_uni,2017-02-18,2017,Red River,texas_am_uni,79,12,tcu_uni,https://www.goffrugbyreport.com/news/men-di-college-games-feb-17-19
+Add,D1A-2016-03-05-oregon_state_uni-arizona_state_uni,2016-03-05,2016,PAC,oregon_state_uni,3,53,arizona_state_uni,https://www.goffrugbyreport.com/news/men-di-college-games-weekend-5
+Add,D1A-2020-02-22-arkansas_state_uni-clemson_uni,2020-02-22,2020,Mid-South,arkansas_state_uni,82,8,clemson_uni,https://www.goffrugbyreport.com/news/massive-weekend-dia-college
+Add,D1A-2022-03-05-life_uni-davenport_uni,2022-03-05,2022,Mid-South,life_uni,40,7,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-03-12-arkansas_state_uni-davenport_uni,2022-03-12,2022,Mid-South,arkansas_state_uni,24,22,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-03-26-davenport_uni-arkansas_state_uni,2022-03-26,2022,Mid-South,davenport_uni,12,14,arkansas_state_uni,https://dupanthers.com/sports/mens-rugby/schedule/2021-22
+Add,D1A-2022-11-05-davenport_uni-life_uni,2022-11-05,2022,Mid-South,davenport_uni,23,10,life_uni,https://dupanthers.com/sports/mens-rugby/schedule/2022-23
+Add,D1A-2022-11-12-davenport_uni-arkansas_state_uni,2022-11-12,2022,Mid-South,davenport_uni,17,7,arkansas_state_uni,https://dupanthers.com/sports/mens-rugby/schedule/2022-23
+Add,D1A-2023-03-18-arkansas_state_uni-davenport_uni,2023-03-18,2023,Mid-South,arkansas_state_uni,14,17,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2022-23
+Add,D1A-2023-03-25-life_uni-davenport_uni,2023-03-25,2023,Mid-South,life_uni,26,17,davenport_uni,https://dupanthers.com/sports/mens-rugby/schedule/2022-23
