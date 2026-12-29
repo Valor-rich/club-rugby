@@ -42,7 +42,7 @@ function generate(d,read,listRoot) {
  function team(t,pro){
   const level=levels[t.rugby_category];
   const m=pro?t:(tm.get(key(t.team_id))||t),n=m.team_name||t.name,location=loc(m.city,m.state,m.country),member=recent.get(key(t.team_id)),cid=pro?family(t.competition_id):ck(member?.competition_id),c=pro?pc.get(cid):cc.get(cid),comp=c?.name||t.league||'',kind=pro?'Professional rugby team':t.rugby_category==='collegiate'?'Collegiate rugby team':'Rugby club';
-  const title=heading(n,kind,location),desc=[n+' is a '+kind.toLowerCase()+(location?' based in '+location:'')+'.',comp?'Competition: '+comp+(!pro&&member?.division?' ('+member.division+')':'')+'.':'',m.stadium?'Recorded ground: '+m.stadium+'.':'','Explore WCR rankings and recorded results.'].filter(Boolean).join(' ');
+  const title=heading(n,kind,location),desc=[n+' is a '+kind.toLowerCase()+(location?' based in '+location:'')+'.',comp?'Competition: '+comp+(!pro&&member?.division?' ('+(member.division==='D1'&&t.rugby_category==='club'&&['Australia','New Zealand'].includes(m.country)?'Premier':member.division)+')':'')+'.':'',m.stadium?'Recorded ground: '+m.stadium+'.':'','Explore WCR rankings and recorded results.'].filter(Boolean).join(' ');
   const path=pro?pp(t):cp(t),url=root+path,dir=level.teams,pre=pro?'':'../';
   const related=pro?[...new Set([...(d.professional.membership[t.team_id]||[]),cid])].filter(x=>pc.has(x)).map(x=>[pl(x),pc.get(x).name]):[...new Set(memberships.filter(x=>key(x.team_id)===key(t.team_id)).map(x=>ck(x.competition_id)))].filter(x=>cc.has(x)).map(x=>['../'+cl(x),cc.get(x).name]);
   const extra=pro?[]:ct.filter(x=>x!==t&&parent(x)===t).map(x=>[id(t.slug)+'.html?team='+encodeURIComponent(x.team_id),x.name]);

@@ -33,7 +33,7 @@ async function publish(out,read){
   assert(!out.has(file),file);
   out.set(file,'{"revision":"'+revision+'","kind":"'+kind+'","data":'+json+'}');
   html=html.replace(/(?=<link rel="canonical")/,'<link id="wcr-feed" rel="preload" as="fetch" crossorigin="anonymous" href="'+url+'">');
-  html=html.replace(/(assets\/(?:match-store|profile|league|levels)\.js)\?[^"]*/g,'$1?v=standings-1');
+  html=html.replace(/(assets\/(?:match-store|team-data|profile|league|levels)\.js)\?[^"]*/g,'$1?v=premier-1');
   if(team){
    const style='<style id="wcr-loading">#clubProfile [aria-busy="true"][data-wcr-seo]>strong~*{display:none}#clubProfile [aria-busy="true"][data-wcr-seo]::after{content:"";display:block;height:88px;margin-top:24px;border-radius:14px;background:linear-gradient(100deg,#09898912,#09898922,#09898912)}</style>';
    html=html.replace(/(?=<link rel="canonical")/,style);

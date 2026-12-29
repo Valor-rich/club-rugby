@@ -43,6 +43,9 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
   });
 }
   // Profiles keep their permanent URLs. Their generated HTML identifies the ladder.
+  // Keep canonical division codes intact for filtering, memberships and ratings.
+  const premierDivision=(code,record)=>code==='D1'&&record?.rugby_category==='club'&&['New Zealand','Australia'].includes(record.country);
+  const divisionFilterLabel=(code,label=code)=>code==='D1'?'D1/Premier':label;
   const pageCategory=()=>window.document?.body?.dataset.wcrCategory || 'club_collegiate';
   async function load(root='', {category=pageCategory(),includeMatches=true,includeHistory=false,includeUnratedMatches=false}={}) {
     const {summary,teams:baseTeams,matches,matchCount,seasonArchives}=await window.WCRMatchStore.view(root,{category,includeMatches,includeHistory,includeUnratedMatches});
@@ -88,7 +91,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
       return {...base, status:m.status||base.status||"", affiliations, home_union_id:usaClub?homeUnions.get(home.geographic_union):undefined, parent_team_id:m.parent_team_id || '', team_role:m.team_role || '', wcr_rating:base.global_rating==null?null:wcrRating(base.global_rating),
         name:m.team_name || base.name, league:competition?.competition_name || m.league_id,
         competition_name:competition?.competition_name || '',
-        competition_id:membership?.competition_id || '', division:membership?.division==='Provincial'?'Provincial qualifiers':membership?.division ? (/^D1A|^D1-AA/i.test(membership.division) ? membership.division : `Division ${String(membership.division).replace(/^D/i,'')}`) : '', division_code:membership?.division || '',
+        competition_id:membership?.competition_id || '', division:premierDivision(membership?.division,competition||m)?'Premier':membership?.division==='Provincial'?'Provincial qualifiers':membership?.division ? (/^D1A|^D1-AA/i.test(membership.division) ? membership.division : `Division ${String(membership.division).replace(/^D/i,'')}`) : '', division_code:membership?.division || '',
         club_type:m.club_type || competition?.club_type || "Traditional", governing_body:membership?.governing_body || competition?.governing_body || m.governing_body || "", institution:m.institution || "", nickname:m.nickname || "", conference:membership?.conference || competition?.conference || "", geographic_union:home.geographic_union || (usaClub?'':competition?.union) || '', local_area_union:m.local_area_union || home.local_area_union || '', regional_pro_team:m.regional_pro_team || '',
         logo:m.logo, city:m.city, state:m.state, country:m.country, stadium:m.stadium,
         primary_color:m.primary_color||'', secondary_color:m.secondary_color||'', text_color:m.text_color||'',
@@ -142,7 +145,7 @@ function clubProfileSelection(teams,slug,requestedId){
  const selected=group.teams.find(t=>key(t.team_id)===key(requestedId))||base;
  return {group,selected,path:clubProfilePath(group,selected),redirect:base!==group.club};
 }
-  window.XVN={inheritTeamLogos,clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
+  window.XVN={premierDivision,divisionFilterLabel,inheritTeamLogos,clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
 })();
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */

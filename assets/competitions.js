@@ -17,6 +17,7 @@ XVN.load('',{includeMatches:false}).then(data=>{
   const divisions=new Set(all.filter(m=>Number(m.season)===season).flatMap(m=>String(m.division||'').trim().split('/').map(d=>d.trim()).filter(Boolean)));
   const usa=c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical';
   const terms=[c.competition_name,c.country,c.city,c.union];
+  if(divisions.has('D1')&&XVN.premierDivision('D1',c))terms.push('Premier rugby');
   if(usa){
    const former={'mwru-mens-premiership':'Midwest Premiership MWRU MWRFU','pnw-rugby-premiership':'PNW Rugby Premiership PNWRFU','scrfu-socal-d1':'SoCal Championship','usa-club-true-south':'True South Geographical Union TSGU','usa-club-empire':'Empire Rugby Football Union','usa-club-mid-america':'Mid-America Rugby Football Union MARFU'};
    terms.push(c.region,c.description,former[c.competition_id]);
@@ -24,7 +25,7 @@ XVN.load('',{includeMatches:false}).then(data=>{
   }
   return {c,divisions,terms:terms.join(' ').toLowerCase().replaceAll('’',"'")};
  });
- const label=d=>/^D[0-9]+$/.test(d)?'Division '+d.slice(1):d==='D1A'?'Division 1A':d==='D1AA'?'Division 1AA':d;
+ const label=d=>d==='D1'?XVN.divisionFilterLabel(d):/^D[0-9]+$/.test(d)?'Division '+d.slice(1):d==='D1A'?'Division 1A':d==='D1AA'?'Division 1AA':d;
  function options(select,values,format){for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=format(v);select.append(o);}}
  options(countryFilter,[...new Set(competitions.map(c=>c.country).filter(Boolean))].sort(),v=>v);
  options(divisionFilter,[...new Set(entries.flatMap(e=>[...e.divisions]))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true})),label);
