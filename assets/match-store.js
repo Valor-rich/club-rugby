@@ -125,6 +125,30 @@
   const matches=db?db.records.filter(r=>belongs(r,category)&&(includeUnratedMatches||r.rating_eligible)).slice().sort(order):[];
   return {summary,teams,matches,seasonArchives:db?(db.archives||seasonArchives(db)):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
  }
- root.WCRMatchStore={formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
+ // The HTML pins an exact publication. A mixed Pages deployment must fall back.
+ async function profile(kind,fallback){
+  const link=typeof document!=='undefined'&&document.getElementById?.('wcr-feed');
+  if(!link)return fallback();
+  try{
+   const url=new URL(link.href);
+   const response=await fetch(url.href);
+   if(!response.ok)throw Error('Profile feed unavailable');
+   const {revision,kind:type,data}=await response.json();
+   if(type!==kind||revision!==url.searchParams.get('v')||!Array.isArray(data.teams))throw Error('Stale profile');
+   if(kind!=='proLeague'&&!Array.isArray(data.matches))throw Error('Missing results');
+   if(kind==='team'||kind==='league'){
+    const byTeam=rows=>new Map(rows.map(t=>[root.XVN.key(t.team_id),t]));
+    data.byId=byTeam(data.teams.concat(data.extra||[]));
+    data.metaById=byTeam(data.metaRows);
+    if(kind==='team')data.profileReference=id=>data.refs[id];
+    else data.competitionsById=new Map([[data.competition.competition_id,data.competition]]);
+   }
+   return data;
+  }catch(error){
+   console.warn('Using full WCR data:',error.message);
+   return fallback();
+  }
+ }
+ root.WCRMatchStore={profile,formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
  if(typeof module!=='undefined'&&module.exports)module.exports=root.WCRMatchStore;
 })(typeof window==='undefined'?globalThis:window);

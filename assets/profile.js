@@ -107,6 +107,21 @@ function chart(history,width=760,height=420){
  const dates=ticks.map(t=>`<text x="${t.x}" y="${height-8}" text-anchor="${t.anchor}" fill="currentColor" font-size="11">${t.year}</text>`).join('');
  return `<p class="small rating-chart-summary">${h.length} ${h.length===1?'match':'matches'} · Latest WCR rating ${vals.at(-1).toFixed(1)}/100</p><div class="rating-chart-plot"><svg class="chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Historical WCR rating out of 100">${grid}${line}${hits}${dates}</svg></div><p class="chart-note">One continuous post-match WCR rating across all eligible competitions, on a calendar-year axis. Hover along the line for the exact match date, competition and rating.</p>`;
 }
+function showChart(host,history){
+ const slot=host.querySelector('[data-history-slot]');
+ if(!slot)return;
+ const draw=()=>{
+  slot.innerHTML=chart(history);
+  slot.removeAttribute('aria-busy');
+  slot.style.minHeight='';
+  fitRatingChart(host,history);
+ };
+ if(typeof IntersectionObserver!=='function')return draw();
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(e=>e.isIntersecting)){observer.disconnect();draw();}
+ },{rootMargin:'300px'});
+ observer.observe(slot);
+}
 function fitRatingChart(host,history){
  const wrapper=host.querySelector('#club-rankings .rating-chart-plot');
  if(!wrapper)return;
@@ -217,19 +232,38 @@ function clubStory(team,club,matches){
  }
  return '<section id="club-story" class="club-story" aria-label="'+esc(label)+'"><div class="club-story-copy"><div class="club-story-kicker">'+esc(label)+'</div><h2>'+esc(title)+'</h2><p>'+esc(body)+'</p><div class="club-story-credit">'+(basis?'<span>'+esc(basis)+'</span>':'')+sources.map((url,i)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+(sources.length===1?'Explore the story':'Source '+(i+1))+' ↗</a>').join('')+'</div></div></section>';
 }
-function render(t,matches,group=null){const club=group?.club||t,multi=!!group&&group.teams.length>1;const clubLogo=assetPath(club.logo);const extremes=rankExtremes(t.rank_history);const records=profileRecords(matches);const host=document.getElementById('clubProfile');const rating=t.wcr_rating==null?null:Number(t.wcr_rating),played=Number(t.played)||0,won=Number(t.won)||0,drawn=Number(t.drawn)||0,lost=Number(t.lost)||0,win=played?Math.round(won/played*100):0;const logo=assetPath(t.logo);const matchRows=matches.map(m=>`<tr><td>${esc(window.WCRMatchStore.formatResultDate(m.date))}</td><td>${opponentLink(m)}${m.match_label?`<div class="small">${esc(m.match_label)}</div>`:m.match_type?`<div class="small">${esc(m.match_type.startsWith("AR_CUP_")?"AR Cup · "+m.match_type.slice(7).replaceAll("_"," ").toLowerCase()+" — not towards Gallaher Shield standings":m.match_type.replaceAll("_"," ").toLowerCase())}</div>`:""}</td><td>${scoreWithCrests(m.score,logo,assetPath(m.opponent_logo))}</td><td><strong>${esc(m.result)}</strong></td></tr>`).join('');const resultsTable=`<section id="club-results" class="section panel"><h2>Recent match history</h2><div class="table-wrap" style="box-shadow:none"><table style="min-width:500px"><thead><tr><th>Date</th><th>Opponent</th><th>Score</th><th>Result</th></tr></thead><tbody>${matchRows||'<tr><td colspan="4" class="empty">No match history available.</td></tr>'}</tbody></table></div></section>`;
+function laterResults(host,matches,rows){
+ if(matches.length<=15)return;
+ const body=host.querySelector('#club-results tbody');
+ if(!body)return;
+ const append=()=>body.insertAdjacentHTML('beforeend',rows(matches.slice(15)));
+ if(typeof IntersectionObserver!=='function')return append();
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(e=>e.isIntersecting)){observer.disconnect();append();}
+ },{rootMargin:'400px'});
+ observer.observe(body.lastElementChild);
+}
+function render(t,matches,group=null){const club=group?.club||t,multi=!!group&&group.teams.length>1;const clubLogo=assetPath(club.logo);const extremes=rankExtremes(t.rank_history);const records=profileRecords(matches);const host=document.getElementById('clubProfile');const rating=t.wcr_rating==null?null:Number(t.wcr_rating),played=Number(t.played)||0,won=Number(t.won)||0,drawn=Number(t.drawn)||0,lost=Number(t.lost)||0,win=played?Math.round(won/played*100):0;const logo=assetPath(t.logo);const matchRows=rows=>rows.map(m=>`<tr><td>${esc(window.WCRMatchStore.formatResultDate(m.date))}</td><td>${opponentLink(m)}${m.match_label?`<div class="small">${esc(m.match_label)}</div>`:m.match_type?`<div class="small">${esc(m.match_type.startsWith("AR_CUP_")?"AR Cup · "+m.match_type.slice(7).replaceAll("_"," ").toLowerCase()+" — not towards Gallaher Shield standings":m.match_type.replaceAll("_"," ").toLowerCase())}</div>`:""}</td><td>${scoreWithCrests(m.score,logo,assetPath(m.opponent_logo))}</td><td><strong>${esc(m.result)}</strong></td></tr>`).join('');const resultsTable=`<section id="club-results" class="section panel"><h2>Recent match history</h2><div class="table-wrap" style="box-shadow:none"><table style="min-width:500px"><thead><tr><th>Date</th><th>Opponent</th><th>Score</th><th>Result</th></tr></thead><tbody>${matchRows(matches.slice(0,15))||'<tr><td colspan="4" class="empty">No match history available.</td></tr>'}</tbody></table></div></section>`;
  if(['all-ireland-league-d1a','bucs-super-rugby'].includes(t.competition_id)&&!t.story_text&&!t.website&&!t.city){
   const division=t.competition_id==='bucs-super-rugby'&&t.division_code==='D1AA'?'Promotion play-off':t.division_code==='Provincial'?'Provincial qualifiers':t.division;
   host.innerHTML=`<section class="section club-profile-content"><h1>${esc(t.name)}</h1><p><a href="../leagues/${encodeURIComponent(t.competition_id)}.html?season=${encodeURIComponent(matches[0]?.season||'')}">${esc(t.league)}</a> · ${esc(division)}</p>${resultsTable}</section>`;
+  laterResults(host,matches,matchRows);
   return;
  }
  const wld=`${won}-${lost}-${drawn}`;const location=[t.city,t.state,t.country,t.league].filter(Boolean).join(' · ');const info=[['City',t.city],['State',t.state],['Country',t.country],['Home venue',t.stadium],['WCR ladder',ladderName(t)],['Institution',t.institution],['Nickname',t.nickname],['Governing body',t.governing_body],['Conference',t.conference],[t.status==='historical'?'Last recorded competitions':'Current competitions',(t.affiliations||[]).join(' · ')||t.league],[t.home_union_id?'Home union':'Union',t.geographic_union],['Local Area Union',t.local_area_union],['Regional professional team',t.regional_pro_team],['Division',t.division]].filter(([,v])=>String(v||'').trim()).map(([k,v])=>{
  const value=k==='Home union'?'<a href="../leagues/'+encodeURIComponent(t.home_union_id)+'.html">'+esc(v)+'</a>':esc(v);
  return `<span>${k}</span><strong>${value}</strong>`;
-}).join('');if(!host.querySelector('[data-wcr-seo]')||new URLSearchParams(window.location.search).has('team'))document.title=`${multi?club.name+(club===t?'':' — '+t.name):t.name} | World Club Rugby`;host.innerHTML=`<section class="section club-profile-content">${clubHero(club,t,group,location,clubLogo)}${clubProfileNav()}${teamSelector(group,t)}${profileStats(t,rating,records,extremes)}${t.lineageNotice||''}${clubStory(t,club,matches)}<p class="small">${t.level==='pro'?'Professional rankings are provisional. Historical ranks use calendar-year snapshots; the same Elo follows each team across all competitions. Records reflect available match coverage.':'Historical positions are calculated within WCR '+ladderName(t)+' at the end of each calendar year. Each team carries its rating across eligible competitions.'}</p><div class="profile-grid"><section id="club-rankings" class="panel"><h2>Historical WCR rating</h2>${chart(t.history)}</section><section id="club-information" class="panel"><h2>${multi?'Team information':'Club information'}</h2><div class="info-list">${foundedInfo(t,club)}${info}<span>Website</span><strong>${safeUrl(t.website)?`<a href="${esc(safeUrl(t.website))}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`:'<span class="placeholder">Not yet verified</span>'}</strong></div><h2 style="margin-top:22px">Official links</h2><div class="socials">${socials(t)}</div></section></div>${resultsTable}${clubLocation(t)}</section>`;applyClubTheme(host,club,clubLogo);fitRatingChart(host,t.history);}
+}).join('');if(!host.querySelector('[data-wcr-seo]')||new URLSearchParams(window.location.search).has('team'))document.title=`${multi?club.name+(club===t?'':' — '+t.name):t.name} | World Club Rugby`;host.innerHTML=`<section class="section club-profile-content">${clubHero(club,t,group,location,clubLogo)}${clubProfileNav()}${teamSelector(group,t)}${profileStats(t,rating,records,extremes)}${t.lineageNotice||''}${clubStory(t,club,matches)}<p class="small">${t.level==='pro'?'Professional rankings are provisional. Historical ranks use calendar-year snapshots; the same Elo follows each team across all competitions. Records reflect available match coverage.':'Historical positions are calculated within WCR '+ladderName(t)+' at the end of each calendar year. Each team carries its rating across eligible competitions.'}</p><div class="profile-grid"><section id="club-rankings" class="panel"><h2>Historical WCR rating</h2><div data-history-slot aria-busy="true" style="min-height:260px">Loading rating chart…</div></section><section id="club-information" class="panel"><h2>${multi?'Team information':'Club information'}</h2><div class="info-list">${foundedInfo(t,club)}${info}<span>Website</span><strong>${safeUrl(t.website)?`<a href="${esc(safeUrl(t.website))}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`:'<span class="placeholder">Not yet verified</span>'}</strong></div><h2 style="margin-top:22px">Official links</h2><div class="socials">${socials(t)}</div></section></div>${resultsTable}${clubLocation(t)}</section>`;applyClubTheme(host,club,clubLogo);showChart(host,t.history);laterResults(host,matches,matchRows);}
 const host=document.getElementById('clubProfile'),slug=host?.dataset.slug;
+function loadProfile(kind,fallback){
+ const summary=host?.querySelector('[data-wcr-seo]');
+ const busy=summary&&document.getElementById('wcr-feed');
+ if(busy)summary.setAttribute('aria-busy','true');
+ const pending=window.WCRMatchStore?.profile?window.WCRMatchStore.profile(kind,fallback):fallback();
+ return pending.finally(()=>{if(busy)summary.removeAttribute('aria-busy');});
+}
 if(host?.dataset.level==='pro'){
- WCRPro.load().then(data=>{
+ loadProfile('pro',()=>WCRPro.load()).then(data=>{
  const id=host.dataset.team||new URLSearchParams(location.search).get('team'),base=data.teams.find(t=>t.team_id===id);
  if(!base)throw Error('Professional club not found');
  if(!host.dataset.team&&WCRPro.routes()){location.replace(WCRPro.teamPath(id)+location.hash);return;}
@@ -242,7 +276,7 @@ if(host?.dataset.level==='pro'){
  const league=data.competitions.find(c=>c.competition_id===base.competition_id)?.name;
  render({...base,level:'pro',club_type:'Professional',league,wcr_rating:base.rank==null?null:WCRPro.rating(base.global_rating)},matches);
  }).catch(e=>{if(host.querySelector('[data-wcr-seo]'))host.insertAdjacentHTML('beforeend','<p class="empty">'+esc(e.message)+'</p>');else host.textContent=e.message;});
-}else XVN.load('../',{includeHistory:true}).then(data=>{
+}else loadProfile('team',()=>XVN.load('../',{includeHistory:true})).then(data=>{
  const requested=new URLSearchParams(window.location.search).get('team');
  const resolved=XVN.clubProfileSelection(data.teams,slug,requested);
  if(!resolved)throw Error('Club not found');

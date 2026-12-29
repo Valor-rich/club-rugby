@@ -57,11 +57,17 @@ function generate(d,read,listRoot) {
   if(/^https?:\/\//i.test(m.website||''))entity.sameAs=[m.website];
   return {title,desc,url,body:section(n,body),graph:[entity,breadcrumb(n,url,dir,level.label+' teams')]};
  }
+ const memberIds=new Map();
+ for(const m of memberships){
+  const id=ck(m.competition_id);
+  if(!memberIds.has(id))memberIds.set(id,new Set());
+  memberIds.get(id).add(key(m.team_id));
+ }
  function comp(c,pro){
   const level=levels[pro?'professional':c.rugby_category];
   const x=c.competition_id,n=c.name,region=pro?c.region:loc(c.city,c.state,c.country),cv=pro?d.professional.coverage[x]:null,url=root+(pro?pl(x):cl(x)),dir=level.competitions,pre=pro?'':'../';
   const title=heading(n,pro?'Professional rugby competition':'Rugby competition',region),desc=n+' rugby competition'+(region?' in '+region:'')+'. '+(pro?(cv?.matches?cv.matches+' recorded matches.':'Results coverage is not yet available.'):'Explore participating teams and recorded competition history.')+' WCR rankings, teams and results.';
-  const members=pro?pt.filter(t=>family(t.competition_id)===x||(d.professional.membership[t.team_id]||[]).includes(x)):ct.filter(t=>memberships.some(m=>key(m.team_id)===key(t.team_id)&&ck(m.competition_id)===x));
+  const members=pro?pt.filter(t=>family(t.competition_id)===x||(d.professional.membership[t.team_id]||[]).includes(x)):ct.filter(t=>memberIds.get(x)?.has(key(t.team_id)));
   const related=[...new Map(members.map(t=>pro?[pp(t),t.name]:['../'+cp(parent(t)),parent(t).name])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'en'));
   const body='<p>'+esc(desc)+'</p>'+(c.description?'<p>'+esc(c.description)+'</p>':'')+(related.length?'<h2>Recorded teams</h2>'+links(related):'')+'<p>'+link(pre+dir,'Browse competitions')+' · '+link(pre+level.results+'?competition='+encodeURIComponent(x),'Results')+'</p>';
   return {title,desc,url,body:section(n,body),graph:[{'@type':'CollectionPage',name:n,url,description:desc,about:{'@type':'Thing',name:n}},breadcrumb(n,url,dir,level.label+' competitions')]};
@@ -164,12 +170,13 @@ function generate(d,read,listRoot) {
  return {out,publicPaths,redirects};
 }
 
-if(require.main===module){
+async function main(){
  const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
  const base=path.resolve(__dirname,'..'),read=p=>{try{return fs.readFileSync(path.join(base,p),'utf8');}catch(e){if(e.code==='ENOENT')return null;throw e;}};
  const summary=JSON.parse(read('data/summary.json'));
  const rootFiles=fs.readdirSync(base);
  const result=generate(summary,read,rootFiles);
+ await require('./profile-feeds.cjs').publish(result.out,read);
  if(process.argv.includes('--verify')){
   for(const [p,s] of result.out)assert.equal(read(p),s,'SEO generator not idempotent: '+p);
   const xml=read('sitemap.xml'),urls=new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]));
@@ -182,4 +189,5 @@ if(require.main===module){
   console.log('Generated SEO for '+result.publicPaths.size+' public profiles/directories and '+result.redirects.size+' redirects');
  }
 }
+if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1;});
 module.exports={generate};
