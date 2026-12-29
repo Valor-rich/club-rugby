@@ -12,6 +12,17 @@ assert.deepEqual(store.unpack(store.pack(records)),records,'Lossless codec');
 for(const category of categories)assert.equal(summary.match_counts[category],eligible.filter(r=>r.rugby_category===category).length);
 assert.equal(new Set(summary.teams.map(t=>t.team_id)).size,summary.teams.length);
 assert.deepEqual(Object.keys(history.by_team).sort(),summary.teams.map(t=>t.team_id).sort());
+// Season ladders: a missing bonus must not become a zero, and finals never count.
+{
+ const game={season:2026,stage:'regular',home_team_id:'a',away_team_id:'b',home_score:30,away_score:12};
+ const table=store.seasonTables([game,{...game,stage:'final'},{...game,match_type:'Semi-final'},
+  {...game,stage:'promotion-relegation'},{...game,home_score:10,away_score:10}], 'test')[0];
+ assert.equal(table.complete,false);
+ assert.deepEqual(table.rows.map(t=>[t.p,t.w,t.d,t.l,t.diff,t.pts]),[[2,1,1,0,18,6],[2,0,1,1,-18,2]]);
+ const act=eligible.filter(m=>m.competition_id==='act-john-i-dent-cup'&&String(m.season)==='2026');
+ const ladder=store.seasonTables(act,'act-john-i-dent-cup',id=>id.toLowerCase())[0];
+ assert.deepEqual(ladder.rows.map(t=>[t.p,t.diff,t.bp,t.pts]),[[15,185,13,65],[15,90,14,54],[15,87,14,50],[15,19,19,47],[15,-78,18,38],[15,-303,10,14]]);
+}
 // Every eligible appearance, including professional cups, must update the same team balance.
 assert.equal(summary.rating_method,'unified-team-elo-v1');
 assert.equal(history.rating_method,'unified-team-elo-v1');

@@ -93,7 +93,13 @@ const leagueData=()=>XVN.load('../');
   history.className='table-wrap';
   history.innerHTML='<table><thead><tr><th>Date</th><th>Champion</th><th>Score</th><th>Runner-up</th><th>Venue</th></tr></thead><tbody>'+cells.join('')+'</tbody></table><p class="small">The 1987 final was tied 10–10 after 80 minutes. The unions did not sanction the 1997 match. The championship was not contested in 2012 or 2022.</p>';
  }
+ const store=window.WCRMatchStore;
+ const leagueGames=data.matches.filter(m=>XVN.competitionKey(m.competition_id||XVN.sourceLeagueIds[m.league_id])===id);
+ const ladders=store?.seasonTables?.(leagueGames,id,XVN.key)||[];
  function draw(season){
+  const choice=filtered?division.value:'';
+  store?.showTables?.(body,ladders.filter(t=>!choice||t.division===choice),season,seasonLabel(season),
+   key=>resultTeamLink(data,key,links),g=>g.pool||g.division,esc);
  const aucklandArchive=archives[season];const rows=members.filter(m=>String(m.season)===String(season)&&
   (!filtered||((!division.value||m.division===division.value)&&matchesSearch(m)))).sort((a,b)=>{const rank=m=>{const r=data.byId.get(XVN.key(m.team_id))?.rank;return r!=null&&Number.isFinite(Number(r))&&Number(r)>0?Number(r):Infinity;};return rank(a)-rank(b)||String(data.metaById.get(XVN.key(a.team_id))?.team_name||a.team_id).localeCompare(String(data.metaById.get(XVN.key(b.team_id))?.team_name||b.team_id));});
   if(interactive){

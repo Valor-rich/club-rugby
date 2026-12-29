@@ -33,7 +33,7 @@ async function publish(out,read){
   assert(!out.has(file),file);
   out.set(file,'{"revision":"'+revision+'","kind":"'+kind+'","data":'+json+'}');
   html=html.replace(/(?=<link rel="canonical")/,'<link id="wcr-feed" rel="preload" as="fetch" crossorigin="anonymous" href="'+url+'">');
-  html=html.replace(/(assets\/(?:match-store|profile|league|levels)\.js)\?[^"]*/g,'$1?v=profiles-1');
+  html=html.replace(/(assets\/(?:match-store|profile|league|levels)\.js)\?[^"]*/g,'$1?v=standings-1');
   if(team){
    const style='<style id="wcr-loading">#clubProfile [aria-busy="true"][data-wcr-seo]>strong~*{display:none}#clubProfile [aria-busy="true"][data-wcr-seo]::after{content:"";display:block;height:88px;margin-top:24px;border-radius:14px;background:linear-gradient(100deg,#09898912,#09898922,#09898912)}</style>';
    html=html.replace(/(?=<link rel="canonical")/,style);
@@ -75,7 +75,7 @@ async function publish(out,read){
    for(const k of [...ids])for(const t of family.get(k)||[])ids.add(x.key(t.team_id));
    const teams=d.teams.filter(t=>ids.has(x.key(t.team_id))).map(({history,rank_history,...t})=>t);
    const metaRows=d.metaRows.filter(t=>ids.has(x.key(t.team_id)));
-   add(path,'league',{teams,metaRows,competition:c,matches:matches.map(({competition_associations,source_values,...m})=>({...m,source_values:source_values?.extra_time?{extra_time:true}:undefined})),teamCompetitions,matchCompetitions,currentSeason:d.currentSeason,seasonArchives:auckland?d.seasonArchives:{}});
+   add(path,'league',{teams,metaRows,competition:c,matches:matches.map(({competition_associations,source_values,...m})=>({...m,source_values:source_values?{extra_time:source_values.extra_time,division:source_values.division}:undefined})),teamCompetitions,matchCompetitions,currentSeason:d.currentSeason,seasonArchives:auckland?d.seasonArchives:{}});
   }
  }
  const d=await pro.load(),index=indexMatches(d.matches,id=>id);
@@ -87,7 +87,8 @@ async function publish(out,read){
  for(const c of summary.competitions){
   const id=c.competition_id;
   const teams=summary.teams.filter(t=>pro.family(t.competition_id)===id||summary.membership?.[t.team_id]?.includes(id));
-  add('pro-league-'+id+'.html','proLeague',{...summary,teams,coverage:{[id]:summary.coverage[id]},membership:Object.fromEntries(teams.map(t=>[t.team_id,summary.membership[t.team_id]||[]]))});
+  const ladders=w.WCRMatchStore.seasonTables(d.matches.filter(m=>pro.family(m.competition_id)===id),id);
+  add('pro-league-'+id+'.html','proLeague',{...summary,teams,ladders,coverage:{[id]:summary.coverage[id]},membership:Object.fromEntries(teams.map(t=>[t.team_id,summary.membership[t.team_id]||[]]))});
  }
 }
 module.exports={publish};

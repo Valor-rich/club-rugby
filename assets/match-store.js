@@ -188,6 +188,64 @@
    return m.stage==='regular'?'Round robin':'—';
   };
  }
- root.WCRMatchStore={resultStages,profile,formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
+ // Regular-season records are independent of WCR ratings and championship bonuses.
+ function seasonTables(matches,competition,canonical=id=>id){
+  const stage=resultStages(matches),groups=new Map();
+  for(const m of matches){
+   if(m.rating_eligible===false||m.stage!=='regular'||stage(m)!=='Round robin'||
+      !Number.isInteger(m.home_score)||!Number.isInteger(m.away_score)||!m.home_team_id||!m.away_team_id)continue;
+   const season=String(m.season),act=competition==='act-john-i-dent-cup'&&season==='2026';
+   // The three lead-in finals are marked regular in the legacy ACT import.
+   if(competition==='act-john-i-dent-cup'&&((season==='2025'&&m.date_utc>='2025-08-16')||(act&&m.date_utc>='2026-08-15')))continue;
+   const pro=m.rugby_category==='professional';
+   const division=pro?'':String(m.level||'');
+   const pool=competition==='bucs-super-rugby'?m.source_values?.division||'':'';
+   const edition=pro?m.competition_id:'';
+   const key=JSON.stringify([season,division,pool,edition]);
+   if(!groups.has(key))groups.set(key,{season,division,pool,edition,act,stats:new Map()});
+   const g=groups.get(key);
+   for(const [side,other] of [['home','away'],['away','home']]){
+    const id=canonical(m[side+'_team_id']);
+    if(!g.stats.has(id))g.stats.set(id,{id,p:0,w:0,d:0,l:0,diff:0,bp:0});
+    const row=g.stats.get(id),margin=m[side+'_score']-m[other+'_score'],bonus=m[side+'_bonus_points'];
+    row.p++;row[margin>0?'w':margin<0?'l':'d']++;row.diff+=margin;
+    if(row.bp!==null)row.bp=Number.isInteger(bonus)&&bonus>=0?row.bp+bonus:null;
+   }
+  }
+  const tables=[];
+  for(const {season,division,pool,edition,act,stats} of groups.values()){
+   const rows=[...stats.values()];
+   // Season totals supplied with the 2026 John I Dent Cup ladder.
+   const supplied={tuggeranong_prem:13,queanbeyan_prem:14,canberra_royals_prem:14,gungahlin_prem:19,uni_north_prem:18,western_districts_prem:10};
+   if(act&&rows.length===6&&rows.every(t=>t.p===15&&Object.hasOwn(supplied,t.id)))
+    for(const t of rows)t.bp=supplied[t.id];
+   const complete=rows.every(t=>t.bp!==null);
+   for(const t of rows)t.pts=4*t.w+2*t.d+(complete?t.bp:0);
+   rows.sort((a,b)=>b.pts-a.pts||b.diff-a.diff||b.w-a.w||a.id.localeCompare(b.id));
+   tables.push({season,division,pool,edition,complete,rows});
+  }
+  return tables.sort((a,b)=>a.division.localeCompare(b.division,'en',{numeric:true})||a.pool.localeCompare(b.pool));
+ }
+ function showTables(body,tables,season,label,team,groupName,escape){
+  const wrap=body?.closest?.('.table-wrap');
+  if(!wrap||!root.document?.createElement)return;
+  let panel=root.document.getElementById('seasonLadder');
+  if(!panel){
+   panel=root.document.createElement('section');
+   panel.id='seasonLadder';panel.className='section';wrap.after(panel);
+  }
+  const selected=tables.filter(t=>t.season===String(season));
+  panel.hidden=!season||!selected.length;
+  panel.innerHTML=panel.hidden?'':'<h2>'+escape(label)+' regular-season ladder</h2>'+selected.map(g=>{
+   const title=groupName(g,selected);
+   const note=g.complete?'Includes recorded bonus points.':'Provisional · BP unavailable or incomplete. Points exclude bonuses.';
+   const header=['Pos','Team','P','W','D','L','+/−','BP','Pts'].map(v=>'<th scope="col">'+v+'</th>').join('');
+   const rows=g.rows.map((t,i)=>'<tr><td>'+(i+1)+'</td><td>'+team(t.id)+'</td>'+
+    [t.p,t.w,t.d,t.l,(t.diff>0?'+':'')+t.diff,g.complete?t.bp:'—'].map(n=>'<td>'+n+'</td>').join('')+
+    '<td><strong>'+t.pts+'</strong></td></tr>').join('');
+   return (title?'<h3>'+escape(title)+'</h3>':'')+'<p class="small">'+note+'</p><div class="table-wrap" tabindex="0" style="overflow-x:auto"><table aria-label="'+escape(label+' '+title+' standings')+'" style="min-width:620px;font-variant-numeric:tabular-nums"><thead><tr>'+header+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
+  }).join('')+'<p class="small">WCR calculation from recorded regular-season scores · Win 4, draw 2, loss 0. Ties sorted by points difference, then wins. Competition rules, deductions and incomplete records may affect official standings.</p>';
+ }
+ root.WCRMatchStore={seasonTables,showTables,resultStages,profile,formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
  if(typeof module!=='undefined'&&module.exports)module.exports=root.WCRMatchStore;
 })(typeof window==='undefined'?globalThis:window);
