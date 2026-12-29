@@ -48,7 +48,14 @@ XVN.load('../',{includeUnratedMatches:true}).then(data=>{
   group.value=labels.find(l=>l.startsWith(value+' ')&&labels.filter(x=>x.startsWith(value+' ')).length===1)||value||'';
   if(group.selectedIndex<0)group.selectedIndex=0;
  }
+ const crumbs=document.createElement('nav');
+ crumbs.setAttribute('aria-label','Breadcrumb');
+ crumbs.style.padding='18px 0';
+ document.querySelector('main').prepend(crumbs);
  function draw(){
+  const home='../collegiate-competitions.html';
+  const path=/^(CRAA|NCR) D[0-9]+A*$/.test(group.value)?'<a href="'+home+'?division=USA-'+encodeURIComponent(group.value.replace(' ','-'))+'">'+esc(group.value)+'</a> › ':'';
+  crumbs.innerHTML='<a href="'+home+'">Collegiate</a> › <a href="'+home+'?country=USA">USA</a> › '+path+esc(parent.parent_conference_name);
   nav.replaceChildren(...tabs.map(t=>{
    const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',String(tab===t));
    b.onclick=()=>{tab=t;draw();};return b;

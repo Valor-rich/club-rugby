@@ -336,3 +336,7 @@ For year-only sources, `date_precision: year` and `source_values.date` preserve 
 ## Auckland competitions · 29 December 2026
 
 Use `aru-gallaher-shield` for ARU Gallaher Shield Premier league fixtures, championship and parallel placing sections. Use `auckland-club-rugby` for Auckland Club Rugby lower grades, AR Cup, preseason and other AKL_KNOCKOUT events. Preserve each match ID. Dual memberships include Premier cup entrants, with the Shield membership first for Premier clubs. Both retain the same Auckland strength. Legacy 2025 and 2026 Premier games 46–53 are postseason for display and table calculation only. The season archive still groups historical annotations by year. Filter defaults by event when displaying each competition.
+
+### Collegiate division navigation · 30 December 2026
+
+Keep the collegiate-specific stylesheet and collegiate.js before competitions.js on collegiate-competitions.html. The default directory derives country, body and division from recorded memberships. Use ?view=all for the full directory and ?division=USA-CRAA-D1A for a division. Earlier conferences link to their last season. Keep BIG 10 overlaps for division browsing only. Northwest takes group and season, national brackets use hashes, and BUCS Premier and Finals are views of the existing profile. Preserve these links during static regeneration. No changes to ratings or canonical data.

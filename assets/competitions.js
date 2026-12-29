@@ -1,5 +1,5 @@
 const esc=s=>XVN.escape(s);
-XVN.load('',{includeMatches:false}).then(data=>{
+XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(data=>{
  const directory=document.getElementById('usa-xvs');
  if(directory&&typeof location!=='undefined'&&location.hash==='#usa-xvs')directory.open=true;
  const host=document.getElementById('competitionGrid');if(!host)return;
@@ -43,8 +43,10 @@ XVN.load('',{includeMatches:false}).then(data=>{
  function options(select,values,format){for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=format(v);select.append(o);}}
  options(countryFilter,[...new Set(competitions.map(c=>c.country).filter(Boolean))].sort(),v=>v);
  options(divisionFilter,[...new Set(entries.flatMap(e=>[...e.divisions]))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true})),label);
+ const browser=window.WCRDivisions?.({data,entries,memberships,host,status,draw,countryFilter,divisionFilter,affiliation});
  function draw(){
- const q=(document.getElementById('competitionSearch')?.value||'').toLowerCase();const filtered=entries.filter(({c,divisions,terms})=>(!q||terms.includes(q.replaceAll('’',"'")))&&(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value))&&(!affiliation?.value||memberships(c).some(m=>m.governing_body===affiliation.value&&(!divisionFilter.value||m.division===divisionFilter.value))||(!c.children&&c.governing_body===affiliation.value)));
+ if(browser?.())return;
+ const q=(document.getElementById('competitionSearch')?.value||'').trim().toLowerCase();const filtered=entries.filter(({c,divisions,terms})=>(!q||terms.includes(q.replaceAll('’',"'")))&&(!countryFilter.value||c.country===countryFilter.value)&&(!divisionFilter.value||divisions.has(divisionFilter.value))&&(!affiliation?.value||memberships(c).some(m=>m.governing_body===affiliation.value&&(!divisionFilter.value||m.division===divisionFilter.value))||(!c.children&&c.governing_body===affiliation.value)));
  status.textContent='Showing '+filtered.length+' of '+competitions.length+' competitions';
  host.innerHTML=filtered.map(({c},i)=>{
   const all=memberships(c); const season=Math.max(0,...all.map(m=>Number(m.season))); const members=all.filter(m=>Number(m.season)===season); const memberIds=new Set(members.map(m=>XVN.key(m.team_id)));

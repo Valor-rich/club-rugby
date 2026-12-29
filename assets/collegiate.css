@@ -1,0 +1,27 @@
+.col-tabs{display:flex;gap:6px;margin:20px 0}
+.col-tabs button{cursor:pointer;border:1px solid #ccd9df;border-radius:24px;background:white;color:#12334b;font:inherit;font-weight:700;padding:10px 18px}
+.col-tabs [aria-pressed=true]{background:#09263c;color:white}
+.col-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:16px;margin:14px 0 32px}
+.col-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px;border-top:4px solid var(--accent,#12857e);text-decoration:none;color:#0e2c42}
+.col-card:hover,.col-card:focus-visible{box-shadow:0 6px 22px #12334b26;border-color:#12857e}
+.col-card img{height:68px;width:100px;object-fit:contain;object-position:left}
+.col-card strong{font-size:1.3rem;line-height:1.18}
+.col-card b{margin-top:auto;color:#086b67}
+.col-card span{line-height:1.55;font-size:.91rem}
+.col-country{margin:32px 0 16px}
+.col-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px}
+.col-columns>section{min-width:0}
+.col-columns .card{overflow:auto;padding:12px}
+.col-columns table{min-width:0;width:100%}
+.col-columns td{white-space:normal;padding:12px 8px}
+.col-columns td:nth-child(2){font-weight:700}
+.col-hub nav{padding:20px 0}
+.col-hub .competition-map{height:390px;border-radius:16px;isolation:isolate}
+.col-hub h2{margin:28px 0 14px}
+.col-hub .competition-intro img{background:white;border-radius:16px;padding:14px;max-width:160px;object-fit:contain}
+.col-hub .competition-intro-content{max-width:680px}
+.col-badge{display:inline-flex;align-items:center;gap:10px;background:#08292f;color:white;padding:10px 17px;border-radius:12px}
+.col-badge span{font-weight:700;letter-spacing:.08em;font-size:13px;line-height:1.1}
+.col-badge strong{display:block;font-size:25px;letter-spacing:-.03em}
+.col-card .col-badge img,.col-hub .competition-intro .col-badge img{width:48px;height:48px;padding:0;background:transparent}
+.col-hub .competition-intro .col-badge{border:1px solid #ffffff66;transform:scale(1.35)}
