@@ -1,11 +1,20 @@
 team_id,rugby_category,league_id,league_rating,team_name,logo,primary_color,text_color,city,country,stadium,website,instagram,facebook,x,youtube,P,W,D,L,form,club_type,governing_body,institution,wcr_rating
-tuggeranong_prem,club,ACT John I Dent Cup,1840.156026717686,Tuggeranong Vikings,assets/logos/tuggeranong.png,,,Canberra,Australia,Viking Park,https://www.vikingsrugby.com.au/,https://www.instagram.com/vikingsrugby/,https://www.facebook.com/VRugby/,,,17,15,0,2,WWWWW,Traditional,,,87.63266930345654
-canberra_royals_prem,club,ACT John I Dent Cup,1639.274821678135,Canberra Royals,assets/logos/canberra_royals.png,,,Canberra,Australia,Phillip Enclosed Oval,https://www.royalsrugby.com.au/,,,,,18,11,0,7,LWWWL,Traditional,,,69.03444917532663
-queanbeyan_prem,club,ACT John I Dent Cup,1582.5889313163254,Queanbeyan Whites,assets/logos/queanbeyan.png,,,Queanbeyan,Australia,Campese Field: Taylor Park,https://queanbeyanwhitesrugby.com.au/contact,,https://www.facebook.com/whitesrugby/,,,17,10,0,7,WWLLL,Traditional,,,61.6665817681083
-uni_north_prem,club,ACT John I Dent Cup,1563.6903138109365,Uni-North Owls,assets/logos/uni_north_owls.png,,,Canberra,Australia,ANU North Oval,https://www.owlsrugby.com.au/,,,,,15,5,0,10,LLLWL,Traditional,,,59.06446392586617
-gungahlin_prem,club,ACT John I Dent Cup,1560.7599156763772,Gungahlin Eagles,assets/logos/gungahlin_eagles.png,,,Canberra,Australia,Nicholls Enclosed,https://www.gungahlineagles.com.au/,,,,,16,7,0,9,WLLWL,Traditional,,,58.65599094775374
-penrith_emus_prem,club,ACT John I Dent Cup,1490.6677410916038,Penrith Emus,,,,Penrith,Australia,Nepean Rugby Park,,,,,,2,0,0,2,LL,Traditional,,,48.65730287926802
-western_districts_prem,club,ACT John I Dent Cup,1366.5147002323663,Western Districts Lions,assets/logos/western_district.png,,,Canberra,Australia,Jamison Oval,https://www.westslions.com.au/,,,,,15,1,0,14,LLLLL,Traditional,,,31.68246374263849
+tuggeranong_prem,club,ACT John I Dent Cup,1859.0296631038218,Tuggeranong Vikings,assets/logos/tuggeranong.png,,,Canberra,Australia,Viking Park,https://www.vikingsrugby.com.au/,https://www.instagram.com/vikingsrugby/,https://www.facebook.com/VRugby/,,,17,15,0,2,WWWWW,Traditional,,,88.76282927815724
+act_northern_suburbs_prem,club,ACT John I Dent Cup,1703.6167023703729,Northern Suburbs,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,76.35265500468276
+act_anu_prem,club,ACT John I Dent Cup,1672.4802174086203,Australian National University,,,,Canberra,Australia,,,,,,,1,1,0,0,W,,,,72.96556006570273
+canberra_royals_prem,club,ACT John I Dent Cup,1658.109355271134,Canberra Royals,assets/logos/canberra_royals.png,,,Canberra,Australia,Phillip Enclosed Oval,https://www.royalsrugby.com.au/,,,,,18,11,0,7,LWWWL,Traditional,,,71.30309814890325
+act_rmc_a_prem,club,ACT John I Dent Cup,1645.9601475667657,Royal Military College A,,,,Canberra,Australia,,,,,,,1,1,0,0,W,,,,69.85103165288093
+act_rmc_prem,club,ACT John I Dent Cup,1608.9384280621175,Royal Military College,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,65.18316058308017
+queanbeyan_prem,club,ACT John I Dent Cup,1601.2551866746803,Queanbeyan Whites,assets/logos/queanbeyan.png,,,Queanbeyan,Australia,Campese Field: Taylor Park,https://queanbeyanwhitesrugby.com.au/contact,,https://www.facebook.com/whitesrugby/,,,17,10,0,7,WWLLL,Traditional,,,64.17279184072808
+uni_north_prem,club,ACT John I Dent Cup,1581.983670574832,Uni-North Owls,assets/logos/uni_north_owls.png,,,Canberra,Australia,ANU North Oval,https://www.owlsrugby.com.au/,,,,,15,5,0,10,LLLWL,Traditional,,,61.584186597817784
+gungahlin_prem,club,ACT John I Dent Cup,1579.1587724148274,Gungahlin Eagles,assets/logos/gungahlin_eagles.png,,,Canberra,Australia,Nicholls Enclosed,https://www.gungahlineagles.com.au/,,,,,16,7,0,9,WLLWL,Traditional,,,61.19875525940996
+act_navy_prem,club,ACT John I Dent Cup,1527.2976696325297,Navy,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,53.92038680024113
+act_forestry_schools_prem,club,ACT John I Dent Cup,1526.9624319627126,Forestry Schools,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,53.872435205247704
+act_eastern_suburbs_prem,club,ACT John I Dent Cup,1523.802549338385,Eastern Suburbs,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,53.420113092856795
+act_raaf_prem,club,ACT John I Dent Cup,1522.5687639797673,RAAF,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,53.243345673627104
+penrith_emus_prem,club,ACT John I Dent Cup,1498.4454399880537,Penrith Emus,,,,Penrith,Australia,Nepean Rugby Park,,,,,,2,0,0,2,LL,Traditional,,,49.776282323594096
+act_ainslie_prem,club,ACT John I Dent Cup,1475.953191879138,Ainslie,,,,Canberra,Australia,,,,,,,1,0,0,1,L,,,,46.544901400915386
+western_districts_prem,club,ACT John I Dent Cup,1385.3599525953878,Western Districts Lions,assets/logos/western_district.png,,,Canberra,Australia,Jamison Oval,https://www.westslions.com.au/,,,,,15,1,0,14,LLLLL,Traditional,,,34.07573219631866
 irl_st_marys_college_prem,club,All-Ireland League,1853.703368458534,St Mary's College RFC,assets/logos/st_marys_college_rfc.png,,,Dublin,Ireland,Templeville Road,https://stmaryscollegerfc.ie/,,,,,20,15,1,4,LLWWW,Traditional,IRFU,,88.45335322844603
 irl_clontarf_prem,club,All-Ireland League,1726.7465628179918,Clontarf FC,,,,Dublin,Ireland,Castle Avenue,https://www.clontarfrugby.com/,,,,,20,14,0,6,WLLWL,Traditional,IRFU,,78.67185890950144
 irl_lansdowne_prem,club,All-Ireland League,1671.5602179859704,Lansdowne FC,,,,Dublin,Ireland,Aviva Stadium Back Pitch,https://lansdownerugby.com/,,,,,19,11,0,8,WWWLL,Traditional,IRFU,,72.86096623669329
