@@ -38,6 +38,8 @@ def prepare_rating_matches(matches, meta, members):
     for i, row in matches.loc[mask].iterrows():
         division = row.level.strip().upper()
         cid = SOURCE_IDS.get(row.league_id.strip().replace("’", "'"))
+        # Keep the legacy Auckland rating pool names while validating the separate directory.
+        membership_cid = "auckland-club-rugby" if row.get("competition_id") == "auckland-club-rugby" else cid
         if not cid:
             raise ValueError(f"Unmapped Oceania lower-grade competition: {row.league_id}")
         if row.home_team_id == row.away_team_id:
@@ -58,7 +60,7 @@ def prepare_rating_matches(matches, meta, members):
                     raise ValueError(f"Flagship ID must be its own parent: {tid}")
             elif tid == parent or not re.fullmatch(re.escape(flagship.team_name) + r" D[0-9]+", team.team_name):
                 raise ValueError(f"Additional team must have its own ID and a division-suffixed name: {tid}")
-            if not knockout.at[i] and (str(row.season), tid, cid, division) not in memberships:
+            if not knockout.at[i] and (str(row.season), tid, membership_cid, division) not in memberships:
                 raise ValueError(f"Missing {row.season} {division} membership: {tid} / {cid}")
         if knockout.at[i]:
             # Early-season knockout grades can differ from regular-season grades.

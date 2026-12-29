@@ -67,10 +67,9 @@ async function publish(out,read){
    if(!out.get(path)?.includes('assets/league.js'))continue;
    const teamCompetitions=d.teamCompetitions.filter(m=>m.competition_id===id);
    const matchCompetitions=d.matchCompetitions.filter(m=>m.competition_id===id);
-   const assoc=new Set(matchCompetitions.map(m=>m.match_id)),auckland=id==='aru-gallaher-shield';
-   const matches=d.matches.filter(m=>m.competition_id===id||assoc.has(m.match_id)||
-    m.league_id===c.competition_name||x.competitionKey(x.sourceLeagueIds[m.league_id])===id||
-    (auckland&&(/^(AR_CUP_|AKL_KNOCKOUT_)/.test(m.match_type)||d.seasonArchives[m.season]?.stages?.[m.match_id])));
+   const assoc=new Set(matchCompetitions.map(m=>m.match_id)),auckland=id==='aru-gallaher-shield'||id==='auckland-club-rugby';
+   const matches=d.matches.filter(m=>m.competition_id===id||(!auckland&&(
+    assoc.has(m.match_id)||m.league_id===c.competition_name||x.competitionKey(x.sourceLeagueIds[m.league_id])===id)));
    const ids=new Set([...teamCompetitions.map(m=>m.team_id),...matches.flatMap(m=>[m.home_team_id,m.away_team_id])].map(x.key));
    for(const k of [...ids])for(const t of family.get(k)||[])ids.add(x.key(t.team_id));
    const teams=d.teams.filter(t=>ids.has(x.key(t.team_id))).map(({history,rank_history,...t})=>t);

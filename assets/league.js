@@ -8,7 +8,8 @@ const usaPage=!!document.getElementById('usaCompetition');
 const leagueData=()=>XVN.load('../');
 (window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
- const archives=id==='aru-gallaher-shield'?data.seasonArchives:{};
+ const shield=id==='aru-gallaher-shield',acr=id==='auckland-club-rugby';
+ const archives=shield||acr?data.seasonArchives||{}:{};
  const comp=data.competitionsById.get(id);if(!comp)throw Error('Competition not found in competitions_meta.csv');
  document.title=comp.competition_name+' | World Club Rugby';
  const heading=document.getElementById('competitionName');
@@ -19,7 +20,7 @@ const leagueData=()=>XVN.load('../');
  const map=document.getElementById('competitionMap');const interactive=map?.classList.contains('wcr-interactive-map'),includeCampus=map?.dataset.campusReferences==='true';if(map&&!interactive){const query=[comp.city,comp.country].filter(Boolean).join(', ');map.innerHTML='<iframe loading="lazy" title="Map of '+esc(query)+'" src="https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';} const facts=document.getElementById('competitionFacts');if(facts)facts.innerHTML=fields.filter(([,v])=>String(v||'').trim()).map(([k,v])=>'<div class="competition-fact"><span>'+esc(k)+'</span><strong>'+(k==='Official website'?v:esc(v))+'</strong></div>').join('');
  const bucs=id==='bucs-super-rugby';
  const splitSeason=bucs||id==='all-ireland-league-d1a';
- const gradeLabel=d=>XVN.premierDivision(d,comp)?'Premier':bucs&&d==='D1AA'?'Promotion play-off':bucs&&d==='D1A'?'Super Rugby':divisionLabel(d);
+ const gradeLabel=d=>acr&&d==='D1'?'Premier cups':XVN.premierDivision(d,comp)?'Premier':bucs&&d==='D1AA'?'Promotion play-off':bucs&&d==='D1A'?'Super Rugby':divisionLabel(d);
  const filtered=usaPage||splitSeason;
  const seasonLabel=s=>splitSeason?(Number(s)-1)+'–'+String(s).slice(-2):s;
  if(splitSeason){
@@ -28,7 +29,7 @@ const leagueData=()=>XVN.load('../');
   label.insertAdjacentHTML('afterend','<label>Division <select id="competitionDivision" class="select"></select></label><label>'+noun+' <input id="competitionSearch"  class="select" type="search" placeholder="Search '+noun.toLowerCase()+'s"></label>');
  }
  const seasons=[...new Set(data.teamCompetitions.filter(m=>m.competition_id===id).map(m=>String(m.season)))].sort((a,b)=>Number(b)-Number(a));
- const select=document.getElementById('competitionSeason');if(select){select.innerHTML=seasons.map(s=>'<option value="'+esc(s)+'">'+esc(seasonLabel(s))+' season</option>').join('');const requested=filtered&&window.location?.href?new URL(window.location.href).searchParams.get('season'):null;
+ const select=document.getElementById('competitionSeason');if(select){select.innerHTML=seasons.map(s=>'<option value="'+esc(s)+'">'+esc(seasonLabel(s))+' season</option>').join('');const requested=(filtered||shield||acr)&&window.location?.href?new URL(window.location.href).searchParams.get('season'):null;
  select.value=seasons.includes(requested)?requested:seasons[0]||"";}
  const division=document.getElementById('competitionDivision'),search=document.getElementById('competitionSearch');
  const members=data.teamCompetitions.filter(m=>m.competition_id===id);
@@ -94,6 +95,21 @@ const leagueData=()=>XVN.load('../');
   history.innerHTML='<table><thead><tr><th>Date</th><th>Champion</th><th>Score</th><th>Runner-up</th><th>Venue</th></tr></thead><tbody>'+cells.join('')+'</tbody></table><p class="small">The 1987 final was tied 10–10 after 80 minutes. The unions did not sanction the 1997 match. The championship was not contested in 2012 or 2022.</p>';
  }
  const store=window.WCRMatchStore;
+ if(shield||acr){
+  const guide=document.createElement('section');
+  guide.className='panel section';
+  guide.innerHTML=shield?
+   '<h2>How the Premier finals work</h2>'+
+   '<p>The round robin determines which trophy each club can contest. In a four-team section, the two semifinal winners meet in the final. Only the top section can win the Auckland Premier championship.</p>'+
+   '<p><strong>Gallaher Shield · 1st overall</strong><br>The winner of the top section is Auckland’s Premier champion.</p>'+
+   '<p><strong>Jubilee Trophy · 5th overall</strong><br>The second section plays for fifth place. Auckland Rugby introduced the trophy in 1933 to mark its 50th anniversary.</p>'+
+   '<p><strong>Portola Trophy · 9th overall</strong><br>The winner of the third section finishes ninth. First awarded in 1955, it was originally called the Portola Festival Trophy.</p>'+
+   '<p>Formats vary by season. In 2019, teams played in two pools before splitting into a top eight and a bottom eight. The fourth section played for the President’s Cup.</p>'+
+   '<a class="text-link" href="auckland-club-rugby.html">Auckland Club Rugby · AR Cup, preseason and lower divisions →</a>':
+   '<h2>Auckland competitions</h2><p>The AR Cup and preseason knockouts are separate from the Premier standings. Select a season below for recorded results and lower divisions.</p>'+
+   '<a class="text-link" href="aru-gallaher-shield.html">ARU Gallaher Shield · Premier standings and finals →</a>';
+  document.getElementById('competitionFacts')?.after(guide);
+ }
  const leagueGames=data.matches.filter(m=>XVN.competitionKey(m.competition_id||XVN.sourceLeagueIds[m.league_id])===id);
  const ladders=store?.seasonTables?.(leagueGames,id,XVN.key)||[];
  function draw(season){
@@ -147,29 +163,36 @@ const leagueData=()=>XVN.load('../');
    body.closest('.table-wrap').after(section);
    return;
   }
+  if(shield||acr){
+   const seasonRows=leagueGames.filter(m=>String(m.season)===String(season));
+   const defaults=(aucklandArchive?.defaults||[]).filter(m=>/^AKL_KNOCKOUT_/.test(m.match_type)===acr);
+   const games=[...new Map([...defaults,...seasonRows].map(m=>[m.match_id||[m.date_utc,m.home_team_id,m.away_team_id].join('/'),m])).values()]
+    .sort((a,b)=>b.date_utc.localeCompare(a.date_utc));
+   const section=document.createElement('section');
+   section.id='conferenceResults';section.className='section panel';
+   const stage=store.resultStages(games);
+   const group=m=>/^AR_CUP_/.test(m.match_type)?'AR Cup':/^AKL_KNOCKOUT_/.test(m.match_type)?'Preseason':shield?'Premier':'Lower division';
+   const event=m=>{
+    const trophy=(m.match_type||'').match(/(?:^|_)(JUBILEE|PORTOLA|PRESIDENTS|PLATE|BOWL|POLLARD|WAKA_NATHAN)(?:_|$)/)?.[1];
+    const names={JUBILEE:'Jubilee Trophy',PORTOLA:'Portola Trophy',PRESIDENTS:'President’s Cup',PLATE:'Plate',BOWL:'Bowl',POLLARD:'Pollard',WAKA_NATHAN:'Waka Nathan'};
+    const round=shield&&aucklandArchive?.rounds?.[m.match_id];
+    const pool=shield&&aucklandArchive?.pools?.[m.match_id];
+    const trophyRound=shield&&aucklandArchive?.trophy_rounds?.[m.match_id];
+    return [acr&&m.level,names[trophy],pool,trophyRound?'Trophy round '+trophyRound:round?'Round '+round:stage(m)].filter(Boolean).join(' · ');
+   };
+   const score=m=>m.home_outcome?m.home_outcome+' – '+m.away_outcome:Number.isInteger(m.home_score)?m.home_score+'–'+m.away_score:m.match_status||'Unscored';
+   section.innerHTML=(shield&&aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+
+    (shield?['Premier']:['Lower division','AR Cup','Preseason']).map(title=>{
+     const entries=games.filter(m=>group(m)===title);
+     if(!entries.length)return '';
+     return '<h2>'+title+' results</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Stage</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+
+      entries.map(m=>'<tr><td>'+esc(store.formatResultDate(m.date_utc))+'</td><td>'+esc(event(m))+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name))+'</td><td>'+esc(score(m))+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name))+'</td></tr>').join('')+'</tbody></table></div>';
+    }).join('')+(defaults.length?'<p class="small">LBD and WBD indicate a loss or win by default.</p>':'');
+   if(section.innerHTML)body.closest('table').parentElement.after(section);
+  }else{
   const isConference=type=>['CONFERENCE','CONFERENCE_PLAYOFF','CONFERENCE_FINAL'].includes(type);
   const assoc=new Set(data.matchCompetitions.filter(x=>x.competition_id===id&&isConference(x.match_type)).map(x=>x.match_id));
-  const fixtures=data.matches.filter(m=>String(m.season)===String(season)&&(assoc.has(m.match_id)||(isConference(m.match_type)&&(m.league_id===comp.competition_name||XVN.competitionKey(XVN.sourceLeagueIds[m.league_id])===id))));if(fixtures.length){const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';section.innerHTML='<h2>'+(id==='aru-gallaher-shield'&&!!aucklandArchive?'Premier · Gallaher Shield results':'Conference results')+'</h2>'+(aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+'<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+fixtures.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+(aucklandArchive?.rounds?.[m.match_id]?'<div class="small">Round '+esc(aucklandArchive.rounds[m.match_id])+(aucklandArchive.pools?.[m.match_id]?' · '+esc(aucklandArchive.pools[m.match_id]):'')+'</div>':'')+(aucklandArchive?.trophy_rounds?.[m.match_id]?'<div class="small">Trophy round '+esc(aucklandArchive.trophy_rounds[m.match_id])+' · '+esc(aucklandArchive.pools[m.match_id])+'</div>':'')+(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id])?'<div class="small">'+esc(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id]))+'</div>':'')+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}
-  document.getElementById('arCupResults')?.remove();
-  if(id==='aru-gallaher-shield'){const cup=data.matches.filter(m=>String(m.season)===String(season)&&String(m.match_type||'').startsWith('AR_CUP_'));if(cup.length){const section=document.createElement('section');section.id='arCupResults';section.className='section panel';section.innerHTML='<h2>AR Cup results</h2><p>Premier Elo matches — not towards Gallaher Shield standings.</p><div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th><th>Notes</th></tr></thead><tbody>'+cup.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td><td>AR Cup · '+esc(m.match_type.slice(7).replaceAll('_',' ').toLowerCase())+' — not towards Gallaher Shield standings</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}}
-  document.getElementById('aucklandPreseasonResults')?.remove();
-  if(id==='aru-gallaher-shield'){
-   const played=data.matches.filter(m=>String(m.season)===String(season)&&String(m.match_type||'').startsWith('AKL_KNOCKOUT_')&&(m.league_id==='ARU Gallaher Shield'||XVN.sourceLeagueIds[m.league_id]===id));
-   const defaults=(aucklandArchive?.defaults||[]).filter(m=>m.match_type.startsWith('AKL_KNOCKOUT_'));
-   const entries=[...played,...defaults].sort((a,b)=>String(a.date_utc).localeCompare(String(b.date_utc))||String(a.match_id).localeCompare(String(b.match_id)));
-   if(entries.length){
-    const label=m=>String(m.match_type).slice('AKL_KNOCKOUT_'.length).replace('WAKA_NATHAN','Waka Nathan').replace('POLLARD','Pollard').replace('PRESEASON','Preseason').replace('QUARTER_FINAL','quarterfinal').replace('SEMI_FINAL','semifinal').replaceAll('_',' ');
-    const section=document.createElement('section');
-    section.id='aucklandPreseasonResults';section.className='section panel';
-    section.innerHTML='<h2>Preseason knockout results</h2><p>Separate from Gallaher Shield league standings. LBD / WBD = loss / win by default; no numerical score recorded.</p><div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Event</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+entries.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'</td><td>'+esc(label(m))+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_outcome?m.home_outcome+' – '+m.away_outcome:m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';
-    (document.getElementById('conferenceResults')||body.closest('table').parentElement).after(section);
-   }
-  }
-  document.getElementById('aucklandTrophyResults')?.remove();
-  if(id==='aru-gallaher-shield'&&String(season)==='2022'){
-   const trophy=m=>/^(JUBILEE|PORTOLA|PRESIDENTS)_/.test(m.match_type||'')||['CONFERENCE_PLAYOFF','CONFERENCE_FINAL'].includes(m.match_type);
-   const games=[...data.matches.filter(m=>String(m.season)===String(season)&&aucklandArchive?.stages?.[m.match_id]&&trophy(m)),...(aucklandArchive?.defaults||[]).filter(trophy)].sort((a,b)=>String(a.date_utc).localeCompare(String(b.date_utc)));
-   if(games.length){const section=document.createElement('section');section.id='aucklandTrophyResults';section.className='section panel';const label=m=>m.match_type.startsWith('CONFERENCE')?'Gallaher Shield · '+(m.match_type==='CONFERENCE_FINAL'?'final':'semifinal'):m.match_type.replace('JUBILEE','Jubilee Trophy').replace('PORTOLA','Portola Trophy').replace('PRESIDENTS',"President's Cup").replace('_SEMI_FINAL',' · semifinal').replace('_FINAL',' · final');section.innerHTML='<h2>'+esc(String(season))+' trophy playoffs</h2><div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Event</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+games.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'</td><td>'+esc(label(m))+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_outcome?m.home_outcome+' – '+m.away_outcome:m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>'; (document.getElementById('conferenceResults')||body.closest('table').parentElement).after(section);}
+  const fixtures=data.matches.filter(m=>String(m.season)===String(season)&&(assoc.has(m.match_id)||(isConference(m.match_type)&&(m.league_id===comp.competition_name||XVN.competitionKey(XVN.sourceLeagueIds[m.league_id])===id))));if(fixtures.length){const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';section.innerHTML='<h2>'+'Conference results'+'</h2>'+(aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+'<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+fixtures.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+(aucklandArchive?.rounds?.[m.match_id]?'<div class="small">Round '+esc(aucklandArchive.rounds[m.match_id])+(aucklandArchive.pools?.[m.match_id]?' · '+esc(aucklandArchive.pools[m.match_id]):'')+'</div>':'')+(aucklandArchive?.trophy_rounds?.[m.match_id]?'<div class="small">Trophy round '+esc(aucklandArchive.trophy_rounds[m.match_id])+' · '+esc(aucklandArchive.pools[m.match_id])+'</div>':'')+(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id])?'<div class="small">'+esc(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id]))+'</div>':'')+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}
   }
   const note=document.getElementById('seasonNote');if(note)note.textContent='Showing '+rows.length+' team memberships for the '+season+' season.';
  }

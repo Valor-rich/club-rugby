@@ -168,6 +168,12 @@
    }
   }
   return m=>{
+   // The final nine fixtures in these legacy Auckland imports lack round labels.
+   // Keep this classification display-only so stored rating weights stay intact.
+   if(m.competition_id==='aru-gallaher-shield'&&/^AKL-D1-202[56]-00(4[6-9]|5[0-3])$/.test(m.match_id)){
+    const number=Number(m.match_id.slice(-2));
+    return number===51||number===52?'Semi-final':'Play-off';
+   }
    const type=String(m.match_type||'').replace(/_/g,' ');
    const round=String(m.source_round||'');
    const label=type+' '+round;
@@ -192,7 +198,7 @@
  function seasonTables(matches,competition,canonical=id=>id){
   const stage=resultStages(matches),groups=new Map();
   for(const m of matches){
-   if(m.rating_eligible===false||m.stage!=='regular'||stage(m)!=='Round robin'||
+   if((competition==='auckland-club-rugby'&&/^(AR_CUP_|AKL_KNOCKOUT_)/.test(m.match_type))||m.rating_eligible===false||m.stage!=='regular'||stage(m)!=='Round robin'||
       !Number.isInteger(m.home_score)||!Number.isInteger(m.away_score)||!m.home_team_id||!m.away_team_id)continue;
    const season=String(m.season),act=competition==='act-john-i-dent-cup'&&season==='2026';
    // The three lead-in finals are marked regular in the legacy ACT import.

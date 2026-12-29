@@ -17,6 +17,8 @@ XVN.load('',{includeMatches:false}).then(data=>{
   const divisions=new Set(all.filter(m=>Number(m.season)===season).flatMap(m=>String(m.division||'').trim().split('/').map(d=>d.trim()).filter(Boolean)));
   const usa=c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical';
   const terms=[c.competition_name,c.country,c.city,c.union];
+  // Cup participation alone is not membership of the Premier league.
+  if(c.competition_id==='auckland-club-rugby')divisions.delete('D1');
   if(divisions.has('D1')&&XVN.premierDivision('D1',c))terms.push('Premier rugby');
   if(usa){
    const former={'mwru-mens-premiership':'Midwest Premiership MWRU MWRFU','pnw-rugby-premiership':'PNW Rugby Premiership PNWRFU','scrfu-socal-d1':'SoCal Championship','usa-club-true-south':'True South Geographical Union TSGU','usa-club-empire':'Empire Rugby Football Union','usa-club-mid-america':'Mid-America Rugby Football Union MARFU'};
