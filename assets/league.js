@@ -58,6 +58,22 @@ const leagueData=()=>XVN.load('../');
  const australian=id==='australian-club-championship';
  const history=document.getElementById('competitionHistory');
  if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return '<div class="competition-history-item"><strong>'+esc(s)+'</strong> · '+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</div>';}).join('');}
+ if(id==='act-john-i-dent-cup' && history){
+  const finals=new Map(data.matches.filter(m=>m.competition_id===id && m.is_grand_final).map(m=>[String(m.season),m]));
+  const label=(m,side)=>{
+   const key=XVN.key(m[side+'_team_id']);
+   if(key==='gungahlin_prem' && m.season<=1995)return 'Daramalan Eagles';
+   return esc(m[side+'_team_name'] || data.metaById.get(key)?.team_name || key);
+  };
+  history.innerHTML=seasons.map(year=>{
+   const m=finals.get(year);
+   const start='<div class="competition-history-item"><strong>'+esc(year)+'</strong> · ';
+   if(!m)return start+'No final recorded</div>';
+   const [a,b]=m.home_score>=m.away_score?['home','away']:['away','home'];
+   const shared=m.home_score===m.away_score;
+   return start+(shared?'Shared title · ':'')+label(m,a)+' '+m[a+'_score']+'–'+m[b+'_score']+' '+label(m,b)+(year==='1951'?' (score disputed)':'')+'</div>';
+  }).join('');
+ }
  if(australian&&history){
   const finals=data.matches.filter(m=>m.competition_id===id).sort((a,b)=>b.season-a.season);
   const club=(m,side)=>{

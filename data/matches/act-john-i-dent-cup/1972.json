@@ -1,0 +1,3 @@
+[
+  {"match_id":"ACT-D1-1972-GF","date_utc":"1972-07-01","date_precision":"year","source_values":{"date":"1972"},"season":1972,"league_id":"ACT John I Dent Cup","level":"D1","home_team_id":"act_northern_suburbs_prem","away_team_id":"act_rmc_prem","home_team_name":"Northern Suburbs","away_team_name":"Royal Military College","home_score":17,"away_score":13,"venue_name":null,"city":null,"country":"Australia","is_neutral":true,"is_grand_final":true,"forfeit":"NONE","match_type":"","rugby_category":"club","competition_id":"act-john-i-dent-cup","rating_eligible":true,"match_status":"played","stage":"final","source_round":"Grand Final","source_url":"http://www.rugbyarchive.net/compseasons/154?Stagione=1972"}
+]

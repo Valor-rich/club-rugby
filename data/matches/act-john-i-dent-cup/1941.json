@@ -1,0 +1,3 @@
+[
+  {"match_id":"ACT-D1-1941-GF","date_utc":"1941-07-01","date_precision":"year","source_values":{"date":"1941"},"season":1941,"league_id":"ACT John I Dent Cup","level":"D1","home_team_id":"act_rmc_prem","away_team_id":"act_eastern_suburbs_prem","home_team_name":"Royal Military College","away_team_name":"Eastern Suburbs","home_score":6,"away_score":6,"venue_name":null,"city":null,"country":"Australia","is_neutral":true,"is_grand_final":true,"forfeit":"NONE","match_type":"","rugby_category":"club","competition_id":"act-john-i-dent-cup","rating_eligible":true,"match_status":"played","stage":"final","source_round":"Grand Final","source_url":"http://www.rugbyarchive.net/compseasons/154?Stagione=1941","source_note":"Shared premiership"}
+]
