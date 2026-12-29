@@ -8,6 +8,12 @@ const usaPage=!!document.getElementById('usaCompetition');
 const leagueData=()=>XVN.load('../');
 (window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
+ const parent=XVN.conferences?.find(p=>p.children.includes(id));
+ if(parent){
+  const query=new URLSearchParams(location.search);
+  query.set('body',data.competitionsById.get(id).governing_body);
+  return location.replace(parent.parent_conference_id+'.html?'+query+location.hash);
+ }
  const shield=id==='aru-gallaher-shield',acr=id==='auckland-club-rugby';
  const archives=shield||acr?data.seasonArchives||{}:{};
  const comp=data.competitionsById.get(id);if(!comp)throw Error('Competition not found in competitions_meta.csv');

@@ -51,7 +51,12 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     const {summary,teams:baseTeams,matches,matchCount,seasonArchives}=await window.WCRMatchStore.view(root,{category,includeMatches,includeHistory,includeUnratedMatches});
     const belongs=row=>window.WCRMatchStore.belongs(row,category);
     const metaRows=inheritTeamLogos(summary.metadata.teams.filter(belongs));
-    const sourceCompetitions=summary.metadata.competitions.filter(belongs);
+    const sourceCompetitions=summary.metadata.competitions.filter(belongs).map(c=>{
+      const parent=XVN.conferences.find(p=>p.children.includes(c.competition_id));
+      if(!parent)return c;
+      const {parent_conference_id,parent_conference_name,logo}=parent;
+      return {...c,parent_conference_id,parent_conference_name,logo};
+    });
     const teamIds=new Set(metaRows.map(t=>key(t.team_id)));
     const compIds=new Set(sourceCompetitions.map(c=>c.competition_id));
     const sourceMemberships=cleanMemberships(summary.metadata.memberships.filter(m=>teamIds.has(key(m.team_id))&&compIds.has(m.competition_id)));
@@ -162,3 +167,13 @@ function clubProfileSelection(teams,slug,requestedId){
  }
  root.WCRLogo={thumbnail,attrs};
 })(typeof window==='undefined'?globalThis:window);
+
+/* Presentation only. Never use a parent as a competitionKey or rating pool. */
+XVN.conferences=[{
+ parent_conference_id:'northwest-collegiate-rugby',
+ parent_conference_name:'Northwest Collegiate Rugby',
+ acronym:'NCRC',
+ logo:'assets/competitions/Northwest Collegiate Rugby.png',
+ children:['craa-d1aa-northwest','ncr-northwest'],
+ pathways:{'CRAA D1AA':'craa-d1a-national-championship','NCR D3':'ncr-xvs-nationals-d1'}
+}];
