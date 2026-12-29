@@ -96,7 +96,8 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
     card(profile(c),national(c)?body+' National Championships':c.competition_name,c.logo,c.format||body,'View competition',body),body);
   }
   browse.innerHTML=[...blocks].sort(([a],[b])=>a==='USA'?-1:b==='USA'?1:a.localeCompare(b)).map(([country,bodies])=>
-   '<h2 class="col-country">'+e(countryName(country))+'</h2>'+[...bodies].sort(([a],[b])=>a.localeCompare(b)).map(([body,cards])=>'<h3>'+e(body)+'</h3><div class="col-grid">'+cards.join('')+'</div>').join('')).join('')||'<p>No divisions match these filters.</p>';
+   '<h2 class="col-country">'+e(countryName(country))+'</h2><div class="col-bodies">'+[...bodies].sort(([a],[b])=>a.localeCompare(b)).map(([body,cards])=>
+    '<section class="'+(body==='Other competitions'?'col-other':'')+'"><h3>'+e(body)+'</h3><div class="col-grid">'+cards.join('')+'</div></section>').join('')+'</div>').join('')||'<p>No divisions match these filters.</p>';
   status.textContent=count+' competition links';
   return true;
  };

@@ -25,3 +25,9 @@
 .col-badge strong{display:block;font-size:25px;letter-spacing:-.03em}
 .col-card .col-badge img,.col-hub .competition-intro .col-badge img{width:48px;height:48px;padding:0;background:transparent}
 .col-hub .competition-intro .col-badge{border:1px solid #ffffff66;transform:scale(1.35)}
+.col-bodies{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 24px}
+.col-bodies>section{min-width:0}
+.col-bodies .col-other{grid-column:1/-1}
+.col-bodies .col-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
+.col-bodies h3{border-bottom:2px solid #c7dedd;padding-bottom:10px}
+.col-bodies .col-card{min-height:225px}
