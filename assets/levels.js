@@ -12,7 +12,7 @@ const teamCell=(t,pro,showCompetition=true)=>{const name=esc(t.name),inner=logo(
 const row=(t,pro)=>'<tr><td class="rank">'+esc(t.rank)+'</td><td>'+teamCell(t,pro)+'</td><td>'+Number(pro?WCRPro.rating(t.global_rating):t.wcr_rating).toFixed(1)+'</td></tr>';
 const pending=()=>Array.from({length:25},(_,i)=>'<tr class="pending"><td class="rank">'+(i+1)+'</td><td><span class="teamcell"><span class="badge">—</span>Awaiting rankings</span></td><td>—</td></tr>').join('');
 const empty=(n,s)=>'<tr><td colspan="'+n+'" class="empty">'+esc(s)+'</td></tr>';
-const options=(el,vals)=>{if(!el)return;for(const v of [...new Set(vals)].filter(Boolean).sort())el.add(new Option(v,v));};
+const options=(el,vals,compare)=>{if(!el)return;for(const v of [...new Set(vals)].filter(Boolean).sort(compare))el.add(new Option(v,v));};
 const value=id=>$(id)?.value||'';
 const match=(q,...v)=>v.join(' ').toLowerCase().includes(q.toLowerCase());
 const compName=(d,id)=>d.competitions.find(c=>c.competition_id===id)?.name||id;
@@ -74,7 +74,7 @@ function proPages(d){
  if(!$('proStatus'))return;
  const select=$('proCompetition'),selectable=$('proResultRows')?[...publicCompetitions(d),...d.competitions.filter(c=>c.profile_hidden)]:publicCompetitions(d);for(const c of selectable)select.add(new Option(c.name,c.competition_id));
  const chosen=new URLSearchParams(location.search).get('competition');if(chosen&&selectable.some(c=>c.competition_id===family(chosen)))select.value=family(chosen);
- options($('proCountry'),d.teams.map(t=>t.country));options($('proSeason'),(d.matches||[]).map(m=>String(m.season||m.date_utc.slice(0,4))));
+ options($('proCountry'),d.teams.map(t=>t.country));options($('proSeason'),(d.matches||[]).map(m=>String(m.season||m.date_utc.slice(0,4))),(a,b)=>b.localeCompare(a,'en',{numeric:true}));
  if($('proSeason'))$('proSeason').value=new URLSearchParams(location.search).get('season')||'';
  let resultPage=0;const PAGE=100;const prev=$('proPrev'),next=$('proNext');
  const draw=()=>{
