@@ -149,6 +149,45 @@
    return fallback();
   }
  }
- root.WCRMatchStore={profile,formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
+ // Display only. Some providers use "Final" for any completed score.
+ function resultStages(matches){
+  const semis=new Set(),brackets=new Map();
+  for(const m of matches){
+   if(m.competition_id!=='usa-club-xvs-nationals')continue;
+   const key=m.season+'|'+m.level;
+   if(!brackets.has(key))brackets.set(key,[]);
+   brackets.get(key).push(m);
+  }
+  for(const games of brackets.values()){
+   const finals=games.filter(m=>m.stage==='final'),playoffs=games.filter(m=>m.stage==='playoff');
+   if(finals.length!==1||playoffs.length>2)continue;
+   const f=finals[0];
+   for(const m of playoffs){
+    const winner=m.home_score>m.away_score?m.home_team_id:m.away_score>m.home_score?m.away_team_id:null;
+    if(winner&&m.date_utc<f.date_utc&&[f.home_team_id,f.away_team_id].includes(winner))semis.add(m);
+   }
+  }
+  return m=>{
+   const type=String(m.match_type||'').replace(/_/g,' ');
+   const round=String(m.source_round||'');
+   const label=type+' '+round;
+   if(m.stage==='promotion-relegation'||/\b(promotion|relegation|access match)\b/i.test(label))return 'Promotion/Relegation';
+   if(m.stage==='third-place'||/\b(third place|3rd place|3[-–]4 play)/i.test(label))return 'Third place';
+   if(/\b(placement|consolation|seventh place|fifth place)\b/i.test(label))return 'Placement';
+   if(/\b(quarter[ -]?finals?|qf)\b/i.test(label))return 'Quarter-final';
+   if(semis.has(m)||/\b(semi[ -]?finals?|sf)\b/i.test(label))return 'Semi-final';
+   if(/\bpreliminary final\b/i.test(label))return 'Preliminary final';
+   if(/\b(qualifying|elimination) final\b/i.test(label))return 'Play-off';
+   if(/\bround of (16|32|64)\b/i.test(label))return 'Round of '+label.match(/\bround of (16|32|64)\b/i)[1];
+   if(m.stage==='final'||m.is_grand_final===true||/\bfinal$/i.test(type)||/\bconference final\b/i.test(round))return 'Final';
+   if(m.stage==='bowl'||type==='BOWL')return 'Bowl';
+   if(/pre[ -]?season/i.test(type))return 'Pre-season';
+   if(m.stage==='playoff'||/play[ -]?off|knockout/i.test(type))return 'Play-off';
+   if(type==='NON CONFERENCE')return 'Non-conference';
+   if(type==='Queensland–Saitama Shield')return 'Shield';
+   return m.stage==='regular'?'Round robin':'—';
+  };
+ }
+ root.WCRMatchStore={resultStages,profile,formatResultDate,pack,unpack,validate,belongs,database,view,seasonArchives};
  if(typeof module!=='undefined'&&module.exports)module.exports=root.WCRMatchStore;
 })(typeof window==='undefined'?globalThis:window);
