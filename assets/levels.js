@@ -73,6 +73,22 @@ function proPages(d){
  select.addEventListener('change',drawProfile);drawProfile();
  }
  if(!$('proStatus'))return;
+ // Use the latest season per competition, including for clubs that changed leagues.
+ const rosters=new Map(),currentIds=new Set();
+ let historical=false;
+ if($('proClubGrid')){
+  for(const c of publicCompetitions(d)){
+   const seasons=d.coverage?.[c.competition_id]?.seasons||{};
+   const latest=Object.keys(seasons).sort((a,b)=>b.localeCompare(a,'en',{numeric:true}))[0];
+   if(!latest)continue;
+   const ids=new Set(seasons[latest].teams);
+   rosters.set(c.competition_id,{latest,ids});
+   for(const id of ids)currentIds.add(id);
+  }
+  for(const id of ['proCurrent','proHistorical']){
+   $(id)?.addEventListener('click',()=>{historical=id==='proHistorical';draw();});
+  }
+ }
  const select=$('proCompetition'),selectable=$('proResultRows')?[...publicCompetitions(d),...d.competitions.filter(c=>c.profile_hidden)]:publicCompetitions(d);for(const c of selectable)select.add(new Option(c.name,c.competition_id));
  const chosen=new URLSearchParams(location.search).get('competition');if(chosen&&selectable.some(c=>c.competition_id===family(chosen)))select.value=family(chosen);
  options($('proCountry'),d.teams.map(t=>t.country));options($('proSeason'),(d.matches||[]).map(m=>String(m.season||m.date_utc.slice(0,4))),(a,b)=>b.localeCompare(a,'en',{numeric:true}));
@@ -80,9 +96,24 @@ function proPages(d){
  let resultPage=0;const PAGE=100;const prev=$('proPrev'),next=$('proNext');
  const draw=()=>{
  const q=value('proSearch'),cid=value('proCompetition'),country=value('proCountry'),season=value('proSeason');
- const teams=( $('proRankRows')?ranked:d.teams.slice().sort((a,b)=>a.name.localeCompare(b.name))).filter(t=>(!cid||inCompetition(d,t,cid))&&(!country||t.country===country)&&match(q,t.name,t.city,t.state,t.country,compName(d,t.competition_id)));
+ let teams=( $('proRankRows')?ranked:d.teams.slice().sort((a,b)=>a.name.localeCompare(b.name))).filter(t=>(!cid||inCompetition(d,t,cid))&&(!country||t.country===country)&&match(q,t.name,t.city,t.state,t.country,compName(d,t.competition_id)));
  if($('proRankRows')){$('proRankRows').innerHTML=teams.map(t=>'<tr><td class="rank">'+esc(t.rank)+'</td><td>'+teamCell(t,true,false)+'</td><td>'+esc(compName(d,t.competition_id))+'</td><td>'+esc(t.country)+'</td>'+['played','won','drawn','lost','form'].map(k=>'<td>'+esc(t[k]??'—')+'</td>').join('')+'<td><strong>'+WCRPro.rating(t.global_rating).toFixed(1)+'</strong></td></tr>').join('')||empty(10,d.ranking_status==='pre-launch'?'Professional rankings coming soon — no calibrated rankings published.':'No matching professional teams.');$('proStatus').textContent=teams.length+' ranked teams · provisional';}
- if($('proClubGrid')){window.WCRProMap?.render($('proDirectoryMap'),teams,$('proDirectoryMapNote'),$('proDirectoryMapMissing'));$('proClubGrid').innerHTML=teams.map(t=>'<a class="card" href="'+WCRPro.teamPath(t.team_id)+'"><div class="teamcell">'+logo(t)+'<h3>'+esc(t.name)+'</h3></div><p>'+esc([t.city,t.state,t.country].filter(Boolean).join(', '))+'</p><p>'+esc(compName(d,t.competition_id))+'</p><p>'+esc(t.stadium||'Venue not recorded')+(t.status==='historical'?' · Historical team':'')+'</p><div class="eyebrow">'+(t.rank==null?'Not yet globally ranked':'#'+esc(t.rank)+' · '+WCRPro.rating(t.global_rating).toFixed(1)+' WCR rating')+'</div></a>').join('')||'<p class="empty">No professional teams available for this selection.</p>';$('proStatus').textContent=teams.length+' teams';}
+ if($('proClubGrid')){
+  const roster=rosters.get(cid);
+  if($('proCurrent')){
+   const active=roster?.ids||currentIds;
+   const current=[],past=[];
+   for(const team of teams)(active.has(team.team_id)?current:past).push(team);
+   $('proCurrentCount').textContent=current.length;
+   $('proHistoricalCount').textContent=past.length;
+   $('proCurrent').setAttribute('aria-pressed',String(!historical));
+   $('proHistorical').setAttribute('aria-pressed',String(historical));
+   teams=historical?past:current;
+  }
+  window.WCRProMap?.render($('proDirectoryMap'),teams,$('proDirectoryMapNote'),$('proDirectoryMapMissing'));$('proClubGrid').innerHTML=teams.map(t=>'<a class="card" href="'+WCRPro.teamPath(t.team_id)+'"><div class="teamcell">'+logo(t)+'<h3>'+esc(t.name)+'</h3></div><p>'+esc([t.city,t.state,t.country].filter(Boolean).join(', '))+'</p><p>'+esc(compName(d,t.competition_id))+'</p><p>'+esc(t.stadium||'Venue not recorded')+'</p><div class="eyebrow">'+(t.rank==null?'Not yet globally ranked':'#'+esc(t.rank)+' · '+WCRPro.rating(t.global_rating).toFixed(1)+' WCR rating')+'</div></a>').join('')||'<p class="empty">No professional teams available for this selection.</p>';$('proStatus').textContent=teams.length+(teams.length===1?' team':' teams')+' · '+
+   (roster?(historical?'Previous participants outside the ':'Participants in the ')+roster.latest+' season':
+    historical?'Absent from the latest season of every listed competition':'In the latest season of at least one listed competition');
+ }
  if($('proResultRows')){const logos=new Map(d.teams.map(t=>[t.team_id,t.logo]));const ms=d.matches.filter(m=>(!cid||sameCompetition(m.competition_id,cid))&&(!season||String(m.season||m.date_utc.slice(0,4))===season)&&match(q,labelTeam(d,m.home_team_id),labelTeam(d,m.away_team_id),m.home_team_source,m.away_team_source,m.venue_name,compName(d,m.competition_id))).sort((a,b)=>b.date_utc.localeCompare(a.date_utc));resultPage=Math.min(resultPage,Math.max(0,Math.ceil(ms.length/PAGE)-1));const start=resultPage*PAGE;$('proResultRows').innerHTML=ms.slice(start,start+PAGE).map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'</td><td>'+esc(compName(d,m.competition_id))+'</td><td class="result-stage">'+esc(stage(m))+'</td><td>'+resultTeamLink(m.home_team_id,m.home_team_source||labelTeam(d,m.home_team_id))+'</td><td>'+scoreWithCrests(m.home_score+' – '+m.away_score,logos.get(m.home_team_id),logos.get(m.away_team_id))+'</td><td>'+resultTeamLink(m.away_team_id,m.away_team_source||labelTeam(d,m.away_team_id))+'</td><td>'+esc(m.venue_name||'')+'</td></tr>').join('')||empty(7,'No professional matches recorded for this selection.');$('proStatus').textContent=ms.length?'Showing '+(start+1)+'–'+Math.min(start+PAGE,ms.length)+' of '+ms.length+' matches':'0 matches';if(prev)prev.disabled=resultPage===0;if(next)next.disabled=start+PAGE>=ms.length;}
  };
  if(prev)prev.onclick=()=>{resultPage--;draw();};if(next)next.onclick=()=>{resultPage++;draw();};
