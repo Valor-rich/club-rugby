@@ -153,4 +153,14 @@ XVN.load('../').then(async data=>{
   search.addEventListener('input',()=>draw(select.value));
  }
  select?.addEventListener('change',()=>{setDivisions();draw(select.value);});draw(select?.value||data.currentSeason);
+ // The static directory is a fallback. Keep it visible if rendering fails.
+ if(!usaPage && heading && comp.competition_name){
+  const fallback=document.querySelector?.('main > section[data-wcr-seo="true"]');
+  if(fallback){
+   fallback.hidden=true;
+   heading.setAttribute('aria-level','1');
+   const label=heading.closest('.competition-hero')?.previousElementSibling;
+   if(label?.classList.contains('eyebrow') && label.textContent.trim()==='World Club Rugby competition profile')label.hidden=true;
+  }
+ }
 }).catch(e=>{if(usaPage){document.getElementById('competitionMap').hidden=true;document.getElementById('competitionMapNote').textContent='Club grounds unavailable. See the recorded teams below.';}const b=document.getElementById('leagueRows');if(b)b.innerHTML='<tr><td colspan="5" class="empty">'+esc(e.message)+'</td></tr>';});
