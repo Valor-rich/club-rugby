@@ -11,12 +11,13 @@ const associations=new Map();
 for(const a of data.matchCompetitions){if(!associations.has(a.match_id))associations.set(a.match_id,new Set());associations.get(a.match_id).add(a.competition_id);}
 const usaIds=new Set(data.competitions.filter(c=>c.rugby_category==='club'&&c.country==='USA'&&c.status!=='historical').map(c=>c.competition_id));
 const showDivision=m=>['all-ireland-league-d1a','bucs-super-rugby'].includes(m.competition_id);
-const ids=m=>{const primary=usaIds.has(m.competition_id)||showDivision(m)?m.competition_id:XVN.competitionKey(XVN.sourceLeagueIds[m.league_id]||leagueCompetition[m.league_id]||data.sourceCompetitions.find(c=>c.competition_name===m.league_id)?.competition_id);const result=new Set(associations.get(m.match_id)||[]);if(primary)result.add(primary);if(!result.size)result.add('league:'+String(m.league_id||'Unclassified'));return result;};
+const ids=m=>{const primary=usaIds.has(m.competition_id)||showDivision(m)?m.competition_id:XVN.competitionKey(XVN.sourceLeagueIds[m.league_id]||leagueCompetition[m.league_id]||data.sourceCompetitions.find(c=>c.competition_name===m.league_id)?.competition_id);const result=new Set(associations.get(m.match_id)||[]);if(primary)result.add(primary);if(!result.size&&m.competition_id&&labels.has(XVN.competitionKey(m.competition_id)))result.add(XVN.competitionKey(m.competition_id));if(!result.size)result.add('league:'+String(m.league_id||'Unclassified'));return result;};
 for(const m of rows)for(const id of ids(m))if(!labels.has(id))labels.set(id,id.startsWith('league:')?id.slice(7):(data.competitionsById.get(id)?.competition_name||id));
 const countries=new Map(data.competitions.map(c=>[c.competition_id,String(c.country||'').trim()]));
 const optionLabels=[...labels].filter(([id])=>id!=='usa-collegiate-pending').map(([id,label])=>[id,[countries.get(id),label].filter(Boolean).join(' · ')]);
 for(const [id,label] of optionLabels.sort((a,b)=>a[1].localeCompare(b[1])))select.add(new Option(label,id));
-const requested=XVN.competitionKey(new URL(window.location.href).searchParams.get('competition'));
+const params=new URL(window.location.href).searchParams;
+const requested=XVN.competitionKey(params.get('competition'));
 if(optionLabels.some(([id])=>id===requested))select.value=requested;
 const search=document.getElementById('resultsSearch'), season=document.getElementById('resultsSeason'), division=document.getElementById('resultsDivision');
 // Keep mixed fixtures after the subdivisions of their highest division.
@@ -27,7 +28,12 @@ function divisionOrder(a,b){
 function addOptions(el,values,compare){
  if(el)for(const v of [...new Set(values)].filter(Boolean).sort(compare))el.add(new Option(v,v));
 }
-addOptions(season,rows.map(m=>String(m.season||'')),(a,b)=>b.localeCompare(a,'en',{numeric:true}));
+const requestedSeason=params.get('season');
+const availableSeasons=rows.map(m=>String(m.season||''));
+// Keep a recorded membership season selected even if it has no published scores.
+if(requestedSeason && select.value===requested && data.teamCompetitions?.some(m=>m.competition_id===requested && String(m.season)===requestedSeason))availableSeasons.push(requestedSeason);
+addOptions(season,availableSeasons,(a,b)=>b.localeCompare(a,'en',{numeric:true}));
+if(season && requestedSeason && availableSeasons.includes(requestedSeason))season.value=requestedSeason;
 addOptions(division,rows.map(m=>String(m.level||'')),divisionOrder);
 let page=0;const PAGE=100,prev=document.getElementById('clubPrev'),next=document.getElementById('clubNext');
 function render(){const selected=select.value;const q=(search?.value||'').toLowerCase();const visible=rows.filter(m=>(!selected||ids(m).has(selected))&&(!season?.value||String(m.season)===season.value)&&(!division?.value||String(m.level)===division.value||(showDivision(m)&&[m.home_source_division,m.away_source_division].includes(division.value)))&&(!q||[XVN.teamName(data,m.home_team_id),XVN.teamName(data,m.away_team_id),m.venue_name,m.league_id,...[...ids(m)].map(id=>labels.get(id))].join(' ').toLowerCase().includes(q)));page=Math.min(page,Math.max(0,Math.ceil(visible.length/PAGE)-1));const start=page*PAGE;count.textContent=visible.length?'Showing '+(start+1)+'–'+Math.min(start+PAGE,visible.length)+' of '+visible.length+' matches':'0 matches';if(prev)prev.disabled=page===0;if(next)next.disabled=start+PAGE>=visible.length;document.getElementById('resultsRows').innerHTML=visible.slice(start,start+PAGE).map(m=>{const date=window.WCRMatchStore.formatResultDate(m.date_precision==="year"?m.season:m.date_utc);return `<tr><td>${esc(date)}</td><td>${esc(selected?labels.get(selected):[...ids(m)].map(id=>labels.get(id)).join(' / '))}${showDivision(m)?`<div class="small">${esc([m.level,m.match_type==='Regular Season'?'':m.match_type].filter(Boolean).join(' · '))}</div>`:''}</td><td class="result-stage">${esc(stage(m))}</td><td>${profileById(m.home_team_id)}</td><td>${scoreWithCrests(`${Number(m.home_score)} – ${Number(m.away_score)}`,resultLogo(data,m.home_team_id),resultLogo(data,m.away_team_id))}</td><td>${profileById(m.away_team_id)}</td><td>${esc(m.venue_name||'')}${String(m.match_type||'').startsWith('AR_CUP_')?`<div class="small">AR Cup · ${esc(m.match_type.slice(7).replaceAll('_',' ').toLowerCase())} — not towards Gallaher Shield standings</div>`:''}</td></tr>`;}).join('')||'<tr><td colspan="7" class="empty">No recorded matches for this competition.</td></tr>';}

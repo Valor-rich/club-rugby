@@ -57,7 +57,10 @@ const leagueData=()=>XVN.load('../');
  }
  const australian=id==='australian-club-championship';
  const history=document.getElementById('competitionHistory');
- if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return '<div class="competition-history-item"><strong>'+esc(s)+'</strong> · '+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</div>';}).join('');}
+ const resultsPage=comp.rugby_category==='collegiate'?'collegiate-results.html':'club-results.html';
+ const resultsUrl=year=>'../'+resultsPage+'?competition='+encodeURIComponent(id)+'&amp;season='+encodeURIComponent(year);
+ const historyLink=year=>'<a class="competition-history-item" href="'+resultsUrl(year)+'" title="View '+esc(year)+' results"><strong>'+esc(year)+'</strong> · ';
+ if(history){history.innerHTML=seasons.map(s=>{const rows=data.teamCompetitions.filter(m=>m.competition_id===id&&String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return historyLink(s)+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</a>';}).join('');}
  if(id==='act-john-i-dent-cup' && history){
   const finals=new Map(data.matches.filter(m=>m.competition_id===id && m.is_grand_final).map(m=>[String(m.season),m]));
   const label=(m,side)=>{
@@ -67,11 +70,11 @@ const leagueData=()=>XVN.load('../');
   };
   history.innerHTML=seasons.map(year=>{
    const m=finals.get(year);
-   const start='<div class="competition-history-item"><strong>'+esc(year)+'</strong> · ';
-   if(!m)return start+'No final recorded</div>';
+   const start=historyLink(year);
+   if(!m)return start+'No final recorded</a>';
    const [a,b]=m.home_score>=m.away_score?['home','away']:['away','home'];
    const shared=m.home_score===m.away_score;
-   return start+(shared?'Shared title · ':'')+label(m,a)+' '+m[a+'_score']+'–'+m[b+'_score']+' '+label(m,b)+(year==='1951'?' (score disputed)':'')+'</div>';
+   return start+(shared?'Shared title · ':'')+label(m,a)+' '+m[a+'_score']+'–'+m[b+'_score']+' '+label(m,b)+(year==='1951'?' (score disputed)':'')+'</a>';
   }).join('');
  }
  if(australian&&history){
@@ -85,7 +88,7 @@ const leagueData=()=>XVN.load('../');
    const home=m.home_score>m.away_score;
    const date=m.date_precision==='year'?m.season:window.WCRMatchStore.formatResultDate(m.date_utc);
    const score=Math.max(m.home_score,m.away_score)+'–'+Math.min(m.home_score,m.away_score);
-   return '<tr><td>'+esc(date)+'</td><td><strong>'+club(m,home?'home':'away')+'</strong></td><td>'+score+(m.source_values?.extra_time?' (AET)':'')+'</td><td>'+club(m,home?'away':'home')+'</td><td>'+esc(m.venue_name)+'</td></tr>';
+   return '<tr><td><a class="text-link" href="'+resultsUrl(m.season)+'">'+esc(date)+'</a></td><td><strong>'+club(m,home?'home':'away')+'</strong></td><td>'+score+(m.source_values?.extra_time?' (AET)':'')+'</td><td>'+club(m,home?'away':'home')+'</td><td>'+esc(m.venue_name)+'</td></tr>';
   });
   history.className='table-wrap';
   history.innerHTML='<table><thead><tr><th>Date</th><th>Champion</th><th>Score</th><th>Runner-up</th><th>Venue</th></tr></thead><tbody>'+cells.join('')+'</tbody></table><p class="small">The 1987 final was tied 10–10 after 80 minutes. The unions did not sanction the 1997 match. The championship was not contested in 2012 or 2022.</p>';
