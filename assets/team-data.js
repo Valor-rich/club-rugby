@@ -44,7 +44,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
 }
   // Profiles keep their permanent URLs. Their generated HTML identifies the ladder.
   // Keep canonical division codes intact for filtering, memberships and ratings.
-  const premierDivision=(code,record)=>code==='D1'&&record?.rugby_category==='club'&&['New Zealand','Australia'].includes(record.country);
+  const premierDivision=(code,record)=>code==='D1'&&record?.rugby_category==='club'&&['New Zealand','Australia','Fiji'].includes(record.country);
   const divisionFilterLabel=(code,label=code)=>code==='D1'?'D1/Premier':label;
   const pageCategory=()=>window.document?.body?.dataset.wcrCategory || 'club_collegiate';
   async function load(root='', {category=pageCategory(),includeMatches=true,includeHistory=false,keepDivisions=false,includeUnratedMatches=false}={}) {
@@ -169,7 +169,7 @@ function clubProfileSelection(teams,slug,requestedId){
 })(typeof window==='undefined'?globalThis:window);
 
 /* Presentation only. Never use a parent as a competitionKey or rating pool. */
-XVN.conferences=[{
+window.XVN.conferences=[{
  parent_conference_id:'northwest-collegiate-rugby',
  parent_conference_name:'Northwest Collegiate Rugby',
  acronym:'NCRC',

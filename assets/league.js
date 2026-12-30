@@ -212,6 +212,19 @@ const leagueData=()=>XVN.load('../');
    body.closest('.table-wrap').after(section);
    return;
   }
+  if(id==='fiji-skipper-cup'){
+   const fixtures=leagueGames.filter(m=>String(m.season)===String(season)).sort((a,b)=>b.date_utc.localeCompare(a.date_utc)||a.match_id.localeCompare(b.match_id));
+   const final=fixtures.find(m=>m.is_grand_final);
+   if(final){
+    const winner=final.home_score>final.away_score?final.home_team_id:final.away_team_id;
+    document.getElementById('seasonNote').textContent=season+' champion · '+XVN.teamName(data,winner)+' · '+Math.max(final.home_score,final.away_score)+'–'+Math.min(final.home_score,final.away_score);
+   }
+   const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';
+   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+fixtures.length+' matches</span></div><div class="table-wrap"><table><thead><tr><th>Date</th><th>Stage</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+
+    fixtures.map(m=>'<tr><td>'+esc(store.formatResultDate(m.date_utc))+'</td><td>'+esc(m.source_round||store.resultStages(fixtures)(m))+'</td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.home_score+'–'+m.away_score)+'</strong></td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>').join('')+'</tbody></table></div><p class="small">Senior men’s results only. Some dates use the reported round weekend; official bonus points are not available for every match.</p>';
+   body.closest('.table-wrap').after(section);
+   return;
+  }
   if(shield||acr){
    const seasonRows=leagueGames.filter(m=>String(m.season)===String(season));
    const defaults=(aucklandArchive?.defaults||[]).filter(m=>/^AKL_KNOCKOUT_/.test(m.match_type)===acr);

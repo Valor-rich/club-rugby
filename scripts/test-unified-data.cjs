@@ -284,6 +284,23 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
  const {XVN,WCRPro}=sandbox.window;
  await require('./test-ncr-championship.cjs').run();
  await require('./test-usa-club.cjs').run();
+ const fiji=records.filter(m=>m.competition_id==='fiji-skipper-cup'&&String(m.season)==='2026');
+ const fijiRegular=fiji.filter(m=>m.stage==='regular');
+ const fijiTeams=new Set(summary.metadata.memberships.filter(m=>m.competition_id==='fiji-skipper-cup'&&String(m.season)==='2026').map(m=>m.team_id));
+ assert.equal(fijiTeams.size,12);assert.equal(fiji.length,73);assert.equal(fijiRegular.length,66);
+ assert.equal(new Set(fijiRegular.map(m=>[m.home_team_id,m.away_team_id].sort().join('|'))).size,66);
+ for(const round of Array.from({length:11},(_,i)=>'Round '+(i+1))){
+  const games=fijiRegular.filter(m=>m.source_round===round);
+  assert.equal(games.length,6);assert.equal(new Set(games.flatMap(m=>[m.home_team_id,m.away_team_id])).size,12);
+ }
+ const fijiTable=sandbox.window.WCRMatchStore.seasonTables(fiji,'fiji-skipper-cup');
+ assert.equal(fijiTable.length,1);assert.equal(fijiTable[0].rows.length,12);assert(fijiTable[0].rows.every(t=>t.p===11));
+ assert.equal(fijiTable[0].complete,false);
+ const fijiFinal=fiji.filter(m=>m.is_grand_final);assert.equal(fijiFinal.length,1);
+ assert.equal(fijiFinal[0].home_team_id,'nadroga_prem');assert.equal(fijiFinal[0].home_score,24);assert.equal(fijiFinal[0].away_score,22);
+ for(const id of fijiTeams)assert(summary.teams.some(t=>t.team_id===id&&t.rugby_category==='club'&&t.rank>0));
+ assert(XVN.premierDivision('D1',{rugby_category:'club',country:'Fiji'}));
+ assert(XVN.conferences.some(c=>c.parent_conference_id==='northwest-collegiate-rugby'));
  const inherited=XVN.inheritTeamLogos([
   {team_id:'first',team_role:'flagship',rugby_category:'club',country:'USA',logo:'first.png'},
   {team_id:'second',parent_team_id:'first',team_role:'additional',rugby_category:'club',country:'USA',logo:''},
