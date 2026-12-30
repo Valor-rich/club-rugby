@@ -8,10 +8,10 @@ const Option=function(text,value){this.text=text;this.value=value;};
 function page(XVN,api,id,query=''){
  const elements=new Map(),markers=[];
  function element(){
-  return {value:'',innerHTML:'',textContent:'',dataset:{},parentNode:{querySelector:()=>null},options:[],classList:{contains:c=>c==='wcr-interactive-map'},
+  return {children:[],setAttribute(k,v){this[k]=v;},value:'',innerHTML:'',textContent:'',dataset:{},parentNode:{querySelector:()=>null},options:[],classList:{contains:c=>c==='wcr-interactive-map'},
    addEventListener(type,fn){this[type]=fn;},replaceChildren(...options){this.options=options;},
-   closest(){return this;},after(e){elements.set(e.id,e);},remove(){elements.delete(this.id);},
-   add(e){this.options.push(e);},append(e){this.add(e);}};
+   closest(){return this;},after(e){e.insertedAfter=this;elements.set(e.id||e.className,e);},remove(){elements.delete(this.id);},
+   add(e){this.options.push(e);},append(e){this.children.push(e);this.add(e);}};
  }
  function get(k){
   if(!elements.has(k))elements.set(k,element());
@@ -24,7 +24,13 @@ function page(XVN,api,id,query=''){
   circleMarker:coords=>({coords,bindTooltip(){},bindPopup(s){this.popup=s;},addTo(){markers.push(this);}})
  };
  const window={WCRMatchStore:api,L,location:{href:'https://www.worldclubrugby.com/leagues/'+id+'.html'+query}};
- const sandbox={window,XVN,Option,URL,document:{getElementById:get,createElement:element},console};
+ window.history={replaceState(a,b,url){window.location.href=url.href;}};
+ const sandbox={window,XVN,Option,URL,URLSearchParams,location:window.location,WCRMatchStore:api,document:{head:element(),getElementById:get,createElement:element},console};
+ window.document=sandbox.document;
+ sandbox.document.getElementById=k=>['wcr-feed','seasonLadder','conferenceResults'].includes(k)?elements.get(k)||null:get(k);
+ vm.runInNewContext(read('assets/match-store.js'),sandbox);
+ sandbox.WCRMatchStore=window.WCRMatchStore;
+ Object.assign(window.WCRMatchStore,{view:api.view,database:api.database,profile:async(kind,fallback)=>fallback()});
  return {get,markers,window,run:file=>vm.runInNewContext(read('assets/'+file+'.js'),sandbox)};
 }
 
@@ -115,10 +121,15 @@ async function run(){
     p.window.L=saved;
    }
    if(id==='usa-club-texas'&&year==='2026'){
-    const select=p.get('competitionDivision');select.value='D4';select.change();
+    const tabs=p.get('club-grade-tabs').children;
+    const choose=grade=>tabs.find(b=>b.dataset.grade===grade).onclick();
+    choose('D4');
+    assert.equal(tabs.find(b=>b.dataset.grade==='D4')['aria-pressed'],'true');
+    assert.equal(p.get('seasonLadder').insertedAfter,p.get('leagueRows'));
+    assert.equal(p.get('conferenceResults').insertedAfter,p.get('seasonLadder'));
     assert.equal(counts(p.get('leagueRows').innerHTML),rows.filter(m=>m.division==='D4').length);
     assert(p.get('conferenceResults').innerHTML.includes('D4'));
-    select.value='';select.change();
+    choose('');
    }
    checked++;
   }
