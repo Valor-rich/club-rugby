@@ -1,10 +1,53 @@
 const esc=s=>XVN.escape(s);
-const resultTeamLink=(data,id,links)=>{const t=data.byId.get(XVN.key(id)),name=esc(XVN.teamName(data,id));const path=links?.get(XVN.key(id));if(path)return '<a href="'+esc(path)+'">'+name+'</a>';return t?.slug?'<a href="../clubs/'+encodeURIComponent(t.slug)+'.html">'+name+'</a>':name;};
+const resultTeamLink=(data,id,links,label)=>{const t=data.byId.get(XVN.key(id)),name=esc(label||XVN.teamName(data,id));const path=links?.get(XVN.key(id));if(path)return '<a href="'+esc(path)+'">'+name+'</a>';return t?.slug?'<a href="../clubs/'+encodeURIComponent(t.slug)+'.html">'+name+'</a>':name;};
 const smallLogoAttrs=src=>window.WCRLogo?.attrs(src)||'src="'+esc(src)+'" loading="lazy" decoding="async"';
 const initials=s=>String(s||'XV').trim().split(' ').filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
 const safeUrl=v=>{const s=String(v||'').trim();if(!s)return '';try{const u=new URL(s.startsWith('http://')||s.startsWith('https://')?s:'https://'+s);return ['http:','https:'].includes(u.protocol)?u.href:'';}catch{return '';}};
 const divisionLabel=v=>{if(v==='Provincial')return 'Provincial qualifiers';const n=String(v||'').replace(/^D/i,'');return n?'Division '+n:'—';};
 const usaPage=!!document.getElementById('usaCompetition');
+// RugbyArchive supplied aggregate ladders only. Preserve points and order independently of Elo.
+const shuteArchiveTables={
+ 2004:[
+  ["randwick_prem","Randwick",63,12,0,0,624,176,11],
+  ["eastwood_prem","Eastwood",51,9,0,3,465,244,11],
+  ["manly_prem","Manly",44,8,0,4,391,265,8],
+  ["canberra_vikings_prem","Canberra Vikings",42,7,0,5,415,260,10],
+  ["sydney_university_prem","Sydney University",42,7,0,5,420,278,10],
+  ["westharbour_prem","West Harbour",39,7,0,5,428,323,7],
+  ["warringah_prem","Warringah",39,7,0,5,341,259,7],
+  ["eastern_suburbs_prem","Eastern Suburbs",36,6,0,6,338,296,8],
+  ["northern_suburbs_prem","Northern Suburbs",27,4,0,8,268,426,7],
+  ["gordon_prem","Gordon",25,4,0,8,298,377,5],
+  ["two_blues_prem","Parramatta",24,4,0,8,261,477,4],
+  ["southern_districts_prem","Southern Districts",18,3,0,9,229,453,2],
+  ["penrith_emus_prem","Penrith",6,0,0,12,122,766,2]
+ ],
+ 2005:[
+  ["sydney_university_prem","Sydney University",57,11,0,1,470,193,9],
+  ["manly_prem","Manly",47,8,1,3,380,272,9],
+  ["eastwood_prem","Eastwood",47,8,0,4,458,313,11],
+  ["warringah_prem","Warringah",45,8,1,3,358,215,7],
+  ["eastern_suburbs_prem","Eastern Suburbs",45,8,1,3,339,308,7],
+  ["canberra_vikings_prem","Canberra Vikings",42,7,1,4,353,243,8],
+  ["randwick_prem","Randwick",41,7,0,5,318,305,9],
+  ["westharbour_prem","West Harbour",37,5,0,7,365,371,13],
+  ["two_blues_prem","Parramatta",29,5,0,7,248,344,5],
+  ["southern_districts_prem","Southern Districts",26,3,1,8,267,302,8],
+  ["northern_suburbs_prem","Northern Suburbs",17,2,1,9,239,445,3],
+  ["gordon_prem","Gordon",17,2,0,10,231,408,5],
+  ["penrith_emus_prem","Penrith",11,1,0,11,201,508,3]
+ ]
+};
+function showShuteArchive(panel,season,team){
+ const rows=shuteArchiveTables[season];
+ if(!panel||!rows)return;
+ panel.hidden=false;
+ panel.innerHTML='<h2>'+esc(season)+' regular-season ladder</h2><p class="small">RugbyArchive standings. Only finals series matches are available for individual results and ratings.</p>'+
+ '<div class="table-wrap" tabindex="0" style="overflow-x:auto"><table><thead><tr>'+
+ ['Pos','Club','Pts','P','W','D','L','F','A','+/−','TB','LB'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
+ rows.map(([key,name,pts,w,d,l,pf,pa,tb],i)=>'<tr><td>'+(i+1)+'</td><td>'+team(key,name)+'</td>'+
+ [pts,w+d+l,w,d,l,pf,pa,pf-pa,tb,0].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
 const leagueData=()=>XVN.load('../');
 (window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
@@ -161,6 +204,8 @@ const leagueData=()=>XVN.load('../');
   }
   store?.showTables?.(body,ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
+ if(id==='sru-shute-shield')showShuteArchive(document.getElementById('seasonLadder'),season,
+  (key,name)=>resultTeamLink(data,key,links,name));
  if(allegheny&&String(season)==='2026'){
   // Published totals include postseason games and one Division IV standings credit.
   const standings={
