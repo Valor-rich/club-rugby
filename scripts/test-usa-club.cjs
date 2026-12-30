@@ -23,7 +23,7 @@ function page(XVN,api,id,query=''){
   layerGroup:()=>({addTo(){return this;},clearLayers(){markers.length=0;}}),
   circleMarker:coords=>({coords,bindTooltip(){},bindPopup(s){this.popup=s;},addTo(){markers.push(this);}})
  };
- const window={WCRMatchStore:api,L,location:{href:'https://www.worldclubrugby.com/leagues/'+id+'.html'+query}};
+ const window={WCRMatchStore:api,L,location:new URL('https://www.worldclubrugby.com/leagues/'+id+'.html'+query)};
  window.history={replaceState(a,b,url){window.location.href=url.href;}};
  const sandbox={window,XVN,Option,URL,URLSearchParams,location:window.location,WCRMatchStore:api,document:{head:element(),getElementById:get,createElement:element},console};
  window.document=sandbox.document;
