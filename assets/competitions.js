@@ -13,6 +13,12 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
   const row=grouped.get(id);
   row.union=[row.union,c.governing_body].filter(Boolean).join(' & ');
  }
+ // One public Auckland card. Retain separate competition IDs in the results store.
+ const auckland=grouped.get('auckland-club-rugby');
+ if(auckland&&grouped.has('aru-gallaher-shield')){
+  grouped.delete('aru-gallaher-shield');
+  grouped.set(auckland.competition_id,{...auckland,children:[auckland.competition_id,'aru-gallaher-shield']});
+ }
  const affiliation=document.getElementById('affiliation');
  const memberships=c=>data.teamCompetitions.filter(m=>(c.children||[c.competition_id]).includes(m.competition_id));
  const byCountry=host.dataset.groupBy==='country';
@@ -34,8 +40,11 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
   const usa=c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical';
   const terms=[c.competition_name,c.country,c.city,c.union,c.acronym,c.governing_body,...divisions];
   if(c.competition_id==='sru-shute-shield')terms.push('Sydney Shute Shield');
-  // Cup participation alone is not membership of the Premier league.
-  if(c.competition_id==='auckland-club-rugby')divisions.delete('D1');
+  if(c.competition_id==='auckland-club-rugby'){
+   terms.push('ARU Gallaher Shield','AR Cup','Preseason');
+   if(!all.some(m=>+m.season===season&&m.competition_id==='aru-gallaher-shield'))divisions.delete('D1');
+  }
+  if(c.competition_id==='crfu-bascik-transport-cup')terms.push('Canterbury Metro Premier','Canterbury Country Premier');
   if(divisions.has('D1')&&XVN.premierDivision('D1',c))terms.push('Premier rugby');
   if(usa){
    const former={'mwru-mens-premiership':'Midwest Premiership MWRU MWRFU','pnw-rugby-premiership':'PNW Rugby Premiership PNWRFU','scrfu-socal-d1':'SoCal Championship','usa-club-true-south':'True South Geographical Union TSGU','usa-club-empire':'Empire Rugby Football Union','usa-club-mid-america':'Mid-America Rugby Football Union MARFU'};

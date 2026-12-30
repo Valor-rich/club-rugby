@@ -139,7 +139,7 @@ function generate(d,read,listRoot) {
    const level=levels[category];
    return [
     [level.teams,ct.filter(t=>t.rugby_category===category&&parent(t)===t).map(t=>[cp(t),t.name]),level.label+' teams'],
-    [level.competitions,[...cc.values()].filter(c=>c.rugby_category===category).map(c=>[cl(c.competition_id),c.name]),level.label+' competitions']
+    [level.competitions,[...cc.values()].filter(c=>c.rugby_category===category&&c.competition_id!=='aru-gallaher-shield').map(c=>[cl(c.competition_id),c.name]),level.label+' competitions']
    ];
   }),
   ['pro-clubs.html',pt.map(t=>[pp(t),t.name]),'Professional teams'],

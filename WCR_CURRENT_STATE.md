@@ -359,3 +359,9 @@ Keep sru-tooheys-new-cup separate from sru-shute-shield. The Cup was the late-se
 Canberra Kookaburras (1995–98) and Canberra Vikings share canberra_vikings_prem. NSW Premiership 1995–2000 uses the Sydney archive ID. Queensland 2001–03 uses the Hospital Cup ID. Cup 2004–05. Keep Australian Rugby Shield representative fixtures, ARC 2007 and NRC 2014–19 out of Club replay. Review ARC and NRC as national representative competitions separately before any rating import. Neither Tuggeranong nor the Brumbies inherit this record.
 
 [NSWRU 2006 report](https://doczz.net/doc/87633/nswru-annual-report-2006) · [2005 Shield](https://www.abc.net.au/news/2005-06-04/rats-clinch-maiden-shield-victory/1586132) · [Cup finals](https://en.wikipedia.org/wiki/Tooheys_New_Cup) · [Canberra history](https://en.wikipedia.org/wiki/Canberra_Vikings)
+
+### Club competition divisions · 31 December 2026
+
+Club profiles in assets/league.js build division tabs from grade codes in memberships and matches. Keep the season selector, club search, map and participating teams, with the regular-season ladder before results. Use ?division=D2&season=2026 for a selected grade. Keep canonical IDs and ratings separate from these display groups.
+
+The Auckland Club Rugby directory card includes aru-gallaher-shield (Premier Gallaher Shield) and auckland-club-rugby (lower divisions, AR_CUP_ events and AKL_KNOCKOUT_ preseason). The old Shield URL forwards to the Premier tab. The combined page uses the Club data loader for both sources. Canterbury's crfu-bascik-transport-cup page displays D1 as Canterbury Metro Premier. Country Premier has no imported data yet. For future Country records, distinguish D1 memberships by conference and games by league_id or source_values.division containing Country. Check the feeds retain these fields before publication. New numbered divisions under an existing competition appear automatically. No rating or source membership changes.
