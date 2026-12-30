@@ -10,7 +10,23 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
  const latest=rows=>Math.max(0,...rows.map(m=>+m.season));
  const countryName=c=>c==='USA'?'🇺🇸 United States':c==='United Kingdom'?'🇬🇧 United Kingdom':c;
  const profile=c=>'leagues/'+encodeURIComponent(c.competition_id)+'.html';
- const badge=g=>`<span class="col-badge"><img src="assets/wcr-collegiate.png" alt=""><span>${e(g.body)}<strong>${e(g.code)}</strong></span></span>`;
+ // Keep each division's artwork independent; NCR Division I uses the uploaded D1A filename.
+ const fallbackLogo='assets/wcr-collegiate.png';
+ const divisionLogos={
+  'CRAA D1A':'CRAA D1A.png',
+  'CRAA D1AA':'CRAA D1AA.png',
+  'CRAA D2':'CRAA D2.png',
+  'NCR D1':'NCR D1A.png',
+  'NCR D1AA':'NCR D1AA.png',
+  'NCR D2':'NCR D2.png',
+  'NCR D3':'NCR D3.png',
+  'NCR D4':'NCR D4.png'
+ };
+ const badge=g=>{
+  const logo=divisionLogos[g.body+' '+g.code];
+  const src=logo?'assets/competitions/'+encodeURIComponent(logo):fallbackLogo;
+  return `<span class="col-badge"><img src="${e(src)}" alt=""${logo?' onerror="this.onerror=null;this.src=\''+fallbackLogo+'\'"':''}><span>${e(g.body)}<strong>${e(g.code)}</strong></span></span>`;
+ };
  const card=(href,title,logo,info,action,body,division)=>`<a class="card col-card" style="--accent:${body==='NCR'?'#be384a':body==='CRAA'?'#146eaa':'#167969'}" href="${e(href)}">
  ${division?badge(division):logo?'<img src="'+e(logo)+'" alt="">':''}<strong>${e(title)}</strong><span>${e(info)}</span><b>${e(action)} →</b></a>`;
  for(const {c} of entries){
