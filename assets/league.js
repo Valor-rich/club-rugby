@@ -162,7 +162,8 @@ if(profileId==='aru-gallaher-shield'){
   if(canterbury){grades.add('D1');grades.add('Country');}
   const order=d=>d==='D1'?0:d==='Country'?1:cup(d)?3:2;
   const codes=[...grades].sort((a,b)=>order(a)-order(b)||a.localeCompare(b,'en',{numeric:true}));
-  if(!acr&&!canterbury&&codes.length>1)codes.unshift('');
+  // Ungraded memberships must remain visible even if only one named grade exists.
+  if(!acr&&!canterbury&&(codes.length>1||clubMembers.some(m=>!m.division)))codes.unshift('');
   active=codes.includes(requestedGrade)?requestedGrade:codes[0]||'';
   tabs=document.createElement('div');tabs.className='club-grade-tabs';
   tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Competition division');
