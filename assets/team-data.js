@@ -18,7 +18,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     const value = Number(elo);
     return Number.isFinite(value) ? 100 / (1 + Math.pow(10, (1500 - value) / 400)) : null;
   };
-  const aliases = {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','queanbeyan_prem':'queanbeyan_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'};
+  const aliases = {'canberra kookaburras':'canberra_vikings_prem','canberra_kookaburras_prem':'canberra_vikings_prem','two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','queanbeyan_prem':'queanbeyan_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'};
   const key = id => { const k=String(id ?? '').trim().toLowerCase(); return aliases[k] || k; };
   // Public lineage only: preserve original competition IDs, match facts and rating pools.
   const competitionAliases = {'ncr-xvs-nationals-d1aa':'ncr-xvs-nationals-d1','ncr-xvs-nationals-d2':'ncr-xvs-nationals-d1','ncr-xvs-nationals-d3':'ncr-xvs-nationals-d1','craa-d1aa-national-championship':'craa-d1a-national-championship','craa-d1aa-independent':'craa-d1a-independent','craa-florida-d2':'craa-d1aa-florida','craa-california-d1aa':'craa-d1a-california','craa-d1a-big-ten':'ncr-big-ten-d1','craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
