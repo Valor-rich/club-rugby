@@ -15,7 +15,11 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
  }
  const affiliation=document.getElementById('affiliation');
  const memberships=c=>data.teamCompetitions.filter(m=>(c.children||[c.competition_id]).includes(m.competition_id));
- const competitions=[...grouped.values()].sort((a,b)=>String(a.competition_name||'').localeCompare(String(b.competition_name||''),'en',{sensitivity:'base'}) || String(a.competition_id||'').localeCompare(String(b.competition_id||'')));
+ const byCountry=host.dataset.groupBy==='country';
+ const countryOf=c=>c.country||'International';
+ const competitions=[...grouped.values()].sort((a,b)=>
+  (byCountry && countryOf(a).localeCompare(countryOf(b),'en')) ||
+  String(a.competition_name||'').localeCompare(String(b.competition_name||''),'en',{sensitivity:'base'}) || String(a.competition_id||'').localeCompare(String(b.competition_id||'')));
  const heroCount=document.getElementById('heroCompetitionCount');
  if(heroCount)heroCount.textContent=competitions.length+' competitions';
  const clubCount=new Set(data.teamCompetitions.map(m=>m.team_id)).size;
@@ -29,6 +33,7 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
   const divisions=new Set(all.filter(m=>Number(m.season)===season).flatMap(m=>String(m.division||'').trim().split('/').map(d=>d.trim()).filter(Boolean)));
   const usa=c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical';
   const terms=[c.competition_name,c.country,c.city,c.union,c.acronym,c.governing_body,...divisions];
+  if(c.competition_id==='sru-shute-shield')terms.push('Sydney Shute Shield');
   // Cup participation alone is not membership of the Premier league.
   if(c.competition_id==='auckland-club-rugby')divisions.delete('D1');
   if(divisions.has('D1')&&XVN.premierDivision('D1',c))terms.push('Premier rugby');
@@ -54,7 +59,10 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
   const leading=ranked[0]?.name||'No ranked team yet';
   const logo=c.logo ? '<img class="competition-logo" src="'+esc(c.logo)+'" alt="'+esc(c.competition_name)+' logo" onerror="this.remove()">' : '';
   const union=c.union ? '<div class="competition-card-union">'+esc(c.union)+'</div>' : '';
-  return '<a class="card competition-feature-card" href="leagues/'+encodeURIComponent(c.competition_id)+'.html'+(c.children&&affiliation?.value?'?body='+encodeURIComponent(affiliation.value):'')+'"><div class="competition-card-top"><span class="competition-number">'+String(i+1).padStart(2,'0')+'</span><span class="competition-country">'+esc(c.country||'International')+'</span></div><div class="competition-card-main"><div class="competition-logo-area">'+logo+'</div><div class="competition-title-row"><div><h3>'+esc(c.competition_name)+'</h3>'+union+'</div></div><div class="competition-card-rule"></div><div class="competition-card-stats"><span><strong>'+memberIds.size+'</strong> teams</span><span><strong>'+(season||'—')+'</strong> season</span></div></div><div class="competition-card-bottom"><div><span class="competition-leading-label">CURRENT RANKING LEADER</span><strong>'+esc(leading)+'</strong></div><span class="competition-card-arrow" aria-hidden="true">↗</span></div></a>';
+  const heading=byCountry&&(!i||countryOf(filtered[i-1].c)!==countryOf(c))
+   ? '<h2 style="grid-column:1/-1;margin:1rem 0 0;padding-bottom:.5rem;border-bottom:2px solid #00bda9">'+esc(countryOf(c))+'</h2>'
+   : '';
+  return heading+'<a class="card competition-feature-card" href="leagues/'+encodeURIComponent(c.competition_id)+'.html'+(c.children&&affiliation?.value?'?body='+encodeURIComponent(affiliation.value):'')+'"><div class="competition-card-top"><span class="competition-number">'+String(i+1).padStart(2,'0')+'</span><span class="competition-country">'+esc(c.country||'International')+'</span></div><div class="competition-card-main"><div class="competition-logo-area">'+logo+'</div><div class="competition-title-row"><div><h3>'+esc(c.competition_name)+'</h3>'+union+'</div></div><div class="competition-card-rule"></div><div class="competition-card-stats"><span><strong>'+memberIds.size+'</strong> teams</span><span><strong>'+(season||'—')+'</strong> season</span></div></div><div class="competition-card-bottom"><div><span class="competition-leading-label">CURRENT RANKING LEADER</span><strong>'+esc(leading)+'</strong></div><span class="competition-card-arrow" aria-hidden="true">↗</span></div></a>';
  }).join('')||'<p class="empty">No competitions match these filters.</p>';
  }
  affiliation?.addEventListener('change',draw);
