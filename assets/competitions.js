@@ -21,7 +21,7 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
  }
  const affiliation=document.getElementById('affiliation');
  const memberships=c=>data.teamCompetitions.filter(m=>(c.children||[c.competition_id]).includes(m.competition_id));
- const byCountry=host.dataset.groupBy==='country';
+ const byCountry=host.dataset?.groupBy==='country';
  const countryOf=c=>c.country||'International';
  const competitions=[...grouped.values()].sort((a,b)=>
   (byCountry && countryOf(a).localeCompare(countryOf(b),'en')) ||
