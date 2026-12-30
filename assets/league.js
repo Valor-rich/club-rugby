@@ -143,6 +143,9 @@ const leagueData=()=>XVN.load('../');
    '<a class="text-link" href="aru-gallaher-shield.html">ARU Gallaher Shield · Premier standings and finals →</a>';
   document.getElementById('competitionFacts')?.after(guide);
  }
+ const allegheny=id==='ncr-allegheny-d2';
+ // League profiles normally omit unrated results. Include reported administrative scores here.
+ const conferenceMatches=allegheny?(await WCRMatchStore.view('../',{category:'collegiate',includeMatches:true,includeUnratedMatches:true})).matches.filter(m=>m.competition_id===id):data.matches;
  const leagueGames=data.matches.filter(m=>XVN.competitionKey(m.competition_id||XVN.sourceLeagueIds[m.league_id])===id);
  const ladders=store?.seasonTables?.(leagueGames,id,XVN.key)||[];
  function draw(season){
@@ -158,6 +161,43 @@ const leagueData=()=>XVN.load('../');
   }
   store?.showTables?.(body,ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
+ if(allegheny&&String(season)==='2026'){
+  // Published totals include postseason games and one Division IV standings credit.
+  const standings={
+ "D2": [
+  ["iup_uni",32,6,1,0,182,284,102],
+  ["dayton_uni",19,3,2,1,74,225,151],
+  ["ohio_university_uni",14,2,2,1,21,153,132],
+  ["kent_state_uni",10,2,4,0,-68,175,243],
+  ["west_virginia_uni",1,0,4,0,-164,53,217]
+ ],
+ "D3": [
+  ["slippery_rock_uni",30,6,0,0,298,352,54],
+  ["franciscan_uni",20,4,2,0,164,260,96],
+  ["xavier_uni",20,4,3,0,-96,173,269],
+  ["robert_morris_uni",16,3,4,0,-131,141,272],
+  ["hillsdale_uni",4,1,3,0,-121,36,157],
+  ["john_carroll_uni",1,0,5,0,-152,35,187]
+ ],
+ "D4": [
+  ["slippery_rock_xv2_uni",24,5,0,0,300,350,50],
+  ["cedarville_uni",22,4,1,0,152,218,66],
+  ["grove_city_uni",17,3,3,0,20,137,117],
+  ["geneva_uni",10,2,3,0,18,171,153],
+  ["suny_fredonia_uni",5,1,4,0,-327,33,360],
+  ["pitt_johnstown_uni",3,0,4,0,-142,43,185]
+ ]
+};
+  const panel=document.getElementById('seasonLadder');
+  if(panel){
+   panel.hidden=false;
+   panel.innerHTML='<h2>2026/27 conference standings</h2><p class="small">Includes postseason results. Non-standings games are excluded. Slippery Rock XV 2 received a 28–0 standings credit. Reported 28–0 scores are unrated pending confirmation.</p>'+
+    Object.entries(standings).filter(([d])=>fits(d)).map(([d,teams])=>
+     '<h3>'+esc(d)+'</h3><div class="table-wrap" style="overflow-x:auto"><table><thead><tr>'+
+     ['Pos','Team','Pts','W','L','T','PD','PS','PA'].map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+
+     teams.map(([key,...values],i)=>'<tr><td>'+(i+1)+'</td><td>'+resultTeamLink(data,key,links)+'</td>'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>').join('');
+  }
+ }
  const finalists=bucs&&choice==='Finals'?new Set(leagueGames.filter(m=>String(m.season)===season&&/quarter|semi|national championship/i.test(m.match_type)).flatMap(m=>[m.home_team_id,m.away_team_id])):null;
  const aucklandArchive=archives[season];const rows=members.filter(m=>String(m.season)===String(season)&&
   (!filtered||(fits(m.division)&&(!finalists||finalists.has(m.team_id))&&matchesSearch(m)))).sort((a,b)=>{const rank=m=>{const r=data.byId.get(XVN.key(m.team_id))?.rank;return r!=null&&Number.isFinite(Number(r))&&Number(r)>0?Number(r):Infinity;};return rank(a)-rank(b)||String(data.metaById.get(XVN.key(a.team_id))?.team_name||a.team_id).localeCompare(String(data.metaById.get(XVN.key(b.team_id))?.team_name||b.team_id));});
@@ -254,9 +294,9 @@ const leagueData=()=>XVN.load('../');
   }else{
   const isConference=type=>['CONFERENCE','CONFERENCE_PLAYOFF','CONFERENCE_FINAL'].includes(type);
   const assoc=new Set(data.matchCompetitions.filter(x=>x.competition_id===id&&isConference(x.match_type)).map(x=>x.match_id));
-  const fixtures=data.matches.filter(m=>String(m.season)===String(season)&&
-   (!college||(fits(m.level)&&(!search.value.trim()||rows.some(r=>[m.home_team_id,m.away_team_id].includes(r.team_id)))))&&
-   ((college&&XVN.competitionKey(m.competition_id)===id&&(/national|cup/.test(id)||isConference(m.match_type)))||assoc.has(m.match_id)||(isConference(m.match_type)&&(m.league_id===comp.competition_name||XVN.competitionKey(XVN.sourceLeagueIds[m.league_id])===id))));if(fixtures.length){const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';section.innerHTML='<h2>'+(/national|cup/.test(id)?'Results':'Conference results')+'</h2>'+(aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+'<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+fixtures.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+(aucklandArchive?.rounds?.[m.match_id]?'<div class="small">Round '+esc(aucklandArchive.rounds[m.match_id])+(aucklandArchive.pools?.[m.match_id]?' · '+esc(aucklandArchive.pools[m.match_id]):'')+'</div>':'')+(aucklandArchive?.trophy_rounds?.[m.match_id]?'<div class="small">Trophy round '+esc(aucklandArchive.trophy_rounds[m.match_id])+' · '+esc(aucklandArchive.pools[m.match_id])+'</div>':'')+(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id])?'<div class="small">'+esc(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id]))+'</div>':'')+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}
+  const fixtures=conferenceMatches.filter(m=>String(m.season)===String(season)&&
+   (!college||((fits(m.level)||(allegheny&&[m.home_source_division,m.away_source_division].some(fits)))&&(!search.value.trim()||rows.some(r=>[m.home_team_id,m.away_team_id].includes(r.team_id)))))&&
+   ((college&&XVN.competitionKey(m.competition_id)===id&&(allegheny||/national|cup/.test(id)||isConference(m.match_type)))||assoc.has(m.match_id)||(isConference(m.match_type)&&(m.league_id===comp.competition_name||XVN.competitionKey(XVN.sourceLeagueIds[m.league_id])===id))));if(fixtures.length){const section=document.createElement('section');section.id='conferenceResults';section.className='section panel';section.innerHTML='<h2>'+(/national|cup/.test(id)?'Results':'Conference results')+'</h2>'+(aucklandArchive?.status_note?'<p>'+esc(aucklandArchive.status_note)+'</p>':'')+'<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+fixtures.map(m=>'<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+(allegheny?'<div class="small">'+esc(m.source_round)+(m.rating_eligible?'':' · Unrated')+'</div>':'')+(aucklandArchive?.rounds?.[m.match_id]?'<div class="small">Round '+esc(aucklandArchive.rounds[m.match_id])+(aucklandArchive.pools?.[m.match_id]?' · '+esc(aucklandArchive.pools[m.match_id]):'')+'</div>':'')+(aucklandArchive?.trophy_rounds?.[m.match_id]?'<div class="small">Trophy round '+esc(aucklandArchive.trophy_rounds[m.match_id])+' · '+esc(aucklandArchive.pools[m.match_id])+'</div>':'')+(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id])?'<div class="small">'+esc(XVN.competitionHistoryLabel(XVN.sourceLeagueIds[m.league_id]))+'</div>':'')+'</td><td>'+(m.home_team_id?resultTeamLink(data,m.home_team_id):esc(m.home_name||'Unknown'))+'</td><td>'+esc(m.home_score+'–'+m.away_score)+'</td><td>'+(m.away_team_id?resultTeamLink(data,m.away_team_id):esc(m.away_name||'Unknown'))+'</td></tr>').join('')+'</tbody></table></div>';body.closest('table').parentElement.after(section);}
   }
   const note=document.getElementById('seasonNote');if(note)note.textContent='Showing '+rows.length+' team memberships for the '+seasonLabel(season)+' season.';
  }
