@@ -22,13 +22,13 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
   'NCR D3':'NCR D3.png',
   'NCR D4':'NCR D4.png'
  };
- const badge=g=>{
+ const divisionLogo=g=>{
   const logo=divisionLogos[g.body+' '+g.code];
-  const src=logo?'assets/competitions/'+encodeURIComponent(logo):fallbackLogo;
-  return `<span class="col-badge"><img src="${e(src)}" alt=""${logo?' onerror="this.onerror=null;this.src=\''+fallbackLogo+'\'"':''}><span>${e(g.body)}<strong>${e(g.code)}</strong></span></span>`;
+  return logo?'assets/competitions/'+encodeURIComponent(logo):fallbackLogo;
  };
+ const crest=(src,cls='col-logo')=>`<img class="${cls}" src="${e(src||fallbackLogo)}" alt=""${src&&src!==fallbackLogo?' onerror="this.onerror=null;this.src=\''+fallbackLogo+'\'"':''}>`;
  const card=(href,title,logo,info,action,body,division)=>`<a class="card col-card" style="--accent:${body==='NCR'?'#be384a':body==='CRAA'?'#146eaa':'#167969'}" href="${e(href)}">
- ${division?badge(division):logo?'<img src="'+e(logo)+'" alt="">':''}<strong>${e(title)}</strong><span>${e(info)}</span><b>${e(action)} →</b></a>`;
+ ${crest(division?divisionLogo(division):logo)}<strong>${e(title)}</strong><span>${e(info)}</span><b>${e(action)} →</b></a>`;
  for(const {c} of entries){
   const rows=memberships(c);
   if(event(c)||c.governing_body==='BUCS'||!rows.length){special.push({c,rows});continue;}
@@ -149,7 +149,7 @@ window.WCRDivisions=({data,entries,memberships,host,status,draw,countryFilter,di
   main.innerHTML=`<nav aria-label="Breadcrumb"><a href="${home}">Collegiate</a> › <a href="${home}?country=${encodeURIComponent(g.country)}">${e(g.country)}</a> › ${e(g.body+' '+g.code)}</nav>
    <section class="competition-intro"><div class="competition-intro-content"><div class="eyebrow">${season} · ${teams.size} teams</div><h1>${e(title(g))}</h1>
    <p>University XVs compete in regional conferences, with independent programmes listed separately where recorded. Select a conference for its season table, results and playoffs.</p></div>
-   <div class="competition-intro-art">${badge(g)}</div></section>
+   <div class="competition-intro-art">${crest(divisionLogo(g),'col-hero-logo')}</div></section>
    ${cup?'<h2>Road to nationals</h2><p>Conference results and postseason selections determine the field. Qualification rules vary by season. Follow the qualifying teams through the national knockout rounds.</p><a class="text-link" href="'+e(destination(cup.c,g,latest(cup.rows.filter(m=>m.division===g.code))))+'">'+e(g.body+' '+g.code)+' national championship →</a>':''}
    ${conferences(false)}
    <h2>University map</h2><div class="competition-map wcr-interactive-map" id="divisionMap"></div><p id="mapNote" class="small"></p><div id="missing"></div>

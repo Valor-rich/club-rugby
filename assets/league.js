@@ -64,6 +64,22 @@ const leagueData=()=>XVN.load('../');
  const heading=document.getElementById('competitionName');
  if(heading)heading.textContent=comp.competition_name; const conf=heading?.parentNode.querySelector('.eyebrow'); if(conf&&!usaPage)conf.textContent=[comp.city,comp.country].filter(Boolean).join(', ');
  const description=document.getElementById('competitionDescription');if(description){description.textContent=comp.description||'Competition information will be added soon.';if(['craa-d1a-california','craa-d1a-rocky-mountain'].includes(id)){const a=document.createElement('a');a.href='craa-d1a-pac.html';a.textContent=' Historical PAC Rugby archive';description.append(a);}}
+ // Collegiate competition profiles use the same standalone crest as their directory cards.
+ if(comp.rugby_category==='collegiate'&&heading){
+  const hero=heading.closest('.competition-hero');
+  if(hero){
+   const logo=document.createElement('img');
+   const path=String(comp.logo||'').trim().replace(/^(?:\.\/|\/)/,'');
+   const fallback='../assets/wcr-collegiate.png';
+   logo.className='collegiate-profile-crest';
+   logo.alt='';
+   logo.width=176;logo.height=176;
+   logo.onerror=()=>{logo.onerror=null;logo.src=fallback;};
+   logo.src=path?'../'+path:fallback;
+   hero.classList.add('collegiate-profile-hero');
+   hero.prepend(logo);
+  }
+ }
  const website=safeUrl(comp.website);
  const fields=[['Union',comp.union],['City',comp.city],['Region',comp.region],['State',comp.state],['Country',comp.country],['Format',comp.format],['Official website',website?'<a href="'+esc(website)+'" target="_blank" rel="noopener noreferrer">Visit website ↗</a>':'']];
  const map=document.getElementById('competitionMap');const interactive=map?.classList.contains('wcr-interactive-map'),includeCampus=map?.dataset.campusReferences==='true';const cityMap=interactive?document.getElementById('cityMap'):map;

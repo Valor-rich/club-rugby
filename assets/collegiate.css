@@ -4,7 +4,7 @@
 .col-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:16px;margin:14px 0 32px}
 .col-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px;border-top:4px solid var(--accent,#12857e);text-decoration:none;color:#0e2c42}
 .col-card:hover,.col-card:focus-visible{box-shadow:0 6px 22px #12334b26;border-color:#12857e}
-.col-card img{height:68px;width:100px;object-fit:contain;object-position:left}
+.col-card .col-logo{display:block;width:144px;height:144px;max-width:100%;object-fit:contain;object-position:left center;flex:none;padding:0;background:transparent}
 .col-card strong{font-size:1.3rem;line-height:1.18}
 .col-card b{margin-top:auto;color:#086b67}
 .col-card span{line-height:1.55;font-size:.91rem}
@@ -18,16 +18,15 @@
 .col-hub nav{padding:20px 0}
 .col-hub .competition-map{height:390px;border-radius:16px;isolation:isolate}
 .col-hub h2{margin:28px 0 14px}
-.col-hub .competition-intro img{background:white;border-radius:16px;padding:14px;max-width:160px;object-fit:contain}
+.col-hub .competition-intro .col-hero-logo{display:block;width:220px;height:220px;max-width:100%;object-fit:contain;background:#fff;border-radius:16px;padding:12px;box-shadow:0 8px 24px #041d2240}
 .col-hub .competition-intro-content{max-width:680px}
-.col-badge{display:inline-flex;align-items:center;gap:10px;background:#08292f;color:white;padding:10px 17px;border-radius:12px}
-.col-badge span{font-weight:700;letter-spacing:.08em;font-size:13px;line-height:1.1}
-.col-badge strong{display:block;font-size:25px;letter-spacing:-.03em}
-.col-card .col-badge img,.col-hub .competition-intro .col-badge img{width:48px;height:48px;padding:0;background:transparent}
-.col-hub .competition-intro .col-badge{border:1px solid #ffffff66;transform:scale(1.35)}
 .col-bodies{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 24px}
 .col-bodies>section{min-width:0}
 .col-bodies .col-other{grid-column:1/-1}
 .col-bodies .col-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
 .col-bodies h3{border-bottom:2px solid #c7dedd;padding-bottom:10px}
 .col-bodies .col-card{min-height:225px}
+
+/* Division crests stay visible on narrow screens, unlike the decorative directory art. */
+@media(max-width:850px){.col-hub .competition-intro-art{display:grid;height:auto;min-height:0;justify-items:start;margin-top:24px}.col-hub .competition-intro .col-hero-logo{width:164px;height:164px}}
+@media(max-width:540px){.col-card .col-logo{width:128px;height:128px}}

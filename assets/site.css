@@ -290,3 +290,8 @@
   .brand img[src*="wcr-horizontal"]{width:190px}
   .wrap .wcr-hero img[src*="wcr-shield"]{width:110px}
 }
+
+/* Standalone collegiate competition crests, independent of shared club profiles. */
+body[data-wcr-category="collegiate"] .competition-hero.collegiate-profile-hero{display:flow-root;min-height:224px}
+body[data-wcr-category="collegiate"] .competition-hero .collegiate-profile-crest{display:block;float:right;width:176px;height:176px;max-width:42%;object-fit:contain;padding:8px;background:#fff;border-radius:12px;margin:0 0 14px 24px}
+@media(max-width:600px){body[data-wcr-category="collegiate"] .competition-hero .collegiate-profile-crest{float:none;width:144px;height:144px;max-width:100%;margin:0 0 18px}body[data-wcr-category="collegiate"] .competition-hero.collegiate-profile-hero{min-height:0}}
