@@ -283,14 +283,42 @@ function showArchiveLadder(panel,season,team,tables=sydneyArchiveTables){
 }
 // Shared profiles need matches from both source competitions.
 const sydneyId='sru-shute-shield',tooheysId='sru-tooheys-new-cup';
-const leagueData=()=>XVN.load('../');
+const waId='rugbywa-premier-grade';
+// Published positions and bonus points include the union's administrative decisions.
+const waStandings2026=[
+ ["wa_cottesloe_prem","Cottesloe",65,15,14,0,1,525,327,198,7,1],
+ ["wa_palmyra_prem","Palmyra",52,15,11,0,4,621,449,172,6,2],
+ ["wa_wanneroo_prem","Wanneroo",44,15,9,0,6,481,397,84,4,4],
+ ["wa_nedlands_prem","Nedlands",42,15,8,0,7,576,437,139,6,4],
+ ["wa_uwa_prem","UWA",30,15,8,0,7,509,440,69,3,1],
+ ["wa_associates_prem","Associates",25,15,5,0,10,391,565,-174,2,3],
+ ["wa_wests_scarborough_prem","Wests Scarborough",32,14,7,0,7,394,390,4,2,2],
+ ["wa_southern_lions_prem","Southern Lions",25,14,5,1,8,345,440,-95,1,2],
+ ["wa_kalamunda_prem","Kalamunda",23,14,4,2,8,300,417,-117,1,2],
+ ["wa_joondalup_brothers_prem","Joondalup Brothers",22,14,4,1,9,363,543,-180,2,2],
+ ["wa_perth_bayswater_prem","Perth Bayswater",17,14,3,0,11,349,459,-110,0,5]
+];
+function showWaStandings(panel,team){
+ if(!panel)return;
+ panel.hidden=false;
+ panel.innerHTML='<h2>2026 regular-season ladders</h2>'+
+ ['A','B'].map((group,i)=>{
+  const rows=i?waStandings2026.slice(6):waStandings2026.slice(0,6);
+  return '<h3>Conference '+group+'</h3><div class="table-wrap" tabindex="0" style="overflow-x:auto"><table><thead><tr>'+
+   ['Pos','Club','Pts','P','W','D','L','F','A','+/−','TB','LB'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
+   rows.map(([key,name,...stats],j)=>'<tr><td>'+(j+1)+'</td><td>'+team(key,name)+'</td>'+stats.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ }).join('')+
+ '<p class="small">The top two in Conference A advanced to the semi-finals. Third and fourth in A and the top two in B reached the quarter-finals. Associates were relegated.</p>'+
+ '<p class="small">UWA lost six competition points. Wanneroo received a default win over Nedlands on 4 July after the 21–50 result was overturned. The published ladder totals differ by 10 points across the two conferences. WCR excludes the default from Elo.</p>';
+}
+const leagueData=()=>XVN.load('../',{includeUnratedMatches:profileId===waId});
 const profileId=document.getElementById('leagueRows')?.dataset.competition;
 if(profileId==='aru-gallaher-shield'){
  const target=new URL('auckland-club-rugby.html',location.href);
  target.search=location.search;target.hash=location.hash;target.searchParams.set('division','D1');
  location.replace(target.href);
 }else{
-(profileId!==sydneyId&&profileId!=='auckland-club-rugby'&&window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
+(profileId!==waId&&profileId!==sydneyId&&profileId!=='auckland-club-rugby'&&window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
  const parent=XVN.conferences?.find(p=>p.children.includes(id));
  if(parent){
@@ -531,6 +559,7 @@ if(profileId==='aru-gallaher-shield'){
     const ids=new Set(clubMembers.filter(m=>String(m.season)===year&&inGrade(m,choice)).map(m=>XVN.key(m.team_id)));
     const games=leagueGames.filter(m=>String(m.season)===year&&inGrade(m,choice));
     if(!ids.size)for(const game of games)for(const team of [game.home_team_id,game.away_team_id])if(team)ids.add(XVN.key(team));
+    if(id===waId&&year==='2026')return historyLink(year)+'Cottesloe 39–21 Wanneroo · '+ids.size+' clubs · '+games.length+' fixtures</a>';
     return historyLink(year)+ids.size+' clubs · '+games.length+' matches</a>';
    }).join('')||'<p>No recorded seasons.</p>';
   }
@@ -547,6 +576,7 @@ if(profileId==='aru-gallaher-shield'){
   }
   store?.showTables?.(body,club?visibleTables:ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
+ if(id===waId&&String(season)==='2026'&&(!choice||choice==='D1'))showWaStandings(document.getElementById('seasonLadder'),(key,name)=>resultTeamLink(data,key,links,name));
  if(selectedId()==='qpr-hospital-cup'&&queenslandArchiveTables[season])showArchiveLadder(document.getElementById('seasonLadder'),season,
   (key,name)=>resultTeamLink(data,key,links,name),queenslandArchiveTables);
  if((selectedId()===tooheysId&&Number(season)>=2002)||(sydney&&choice==='D1'&&String(season)==='2001'))showArchiveLadder(document.getElementById('seasonLadder'),season,
@@ -649,9 +679,9 @@ if(profileId==='aru-gallaher-shield'){
    const results=fixtures.map(m=>{
     const stage=club?(m.is_grand_final?'Final':m.source_round||m.round||stageFor(m)):m.is_grand_final?'Final':m.source_round||m.round||(splitSeason&&m.match_type!=='Regular Season'?m.match_type:'');
     const label=[bucs?gradeLabel(m.level):m.level==='UNVERIFIED'?'':m.level,stage].filter(Boolean).join(' · ');
-    return '<tr><td>'+esc(m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
+    return '<tr><td>'+esc(m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.match_status==='unscored-forfeit'&&id===waId?'Home win by default':m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
    }).join('');
-   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings</span></div>'+
+   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+(id===waId?fixtures.length+' fixtures · '+fixtures.filter(m=>m.rating_eligible).length+' rated':fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings')+'</span></div>'+
     (results?'<div class="table-wrap"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+results+'</tbody></table></div>':'<p class="small">No rated results for this selection.</p>');
    afterLadder(section);
    return;
