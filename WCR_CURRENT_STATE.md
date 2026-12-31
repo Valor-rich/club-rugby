@@ -389,3 +389,7 @@ The USA men's XVs directory follows the USA competition cards and is hidden when
 ## Queensland historical coverage
 
 The Queensland Hospital Cup profile displays 1946–2000 honours from https://en.wikipedia.org/wiki/Queensland_Premier_Rugby separately from replay. From 2001 the history table reads finals from match records. The 2001, 2002 and 2004 grand finals use the same source. The 2003 ladder and four finals come from the supplied bracket. All seven year-only matches use 1 July for ordering and follow the Queensland finals convention of neutral venues. The duplicate 2005 Premiership Trophy uploads supplied one schedule of 90 regular games and four finals. Keep Canberra Vikings and Gold Coast Breakers on their existing historical IDs.
+
+## Queensland archive extension
+
+The supplied QRU Premiership Trophy list adds scored finals for 1966, 1968 and 1975–2000. The 1979 draw precedes the replay by match ID and only the replay awards the title. The 2002 preliminary final is dated 15 September and the existing grand final now uses 23 September as supplied. Year-only records use 1 July for ordering. Finals follow the neutral convention. Ladders for 1998–2002 preserve published figures including Souths’ 14 points in 2002. Unscored playoff outcomes appear in season notes only. The North Brisbane ID covers the supplied Brisbane Barbarians, North Brisbane R.C. and Norths-QUT names and the Teachers-Norths era.
