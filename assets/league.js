@@ -252,11 +252,30 @@ const sydneyArchiveTables={
   ["penrith_emus_prem","Penrith",11,1,0,11,201,508,3]
  ]
 };
-function showSydneyArchive(panel,season,team){
- const rows=sydneyArchiveTables[season];
+const queenslandArchiveTables={"2006":[["sunnybank_prem","Sunnybank",76,16,0,2,613,268,12,0],
+  ["westbrisbane_prem","Wests Bulldogs",64,13,0,5,615,325,9,3],
+  ["brothersbrisbane_prem","Brothers",64,12,0,6,522,275,10,6],
+  ["southbrisbane_prem","Souths Rugby",62,12,0,6,553,355,12,2],
+  ["uqrfc_prem","University of Queensland",56,12,0,6,437,370,8,0],
+  ["gps_prem","GPS",53,10,0,8,441,333,9,4],
+  ["gold_coast_breakers_prem","Gold Coast Breakers",32,7,0,11,291,453,3,1],
+  ["eastbrisbane_prem","Easts Tigers",16,3,0,15,252,553,2,2],
+  ["northbrisbane_prem","Norths-QUT",16,2,1,15,325,646,2,4],
+  ["sunshine_coast_stingrays_prem","Sunshine Coast Stingrays",12,2,1,15,208,679,0,2]],"2007":[["gps_prem","GPS",73,14,0,4,669,324,14,3],
+  ["gold_coast_breakers_prem","Gold Coast Breakers",68,14,0,4,586,305,12,4],
+  ["sunnybank_prem","Sunnybank",67,13,1,4,615,312,11,2],
+  ["westbrisbane_prem","Wests Bulldogs",63,13,0,5,595,384,10,1],
+  ["brothersbrisbane_prem","Brothers",55,10,1,7,552,360,9,4],
+  ["eastbrisbane_prem","Easts Tigers",42,8,0,10,418,421,6,4],
+  ["uqrfc_prem","University of Queensland",33,7,0,11,339,583,3,2],
+  ["southbrisbane_prem","Souths Rugby",27,5,0,13,348,541,5,2],
+  ["northbrisbane_prem","Norths-QUT",21,4,0,14,294,703,3,2],
+  ["sunshine_coast_stingrays_prem","Sunshine Coast Stingrays",16,3,0,15,309,759,3,1]]};
+function showArchiveLadder(panel,season,team,tables=sydneyArchiveTables){
+ const rows=tables[season];
  if(!panel||!rows)return;
  panel.hidden=false;
- panel.innerHTML='<h2>'+esc(season)+' regular-season ladder</h2><p class="small">RugbyArchive standings. Only scored finals matches count towards ratings.</p>'+(String(season)==='2001'?'<p class="small">Other recorded outcomes without scores: Sydney University defeated Eastwood and Northern Suburbs. Eastwood defeated Southern Districts and Northern Suburbs. The Warringah v Southern Districts qualifier is unresolved. West Harbour’s 40 points are as published.</p>':String(season)==='2002'?'<p class="small">The published points against exceed points for by 100 across the league. Figures are shown as supplied.</p>':'')+
+ panel.innerHTML='<h2>'+esc(season)+' regular-season ladder</h2><p class="small">RugbyArchive standings. Only scored finals matches count towards ratings.</p>'+(tables===queenslandArchiveTables&&String(season)==='2007'?'<p class="small">Gold Coast Breakers received a four-point deduction. Published points for exceed points against by 33. The dates of all four finals are unknown.</p>':String(season)==='2001'?'<p class="small">Other recorded outcomes without scores: Sydney University defeated Eastwood and Northern Suburbs. Eastwood defeated Southern Districts and Northern Suburbs. The Warringah v Southern Districts qualifier is unresolved. West Harbour’s 40 points are as published.</p>':String(season)==='2002'?'<p class="small">The published points against exceed points for by 100 across the league. Figures are shown as supplied.</p>':'')+
  '<div class="table-wrap" tabindex="0" style="overflow-x:auto"><table><thead><tr>'+
  ['Pos','Club','Pts','P','W','D','L','F','A','+/−','TB','LB'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
  rows.map(([key,name,pts,w,d,l,pf,pa,tb,lb=0],i)=>'<tr><td>'+(i+1)+'</td><td>'+team(key,name)+'</td>'+
@@ -528,7 +547,9 @@ if(profileId==='aru-gallaher-shield'){
   }
   store?.showTables?.(body,club?visibleTables:ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
- if((selectedId()===tooheysId&&Number(season)>=2002)||(sydney&&choice==='D1'&&String(season)==='2001'))showSydneyArchive(document.getElementById('seasonLadder'),season,
+ if(selectedId()==='qpr-hospital-cup'&&queenslandArchiveTables[season])showArchiveLadder(document.getElementById('seasonLadder'),season,
+  (key,name)=>resultTeamLink(data,key,links,name),queenslandArchiveTables);
+ if((selectedId()===tooheysId&&Number(season)>=2002)||(sydney&&choice==='D1'&&String(season)==='2001'))showArchiveLadder(document.getElementById('seasonLadder'),season,
   (key,name)=>resultTeamLink(data,key,links,name));
  if(allegheny&&String(season)==='2026'){
   // Published totals include postseason games and one Division IV standings credit.
