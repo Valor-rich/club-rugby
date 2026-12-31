@@ -609,6 +609,17 @@ usa_rx_93055_prem,club,Rocky Mountain Club Rugby D4,1047.8552143887855,Colorado 
 usa_rx_93076_xv2,club,Rocky Mountain Club Rugby D4,1037.526916083447,Queen City Rams RFC XV 2,,,,Glendale,USA,Infinity Park Turf,,,,,,4,1,0,3,LWLL,Traditional,USA Club Rugby,,6.524048553909507
 usa_rx_105593_prem,club,Rocky Mountain Club Rugby D4,1020.7018039975742,Mauraders RFC,,,,,USA,,,,,,,3,0,0,3,LLL,Traditional,USA Club Rugby,,5.957688668201925
 usa_rx_93065_xv2,club,Rocky Mountain Club Rugby D4,992.2946820441865,Denver Water Dogs XV 2,,,,Glendale,USA,Infinity Park Turf,https://www.denverwaterdogs.com/,,,,,5,0,0,5,LLLLL,Traditional,USA Club Rugby,,5.10482475062881
+wa_cottesloe_prem,club,RugbyWA Premier Grade,1787.3916116258792,Cottesloe,,,,Cottesloe,Australia,Harvey Field,,,,,,17,16,0,1,WWLWW,Traditional,,,83.94793255345483
+wa_palmyra_prem,club,RugbyWA Premier Grade,1598.7262399709782,Palmyra,,,,Alfred Cove,Australia,Tompkins Park,,,,,,16,11,0,5,WWWWL,Traditional,,,63.837403029020564
+wa_wanneroo_prem,club,RugbyWA Premier Grade,1572.6092603157495,Wanneroo,,,,Kingsway,Australia,Kingsway Reserve,,,,,,17,10,0,7,WWWWL,Traditional,,,60.299798552321086
+wa_nedlands_prem,club,RugbyWA Premier Grade,1556.8354566969654,Nedlands,,,,Nedlands,Australia,Charles Court Reserve,,,,,,15,8,0,7,WWLWL,Traditional,,,58.1070924626502
+wa_uwa_prem,club,RugbyWA Premier Grade,1484.2381522169314,UWA,,,,Mount Claremont,Australia,UWA Sports Park,,,,,,15,8,0,7,WLLLL,University,,University of Western Australia,47.73324262093442
+wa_southern_lions_prem,club,RugbyWA Premier Grade,1473.0276377704477,Southern Lions,,,,Success,Australia,Success Oval,,,,,,16,6,1,9,LWWWL,Traditional,,,46.12614428967719
+wa_wests_scarborough_prem,club,RugbyWA Premier Grade,1460.0498079495194,Wests Scarborough,,,,Doubleview,Australia,Bennett Park,,,,,,15,7,0,8,LWWWL,Traditional,,,44.275910504157316
+wa_associates_prem,club,RugbyWA Premier Grade,1416.447423785649,Associates,,,,Swanbourne,Australia,Allen Park,,,,,,15,5,0,10,LLLLL,Traditional,,,38.20237395341911
+wa_kalamunda_prem,club,RugbyWA Premier Grade,1414.2760991759797,Kalamunda,,,,Forrestfield,Australia,Hartfield Park,,,,,,14,4,2,8,LWLLL,Traditional,,,37.90773035515728
+wa_joondalup_brothers_prem,club,RugbyWA Premier Grade,1413.0287979389213,Joondalup Brothers,,,,Joondalup,Australia,HBF Arena,,,,,,14,4,1,9,LLLWW,Traditional,,,37.738875481622784
+wa_perth_bayswater_prem,club,RugbyWA Premier Grade,1383.3695125529791,Perth Bayswater,,,,Morley,Australia,Pat O'Hara Reserve,,,,,,14,3,0,11,WWLLL,Traditional,,,33.81881162409615
 belmont_shore_prem,club,SCRFU SoCal D1,1855.52600374303,Belmont Shore,assets/logos/belmontshorelogo.png,,,Long Beach,USA,Long Beach State Rugby Field,https://www.belmontshorerfc.com/,,https://www.facebook.com/BelmontShoreRFC/,,,13,10,1,2,WWWLL,Traditional,USA Club Rugby,,88.56007992051042
 ombac_prem,club,SCRFU SoCal D1,1783.6268466408142,Old Mission Beach,assets/logos/OMAC rugby logo.png,,,San Diego,USA,"Robb Field, Ocean Beach",https://ombacrugby.org/,https://www.instagram.com/ombacrugby/,https://www.facebook.com/ombacrugby/,,,13,9,1,3,WWLWL,Traditional,USA Club Rugby,,83.65374493756376
 eagle_rock_prem,club,SCRFU SoCal D1,1522.6261828099377,Eagle Rock,assets/logos/eagle_rocklogo.png,,,Sun Valley,USA,Van Nuys/Sherman Oaks Recreation Center,https://eaglerockrugby.com/,https://www.instagram.com/eaglerockrugby37/,,,,11,6,0,5,WWLWW,Traditional,USA Club Rugby,,53.25157404989743
