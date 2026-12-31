@@ -385,3 +385,7 @@ rugbysa-premier-grade (SA Premier) uses the Club D1/Premier pool with a zero ini
 ## Club competition directory
 
 The USA men's XVs directory follows the USA competition cards and is hidden when filters exclude USA. Sydney's Tooheys New Cup appears only under the Sydney Premiership Shute Shield profile; the old Cup profile redirects to its tab with the selected season preserved. Keep sru-tooheys-new-cup metadata and canonical fixtures separate for results, history and rating replay. The SEO generator maintains the directory placement and canonical redirect.
+
+## Queensland historical coverage
+
+The Queensland Hospital Cup profile displays 1946–2000 honours from https://en.wikipedia.org/wiki/Queensland_Premier_Rugby separately from replay. From 2001 the history table reads finals from match records. The 2001, 2002 and 2004 grand finals use the same source. The 2003 ladder and four finals come from the supplied bracket. All seven year-only matches use 1 July for ordering and follow the Queensland finals convention of neutral venues. The duplicate 2005 Premiership Trophy uploads supplied one schedule of 90 regular games and four finals. Keep Canberra Vikings and Gold Coast Breakers on their existing historical IDs.

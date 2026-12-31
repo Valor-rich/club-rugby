@@ -252,7 +252,79 @@ const sydneyArchiveTables={
   ["penrith_emus_prem","Penrith",11,1,0,11,201,508,3]
  ]
 };
-const queenslandArchiveTables={"2006":[["sunnybank_prem","Sunnybank",76,16,0,2,613,268,12,0],
+// Pre-2001 Queensland Premier Rugby grand finals are honours only.
+const queenslandHonours=[
+ ["2000","South Brisbane","34–30","West Brisbane"],
+ ["1999","East Brisbane","16–15","West Brisbane"],
+ ["1998","South Brisbane","34–18","West Brisbane"],
+ ["1997","East Brisbane","18–16","South Brisbane"],
+ ["1996","GPS Brisbane","12–6","South Brisbane"],
+ ["1995","South Brisbane","27–11","East Brisbane"],
+ ["1994","South Brisbane","19–8","Sunnybank"],
+ ["1993","South Brisbane","27–8","Sunnybank"],
+ ["1992","South Brisbane","44–10","University of Queensland"],
+ ["1991","South Brisbane","22–15","West Brisbane"],
+ ["1990","University of Queensland","19–10","Brothers Brisbane"],
+ ["1989","University of Queensland","34–9","South Brisbane"],
+ ["1988","University of Queensland","18–10","South Brisbane"],
+ ["1987","Brothers Brisbane","20–19","South Brisbane"],
+ ["1986","South Brisbane","31–13","Brothers Brisbane"],
+ ["1985","West Brisbane","10–7","University of Queensland"],
+ ["1984","Brothers Brisbane","18–3","East Brisbane"],
+ ["1983","Brothers Brisbane","30–15","University of Queensland"],
+ ["1982","Brothers Brisbane","25–16","University of Queensland"],
+ ["1981","Brothers Brisbane","36–13","Teachers-North Brisbane"],
+ ["1980","Brothers Brisbane","19–0","South Brisbane"],
+ ["1979","University of Queensland","16–13","Brothers Brisbane"],
+ ["1978","Brothers Brisbane","19–15","University of Queensland"],
+ ["1977","West Brisbane","15–10","Brothers Brisbane"],
+ ["1976","Teachers-North Brisbane","16–4","GPS Brisbane"],
+ ["1975","Brothers Brisbane","23–6","GPS Brisbane"],
+ ["1974","Brothers Brisbane","27–19","GPS Brisbane"],
+ ["1973","Brothers Brisbane","20–10","GPS Brisbane"],
+ ["1972","GPS Brisbane","23–18","University of Queensland"],
+ ["1971","Brothers Brisbane","17–3","East Brisbane"],
+ ["1970","University of Queensland","24–6","GPS Brisbane"],
+ ["1969","University of Queensland","22–14","Brothers Brisbane"],
+ ["1968","Brothers Brisbane","17–6","University of Queensland"],
+ ["1967","University of Queensland","17–15","GPS Brisbane"],
+ ["1966","Brothers Brisbane","36–9","University of Queensland"],
+ ["1965","University of Queensland","17–15","GPS Brisbane"],
+ ["1964","University of Queensland","29–9","Teachers"],
+ ["1963","Teachers","28–6","University of Queensland"],
+ ["1962","University of Queensland","18–12","South Brisbane"],
+ ["1961","GPS Brisbane","19–13","University of Queensland"],
+ ["1960","University of Queensland","11–6","Brothers Brisbane"],
+ ["1959","Brothers Brisbane","13–11","University of Queensland"],
+ ["1958","South Brisbane","9–5","University of Queensland"],
+ ["1957","University of Queensland","23–18","South Brisbane"],
+ ["1956","University of Queensland","19–6","GPS Brisbane"],
+ ["1955","University of Queensland","18–16","South Brisbane"],
+ ["1954","University of Queensland","19–3","GPS Brisbane"],
+ ["1953","Brothers Brisbane","11–9","University of Queensland"],
+ ["1952","University of Queensland","11–3","Brothers Brisbane"],
+ ["1951","Brothers Brisbane","17–6","GPS Brisbane"],
+ ["1950","Brothers Brisbane","21–10","University of Queensland"],
+ ["1949","Brothers Brisbane","13–8","University of Queensland"],
+ ["1948","University of Queensland","21–18","GPS Brisbane"],
+ ["1947","University of Queensland","8–6","Brothers Brisbane"],
+ ["1946","Brothers Brisbane","11–6","GPS Brisbane"]
+];
+function queenslandHistory(games,url){
+ const years=new Map(queenslandHonours.map(([year,...cells])=>[year,cells]));
+ const counts=new Map();
+ for(const m of games){
+  const year=String(m.season);
+  counts.set(year,(counts.get(year)||0)+1);
+  if(!years.has(year))years.set(year,['—','—','—']);
+  if(!m.is_grand_final)continue;
+  const home=m.home_score>m.away_score;
+  years.set(year,[home?m.home_team_name:m.away_team_name,Math.max(m.home_score,m.away_score)+'–'+Math.min(m.home_score,m.away_score),home?m.away_team_name:m.home_team_name]);
+ }
+ return '<div style="grid-column:1/-1;min-width:0"><p class="small">Select a season for recorded matches. Earlier winners come from the <a href="https://en.wikipedia.org/wiki/Queensland_Premier_Rugby">Queensland Premier Rugby honours roll</a>.</p><div class="table-wrap" tabindex="0" style="overflow:auto;max-height:34rem"><table><thead><tr><th>Season</th><th>Premiers</th><th>Final</th><th>Runners-up</th><th>Matches</th></tr></thead><tbody>'+
+ [...years].sort(([a],[b])=>Number(b)-Number(a)).map(([y,cells])=>'<tr><th scope="row">'+(counts.has(y)?'<a href="'+url(y)+'">'+esc(y)+'</a>':esc(y))+'</th>'+cells.map(v=>'<td>'+esc(v||'—')+'</td>').join('')+'<td>'+(counts.get(y)||'—')+'</td></tr>').join('')+'</tbody></table></div></div>';
+}
+const queenslandArchiveTables={"2003":[["uqrfc_prem","University of Queensland",40,8,0,1,336,147,7,1],["canberra_vikings_prem","Canberra Vikings",37,7,0,2,416,169,8,1],["westbrisbane_prem","Wests Bulldogs",33,7,0,2,325,208,5,0],["gold_coast_breakers_prem","Gold Coast Breakers",32,6,0,3,330,179,5,3],["brothersbrisbane_prem","Brothers",26,5,0,4,317,233,5,1],["sunnybank_prem","Sunnybank",21,3,1,5,244,330,7,0],["gps_prem","GPS",20,4,0,5,202,307,3,1],["southbrisbane_prem","Souths Rugby",15,2,0,7,266,344,7,0],["eastbrisbane_prem","Easts Tigers",14,2,1,6,186,292,2,2],["northbrisbane_prem","Norths-QUT",1,0,0,9,81,494,0,1]],"2006":[["sunnybank_prem","Sunnybank",76,16,0,2,613,268,12,0],
   ["westbrisbane_prem","Wests Bulldogs",64,13,0,5,615,325,9,3],
   ["brothersbrisbane_prem","Brothers",64,12,0,6,522,275,10,6],
   ["southbrisbane_prem","Souths Rugby",62,12,0,6,553,355,12,2],
@@ -562,7 +634,9 @@ if(profileId==='aru-gallaher-shield'){
   const shield=acr&&choice==='D1';
   if(guide)guide.hidden=!shield;
   if(club&&history&&!australian&&id!=='act-john-i-dent-cup'){
-   if(sydney||id===tooheysId){
+   if(id==='qpr-hospital-cup'&&(!choice||choice==='D1')){
+    history.innerHTML=queenslandHistory(leagueGames.filter(m=>inGrade(m,'D1')),resultsUrl);
+   }else if(sydney||id===tooheysId){
     const played=new Set(leagueGames.filter(m=>inGrade(m,choice)).map(m=>String(m.season)));
     const currentCup=selectedId()===tooheysId;
     if(history.dataset.sydneyTab!==String(currentCup)){
