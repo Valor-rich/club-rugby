@@ -6,7 +6,7 @@ const safeUrl=v=>{const s=String(v||'').trim();if(!s)return '';try{const u=new U
 const divisionLabel=v=>{if(v==='Provincial')return 'Provincial qualifiers';const n=String(v||'').replace(/^D/i,'');return n?'Division '+n:'—';};
 const usaPage=!!document.getElementById('usaCompetition');
 // RugbyArchive supplied aggregate ladders only. Preserve points and order independently of Elo.
-const shuteArchiveTables={
+const tooheysArchiveTables={
  2004:[
   ["randwick_prem","Randwick",63,12,0,0,624,176,11],
   ["eastwood_prem","Eastwood",51,9,0,3,465,244,11],
@@ -38,8 +38,8 @@ const shuteArchiveTables={
   ["penrith_emus_prem","Penrith",11,1,0,11,201,508,3]
  ]
 };
-function showShuteArchive(panel,season,team){
- const rows=shuteArchiveTables[season];
+function showTooheysArchive(panel,season,team){
+ const rows=tooheysArchiveTables[season];
  if(!panel||!rows)return;
  panel.hidden=false;
  panel.innerHTML='<h2>'+esc(season)+' regular-season ladder</h2><p class="small">RugbyArchive standings. Only finals series matches are available for individual results and ratings.</p>'+
@@ -48,7 +48,8 @@ function showShuteArchive(panel,season,team){
  rows.map(([key,name,pts,w,d,l,pf,pa,tb],i)=>'<tr><td>'+(i+1)+'</td><td>'+team(key,name)+'</td>'+
  [pts,w+d+l,w,d,l,pf,pa,pf-pa,tb,0].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 }
-// Auckland combines two source competitions, so its single-competition feed is insufficient.
+// Shared profiles need matches from both source competitions.
+const sydneyId='sru-shute-shield',tooheysId='sru-tooheys-new-cup';
 const leagueData=()=>XVN.load('../');
 const profileId=document.getElementById('leagueRows')?.dataset.competition;
 if(profileId==='aru-gallaher-shield'){
@@ -56,7 +57,7 @@ if(profileId==='aru-gallaher-shield'){
  target.search=location.search;target.hash=location.hash;target.searchParams.set('division','D1');
  location.replace(target.href);
 }else{
-(profileId!=='auckland-club-rugby'&&window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
+(profileId!==sydneyId&&profileId!=='auckland-club-rugby'&&window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
  const parent=XVN.conferences?.find(p=>p.children.includes(id));
  if(parent){
@@ -65,10 +66,12 @@ if(profileId==='aru-gallaher-shield'){
   return location.replace(parent.parent_conference_id+'.html?'+query+location.hash);
  }
  const acr=id==='auckland-club-rugby',canterbury=id==='crfu-bascik-transport-cup';
- const belongs=m=>XVN.competitionKey(m.competition_id||XVN.sourceLeagueIds[m.league_id])===id||(acr&&m.competition_id==='aru-gallaher-shield');
+ const sydney=id===sydneyId;
+ const belongs=m=>(sydney&&m.competition_id===tooheysId)||XVN.competitionKey(m.competition_id||XVN.sourceLeagueIds[m.league_id])===id||(acr&&m.competition_id==='aru-gallaher-shield');
  const archives=acr?data.seasonArchives||{}:{};
  let comp=data.competitionsById.get(id);
  if(!comp)throw Error('Competition not found in competitions_meta.csv');
+ if(sydney)comp={...comp,description:comp.description+' The Tooheys New Cup was a separate premiership from 2002 to 2006. Select its tab for the recorded 2004–2006 seasons.'};
  if(acr)comp={...comp,description:'Auckland senior club rugby, including the Premier Gallaher Shield, lower divisions, AR Cup and preseason knockouts.',format:'Premier, lower divisions and knockout competitions'};
  if(canterbury)comp={...comp,description:'Canterbury senior club rugby. Select Metro or Country to explore recorded seasons.',format:'Metro and Country club rugby'};
  document.title=comp.competition_name+' | World Club Rugby';
@@ -97,7 +100,7 @@ if(profileId==='aru-gallaher-shield'){
  if(cityMap){const query=[comp.city,comp.country].filter(Boolean).join(', ');cityMap.innerHTML='<iframe loading="lazy" title="Map of '+esc(query)+'" src="https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';} const facts=document.getElementById('competitionFacts');if(facts)facts.innerHTML=fields.filter(([,v])=>String(v||'').trim()).map(([k,v])=>'<div class="competition-fact"><span>'+esc(k)+'</span><strong>'+(k==='Official website'?v:esc(v))+'</strong></div>').join('');
  const bucs=id==='bucs-super-rugby';
  const splitSeason=bucs||id==='all-ireland-league-d1a';
- const gradeLabel=d=>d==='UNVERIFIED'?'Unconfirmed division':acr&&d==='D1'?'Premier Gallaher Shield':canterbury&&d==='D1'?'Canterbury Metro Premier':canterbury&&d==='Country'?'Canterbury Country Premier':d==='AR-Cup'?'AR Cup':d==='Preseason'?'Preseason':XVN.premierDivision(d,comp)?'Premier':bucs&&d==='D1AA'?'Premier 1':bucs&&d==='D2'?'Premier 2':bucs&&d==='D1A'?'Super Rugby':divisionLabel(d);
+ const gradeLabel=d=>sydney&&d==='D1'?'Shute Shield':sydney&&d==='Tooheys'?'Tooheys New Cup':d==='UNVERIFIED'?'Unconfirmed division':acr&&d==='D1'?'Premier Gallaher Shield':canterbury&&d==='D1'?'Canterbury Metro Premier':canterbury&&d==='Country'?'Canterbury Country Premier':d==='AR-Cup'?'AR Cup':d==='Preseason'?'Preseason':XVN.premierDivision(d,comp)?'Premier':bucs&&d==='D1AA'?'Premier 1':bucs&&d==='D2'?'Premier 2':bucs&&d==='D1A'?'Super Rugby':divisionLabel(d);
  const college=comp.rugby_category==='collegiate';
  const club=comp.rugby_category==='club';
  const requestedGrade=new URLSearchParams(location.search).get('division');
@@ -142,13 +145,14 @@ if(profileId==='aru-gallaher-shield'){
  let active='',tabs;
  // Keep games in their own grade even when a cup shares a team's regular-season division.
  function grade(m){
+  if(sydney&&m.competition_id===tooheysId)return 'Tooheys';
   if(acr&&/^AR_CUP_/.test(m.match_type))return 'AR-Cup';
   if(acr&&/^AKL_KNOCKOUT_/.test(m.match_type))return 'Preseason';
   const code=m.division||m.level||'';
   if(canterbury&&code==='D1'&&/country/i.test([m.conference,m.league_id,m.source_values?.division].join(' ')))return 'Country';
   return code;
  }
- const codesFor=m=>[...new Set([grade(m),...(!acr&&!canterbury?[m.home_source_division,m.away_source_division]:[])].flatMap(d=>String(d||'').split('/')).filter(Boolean))];
+ const codesFor=m=>[...new Set([grade(m),...(!acr&&!canterbury&&!sydney?[m.home_source_division,m.away_source_division]:[])].flatMap(d=>String(d||'').split('/')).filter(Boolean))];
  const cup=d=>d==='AR-Cup'||d==='Preseason';
  const inGrade=(m,d)=>!d||codesFor(m).includes(d);
  const clubMembers=members.filter(m=>!acr||m.competition_id==='aru-gallaher-shield'||m.division!=='D1');
@@ -160,10 +164,10 @@ if(profileId==='aru-gallaher-shield'){
   }
   const grades=new Set([...clubMembers,...leagueGames].flatMap(codesFor));
   if(canterbury){grades.add('D1');grades.add('Country');}
-  const order=d=>d==='D1'?0:d==='Country'?1:cup(d)?3:2;
+  const order=d=>d==='D1'?0:d==='Country'||d==='Tooheys'?1:cup(d)?3:2;
   const codes=[...grades].sort((a,b)=>order(a)-order(b)||a.localeCompare(b,'en',{numeric:true}));
   // Ungraded memberships must remain visible even if only one named grade exists.
-  if(!acr&&!canterbury&&(codes.length>1||clubMembers.some(m=>!m.division)))codes.unshift('');
+  if(!sydney&&!acr&&!canterbury&&(codes.length>1||clubMembers.some(m=>!m.division)))codes.unshift('');
   active=codes.includes(requestedGrade)?requestedGrade:codes[0]||'';
   tabs=document.createElement('div');tabs.className='club-grade-tabs';
   tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Competition division');
@@ -222,7 +226,8 @@ if(profileId==='aru-gallaher-shield'){
  const australian=id==='australian-club-championship';
  const history=document.getElementById('competitionHistory');
  const resultsPage=comp.rugby_category==='collegiate'?'collegiate-results.html':'club-results.html';
- const resultsUrl=year=>'../'+resultsPage+'?competition='+encodeURIComponent(acr&&active==='D1'?'aru-gallaher-shield':id)+'&amp;season='+encodeURIComponent(year);
+ const selectedId=()=>sydney&&active==='Tooheys'?tooheysId:id;
+ const resultsUrl=year=>'../'+resultsPage+'?competition='+encodeURIComponent(acr&&active==='D1'?'aru-gallaher-shield':selectedId())+'&amp;season='+encodeURIComponent(year);
  const historyLink=year=>'<a class="competition-history-item" href="'+resultsUrl(year)+'" title="View '+esc(year)+' results"><strong>'+esc(id==='craa-d1a-california'?seasonLabel(year):year)+'</strong> · ';
  if(history&&!club){history.innerHTML=seasons.map(s=>{const rows=members.filter(m=>String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return historyLink(s)+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</a>';}).join('');}
  if(id==='act-john-i-dent-cup' && history){
@@ -275,7 +280,7 @@ if(profileId==='aru-gallaher-shield'){
  // League profiles normally omit unrated results. Include reported administrative scores here.
  const conferenceMatches=allegheny?(await WCRMatchStore.view('../',{category:'collegiate',includeMatches:true,includeUnratedMatches:true})).matches.filter(m=>m.competition_id===id):data.matches;
 
- const ladders=store?.seasonTables?.(leagueGames,id,XVN.key)||[];
+ const ladders=sydney?[]:store?.seasonTables?.(leagueGames,id,XVN.key)||[];
  function draw(season){
   const choice=club?active:filtered?division.value:'';
   const shield=acr&&choice==='D1';
@@ -290,7 +295,7 @@ if(profileId==='aru-gallaher-shield'){
    }).join('')||'<p>No recorded seasons.</p>';
   }
   const selectedGames=club?leagueGames.filter(m=>String(m.season)===String(season)&&inGrade(m,choice)):leagueGames;
-  const visibleTables=club&&choice?store.seasonTables(selectedGames,id,XVN.key):ladders;
+  const visibleTables=club&&choice?store.seasonTables(selectedGames,selectedId(),XVN.key):ladders;
   const fits=d=>!choice||choice===d||(college&&String(d).split('/').includes(choice))||
    (bucs&&(choice==='Premier'?['D1AA','D2'].includes(d):choice==='Finals'&&d==='D1A'));
   if(crumbs){
@@ -302,7 +307,7 @@ if(profileId==='aru-gallaher-shield'){
   }
   store?.showTables?.(body,club?visibleTables:ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
- if(id==='sru-shute-shield'&&(!choice||choice==='D1'))showShuteArchive(document.getElementById('seasonLadder'),season,
+ if(selectedId()===tooheysId)showTooheysArchive(document.getElementById('seasonLadder'),season,
   (key,name)=>resultTeamLink(data,key,links,name));
  if(allegheny&&String(season)==='2026'){
   // Published totals include postseason games and one Division IV standings credit.
