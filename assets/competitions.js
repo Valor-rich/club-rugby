@@ -39,7 +39,7 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
   const divisions=new Set(all.filter(m=>Number(m.season)===season).flatMap(m=>String(m.division||'').trim().split('/').map(d=>d.trim()).filter(Boolean)));
   const usa=c.country==='USA'&&c.rugby_category==='club'&&c.status!=='historical';
   const terms=[c.competition_name,c.country,c.city,c.union,c.acronym,c.governing_body,...divisions];
-  if(c.competition_id==='sru-shute-shield')terms.push('Sydney Shute Shield');
+  if(c.competition_id==='sru-shute-shield')terms.push('Sydney Shute Shield','Sydney Rugby Premiership - Shute Shield');
   if(c.competition_id==='auckland-club-rugby'){
    terms.push('ARU Gallaher Shield','AR Cup','Preseason');
    if(!all.some(m=>+m.season===season&&m.competition_id==='aru-gallaher-shield'))divisions.delete('D1');
