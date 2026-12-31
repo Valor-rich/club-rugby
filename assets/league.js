@@ -283,6 +283,23 @@ function showArchiveLadder(panel,season,team,tables=sydneyArchiveTables){
 }
 // Shared profiles need matches from both source competitions.
 const sydneyId='sru-shute-shield',tooheysId='sru-tooheys-new-cup';
+const saId='rugbysa-premier-grade';
+const saStandings2026=[
+ ["sa_brighton_prem","Brighton",80,16,16,0,0,830,185,645,16,0],
+ ["sa_old_collegians_prem","Old Collegians",67,16,13,0,3,787,251,536,13,2],
+ ["sa_burnside_prem","Burnside",65,16,12,1,3,693,251,442,13,2],
+ ["sa_southern_suburbs_prem","Southern Suburbs",52,16,10,1,5,430,329,101,10,0],
+ ["sa_onkaparinga_prem","Onkaparinga",40,16,8,0,8,439,457,-18,8,0],
+ ["sa_port_adelaide_prem","Port Adelaide",35,16,6,0,10,424,574,-150,10,1],
+ ["sa_woodville_prem","Woodville",20,16,3,0,13,277,578,-301,4,4],
+ ["sa_barossa_rams_prem","Barossa Rams",20,16,3,0,13,332,672,-340,7,1],
+ ["sa_adelaide_university_prem","Adelaide University",1,16,0,0,16,150,1065,-915,1,0]
+];
+function premierTable(rows,team){
+ return '<div class="table-wrap" tabindex="0" style="overflow-x:auto"><table><thead><tr>'+
+   ['Pos','Club','Pts','P','W','D','L','F','A','+/−','TB','LB'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
+   rows.map(([key,name,...stats],j)=>'<tr><td>'+(j+1)+'</td><td>'+team(key,name)+'</td>'+stats.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
 const waId='rugbywa-premier-grade';
 // Published positions and bonus points include the union's administrative decisions.
 const waStandings2026=[
@@ -304,9 +321,7 @@ function showWaStandings(panel,team){
  panel.innerHTML='<h2>2026 regular-season ladders</h2>'+
  ['A','B'].map((group,i)=>{
   const rows=i?waStandings2026.slice(6):waStandings2026.slice(0,6);
-  return '<h3>Conference '+group+'</h3><div class="table-wrap" tabindex="0" style="overflow-x:auto"><table><thead><tr>'+
-   ['Pos','Club','Pts','P','W','D','L','F','A','+/−','TB','LB'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
-   rows.map(([key,name,...stats],j)=>'<tr><td>'+(j+1)+'</td><td>'+team(key,name)+'</td>'+stats.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  return '<h3>Conference '+group+'</h3>'+premierTable(rows,team);
  }).join('')+
  '<p class="small">The top two in Conference A advanced to the semi-finals. Third and fourth in A and the top two in B reached the quarter-finals. Associates were relegated.</p>'+
  '<p class="small">UWA lost six competition points. Wanneroo received a default win over Nedlands on 4 July after the 21–50 result was overturned. The published ladder totals differ by 10 points across the two conferences. WCR excludes the default from Elo.</p>';
@@ -559,6 +574,7 @@ if(profileId==='aru-gallaher-shield'){
     const ids=new Set(clubMembers.filter(m=>String(m.season)===year&&inGrade(m,choice)).map(m=>XVN.key(m.team_id)));
     const games=leagueGames.filter(m=>String(m.season)===year&&inGrade(m,choice));
     if(!ids.size)for(const game of games)for(const team of [game.home_team_id,game.away_team_id])if(team)ids.add(XVN.key(team));
+    if(id===saId&&year==='2026')return historyLink(year)+'Brighton 38–14 Burnside · '+ids.size+' clubs · '+games.length+' matches</a>';
     if(id===waId&&year==='2026')return historyLink(year)+'Cottesloe 39–21 Wanneroo · '+ids.size+' clubs · '+games.length+' fixtures</a>';
     return historyLink(year)+ids.size+' clubs · '+games.length+' matches</a>';
    }).join('')||'<p>No recorded seasons.</p>';
@@ -576,6 +592,13 @@ if(profileId==='aru-gallaher-shield'){
   }
   store?.showTables?.(body,club?visibleTables:ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
+ if(id===saId&&String(season)==='2026'&&(!choice||choice==='D1')){
+  const panel=document.getElementById('seasonLadder');
+  if(panel){
+   panel.hidden=false;
+   panel.innerHTML='<h2>2026 regular-season ladder</h2><p class="small">Brighton and Old Collegians qualified for the major semi-final. Burnside and Southern Suburbs qualified for the minor semi-final.</p>'+premierTable(saStandings2026,(key,name)=>resultTeamLink(data,key,links,name));
+  }
+ }
  if(id===waId&&String(season)==='2026'&&(!choice||choice==='D1'))showWaStandings(document.getElementById('seasonLadder'),(key,name)=>resultTeamLink(data,key,links,name));
  if(selectedId()==='qpr-hospital-cup'&&queenslandArchiveTables[season])showArchiveLadder(document.getElementById('seasonLadder'),season,
   (key,name)=>resultTeamLink(data,key,links,name),queenslandArchiveTables);
