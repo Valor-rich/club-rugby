@@ -96,6 +96,10 @@ function generate(d,read,listRoot) {
  }
  const usa=require('./usa-club.cjs').usaClub(cc,esc,link,tm,memberships);
  for(const c of cc.values()){
+  if(c.competition_id==='sru-tooheys-new-cup'){
+   const legacy=cl(c.competition_id),target=cl('sru-shute-shield');
+   add(legacy,"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Tooheys New Cup | WCR</title><meta name=\"robots\" content=\"noindex,follow\"><link rel=\"canonical\" href=\"https://www.worldclubrugby.com/leagues/sru-shute-shield.html\"><script>(function(){const target=new URL(\"sru-shute-shield.html\",location.href);target.search=location.search;target.searchParams.set(\"division\",\"Tooheys\");target.hash=location.hash;location.replace(target.href);})();</script><noscript><meta http-equiv=\"refresh\" content=\"0;url=sru-shute-shield.html?division=Tooheys\"></noscript></head><body><p>Browse the <a href=\"sru-shute-shield.html?division=Tooheys\">Tooheys New Cup tab of Sydney Premiership Shute Shield</a>.</p></body></html>",false);redirects.set(legacy,target);continue;
+  }
   const path=cl(c.competition_id),a=comp(c,false);let s=read(path)||league.replaceAll('aru-gallaher-shield',c.competition_id)
     .replace(/<h2 id="competitionName">[^<]*<\/h2>/,()=>'<h2 id="competitionName">'+esc(c.name)+'</h2>');
   if(excluded(s))throw Error('Unexpected public competition exclusion '+path);
@@ -139,7 +143,7 @@ function generate(d,read,listRoot) {
    const level=levels[category];
    return [
     [level.teams,ct.filter(t=>t.rugby_category===category&&parent(t)===t).map(t=>[cp(t),t.name]),level.label+' teams'],
-    [level.competitions,[...cc.values()].filter(c=>c.rugby_category===category&&c.competition_id!=='aru-gallaher-shield').map(c=>[cl(c.competition_id),c.name]),level.label+' competitions']
+    [level.competitions,[...cc.values()].filter(c=>c.rugby_category===category&&!['aru-gallaher-shield','sru-tooheys-new-cup'].includes(c.competition_id)).map(c=>[cl(c.competition_id),c.name]),level.label+' competitions']
    ];
   }),
   ['pro-clubs.html',pt.map(t=>[pp(t),t.name]),'Professional teams'],
@@ -149,7 +153,7 @@ function generate(d,read,listRoot) {
   let s=read(path);if(!s)continue;
   if(path==='club-competitions.html'){
    s=s.replace(/<!-- USA XVS -->[\s\S]*?<!-- \/USA XVS -->/g,'')
-      .replace('<section class="competition-list-section">',tag=>tag+'<!-- USA XVS -->'+usa.directory()+'<!-- /USA XVS -->');
+      .replace(/(id="competitionGrid"[^>]*>[\s\S]*?<\/div>)/,tag=>tag+'<!-- USA XVS -->'+usa.directory()+'<!-- /USA XVS -->');
   }
   const block='<!-- WCR SEO DIRECTORY --><details class="section"><summary>Browse all '+esc(label.toLowerCase())+'</summary>'+links(items.sort((a,b)=>a[1].localeCompare(b[1],'en')))+'</details><!-- /WCR SEO DIRECTORY -->';
   add(path,marker(s.replace(/<!-- WCR SEO DIRECTORY -->[\s\S]*?<!-- \/WCR SEO DIRECTORY -->/g,'').replace(/<\/main>/i,()=>block+'</main>')));

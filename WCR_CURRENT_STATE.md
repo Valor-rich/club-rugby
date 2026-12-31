@@ -381,3 +381,7 @@ The two published conference ladders in assets/league.js retain UWA’s six-poin
 ## RugbySA Premier Grade · 31 December 2026
 
 rugbysa-premier-grade (SA Premier) uses the Club D1/Premier pool with a zero initial strength adjustment pending calibration, consistent with RugbyWA. Nine distinct sa_ team IDs include Adelaide University in Club and sa_burnside_prem separate from Christchurch’s burnside_prem. The supplied 2026 schedule contains 72 regular games and four finals. Brighton beat Burnside 38–14 on 29 August. The final is treated as neutral. The supplied regular-season ladder in assets/league.js preserves the bonus points and agrees with the scores. Twenty fixture venue labels come from the linked RugbySA match pages. No other match venues were inferred.
+
+## Club competition directory
+
+The USA men's XVs directory follows the USA competition cards and is hidden when filters exclude USA. Sydney's Tooheys New Cup appears only under the Sydney Premiership Shute Shield profile; the old Cup profile redirects to its tab with the selected season preserved. Keep sru-tooheys-new-cup metadata and canonical fixtures separate for results, history and rating replay. The SEO generator maintains the directory placement and canonical redirect.
