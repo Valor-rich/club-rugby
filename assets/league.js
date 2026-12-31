@@ -6,7 +6,221 @@ const safeUrl=v=>{const s=String(v||'').trim();if(!s)return '';try{const u=new U
 const divisionLabel=v=>{if(v==='Provincial')return 'Provincial qualifiers';const n=String(v||'').replace(/^D/i,'');return n?'Division '+n:'—';};
 const usaPage=!!document.getElementById('usaCompetition');
 // RugbyArchive supplied aggregate ladders only. Preserve points and order independently of Elo.
-const tooheysArchiveTables={
+// Sydney premiership lineage, including pre-Shield eras. Cup seasons have their own tab.
+// Season, premier, score/status, runner-up, minor premier, venue, attendance.
+const sydneyHonours=[
+ [2026,"Eastern Suburbs","31–15","Warringah","Eastern Suburbs","Leichhardt Oval",""],
+ [2025,"Warringah","37–24","Eastern Suburbs","Eastern Suburbs","Leichhardt Oval",""],
+ [2024,"Eastern Suburbs","36–35","Northern Suburbs","Eastern Suburbs","Leichhardt Oval",""],
+ [2023,"Randwick","17–15","Northern Suburbs","Northern Suburbs","Leichhardt Oval",""],
+ [2022,"Sydney University","26–19","Gordon","Northern Suburbs","Leichhardt Oval",""],
+ [2021,"","Cancelled (COVID-19)","","","",""],
+ [2020,"Gordon","28–8","Eastwood","Gordon","Leichhardt Oval","5,000"],
+ [2019,"Sydney University","21–16","Warringah","Sydney University","Western Sydney Stadium",""],
+ [2018,"Sydney University","45–12","Warringah","Sydney University","North Sydney Oval","15,500"],
+ [2017,"Warringah","30–25","Northern Suburbs","Manly","North Sydney Oval",""],
+ [2016,"Northern Suburbs","28–15","Sydney University","Sydney University","North Sydney Oval",""],
+ [2015,"Eastwood","15–12","Manly","Manly","Concord Oval",""],
+ [2014,"Eastwood","33–13","Southern Districts","Manly","Concord Oval",""],
+ [2013,"Sydney University","51–6","Eastwood","Eastwood","Concord Oval",""],
+ [2012,"Sydney University","15–14","Southern Districts","Eastwood","Concord Oval",""],
+ [2011,"Eastwood","19–16","Sydney University","Eastwood","Concord Oval","7,372"],
+ [2010,"Sydney University","46–6","Randwick","Eastwood","Concord Oval","5,410"],
+ [2009,"Sydney University","24–19","Randwick","Sydney University","Sydney Football Stadium","7,312"],
+ [2008,"Sydney University","45–20","Randwick","Sydney University","Concord Oval",""],
+ [2007,"Sydney University","34–11","Eastern Suburbs","Sydney University","Sydney Football Stadium",""],
+ [2006,"Sydney University","16–10","Randwick","Randwick","TG Millner Field",""],
+ [2005,"Sydney University","41–5","Eastwood","Sydney University","Pittwater Park",""],
+ [2004,"Randwick","35–22","Eastwood","Randwick","Sydney Football Stadium","12,418"],
+ [2003,"Eastwood","29–14","Randwick","Eastwood","Sydney Football Stadium",""],
+ [2002,"Eastwood","19–15","Sydney University","Eastwood","Sydney Football Stadium",""],
+ [2001,"Sydney University","27–20","Eastwood","Northern Suburbs","Sydney Football Stadium","12,088"],
+ [2000,"Randwick","36–33","Sydney University","Eastern Suburbs","Concord Oval",""],
+ [1999,"Eastwood","34–17","Sydney University","Sydney University","",""],
+ [1998,"Gordon","40–17","Northern Suburbs","Gordon","",""],
+ [1997,"Manly","34–19","Eastwood","Manly","",""],
+ [1996,"Randwick","28–6","Warringah","Warringah","Sydney Football Stadium",""],
+ [1995,"Gordon","24–11","Canberra Kookaburras","Gordon","",""],
+ [1994,"Randwick","36–16","Warringah","Randwick","",""],
+ [1993,"Gordon","23–19","Warringah","Gordon","",""],
+ [1992,"Randwick","28–14","Gordon","Gordon","",""],
+ [1991,"Randwick","28–9","Eastern Suburbs","Randwick","Concord Oval","11,000"],
+ [1990,"Randwick","32–9","Eastern Suburbs","Randwick","",""],
+ [1989,"Randwick","19–6","Eastwood","Randwick","",""],
+ [1988,"Randwick","26–13","Warringah","Randwick","",""],
+ [1987,"Randwick","19–16","Warringah","Warringah","",""],
+ [1986,"Parramatta","30–12","Randwick","Randwick","",""],
+ [1985,"Parramatta","19–12","Randwick","Randwick","",""],
+ [1984,"Randwick","21–9","Parramatta","Warringah","",""],
+ [1983,"Manly","12–10","Randwick","Randwick","",""],
+ [1982,"Randwick","21–12","Warringah","Manly","",""],
+ [1981,"Randwick","33–15","Manly","Randwick","Sydney Sports Ground",""],
+ [1980,"Randwick","41–3","Gordon","Randwick","",""],
+ [1979,"Randwick","34–3","Parramatta","Parramatta","Sydney Sports Ground",""],
+ [1978,"Randwick","22–10","Eastern Suburbs","Randwick","Sydney Sports Ground","9,216"],
+ [1977,"Parramatta","17–9","Randwick","Parramatta","Sydney Cricket Ground","10,068"],
+ [1976,"Gordon","33–4","Eastwood","Gordon","Sydney Sports Ground","8,481"],
+ [1975,"Northern Suburbs","9–6","Parramatta","Randwick","Sydney Sports Ground","7,654"],
+ [1974,"Randwick","10–9","Parramatta","Parramatta","Sydney Sports Ground","7,789"],
+ [1973,"Randwick","15–12","Western Suburbs","Western Suburbs","Sydney Sports Ground","10,487"],
+ [1972,"Sydney University","10–6","Gordon","Sydney University","Sydney Sports Ground","8,816"],
+ [1971,"Randwick","21–3","Manly","Randwick","Sydney Sports Ground","9,649"],
+ [1970,"Sydney University","24–14","Eastern Suburbs","Eastern Suburbs","Sydney Sports Ground","10,236"],
+ [1969,"Eastern Suburbs","16–12","Gordon","Eastern Suburbs","Sydney Sports Ground","10,742"],
+ [1968,"Sydney University","22–6","Manly","Sydney University","Sydney Sports Ground","8,014"],
+ [1967,"Randwick","19–16","Gordon","Randwick","Sydney Sports Ground","11,759"],
+ [1966,"Randwick","30–11","Eastwood","Randwick","Sydney Sports Ground","12,564"],
+ [1965,"Randwick","26–5","Northern Suburbs","Sydney University","Sydney Sports Ground","10,630"],
+ [1964,"Northern Suburbs","27–13","Sydney University","Drummoyne","Sydney Sports Ground","9,495"],
+ [1963,"Northern Suburbs","21–12","Sydney University","Randwick","Sydney Sports Ground","11,173"],
+ [1962,"Sydney University","14–0","Randwick","Sydney University","Sydney Sports Ground","6,213"],
+ [1961,"Sydney University","6–0","Drummoyne","St. George","Sydney Sports Ground","7,241"],
+ [1960,"Northern Suburbs","21–3","Manly","Northern Suburbs","Sydney Sports Ground","10,221"],
+ [1959,"Randwick","16–0","Northern Suburbs","Randwick","Sydney Sports Ground","10,460"],
+ [1958,"Gordon","13–3","Manly","Manly & Gordon","Sydney Sports Ground","7,951"],
+ [1957,"St. George","21–3","Gordon","Gordon","Sydney Sports Ground","5,680"],
+ [1956,"Gordon","13–11","St. George","Gordon","Sydney Sports Ground","13,624"],
+ [1955,"Sydney University","21–8","Gordon","Gordon","Sydney Showground","10,000"],
+ [1954,"Sydney University","22–17","St. George","St. George","Sydney Showground","7,000"],
+ [1953,"Sydney University","29–6","Eastern Suburbs","Eastern Suburbs","Sydney Showground",""],
+ [1952,"Gordon","19–6","Manly","Gordon","",""],
+ [1951,"Sydney University","22–16","Eastern Suburbs","Sydney University","",""],
+ [1950,"Manly","21–15","Gordon","Gordon","North Sydney Oval","10,000"],
+ [1949,"Gordon","12–3","Sydney University","Gordon","",""],
+ [1948,"Randwick","27–14","Manly","Randwick","",""],
+ [1947,"Eastern Suburbs","32–6","Manly","Manly","",""],
+ [1946,"Eastern Suburbs","23–12","Randwick","Randwick","",""],
+ [1945,"Sydney University","11–3","Parramatta","Randwick","North Sydney Oval",""],
+ [1944,"Eastern Suburbs","7–3","Sydney University","Randwick","North Sydney Oval",""],
+ [1943,"Manly","5–0","Eastern Suburbs","Manly","North Sydney Oval",""],
+ [1942,"Manly","22–6","Sydney University","Sydney University","North Sydney Oval",""],
+ [1941,"Eastern Suburbs","9–6","Sydney University","Eastern Suburbs","",""],
+ [1940,"Randwick","20–10","Manly","Randwick","North Sydney Oval",""],
+ [1939,"Sydney University","25–17","Randwick","Gordon","North Sydney Oval",""],
+ [1938,"Randwick","26–12","Western Suburbs","Randwick","",""],
+ [1937,"Sydney University","14–3","Western Suburbs","Western Suburbs","",""],
+ [1936,"Drummoyne","19–18","Sydney University","Randwick","North Sydney Oval",""],
+ [1935,"Northern Suburbs","22–5","Manly","Manly","North Sydney Oval",""],
+ [1934,"Randwick","13–12","Manly","Randwick","Sydney Cricket Ground",""],
+ [1933,"Northern Suburbs","8–6","Manly","Manly","Sydney Cricket Ground",""],
+ [1932,"Manly","12–9","Drummoyne","Manly","",""],
+ [1931,"Eastern Suburbs","16–9","Manly","Manly","",""],
+ [1930,"Randwick","No final","Glebe-Balmain","Randwick","",""],
+ [1929,"Western Suburbs","18–9","Northern Suburbs","Northern Suburbs","",""],
+ [1928,"Sydney University","38–11","YMCA Sydney","YMCA Sydney","",""],
+ [1927,"Sydney University","No final","YMCA Sydney","Sydney University","",""],
+ [1926,"Sydney University","19–15","Randwick","Randwick","",""],
+ [1925,"Glebe-Balmain","No final","Western Suburbs","Glebe-Balmain","",""],
+ [1924,"Sydney University","19–10","Western Suburbs","Western Suburbs","",""],
+ [1923,"Sydney University","23–14","Glebe-Balmain","Glebe-Balmain","",""],
+ [1922,"Manly","6–6","Glebe-Balmain","Manly","",""],
+ [1921,"Eastern Suburbs","9–6","Manly","Manly","",""],
+ [1920,"Sydney University","No final","Eastern Suburbs","Sydney University","",""],
+ [1919,"Sydney University","No final","Glebe-Balmain","Sydney University","",""],
+ [1918,"","No competition","","","",""],
+ [1917,"","No competition","","","",""],
+ [1916,"","No competition","","","",""],
+ [1915,"","No competition","","","",""],
+ [1914,"Glebe","No final","South Sydney","Glebe","",""],
+ [1913,"Eastern Suburbs","No final","Glebe","Eastern Suburbs","",""],
+ [1912,"Glebe","6–5","Western Suburbs","Sydney University","",""],
+ [1911,"Newtown","27–10","Sydney University","Sydney University","",""],
+ [1910,"Newtown","No final","South Sydney","Newtown","",""],
+ [1909,"Glebe","17–6","South Sydney","Glebe","",""],
+ [1908,"Newtown","17–0","Sydney University","Sydney University","",""],
+ [1907,"Glebe","13–0","Sydney University","Glebe","",""],
+ [1906,"Glebe","No final","Sydney District","Glebe","",""],
+ [1905,"South Sydney","No final","Glebe","South Sydney","",""],
+ [1904,"Sydney University","No final","North Sydney","Sydney University","",""],
+ [1903,"Eastern Suburbs","No final","Glebe","Eastern Suburbs","",""],
+ [1902,"Western Suburbs","No final","Sydney University","Western Suburbs","",""],
+ [1901,"Glebe & Sydney University","No final","","Sydney University","",""],
+ [1900,"Glebe","No final","Sydney University","Glebe","",""],
+ [1899,"Wallaroo","16–8","Randwick","Wallaroo","",""],
+ [1898,"Pirates","9–3","Sydney","Wallaroo","",""],
+ [1897,"Randwick","17–6","Pirates","Randwick","",""],
+ [1896,"Randwick","12–3","Wentworth","Randwick","",""],
+ [1895,"Randwick","13–8","Sydney University","Randwick","",""],
+ [1894,"Randwick","8–0","Wallaroo","Wallaroo","",""],
+ [1893,"Sydney University","3–0","Randwick","Sydney University","",""],
+ [1892,"Wallaroo","3–0","Sydney University","Wallaroo","",""],
+ [1891,"Sydney University","28–8","Zealandia","Sydney University","",""],
+ [1890,"Sydney University","31–6","Strathfield","Sydney University","",""],
+ [1889,"Sydney University","No final","Strathfield","","",""],
+ [1888,"Sydney University","No final","Arfoma","","",""],
+ [1887,"Sydney University","12–0","Arfoma","Sydney University","",""],
+ [1886,"Gordon","No final","Sydney University","","",""],
+ [1885,"Sydney University","No final","Wallaroo","","",""],
+ [1884,"Burwood","No final","Sydney University","","",""],
+ [1883,"Redfern","No final","Sydney University","","",""],
+ [1882,"Sydney University","No final","Wallaroos","","",""],
+ [1881,"Sydney University","No final","Wallaroos","","",""],
+ [1880,"Wallaroo","No final","Sydney University","","",""],
+ [1879,"Wallaroo","No final","Sydney University","","",""],
+ [1878,"Wallaroo","No final","Waratah","","",""],
+ [1877,"Wallaroo","No final","Sydney University","","",""],
+ [1876,"Wallaroo","No final","Waratah","","",""],
+ [1875,"Balmain","No final","","","",""],
+ [1874,"Waratah","No final","","","",""]
+];
+function sydneyHistory(cup,years,url){
+ const rows=sydneyHonours.filter(([y])=>(y>=2002&&y<=2006)===cup);
+ for(const y of years)if(Number(y)>2026)rows.unshift([Number(y),'','Season results','','','','']);
+ const note=cup?'The 2002–05 ladders are published totals. Individual scores cover the finals series only.':
+  'Includes the predecessors of the Shute Shield, first awarded in 1923. The 1987–88 first-grade titles were NSW Championships. See the Tooheys New Cup tab for 2002–06.';
+ return '<div style="grid-column:1/-1;min-width:0"><p class="small">'+note+'</p>'+
+ '<div class="table-wrap" tabindex="0" style="overflow:auto;max-height:34rem"><table><thead><tr>'+
+ ['Season','Premiers','Score','Runners-up','Minor premiers','Final venue','Crowd'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
+ rows.map(([y,...cells])=>{
+  const link=years.has(String(y))?'<a href="'+url(y)+'">'+y+'</a>':y;
+  return '<tr><th scope="row">'+link+'</th>'+cells.map(v=>'<td>'+esc(v||'—')+'</td>').join('')+'</tr>';
+ }).join('')+'</tbody></table></div>'+
+ (cup?'':'<p class="small">For 1892–99, scores follow the RugbyArchive honours roll. Knockout trophies and premiership standings differed. The separate RAS finals included Randwick 13–8 Wallaroo (1895), Wentworth 9–0 Wallaroo (1896) and Pirates 10–0 Wallaroo (1899). In 1922 Manly took the title after a 6–6 draw.</p>')+'</div>';
+}
+const sydneyArchiveTables={
+ 2001:[
+  ["northern_suburbs_prem","Northern Suburbs",77,16,0,2,619,426,13,0],
+  ["sydney_university_prem","Sydney University",63,12,0,6,582,437,12,3],
+  ["eastwood_prem","Eastwood",63,11,0,7,739,430,14,5],
+  ["warringah_prem","Warringah",56,10,0,8,555,392,9,7],
+  ["southern_districts_prem","Southern Districts",55,10,0,8,648,464,10,5],
+  ["eastern_suburbs_prem","Eastern Suburbs",54,11,0,7,488,447,9,1],
+  ["randwick_prem","Randwick",48,9,0,9,505,523,8,4],
+  ["westharbour_prem","West Harbour",40,11,0,7,630,512,7,3],
+  ["manly_prem","Manly",37,7,0,11,493,585,7,2],
+  ["penrith_emus_prem","Penrith",27,5,0,13,365,802,5,2],
+  ["gordon_prem","Gordon",24,4,0,14,375,641,4,4],
+  ["two_blues_prem","Parramatta",16,2,0,16,340,680,3,5]
+ ],
+ 2002:[
+  ["eastwood_prem","Eastwood",51,10,0,1,427,185,11],
+  ["sydney_university_prem","Sydney University",51,10,1,0,410,214,9],
+  ["randwick_prem","Randwick",44,8,1,2,486,263,10],
+  ["southern_districts_prem","Southern Districts",35,7,0,4,364,343,7],
+  ["westharbour_prem","West Harbour",34,6,0,5,320,291,10],
+  ["northern_suburbs_prem","Northern Suburbs",32,6,0,5,388,372,8],
+  ["manly_prem","Manly",26,5,0,6,283,361,6],
+  ["gordon_prem","Gordon",21,4,0,7,291,357,5],
+  ["warringah_prem","Warringah",20,3,0,8,259,333,8],
+  ["penrith_emus_prem","Penrith",19,3,0,8,331,498,7],
+  ["eastern_suburbs_prem","Eastern Suburbs",14,2,0,9,222,414,6],
+  ["two_blues_prem","Parramatta",11,1,0,10,199,449,7]
+ ],
+ 2003:[
+  ["eastwood_prem","Eastwood",51,10,0,1,579,225,11],
+  ["randwick_prem","Randwick",50,10,0,1,616,251,10],
+  ["sydney_university_prem","Sydney University",38,7,0,4,422,304,10],
+  ["northern_suburbs_prem","Northern Suburbs",37,8,0,3,352,298,5],
+  ["manly_prem","Manly",37,7,0,4,423,346,9],
+  ["westharbour_prem","West Harbour",33,6,1,4,378,311,7],
+  ["warringah_prem","Warringah",26,4,1,6,304,388,8],
+  ["gordon_prem","Gordon",22,4,0,7,253,416,6],
+  ["eastern_suburbs_prem","Eastern Suburbs",22,3,0,8,306,380,10],
+  ["southern_districts_prem","Southern Districts",21,3,0,8,292,398,9],
+  ["two_blues_prem","Parramatta",18,3,0,8,303,430,6],
+  ["penrith_emus_prem","Penrith",2,0,0,11,182,663,2]
+ ],
+
  2004:[
   ["randwick_prem","Randwick",63,12,0,0,624,176,11],
   ["eastwood_prem","Eastwood",51,9,0,3,465,244,11],
@@ -38,15 +252,15 @@ const tooheysArchiveTables={
   ["penrith_emus_prem","Penrith",11,1,0,11,201,508,3]
  ]
 };
-function showTooheysArchive(panel,season,team){
- const rows=tooheysArchiveTables[season];
+function showSydneyArchive(panel,season,team){
+ const rows=sydneyArchiveTables[season];
  if(!panel||!rows)return;
  panel.hidden=false;
- panel.innerHTML='<h2>'+esc(season)+' regular-season ladder</h2><p class="small">RugbyArchive standings. Only finals series matches are available for individual results and ratings.</p>'+
+ panel.innerHTML='<h2>'+esc(season)+' regular-season ladder</h2><p class="small">RugbyArchive standings. Only scored finals matches count towards ratings.</p>'+(String(season)==='2001'?'<p class="small">Other recorded outcomes without scores: Sydney University defeated Eastwood and Northern Suburbs. Eastwood defeated Southern Districts and Northern Suburbs. The Warringah v Southern Districts qualifier is unresolved. West Harbour’s 40 points are as published.</p>':String(season)==='2002'?'<p class="small">The published points against exceed points for by 100 across the league. Figures are shown as supplied.</p>':'')+
  '<div class="table-wrap" tabindex="0" style="overflow-x:auto"><table><thead><tr>'+
  ['Pos','Club','Pts','P','W','D','L','F','A','+/−','TB','LB'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+
- rows.map(([key,name,pts,w,d,l,pf,pa,tb],i)=>'<tr><td>'+(i+1)+'</td><td>'+team(key,name)+'</td>'+
- [pts,w+d+l,w,d,l,pf,pa,pf-pa,tb,0].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ rows.map(([key,name,pts,w,d,l,pf,pa,tb,lb=0],i)=>'<tr><td>'+(i+1)+'</td><td>'+team(key,name)+'</td>'+
+ [pts,w+d+l,w,d,l,pf,pa,pf-pa,tb,lb].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 }
 // Shared profiles need matches from both source competitions.
 const sydneyId='sru-shute-shield',tooheysId='sru-tooheys-new-cup';
@@ -71,7 +285,7 @@ if(profileId==='aru-gallaher-shield'){
  const archives=acr?data.seasonArchives||{}:{};
  let comp=data.competitionsById.get(id);
  if(!comp)throw Error('Competition not found in competitions_meta.csv');
- if(sydney)comp={...comp,description:comp.description+' The Tooheys New Cup was a separate premiership from 2002 to 2006. Select its tab for the recorded 2004–2006 seasons.'};
+ if(sydney)comp={...comp,description:comp.description+' The Tooheys New Cup was a separate premiership from 2002 to 2006. Select its tab for the 2002–2006 seasons.'};
  if(acr)comp={...comp,description:'Auckland senior club rugby, including the Premier Gallaher Shield, lower divisions, AR Cup and preseason knockouts.',format:'Premier, lower divisions and knockout competitions'};
  if(canterbury)comp={...comp,description:'Canterbury senior club rugby. Select Metro or Country to explore recorded seasons.',format:'Metro and Country club rugby'};
  document.title=comp.competition_name+' | World Club Rugby';
@@ -286,7 +500,14 @@ if(profileId==='aru-gallaher-shield'){
   const shield=acr&&choice==='D1';
   if(guide)guide.hidden=!shield;
   if(club&&history&&!australian&&id!=='act-john-i-dent-cup'){
-   history.innerHTML=Array.from(select.options).filter(o=>o.value).map(o=>{
+   if(sydney||id===tooheysId){
+    const played=new Set(leagueGames.filter(m=>inGrade(m,choice)).map(m=>String(m.season)));
+    const currentCup=selectedId()===tooheysId;
+    if(history.dataset.sydneyTab!==String(currentCup)){
+     history.innerHTML=sydneyHistory(currentCup,played,resultsUrl);
+     history.dataset.sydneyTab=String(currentCup);
+    }
+   }else history.innerHTML=Array.from(select.options).filter(o=>o.value).map(o=>{
     const year=o.value;
     const ids=new Set(clubMembers.filter(m=>String(m.season)===year&&inGrade(m,choice)).map(m=>XVN.key(m.team_id)));
     const games=leagueGames.filter(m=>String(m.season)===year&&inGrade(m,choice));
@@ -307,7 +528,7 @@ if(profileId==='aru-gallaher-shield'){
   }
   store?.showTables?.(body,club?visibleTables:ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
- if(selectedId()===tooheysId)showTooheysArchive(document.getElementById('seasonLadder'),season,
+ if((selectedId()===tooheysId&&Number(season)>=2002)||(sydney&&choice==='D1'&&String(season)==='2001'))showSydneyArchive(document.getElementById('seasonLadder'),season,
   (key,name)=>resultTeamLink(data,key,links,name));
  if(allegheny&&String(season)==='2026'){
   // Published totals include postseason games and one Division IV standings credit.
@@ -407,7 +628,7 @@ if(profileId==='aru-gallaher-shield'){
    const results=fixtures.map(m=>{
     const stage=club?(m.is_grand_final?'Final':m.source_round||m.round||stageFor(m)):m.is_grand_final?'Final':m.source_round||m.round||(splitSeason&&m.match_type!=='Regular Season'?m.match_type:'');
     const label=[bucs?gradeLabel(m.level):m.level==='UNVERIFIED'?'':m.level,stage].filter(Boolean).join(' · ');
-    return '<tr><td>'+esc(window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
+    return '<tr><td>'+esc(m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
    }).join('');
    section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings</span></div>'+
     (results?'<div class="table-wrap"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+results+'</tbody></table></div>':'<p class="small">No rated results for this selection.</p>');
