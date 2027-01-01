@@ -111,7 +111,7 @@ east_tamaki_d3,club,Auckland Club Rugby,1261.8316841934272,East Tamaki D3,assets
 manukau_d3,club,Auckland Club Rugby,1246.7208148964273,Manukau Rovers D3,assets/logos/manukau_rovers.png,,,Auckland,New Zealand,Williams Park,https://manukauroversrugby.co.nz/,,https://www.facebook.com/ManukauRovers/,,,13,4,0,9,WLLLL,Traditional,,,18.87746066245201
 massey_d3,club,Auckland Club Rugby,1213.618086838538,Massey D3,assets/logos/massey_rugby.png,,,Auckland,New Zealand,Moire Park,https://www.masseyrfc.co.nz/newsarticle/40077,,https://www.facebook.com/MasseyRugbyClub/,,,9,2,0,7,LLLLW,,,,16.130544904116345
 waitakere_city_d3,club,Auckland Club Rugby,1179.9047586106062,Waitakere City D3,assets/logos/waitakere_city.png,,,Auckland,New Zealand,Trust Stadium,https://www.waitakererugby.co.nz/,https://www.instagram.com/waitakere_city_rugby_club/,https://www.facebook.com/waitakererugbyclub/,,,9,1,0,8,LLLLL,Traditional,,,13.67421578185387
-glebe_prem,club,Australian Club Championship,1871.9253046143388,Glebe,,,,Sydney,Australia,,,,,,,1,1,0,0,W,Traditional,,,89.48223286912415
+glebe_prem,club,Australian Club Championship,1871.9253046143388,Glebe,,,,Sydney,Australia,Wentworth Park,,,,,,1,1,0,0,W,Traditional,,,89.48223286912415
 newtown_sydney_prem,club,Australian Club Championship,1847.6441564616837,Newtown,,,,Sydney,Australia,,,,,,,1,1,0,0,W,Traditional,,,88.09230788919602
 valley_brisbane_prem,club,Australian Club Championship,1475.481653442267,Valley,,,,Brisbane,Australia,,,,,,,1,0,0,1,L,Traditional,,,46.477371975970925
 marist_albion_prem,club,Canterbury Metro Club Rugby,1961.3719781246732,Marist Albion,assets/logos/marist_albion.png,,,Christchurch,New Zealand,Edgar MacIntosh Park,http://maristalbion.co.nz/,,https://www.facebook.com/MaristAlbionRugbyClub/,,,14,10,2,2,WWWWW,Traditional,,,93.43719010382368
@@ -211,16 +211,16 @@ drury_prem,club,Counties Manukau Club Rugby,1210.4386061518358,Drury,assets/logo
 papakura_d2,club,Counties Manukau Club Rugby,1188.3821166642035,Papakura D2,assets/logos/papakura.png,,,Auckland,New Zealand,Massey Park,https://www.papakurarugby.co.nz/,,https://www.facebook.com/PapakuraRugbyClub/,,,14,0,0,14,LLLLL,Traditional,,,14.260541814585567
 puni_prem,club,Counties Manukau Club Rugby,1143.4825963116466,Puni,assets/logos/puni.png,,,Auckland,New Zealand,Puni Domain,,,,,,14,2,0,12,WLLLL,Traditional,,,11.382228857166572
 tuakau_prem,club,Counties Manukau Club Rugby,1083.8491177145793,Tuakau,assets/logos/tuakau.png,,,Auckland,New Zealand,Light Body Reserve,,,,,,13,0,0,13,LLLLL,Traditional,,,8.35121220648915
-vic_power_house_prem,club,Dewar Shield,1783.118266015972,Power House,,,,Melbourne,Australia,,,,,,,15,14,0,1,LWWWW,Traditional,,,83.61367238945138
-vic_harlequins_prem,club,Dewar Shield,1646.580547857573,Harlequins,,,,Melbourne,Australia,,,,,,,17,13,0,4,WWLWL,Traditional,,,69.9261878382326
-vic_endeavour_hills_prem,club,Dewar Shield,1606.2889411375468,Endeavour Hills,,,,Melbourne,Australia,,,,,,,15,11,0,4,WWWWW,Traditional,,,64.83623154269007
-vic_melbourne_university_prem,club,Dewar Shield,1535.1714515165536,Melbourne University,,,,Melbourne,Australia,,,,,,,16,8,1,7,LLLWL,University,,,55.04435925992292
-vic_melbourne_unicorns_prem,club,Dewar Shield,1493.5320925171,Melbourne Unicorns,,,,Melbourne,Australia,,,,,,,15,7,0,8,LLLWL,Traditional,,,49.06930080246577
-vic_footscray_prem,club,Dewar Shield,1468.2045274010857,Footscray,,,,Melbourne,Australia,,,,,,,14,6,0,8,LWLLL,Traditional,,,45.436994872481776
-vic_box_hill_prem,club,Dewar Shield,1459.0748603548466,Box Hill,,,,Melbourne,Australia,,,,,,,16,7,0,9,LWWLL,Traditional,,,44.13748796318361
-vic_moorabbin_prem,club,Dewar Shield,1402.6858717955135,Moorabbin,,,,Melbourne,Australia,,,,,,,17,5,0,12,LWWWL,Traditional,,,36.3504620118953
-vic_brimbank_prem,club,Dewar Shield,1381.1197640366006,Brimbank,,,,Melbourne,Australia,,,,,,,15,4,1,10,WWLLL,Traditional,,,33.529565611741674
-vic_kiwi_hawthorn_prem,club,Dewar Shield,1284.2236773672082,Kiwi Hawthorn,,,,Melbourne,Australia,,,,,,,14,1,0,13,LLLLL,Traditional,,,22.40692084223932
+vic_power_house_prem,club,Dewar Shield,1783.118266015972,Power House,,,,Melbourne,Australia,Noel Clarke Field (Field 15),,,,,,15,14,0,1,LWWWW,Traditional,,,83.61367238945138
+vic_harlequins_prem,club,Dewar Shield,1646.580547857573,Harlequins,,,,Melbourne,Australia,Holmesglen Reserve,,,,,,17,13,0,4,WWLWL,Traditional,,,69.9261878382326
+vic_endeavour_hills_prem,club,Dewar Shield,1606.2889411375468,Endeavour Hills,,,,Melbourne,Australia,Frog Hollow Reserve,,,,,,15,11,0,4,WWWWW,Traditional,,,64.83623154269007
+vic_melbourne_university_prem,club,Dewar Shield,1535.1714515165536,Melbourne University,,,,Melbourne,Australia,H.G. Smith Oval,,,,,,16,8,1,7,LLLWL,University,,,55.04435925992292
+vic_melbourne_unicorns_prem,club,Dewar Shield,1493.5320925171,Melbourne Unicorns,,,,Melbourne,Australia,Orrong Romanis Reserve,,,,,,15,7,0,8,LLLWL,Traditional,,,49.06930080246577
+vic_footscray_prem,club,Dewar Shield,1468.2045274010857,Footscray,,,,Melbourne,Australia,Henry Turner Memorial Reserve South,,,,,,14,6,0,8,LWLLL,Traditional,,,45.436994872481776
+vic_box_hill_prem,club,Dewar Shield,1459.0748603548466,Box Hill,,,,Melbourne,Australia,R.H.L. Sparks Reserve,,,,,,16,7,0,9,LWWLL,Traditional,,,44.13748796318361
+vic_moorabbin_prem,club,Dewar Shield,1402.6858717955135,Moorabbin,,,,Melbourne,Australia,Harold Caterson Reserve,,,,,,17,5,0,12,LWWWL,Traditional,,,36.3504620118953
+vic_brimbank_prem,club,Dewar Shield,1381.1197640366006,Brimbank,,,,Melbourne,Australia,Bon Thomas Reserve,,,,,,15,4,1,10,WWLLL,Traditional,,,33.529565611741674
+vic_kiwi_hawthorn_prem,club,Dewar Shield,1284.2236773672082,Kiwi Hawthorn,,,,Melbourne,Australia,Lewin Reserve,,,,,,14,1,0,13,LLLLL,Traditional,,,22.40692084223932
 usa_rx_91261_prem,club,Eastern Pennsylvania Club Rugby D2,1677.705992401854,North Bay,,,,Aberdeen,USA,A.B. DeMarco Memorial Park,https://www.nbayrugby.org/,,,,,7,7,0,0,WWWWW,Traditional,USA Club Rugby,,73.55483663362071
 usa_rx_91369_prem,club,Eastern Pennsylvania Club Rugby D2,1455.7485279687069,Old Gaelic,,,,Mechanicsburg,USA,,https://oldgaelicrugby.com/about/,,,,,8,6,0,2,WWLWL,Traditional,USA Club Rugby,,43.665914978132626
 usa_rx_91372_prem,club,Eastern Pennsylvania Club Rugby D2,1358.09622798331,Philadelphia Whitemarsh,,,,Philadelphia,USA,,,,,,,8,4,0,4,LWLWL,Traditional,USA Club Rugby,,30.642979861066742
@@ -591,13 +591,13 @@ brothersbrisbane_prem,club,QPR Hospital Cup,1982.377227589111,Brothers,assets/lo
 westbrisbane_prem,club,QPR Hospital Cup,1750.1460712619753,Wests Bulldogs,assets/logos/west_brisbane.png,,,Brisbane,Australia,Sci-Fleet Stadium,https://www.westsbulldogsrugby.com.au/pages/about-us,,,,,19,10,2,7,LWWWL,Traditional,,,80.84479208378636
 bonduniversity_prem,club,QPR Hospital Cup,1672.5245960489738,Bond University Bullsharks,assets/logos/bond_university.png,,,Gold Coast,Australia,Bond University,https://bond.edu.au/rugby,https://www.instagram.com/bonduniversityrugby,https://www.facebook.com/bonduniversityrugby/,,,17,7,0,10,LLWWL,Traditional,,,72.97059900940113
 eastbrisbane_prem,club,QPR Hospital Cup,1650.02405963512,Easts Tigers,assets/logos/easts tigers brisbane logo.png,,,Brisbane,Australia,Easts Rugby Union Club (David Wilson Field 1),https://www.eaststigers.com/,,,,,17,9,1,7,WWLWL,Traditional,,,70.34138982064103
-uqrfc_prem,club,QPR Hospital Cup,1644.0142438171088,University of Queensland,assets/logos/uqrfc.png,,,Brisbane,Australia,University of Queensland Rugby Football Club,https://uqrugby.com/,,,,,16,7,2,7,WDLWW,Traditional,,,69.61461146294121
-northbrisbane_prem,club,QPR Hospital Cup,1615.5901961389577,Norths Eagles,assets/logos/north_brisbane.png,,,Brisbane,Australia,Norths Brisbane Rugby Club,https://northsrugbyclub.com/,,,,,18,10,0,8,LLWLL,Traditional,,,66.0470282970757
-southbrisbane_prem,club,QPR Hospital Cup,1614.4445208812797,Souths Magpies,assets/logos/south_brisbane.png,,,Brisbane,Australia,Souths Rugby Club,https://www.southsrugby.com/,,,,,16,7,0,9,LWLWW,Traditional,,,65.89897891827847
+uqrfc_prem,club,QPR Hospital Cup,1644.0142438171088,University of Queensland,assets/logos/uqrfc.png,,,Brisbane,Australia,UQ Playing Field 5,https://uqrugby.com/,,,,,16,7,2,7,WDLWW,Traditional,,,69.61461146294121
+northbrisbane_prem,club,QPR Hospital Cup,1615.5901961389577,Norths Eagles,assets/logos/north_brisbane.png,,,Brisbane,Australia,Hugh Courtney Oval,https://northsrugbyclub.com/,,,,,18,10,0,8,LLWLL,Traditional,,,66.0470282970757
+southbrisbane_prem,club,QPR Hospital Cup,1614.4445208812797,Souths Magpies,assets/logos/south_brisbane.png,,,Brisbane,Australia,Chipsy Wood Oval,https://www.southsrugby.com/,,,,,16,7,0,9,LWLWW,Traditional,,,65.89897891827847
 gps_prem,club,QPR Hospital Cup,1468.67675134881,GPS Gallopers,assets/logos/gps.png,,,Brisbane,Australia,GPS Rugby Union Club,https://gpsrugby.com.au/,,,,,16,4,0,12,LLLLL,Traditional,,,45.50439569424216
-gold_coast_breakers_prem,club,QPR Hospital Cup,1400.9913603305797,Gold Coast Breakers,,,,Gold Coast,Australia,,,,,,,18,3,0,15,WLLWL,Traditional,,,36.12507747705924
+gold_coast_breakers_prem,club,QPR Hospital Cup,1400.9913603305797,Gold Coast Breakers,,,,Gold Coast,Australia,Bond University Field,,,,,,18,3,0,15,WLLWL,Traditional,,,36.12507747705924
 sunnybank_prem,club,QPR Hospital Cup,1394.5800568532889,Sunnybank Dragons,assets/logos/sunnybank.png,,,Brisbane,Australia,Sunnybank Rugby Club,https://www.sunnybankrugby.com.au/,,,,,16,3,0,13,LWLLL,Traditional,,,35.2779009166749
-sunshine_coast_stingrays_prem,club,QPR Hospital Cup,1306.6094710693815,Sunshine Coast Stingrays,,,,Sunshine Coast,Australia,,,,,,,18,1,0,17,LLLLL,Traditional,,,24.72663459879975
+sunshine_coast_stingrays_prem,club,QPR Hospital Cup,1306.6094710693815,Sunshine Coast Stingrays,,,,Sunshine Coast,Australia,Stockland Park,,,,,,18,1,0,17,LLLLL,Traditional,,,24.72663459879975
 usa_rx_93068_prem,club,Rocky Mountain Club Rugby D2,1481.120936538435,Park City Haggis,,,,Park City,USA,Park City Sports Complex,,,,,,6,4,0,2,WLWWW,Traditional,USA Club Rugby,,47.28575525020805
 usa_rx_93063_prem,club,Rocky Mountain Club Rugby D2,1441.544747419575,Gentlemen of Aspen,,,,Aspen,USA,Wagner Park,https://www.aspenrugby.com/about-us/,,,,,6,4,0,2,WWLWL,Traditional,USA Club Rugby,,41.66610165167772
 usa_rx_93059_prem,club,Rocky Mountain Club Rugby D2,1335.0064540721737,Denver Barbarians,,,,Glendale,USA,Infinity Park Turf,https://www.denverbarbariansrugby.com/,,,,,6,4,0,2,LWLWW,Traditional,USA Club Rugby,,27.892922916380087
@@ -662,11 +662,11 @@ sa_southern_suburbs_prem,club,RugbySA Premier Grade,1552.1451867719761,Southern 
 sa_onkaparinga_prem,club,RugbySA Premier Grade,1504.1598246868618,Onkaparinga,,,,Adelaide,Australia,Wilfred Taylor Reserve,,,,,,16,8,0,8,LLLWW,Traditional,,,50.59861829063806
 sa_port_adelaide_prem,club,RugbySA Premier Grade,1430.71416942996,Port Adelaide,,,,Adelaide,Australia,Riverside Oval,,,,,,16,6,0,10,LLWLL,Traditional,,,40.15907614436017
 sa_woodville_prem,club,RugbySA Premier Grade,1365.0629886575596,Woodville,,,,Adelaide,Australia,Gleneagles Reserve,,,,,,16,3,0,13,LWWLL,Traditional,,,31.5018626515662
-sa_barossa_rams_prem,club,RugbySA Premier Grade,1350.3073519913107,Barossa Rams,,,,,Australia,The Barossa Rugby Precinct,,,,,,16,3,0,13,LLLLL,Traditional,,,29.698425811338755
+sa_barossa_rams_prem,club,RugbySA Premier Grade,1350.3073519913107,Barossa Rams,,,,Tanunda,Australia,The Barossa Rugby Precinct,,,,,,16,3,0,13,LLLLL,Traditional,,,29.698425811338755
 sa_adelaide_university_prem,club,RugbySA Premier Grade,1260.7558935226054,Adelaide University,,,,Adelaide,Australia,Waite Oval,,,,,,16,0,0,16,LLLLL,University,,,20.145910343664884
 wa_cottesloe_prem,club,RugbyWA Premier Grade,1787.3916116258792,Cottesloe,,,,Cottesloe,Australia,Harvey Field,,,,,,17,16,0,1,WWLWW,Traditional,,,83.94793255345483
 wa_palmyra_prem,club,RugbyWA Premier Grade,1598.7262399709782,Palmyra,,,,Alfred Cove,Australia,Tompkins Park,,,,,,16,11,0,5,WWWWL,Traditional,,,63.837403029020564
-wa_wanneroo_prem,club,RugbyWA Premier Grade,1572.6092603157495,Wanneroo,,,,Kingsway,Australia,Kingsway Reserve,,,,,,17,10,0,7,WWWWL,Traditional,,,60.299798552321086
+wa_wanneroo_prem,club,RugbyWA Premier Grade,1572.6092603157495,Wanneroo,,,,Kingsway,Australia,Kingsway Regional Sporting Complex,,,,,,17,10,0,7,WWWWL,Traditional,,,60.299798552321086
 wa_nedlands_prem,club,RugbyWA Premier Grade,1556.8354566969654,Nedlands,,,,Nedlands,Australia,Charles Court Reserve,,,,,,15,8,0,7,WWLWL,Traditional,,,58.1070924626502
 wa_uwa_prem,club,RugbyWA Premier Grade,1484.2381522169314,UWA,,,,Mount Claremont,Australia,UWA Sports Park,,,,,,15,8,0,7,WLLLL,University,,University of Western Australia,47.73324262093442
 wa_southern_lions_prem,club,RugbyWA Premier Grade,1473.0276377704477,Southern Lions,,,,Success,Australia,Success Oval,,,,,,16,6,1,9,LWWWL,Traditional,,,46.12614428967719
@@ -684,23 +684,23 @@ old_aztecs_prem,club,SCRFU SoCal D1,1418.3484839759099,Old Aztecs,assets/logos/o
 eastern_suburbs_prem,club,SRU Shute Shield,2046.303732458925,Eastern Suburbs,assets/logos/Eastern Suburbs RUFC Crest Logo.png,,,Sydney,Australia,Woollahra Oval,https://www.eastsrugby.com.au/,,,,,21,19,0,2,LWWWW,Traditional,,,95.87024300878461
 warringah_prem,club,SRU Shute Shield,1911.2117801140848,Warringah Rats,assets/logos/warringah.png,,,Sydney,Australia,Pittwater Rugby Park,https://www.warringahrugby.com.au/facilities,,,,,22,17,0,5,LWWWL,Traditional,,,91.42858454140983
 gordon_prem,club,SRU Shute Shield,1788.2167999064366,Gordon Highlanders,assets/logos/Gordon Highlanders Stag Crest Logo.png,,,Sydney,Australia,Chatswood Oval,https://gordonrugby.com.au/,,https://www.facebook.com/252139948259044/,,,20,14,0,6,WWLWL,Traditional,,,84.01183965816688
-sydney_university_prem,club,SRU Shute Shield,1743.457680144995,Sydney University,assets/logos/sydney_university.png,,,Sydney,Australia,Sydney university Football Ground,https://sydneyunirugby.com.au/club/,,,,,20,12,0,8,WWWLL,Traditional,,,80.24146835122487
+sydney_university_prem,club,SRU Shute Shield,1743.457680144995,Sydney University,assets/logos/sydney_university.png,,,Sydney,Australia,Sydney University Football Ground,https://sydneyunirugby.com.au/club/,,,,,20,12,0,8,WWWLL,Traditional,,,80.24146835122487
 northern_suburbs_prem,club,SRU Shute Shield,1726.2015693450505,Northern Suburbs,assets/logos/northern_suburbs.png,,,Sydney,Australia,North Sydney Oval,https://northsrugby.com.au/,,,,,18,10,1,7,LLWWW,Traditional,,,78.61917113141435
 randwick_prem,club,SRU Shute Shield,1720.7796054995188,Randwick,assets/logos/randwick.png,,,Sydney,Australia,Coogee Oval,https://randwickrugby.com.au/,,,,,19,10,0,9,WWWLL,Traditional,,,78.08984117335025
-syd_st_george_prem,club,SRU Shute Shield,1687.2896562588346,St. George,,,,Sydney,Australia,,,,,,,1,1,0,0,W,Traditional,,,74.61391685117461
+syd_st_george_prem,club,SRU Shute Shield,1687.2896562588346,St. George,,,,Sydney,Australia,Hurstville Oval,,,,,,1,1,0,0,W,Traditional,,,74.61391685117461
 eastwood_prem,club,SRU Shute Shield,1633.521728188112,Eastwood,assets/logos/eastwood.png,,,Sydney,Australia,T G Millner Field,https://www.woods.rugby/,,,,,19,9,0,10,LLWLL,Traditional,,,68.32207494711808
-syd_drummoyne_prem,club,SRU Shute Shield,1626.2368439247896,Drummoyne,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,67.40757909959466
+syd_drummoyne_prem,club,SRU Shute Shield,1626.2368439247896,Drummoyne,,,,Sydney,Australia,Drummoyne Oval,,,,,,1,0,0,1,L,Traditional,,,67.40757909959466
 manly_prem,club,SRU Shute Shield,1604.6102089303386,Manly Marlins,assets/logos/manly.png,,,Sydney,Australia,Manly Oval,https://www.manlyrugby.com.au/,https://www.instagram.com/manly.marlins.rugby/,,,,18,7,1,10,LWLLW,Traditional,,,64.61559877650849
 syd_ymca_sydney_prem,club,SRU Shute Shield,1579.1301000135975,YMCA Sydney,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,61.19483589146711
 syd_south_sydney_prem,club,SRU Shute Shield,1578.9275288358228,South Sydney,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,61.167141342434185
-syd_western_suburbs_prem,club,SRU Shute Shield,1578.5704245956626,Western Suburbs,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,61.11830222527724
+syd_western_suburbs_prem,club,SRU Shute Shield,1578.5704245956626,Western Suburbs,,,,Sydney,Australia,Pratten Park,,,,,,1,0,0,1,L,Traditional,,,61.11830222527724
 syd_zealandia_prem,club,SRU Shute Shield,1575.2976487878955,Zealandia,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,60.66967437534366
 syd_strathfield_prem,club,SRU Shute Shield,1569.480743174746,Strathfield,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,59.867884460402564
 syd_glebe_balmain_prem,club,SRU Shute Shield,1561.5667688930507,Glebe-Balmain,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,58.76858095504344
 syd_arfoma_prem,club,SRU Shute Shield,1560.625,Arfoma,,,,Sydney,Australia,,,,,,,1,0,0,1,L,Traditional,,,58.637155660387315
 two_blues_prem,club,SRU Shute Shield,1527.5195095774966,Two Blues,assets/logos/twoblues.png,,,Sydney,Australia,Eric Tweedale Stadium,https://twobluesrugby.com.au/contact/,https://www.instagram.com/westernsydtwoblues/,https://www.facebook.com/twobluesrugby/,,,18,7,0,11,LLWLW,Traditional,,,53.952114272213194
 wildfires_prem,club,SRU Shute Shield,1489.381742805965,Hunter Wildfires,assets/logos/wildfires.png,,,Newcastle,Australia,Newcastle No. 2 Sportsground,https://hunterwildfires.com/,,,,,18,5,0,13,LLLLL,Traditional,,,48.472385534211206
-illawarriors_prem,club,SRU Shute Shield,1470.4441534841812,Illawarriors,,,,,Australia,,,,,,,12,1,0,11,LLLLW,Traditional,,,45.756802367582196
+illawarriors_prem,club,SRU Shute Shield,1470.4441534841812,Illawarriors,,,,Wollongong,Australia,WIN Stadium,,,,,,12,1,0,11,LLLLW,Traditional,,,45.756802367582196
 westharbour_prem,club,SRU Shute Shield,1423.2147073289443,West Harbour,assets/logos/west_harbour.png,,,Sydney,Australia,Concord Oval,https://westharbourrugby.com.au/about/,,,,,18,4,0,14,WLLWL,Traditional,,,39.12617317429238
 southern_districts_prem,club,SRU Shute Shield,1311.0915787888757,Southern Districts,assets/logos/southern_districts.png,,,Sydney,Australia,Forshaw Rugby Park,https://www.southerndistricts.com.au/,,,,,18,0,0,18,LLLLL,Traditional,,,25.20998413293618
 nadroga_prem,club,Skipper Cup,1707.1245155698523,Nadroga,,,,Sigatoka,Fiji,Lawaqa Park,,,,,,14,11,1,2,WWWWW,Traditional,Fiji Rugby Union (FRU),,76.71529786385821
@@ -810,7 +810,7 @@ usa_rx_93145_xv4,club,Texas Club Rugby D4,1027.9163888752714,Dallas Reds XV 4,,,
 usa_rx_105717_prem,club,Texas Club Rugby D4,1024.3896147112976,Waco Wombats,,,,Waco,USA,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,6.077745961661931
 usa_rx_105718_prem,club,Texas Club Rugby D4,1013.7395319745141,Cy-Fair,,,,Cypress,USA,,,,,,,1,0,0,1,L,Traditional,USA Club Rugby,,5.737065217951687
 usa_rx_9900197_prem,club,Texas Club Rugby D4,1013.4891984474457,Spartans,,,,,USA,,,,,,,2,0,0,2,LL,Traditional,USA Club Rugby,,5.7292771728054905
-canberra_vikings_prem,club,Tooheys New Cup,1765.2086197530318,Canberra Vikings,,,,Canberra,Australia,,,,,,,1,0,0,1,L,Traditional,,,82.15176251301577
+canberra_vikings_prem,club,Tooheys New Cup,1765.2086197530318,Canberra Vikings,,,,Canberra,Australia,Viking Park,,,,,,1,0,0,1,L,Traditional,,,82.15176251301577
 usa_rx_91471_prem,club,True South Club Rugby D2,1421.5368173346628,New Orleans Rugby,,,,New Orleans,USA,New Orleans City Park,https://www.nolarugby.com/new-player-info,,,,,2,1,0,1,LW,Traditional,USA Club Rugby,,38.896369007837336
 usa_rx_91468_prem,club,True South Club Rugby D2,1357.6765804745448,Nashville,,,,Hendersonville,USA,Hendersonville Rugby Complex,https://nashvillerugby.com/players-portal,,,,,4,1,0,3,WLLL,Traditional,USA Club Rugby,,30.591663184010947
 usa_rx_91444_prem,club,True South Club Rugby D2,1241.4602786551752,Birmingham Vulcans,,,,Birmingham,USA,Birmingham Rugby Pitch,https://www.birminghamrugby.org/mens,https://www.instagram.com/birminghamrugby/,https://www.facebook.com/BirminghamRugby/,,,4,0,0,4,LLLL,Traditional,USA Club Rugby,,18.418089122741154
