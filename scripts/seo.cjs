@@ -10,7 +10,10 @@ function generate(d,read,listRoot) {
  const ck=x=>alias[x]||x, family=x=>['french-first-division','top-16'].includes(x)?'top-14':/^super-rugby(?:-|$)/.test(x||'')?'super-rugby-pacific':x;
  const names={'ncr-xvs-nationals-d1':'NCR National Championship XVs','craa-d1a-national-championship':'CRAA National Championship XVs','craa-d1a-independent':'Independent Rugby','craa-d1aa-florida':'Florida Rugby','craa-d1a-california':'California'};
  const ct=d.teams.filter(t=>t.rugby_category!=='professional'),pt=d.teams.filter(t=>t.rugby_category==='professional');
- const tm=new Map(d.metadata.teams.map(t=>[key(t.team_id),t])),ci=new Map(ct.map(t=>[key(t.team_id),t]));
+ const tm=new Map(d.metadata.teams.map(t=>[key(t.team_id),t]));
+ const ratedIds=new Set(ct.map(t=>key(t.team_id)));
+ for(const m of d.metadata.teams)if(m.competition_id==='rugby-bundesliga'&&!ratedIds.has(key(m.team_id)))ct.push({team_id:m.team_id,name:m.team_name,slug:m.team_id,rugby_category:'club',rank:null,played:null,league:m.league_id});
+ const ci=new Map(ct.map(t=>[key(t.team_id),t]));
  const cc=new Map(d.metadata.competitions.filter(c=>c.rugby_category!=='professional'&&!alias[c.competition_id]&&!archives.has(c.competition_id)).map(c=>[c.competition_id,{...c,name:names[c.competition_id]||c.competition_name,...(c.competition_id==='ncr-xvs-nationals-d1'?{description:"Annual NCR men's collegiate national knockout championships in D1, D1AA, D2 and D3; historical archive coverage varies by division and year."}:{}),...(c.competition_id==='craa-d1a-national-championship'?{description:"Annual men's collegiate national knockout championships in separate D1A and D1AA divisions; historical D1A archive coverage varies by year."}:{})}]));
  const pc=new Map(d.professional.competitions.filter(c=>!c.profile_hidden&&family(c.competition_id)===c.competition_id).map(c=>[c.competition_id,c.competition_id==='super-rugby-pacific'?{...c,name:'Super Rugby',region:'International'}:c]));
  const memberships=d.metadata.memberships, recent=new Map();

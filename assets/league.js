@@ -578,7 +578,7 @@ function showWaStandings(panel,team){
 }
 const profileId=document.getElementById('leagueRows')?.dataset.competition;
 const includeDefaults=[waId,bundesligaId].includes(profileId);
-const leagueData=()=>XVN.load('../',{includeUnratedMatches:includeDefaults});
+const leagueData=()=>XVN.load('../',{includeUnratedMatches:includeDefaults,includeBundesligaArchive:profileId===bundesligaId});
 if(profileId==='aru-gallaher-shield'){
  const target=new URL('auckland-club-rugby.html',location.href);
  target.search=location.search;target.hash=location.hash;target.searchParams.set('division','D1');
@@ -938,7 +938,7 @@ if(profileId==='aru-gallaher-shield'){
     window.WCRProMap.render(map,teams,note,missing,{
      profile:t=>links.get(t.team_id)||'',
      includeCampus,
-     locationNote:id===bundesligaId?'SC Neuenheim and Heidelberger RK use approximate pins at the rugby museum and on Harbigweg respectively. Other pins represent home grounds or sports complexes.':usaPage?'Pins show recorded grounds or sports complexes. Venues can change between seasons.':'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'
+     locationNote:id===bundesligaId?'Pins represent documented club grounds, sports complexes or approximate reference points; joint and historical clubs may use a partner or successor club ground, not necessarily the venue used in the selected season.':usaPage?'Pins show recorded grounds or sports complexes. Venues can change between seasons.':'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'
     });
     if(usaPage&&!window.WCRProMap.locations(teams).groups.length){
      map.hidden=true;

@@ -47,7 +47,7 @@ async function publish(out,read){
   out.set(path,html);
  }
  for(const category of ['club','collegiate']){
-  const d=await x.load('',{category,includeHistory:true});
+  const d=await x.load('',{category,includeHistory:true,includeBundesligaArchive:category==='club'});
   const groups=x.clubGroups(d.teams),index=indexMatches(d.matches,x.key);
   const family=new Map(groups.flatMap(g=>g.teams.map(t=>[x.key(t.team_id),g.teams])));
   for(const group of groups){

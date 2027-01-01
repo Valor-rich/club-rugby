@@ -47,7 +47,7 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
   const premierDivision=(code,record)=>code==='D1'&&record?.rugby_category==='club'&&['New Zealand','Australia','Fiji'].includes(record.country);
   const divisionFilterLabel=(code,label=code)=>code==='D1'?'D1/Premier':label;
   const pageCategory=()=>window.document?.body?.dataset.wcrCategory || 'club_collegiate';
-  async function load(root='', {category=pageCategory(),includeMatches=true,includeHistory=false,keepDivisions=false,includeUnratedMatches=false}={}) {
+  async function load(root='', {category=pageCategory(),includeMatches=true,includeHistory=false,keepDivisions=false,includeUnratedMatches=false,includeBundesligaArchive=false}={}) {
     const {summary,teams:baseTeams,matches,matchCount,seasonArchives}=await window.WCRMatchStore.view(root,{category,includeMatches,includeHistory,includeUnratedMatches});
     const belongs=row=>window.WCRMatchStore.belongs(row,category);
     const metaRows=inheritTeamLogos(summary.metadata.teams.filter(belongs));
@@ -86,6 +86,10 @@ function cleanMemberships(rows){const confirmed=new Set(rows.filter(m=>m.competi
     // Old generated data can briefly coexist with newer metadata during publishing.
     const canonicalBaseTeams=new Map();
     for(const base of baseTeams){const k=key(base.team_id);if(!canonicalBaseTeams.has(k)||base.team_id===k)canonicalBaseTeams.set(k,base);}
+    // Archive-only Bundesliga entries have profiles but never enter the rankings dataset.
+    if(includeBundesligaArchive)for(const m of metaRows)if(m.competition_id==='rugby-bundesliga'&&!canonicalBaseTeams.has(key(m.team_id))){
+      canonicalBaseTeams.set(key(m.team_id),{team_id:m.team_id,name:m.team_name,slug:m.team_id,rank:null,global_rating:null,league_rating:null,played:null,won:null,drawn:null,lost:null,rugby_category:'club',history:[]});
+    }
     const teams=[...canonicalBaseTeams.values()].map(base=>{
       const m=meta.get(key(base.team_id));
       if(!m) throw new Error(`No teams_meta.csv row for team_id ${base.team_id}`);
