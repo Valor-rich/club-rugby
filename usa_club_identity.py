@@ -20,7 +20,16 @@ class Registry:
         self.aliases = {}
         self.scoped = {}
         self.owners = {}
+        self.archives = {}
         for parent, club in self.clubs.items():
+            # Historical ARP entrants without a Rugby Xplorer club or geographic union.
+            if "archive_competition" in club:
+                if (club != {"archive_competition": "american-rugby-premiership", "sides": {parent: []}}
+                        or parent in self.owners):
+                    raise ValueError(f"Invalid archive club {parent}")
+                self.archives[parent] = club["archive_competition"]
+                self.owners[parent] = parent
+                continue
             rx = str(club["rx_club"])
             if not rx or rx in self.parents or parent not in club["sides"]:
                 raise ValueError(f"Invalid or duplicate USA club {parent} / {rx}")
@@ -55,6 +64,11 @@ class Registry:
                and c.get("rugby_category") == "club" and c.get("status") != "historical"}
         for team, parent in self.owners.items():
             t = teams[team]
+            if team in self.archives:
+                if (t["status"] != "historical" or t["country"] != "USA" or t["rugby_category"] != "club"
+                        or t["parent_team_id"] != team or t["team_role"] != "flagship"):
+                    raise ValueError(f"Invalid historical ARP metadata for {team}")
+                continue
             union_id = self.clubs[parent]["union"]
             union = competitions[union_id]
             role = "flagship" if team == parent else "additional"
@@ -69,6 +83,8 @@ class Registry:
             if m["competition_id"] in usa:
                 if m["team_id"] not in self.owners:
                     raise ValueError(f"Unregistered USA squad {m['team_id']} in {PATH}")
+                if self.archives.get(m["team_id"], m["competition_id"]) != m["competition_id"]:
+                    raise ValueError(f"Archive club outside its competition: {m}")
                 entries.add((m["competition_id"], str(m["season"]), m["team_id"]))
         seen, source_ids = {}, set()
         for m in rows:
@@ -85,6 +101,8 @@ class Registry:
                 team = m[side + "_team_id"]
                 rx = m.get(side + "_club_source_id")
                 label = m.get(side + "_team_source")
+                if self.archives.get(team, cid) != cid:
+                    raise ValueError(f"{mid}: archive club outside its competition")
                 if team not in self.owners:
                     raise ValueError(f"{mid}: unregistered USA squad {team}")
                 if label and not rx and not m.get(side + "_team_source_id"):

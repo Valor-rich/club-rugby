@@ -33,6 +33,18 @@ class USASquads(unittest.TestCase):
         cls.members = s.csvrows(root / "team_competitions.csv")
         cls.empire = s.read(root / "data/matches/usa-club-empire/2027.json")
 
+    def test_arp_archive_sides(self):
+        team = "rugby_atl_academy_prem"
+        self.assertEqual(self.registry.archives[team], "american-rugby-premiership")
+        self.assertEqual(self.registry.resolve("93166", "Rugby HTX D1"), "usa_rx_93166_prem")
+        other = dict(team_id=team, competition_id="usa-club-empire", season="2022")
+        with self.assertRaisesRegex(ValueError, "Archive club outside"):
+            self.registry.validate([], self.teams, self.comps, [other])
+        changed = dict(self.teams)
+        changed[team] = dict(changed[team], status="")
+        with self.assertRaisesRegex(ValueError, "Invalid historical ARP"):
+            self.registry.validate([], changed, self.comps, self.members)
+
     def test_permanent_identity(self):
         resolve = self.registry.resolve
         self.assertEqual(resolve("91311", "  Old Blue   md2 ", "2027/2028"), "old_blue_xv2")

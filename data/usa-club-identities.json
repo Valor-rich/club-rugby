@@ -1,4 +1,8 @@
 {
+  "rugby_atl_academy_prem": {"archive_competition":"american-rugby-premiership","sides":{"rugby_atl_academy_prem":[]}},
+  "nola_gold_academy_prem": {"archive_competition":"american-rugby-premiership","sides":{"nola_gold_academy_prem":[]}},
+  "tennessee_elite_prem": {"archive_competition":"american-rugby-premiership","sides":{"tennessee_elite_prem":[]}},
+  "usa_hawks_prem": {"archive_competition":"american-rugby-premiership","sides":{"usa_hawks_prem":[]}},
   "atlanta_premier_prem": {"union":"usa-club-georgia","rx_club":"9900194","sides":{"atlanta_premier_prem":["Atlanta ARP"]}},
   "belmont_shore_prem": {"union":"scrfu-socal-d1","rx_club":"93084","sides":{"belmont_shore_prem":["Belmont Shore D1","Belmont Shore MD1"],"belmont_shore_xv2":["Belmont Shore MD1 - B Side","Belmont Shore MD2"]}},
   "bend_roughriders_prem": {"union":"pnw-rugby-premiership","rx_club":"91476","sides":{"bend_roughriders_prem":["Bend Roughriders MD2","Bend Roughriders MD3","Bend Roughriders Mens Division III","Roughriders 1st XV"]}},
