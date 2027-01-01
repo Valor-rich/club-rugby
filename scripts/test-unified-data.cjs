@@ -142,6 +142,12 @@ for(const t of summary.teams){
    assert.equal(seed.initial_elo,history.by_team[seed.predecessor_team_id].history[0].seed.initial_elo);
   }else assert(Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed balance '+t.team_id);
   assert.equal(seed.initial_elo,1500+seed.division_adjustment+seed.lsi);
+  if(seed.seed_competition==='rugby-bundesliga'){
+   assert.equal(t.rugby_category,'club');
+   assert.equal(seed.lsi,-300,'Bundesliga-specific Tier 3 calibration '+t.team_id);
+   assert.equal(seed.division_adjustment,0,'Bundesliga D1 division '+t.team_id);
+   assert.equal(seed.initial_elo,1200,'Bundesliga starting balance '+t.team_id);
+  }
   if(t.rugby_category==='professional'){
    const cid=seed.seed_competition;
    const tier1=['top-14','top-16','french-first-division','united-rugby-championship','prem-rugby'];
