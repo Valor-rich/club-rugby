@@ -362,6 +362,19 @@ function showArchiveLadder(panel,season,team,tables=sydneyArchiveTables){
 }
 // Shared profiles need matches from both source competitions.
 const sydneyId='sru-shute-shield',tooheysId='sru-tooheys-new-cup';
+const bundesligaId='rugby-bundesliga';
+const bundesligaStandings2026=[
+ ["de_sc_frankfurt_1880","SC Frankfurt 1880",90,18,18,0,0,1189,99,1090,18,0],
+ ["de_sc_neuenheim","SC Neuenheim",73,18,14,1,3,760,352,408,15,0],
+ ["de_rg_heidelberg","RG Heidelberg",64,18,13,0,5,728,449,279,13,1],
+ ["de_tsv_handschuhsheim","TSV Handschuhsheim",49,18,9,0,9,557,588,-31,13,0],
+ ["de_hannover_78","Hannover 78",47,18,9,0,9,403,606,-203,9,2],
+ ["de_heidelberger_rk","Heidelberger RK",44,18,8,0,10,397,626,-229,11,1],
+ ["de_muenchen_rfc","München RFC",37,18,6,0,12,457,680,-223,8,5],
+ ["de_sc_germania_list","SC Germania List",36,18,6,0,12,375,731,-356,9,3],
+ ["de_berliner_rc","Berliner Rugby Club",25,18,3,0,15,365,754,-389,8,5],
+ ["lu_rc_luxembourg","RC Luxembourg",20,18,3,1,14,338,684,-346,4,2]
+];
 const saId='rugbysa-premier-grade';
 const saStandings2026=[
  ["sa_brighton_prem","Brighton",80,16,16,0,0,830,185,645,16,0],
@@ -405,14 +418,15 @@ function showWaStandings(panel,team){
  '<p class="small">The top two in Conference A advanced to the semi-finals. Third and fourth in A and the top two in B reached the quarter-finals. Associates were relegated.</p>'+
  '<p class="small">UWA lost six competition points. Wanneroo received a default win over Nedlands on 4 July after the 21–50 result was overturned. The published ladder totals differ by 10 points across the two conferences. WCR excludes the default from Elo.</p>';
 }
-const leagueData=()=>XVN.load('../',{includeUnratedMatches:profileId===waId});
 const profileId=document.getElementById('leagueRows')?.dataset.competition;
+const includeDefaults=[waId,bundesligaId].includes(profileId);
+const leagueData=()=>XVN.load('../',{includeUnratedMatches:includeDefaults});
 if(profileId==='aru-gallaher-shield'){
  const target=new URL('auckland-club-rugby.html',location.href);
  target.search=location.search;target.hash=location.hash;target.searchParams.set('division','D1');
  location.replace(target.href);
 }else{
-(profileId!==waId&&profileId!==sydneyId&&profileId!=='auckland-club-rugby'&&window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
+(!includeDefaults&&profileId!==sydneyId&&profileId!=='auckland-club-rugby'&&window.WCRMatchStore?.profile?window.WCRMatchStore.profile('league',leagueData):leagueData()).then(async data=>{
  const body=document.getElementById('leagueRows'),id=XVN.competitionKey(body?.dataset.competition);if(!body||!id)return;
  const parent=XVN.conferences?.find(p=>p.children.includes(id));
  if(parent){
@@ -454,7 +468,7 @@ if(profileId==='aru-gallaher-shield'){
  const map=document.getElementById('competitionMap');const interactive=map?.classList.contains('wcr-interactive-map'),includeCampus=map?.dataset.campusReferences==='true';const cityMap=interactive?document.getElementById('cityMap'):map;
  if(cityMap){const query=[comp.city,comp.country].filter(Boolean).join(', ');cityMap.innerHTML='<iframe loading="lazy" title="Map of '+esc(query)+'" src="https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';} const facts=document.getElementById('competitionFacts');if(facts)facts.innerHTML=fields.filter(([,v])=>String(v||'').trim()).map(([k,v])=>'<div class="competition-fact"><span>'+esc(k)+'</span><strong>'+(k==='Official website'?v:esc(v))+'</strong></div>').join('');
  const bucs=id==='bucs-super-rugby';
- const splitSeason=bucs||id==='all-ireland-league-d1a';
+ const splitSeason=bucs||id===bundesligaId||id==='all-ireland-league-d1a';
  const gradeLabel=d=>sydney&&d==='D1'?'Shute Shield':sydney&&d==='Tooheys'?'Tooheys New Cup':d==='UNVERIFIED'?'Unconfirmed division':acr&&d==='D1'?'Premier Gallaher Shield':canterbury&&d==='D1'?'Canterbury Metro Premier':canterbury&&d==='Country'?'Canterbury Country Premier':d==='AR-Cup'?'AR Cup':d==='Preseason'?'Preseason':XVN.premierDivision(d,comp)?'Premier':bucs&&d==='D1AA'?'Premier 1':bucs&&d==='D2'?'Premier 2':bucs&&d==='D1A'?'Super Rugby':divisionLabel(d);
  const college=comp.rugby_category==='collegiate';
  const club=comp.rugby_category==='club';
@@ -583,7 +597,7 @@ if(profileId==='aru-gallaher-shield'){
  const resultsPage=comp.rugby_category==='collegiate'?'collegiate-results.html':'club-results.html';
  const selectedId=()=>sydney&&active==='Tooheys'?tooheysId:id;
  const resultsUrl=year=>'../'+resultsPage+'?competition='+encodeURIComponent(acr&&active==='D1'?'aru-gallaher-shield':selectedId())+'&amp;season='+encodeURIComponent(year);
- const historyLink=year=>'<a class="competition-history-item" href="'+resultsUrl(year)+'" title="View '+esc(year)+' results"><strong>'+esc(id==='craa-d1a-california'?seasonLabel(year):year)+'</strong> · ';
+ const historyLink=year=>'<a class="competition-history-item" href="'+resultsUrl(year)+'" title="View '+esc(year)+' results"><strong>'+esc((id===bundesligaId||id==='craa-d1a-california')?seasonLabel(year):year)+'</strong> · ';
  if(history&&!club){history.innerHTML=seasons.map(s=>{const rows=members.filter(m=>String(m.season)===s);const divisions=[...new Set(rows.map(m=>m.division).filter(Boolean))].sort();return historyLink(s)+new Set(rows.map(m=>XVN.key(m.team_id))).size+(usaPage?' teams · ':' clubs · ')+esc(divisions.map(gradeLabel).join(', ')||'Division not set')+'</a>';}).join('');}
  if(id==='act-john-i-dent-cup' && history){
   const finals=new Map(data.matches.filter(m=>m.competition_id===id && m.is_grand_final).map(m=>[String(m.season),m]));
@@ -655,6 +669,7 @@ if(profileId==='aru-gallaher-shield'){
     const ids=new Set(clubMembers.filter(m=>String(m.season)===year&&inGrade(m,choice)).map(m=>XVN.key(m.team_id)));
     const games=leagueGames.filter(m=>String(m.season)===year&&inGrade(m,choice));
     if(!ids.size)for(const game of games)for(const team of [game.home_team_id,game.away_team_id])if(team)ids.add(XVN.key(team));
+    if(id===bundesligaId&&year==='2026')return historyLink(year)+'SC Frankfurt 1880 35–10 SC Neuenheim · '+ids.size+' clubs · '+games.length+' fixtures</a>';
     if(id===saId&&year==='2026')return historyLink(year)+'Brighton 38–14 Burnside · '+ids.size+' clubs · '+games.length+' matches</a>';
     if(id===waId&&year==='2026')return historyLink(year)+'Cottesloe 39–21 Wanneroo · '+ids.size+' clubs · '+games.length+' fixtures</a>';
     return historyLink(year)+ids.size+' clubs · '+games.length+' matches</a>';
@@ -673,6 +688,15 @@ if(profileId==='aru-gallaher-shield'){
   }
   store?.showTables?.(body,club?visibleTables:ladders.filter(t=>choice!=='Finals'&&fits(t.division)),season,seasonLabel(season),
    key=>resultTeamLink(data,key,links),g=>g.pool||(XVN.premierDivision(g.division,comp)?'Premier':g.division),esc);
+ if(id===bundesligaId&&String(season)==='2026'&&(!choice||choice==='D1')){
+  const panel=document.getElementById('seasonLadder');
+  if(panel){
+   panel.hidden=false;
+   panel.innerHTML='<h2>2025–26 regular-season ladder</h2><p class="small">Frankfurt and Neuenheim qualified for the final. Frankfurt received a 50–0 win by default and RG Heidelberg lost two competition points. The walkover carries no Elo points.</p>'+
+    premierTable(bundesligaStandings2026,(key,name)=>resultTeamLink(data,key,links,name))+
+    '<p class="small">RC Luxembourg retained their place after both Bundesliga 2 finalists withdrew.</p>';
+  }
+ }
  if(id===saId&&String(season)==='2026'&&(!choice||choice==='D1')){
   const panel=document.getElementById('seasonLadder');
   if(panel){
@@ -751,7 +775,7 @@ if(profileId==='aru-gallaher-shield'){
     window.WCRProMap.render(map,teams,note,missing,{
      profile:t=>links.get(t.team_id)||'',
      includeCampus,
-     locationNote:usaPage?'Pins show recorded grounds or sports complexes. Venues can change between seasons.':'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'
+     locationNote:id===bundesligaId?'SC Neuenheim and Heidelberger RK use approximate pins at the rugby museum and on Harbigweg respectively. Other pins represent home grounds or sports complexes.':usaPage?'Pins show recorded grounds or sports complexes. Venues can change between seasons.':'Representative recorded home grounds and sports-complex locations, not necessarily the grounds used in the selected season.'
     });
     if(usaPage&&!window.WCRProMap.locations(teams).groups.length){
      map.hidden=true;
@@ -786,9 +810,9 @@ if(profileId==='aru-gallaher-shield'){
    const results=fixtures.map(m=>{
     const stage=club?(m.is_grand_final?'Final':m.source_round||m.round||stageFor(m)):m.is_grand_final?'Final':m.source_round||m.round||(splitSeason&&m.match_type!=='Regular Season'?m.match_type:'');
     const label=[bucs?gradeLabel(m.level):m.level==='UNVERIFIED'?'':m.level,stage].filter(Boolean).join(' · ');
-    return '<tr><td>'+esc(m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.match_status==='unscored-forfeit'&&id===waId?'Home win by default':m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
+    return '<tr><td>'+esc(m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.match_status==='unscored-forfeit'&&includeDefaults?'Home win by default':m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
    }).join('');
-   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+(id===waId?fixtures.length+' fixtures · '+fixtures.filter(m=>m.rating_eligible).length+' rated':fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings')+'</span></div>'+
+   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+(includeDefaults?fixtures.length+' fixtures · '+fixtures.filter(m=>m.rating_eligible).length+' rated':fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings')+'</span></div>'+
     (results?'<div class="table-wrap"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+results+'</tbody></table></div>':'<p class="small">No rated results for this selection.</p>');
    afterLadder(section);
    return;

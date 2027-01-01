@@ -393,3 +393,9 @@ The Queensland Hospital Cup profile displays 1946–2000 honours from https://en
 ## Queensland archive extension
 
 The supplied QRU Premiership Trophy list adds scored finals for 1966, 1968 and 1975–2000. The 1979 draw precedes the replay by match ID and only the replay awards the title. The 2002 preliminary final is dated 15 September and the existing grand final now uses 23 September as supplied. Year-only records use 1 July for ordering. Finals follow the neutral convention. Ladders for 1998–2002 preserve published figures including Souths’ 14 points in 2002. Unscored playoff outcomes appear in season notes only. The North Brisbane ID covers the supplied Brisbane Barbarians, North Brisbane R.C. and Norths-QUT names and the Teachers-Norths era.
+
+## Germany · Rugby-Bundesliga 2025–26
+
+Use rugby-bundesliga for the senior Club D1 competition, WCR season 2026. The supplied schedule covers all 90 regular fixtures and the neutral [Hannover final](https://www.youtube.com/watch?v=9IgsxyNvbUU). Frankfurt beat SC Neuenheim 35–10. Keep the 3 March Frankfurt v RG Heidelberg HTWO unscored and excluded from Elo. The [league table](https://www.rugbydeutschland.org/games-overview-618731v4/leagues/12215/seasons/218) reconciles with the [walkover rule](https://clubee-storage-prod.s3.eu-central-1.amazonaws.com/4253/files/application/66fe911c7609e.pdf#page=11) of 50–0 and a two-point deduction. Preserve the supplied home and away designations and bonus points. RC Luxembourg retained its place after both second-tier finalists withdrew. No next-season memberships inferred.
+
+Ten club locations are in teams_meta.csv. SC Neuenheim uses the rugby museum reference and Heidelberger RK uses a Harbigweg street reference, both approximate. Mapcarta points use OpenStreetMap contributors’ data. Provisional primary strength 0 pending calibration, ordinary D1 domestic title bonus.
