@@ -25,7 +25,10 @@ const profile=t=>root.WCRPro?.teamPath(t.team_id)||'pro-club.html?team='+encodeU
 const google=(lat,lon)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(lat+','+lon);
 const teamLabel=(t,link)=>{const url=link(t);return url?'<a href="'+escape(url)+'">'+escape(t.name)+'</a>':escape(t.name);};
 const placeLabel=(g,t)=>g.kind==='campus'?'Campus reference (not a rugby ground)':String(t.stadium||'');
-const popup=(g,link)=>g.teams.map(t=>'<div class="wcr-map-popup"><strong>'+teamLabel(t,link)+'</strong><br>'+escape(placeLabel(g,t))+'<br>'+escape([t.city,t.state,t.country].filter(Boolean).join(', '))+(g.kind==='campus'&&t.stadium?'<br><small>Recorded venue: '+escape(t.stadium)+' · coordinates unverified</small>':'')+(t.status==='historical'?'<br><small>Historical team</small>':'')+'<br><a href="'+google(g.lat,g.lon)+'" target="_blank" rel="noopener noreferrer">'+(g.kind==='campus'?'Open campus reference':'Open in Google Maps')+' ↗</a></div>').join('');
+const mapAddress=(g,t)=>g.kind==='ground'&&t.street_address
+ ? [t.street_address,t.suburb||t.city,t.state,t.postcode,t.country]
+ : [t.city,t.state,t.country];
+const popup=(g,link)=>g.teams.map(t=>'<div class="wcr-map-popup"><strong>'+teamLabel(t,link)+'</strong><br>'+escape(placeLabel(g,t))+'<br>'+escape(mapAddress(g,t).filter(Boolean).join(', '))+(g.kind==='campus'&&t.stadium?'<br><small>Recorded venue: '+escape(t.stadium)+' · coordinates unverified</small>':'')+(t.status==='historical'?'<br><small>Historical team</small>':'')+'<br><a href="'+google(g.lat,g.lon)+'" target="_blank" rel="noopener noreferrer">'+(g.kind==='campus'?'Open campus reference':'Open in Google Maps')+' ↗</a></div>').join('');
 function render(el,teams,note,list,options={}){
  const link=options.profile||profile;
  if(!el||!note||!list)return;
