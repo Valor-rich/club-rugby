@@ -8,6 +8,7 @@
       </section>
       <nav class="usa-related" aria-label="Related competitions"><a href="usa-club-atlantic-north-d1.html">Atlantic Club Rugby D1 (North)</a><a href="usa-club-xvs-nationals.html">USA Club Rugby – National Championships</a><a href="usa-club-empire.html">Empire Club Rugby</a><a href="usa-club-new-england.html">New England Club Rugby</a><a href="usa-club-florida.html">Florida Club Rugby</a><a href="usa-club-georgia.html">Georgia Club Rugby</a><a href="usa-club-carolinas.html">Carolinas Club Rugby</a></nav>
       <section class="competition-map-section">
+        <p class="small">Grounds are shown for the selected teams. Tennessee Elite is located to city level only. <a href="https://github.com/Valor-rich/club-rugby/blob/main/audits/arp-dates-2017-2023.md">View the 2017–2023 fixture and venue audit</a>.</p>
         <div class="section-head"><h2>Club grounds</h2>
           <div class="usa-controls">
             <label>Season<select id="competitionSeason" class="select"></select></label>
@@ -15,7 +16,7 @@
             <label>Find a club<input type="search" id="competitionSearch" class="input" placeholder="Club, town or ground"></label>
           </div>
         </div>
-        <div id="competitionMap" class="competition-map wcr-interactive-map" aria-label="Map of recorded club grounds"><p class="empty">Loading club grounds…</p></div>
+        <div id="competitionMap" data-city-references='{"tennessee_elite_prem":[35.0649,-85.2503]}' class="competition-map wcr-interactive-map" aria-label="Map of recorded club grounds"><p class="empty">Loading club grounds…</p></div>
         <p class="small" id="competitionMapNote" role="status"></p>
         <div class="small" id="competitionMapMissing"></div>
       </section>
@@ -27,5 +28,5 @@
       <section class="competition-history"><h2>Competition history</h2><div id="competitionHistory" class="competition-history-list"></div><details><summary>Recorded teams</summary><ul><li><a href="../clubs/atlanta-premier-rugby.html">Atlanta Premier Rugby</a></li><li><a href="../clubs/charlotte-rugby-club.html">Charlotte Rugby Club</a></li><li><a href="../clubs/life-university-running-eagles-men-s-club.html">Life U Running Eagles (Club)</a></li><li><a href="../clubs/miami-tridents-rfc.html">Miami Tridents RFC</a></li><li><a href="../clubs/mystic-river-rugby-club.html">Mystic River Rugby Club</a></li><li><a href="../clubs/new-york-athletic-club.html">New York Athletic Club</a></li><li><a href="../clubs/old-blue-rfc.html">Old Blue RFC</a></li><li><a href="../clubs/white-plains-rfc.html">White Plains RFC</a></li></ul></details></section>
       <script src="../assets/match-store.js?v=premier-1"></script><script src="../assets/team-data.js?v=premier-1"></script>
       <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-      <script src="../assets/pro-competition-map.js?v=2"></script><script src="../assets/league.js?v=arp-history-1"></script>
+      <script src="../assets/pro-competition-map.js?v=arp-city-1"></script><script src="../assets/league.js?v=arp-history-2"></script>
     </main><footer class="footer"><div class="wrap footer-row"><div><img src="../assets/wcr-mark.svg" alt="World Club Rugby"><strong>WCR</strong><div class="small" style="color:#b9cbd7">World Club Rugby</div></div><div class="small" style="color:#b9cbd7">Pro · Club · Collegiate · Results · Stadiums</div></div></footer></body></html>

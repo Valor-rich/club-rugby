@@ -931,7 +931,8 @@ if(profileId==='aru-gallaher-shield'){
  const rows=roster.filter(m=>String(m.season)===String(season)&&
   (!filtered||((club||fits(m.division))&&(!finalists||finalists.has(m.team_id))&&matchesSearch(m)))).sort((a,b)=>{const rank=m=>{const r=data.byId.get(XVN.key(m.team_id))?.rank;return r!=null&&Number.isFinite(Number(r))&&Number(r)>0?Number(r):Infinity;};return rank(a)-rank(b)||String(data.metaById.get(XVN.key(a.team_id))?.team_name||a.team_id).localeCompare(String(data.metaById.get(XVN.key(b.team_id))?.team_name||b.team_id));});
   if(interactive){
-   const teams=[...new Set(rows.map(m=>XVN.key(m.team_id)))].map(team_id=>{const t=data.byId.get(team_id),meta=data.metaById.get(team_id)||{};return {...meta,team_id,name:meta.team_name||t?.name||team_id};});
+   const cityReferences=JSON.parse(map.dataset.cityReferences||'{}');
+   const teams=[...new Set(rows.map(m=>XVN.key(m.team_id)))].map(team_id=>{const t=data.byId.get(team_id),meta=data.metaById.get(team_id)||{};return {...meta,team_id,cityReference:cityReferences[team_id],name:meta.team_name||t?.name||team_id};});
    const note=document.getElementById('competitionMapNote'),missing=document.getElementById('competitionMapMissing');
    if(window.WCRProMap){
     if(!map.dataset.initialized){map.replaceChildren();map.dataset.initialized='true';}
