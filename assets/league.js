@@ -496,6 +496,43 @@ const bundesligaStandings2026=[
  ["de_berliner_rc","Berliner Rugby Club",25,18,3,0,15,365,754,-389,8,5],
  ["lu_rc_luxembourg","RC Luxembourg",20,18,3,1,14,338,684,-346,4,2]
 ];
+const dewarId='dewar-shield';
+// The second phase carries forward all nine first-phase games and bonus points.
+const dewarStandings2026=[
+ ["vic_power_house_prem","Power House",45,9,9,0,0,425,226,199,9,0],
+ ["vic_harlequins_prem","Harlequins",41,9,8,0,1,474,168,306,8,1],
+ ["vic_melbourne_university_prem","Melbourne University",31,9,5,1,3,383,257,126,7,2],
+ ["vic_footscray_prem","Footscray",29,9,5,0,4,360,280,80,8,1],
+ ["vic_endeavour_hills_prem","Endeavour Hills",29,9,5,0,4,325,247,78,6,3],
+ ["vic_melbourne_unicorns_prem","Melbourne Unicorns",25,9,5,0,4,293,261,32,5,0],
+ ["vic_box_hill_prem","Box Hill",17,9,3,0,6,234,298,-64,4,1],
+ ["vic_brimbank_prem","Brimbank",16,9,2,1,6,234,391,-157,5,1],
+ ["vic_moorabbin_prem","Moorabbin",8,9,1,0,8,146,445,-299,2,2],
+ ["vic_kiwi_hawthorn_prem","Kiwi Hawthorn",6,9,1,0,8,156,457,-301,2,0],
+ ["vic_power_house_prem","Power House",62,13,12,0,1,597,333,264,13,1],
+ ["vic_harlequins_prem","Harlequins",58,13,11,0,2,715,251,464,12,2],
+ ["vic_melbourne_university_prem","Melbourne University",42,13,7,1,5,470,440,30,10,2],
+ ["vic_footscray_prem","Footscray",37,13,6,0,7,462,471,-9,11,2],
+ ["vic_melbourne_unicorns_prem","Melbourne Unicorns",34,13,6,0,7,421,427,-6,9,1],
+ ["vic_endeavour_hills_prem","Endeavour Hills",49,13,9,0,4,582,371,211,10,3],
+ ["vic_box_hill_prem","Box Hill",34,13,6,0,7,457,382,75,8,2],
+ ["vic_brimbank_prem","Brimbank",28,13,4,1,8,350,501,-151,8,2],
+ ["vic_moorabbin_prem","Moorabbin",16,13,2,0,11,249,648,-399,5,3],
+ ["vic_kiwi_hawthorn_prem","Kiwi Hawthorn",7,13,1,0,12,211,690,-479,3,0]
+];
+function showDewarStandings(panel,team){
+ if(!panel)return;
+ const table=(start,end)=>premierTable(dewarStandings2026.slice(start,end),team);
+ panel.hidden=false;
+ panel.innerHTML='<h2>2026 ladders</h2>'+
+  '<h3>First phase</h3>'+table(0,10)+
+  '<p class="small">The split used combined First XV and Second XV competition points. Melbourne Unicorns qualified for the Dewar Shield and Endeavour Hills entered the Ward Shield.</p>'+
+  '<h3>Second phase · Dewar Shield</h3>'+table(10,15)+
+  '<p><strong>Dewar Shield final</strong> · Power House 39–36 Harlequins</p>'+
+  '<h3>Second phase · Ward Shield</h3>'+table(15,20)+
+  '<p><strong>Ward Shield final</strong> · Endeavour Hills 91–5 Moorabbin</p>'+
+  '<p class="small">Both second-phase ladders include the first nine rounds. In each group the leader advanced to the major semi-final. Second played third in the major quarter-final and fourth played fifth in the minor quarter-final.</p>';
+}
 const saId='rugbysa-premier-grade';
 const saStandings2026=[
  ["sa_brighton_prem","Brighton",80,16,16,0,0,830,185,645,16,0],
@@ -792,6 +829,7 @@ if(profileId==='aru-gallaher-shield'){
     const ids=new Set(clubMembers.filter(m=>String(m.season)===year&&inGrade(m,choice)).map(m=>XVN.key(m.team_id)));
     const games=leagueGames.filter(m=>String(m.season)===year&&inGrade(m,choice));
     if(!ids.size)for(const game of games)for(const team of [game.home_team_id,game.away_team_id])if(team)ids.add(XVN.key(team));
+    if(id===dewarId&&year==='2026')return historyLink(year)+'Dewar Shield · Power House 39–36 Harlequins<br>Ward Shield · Endeavour Hills 91–5 Moorabbin · '+ids.size+' clubs · '+games.length+' matches</a>';
     if(id===saId&&year==='2026')return historyLink(year)+'Brighton 38–14 Burnside · '+ids.size+' clubs · '+games.length+' matches</a>';
     if(id===waId&&year==='2026')return historyLink(year)+'Cottesloe 39–21 Wanneroo · '+ids.size+' clubs · '+games.length+' fixtures</a>';
     return historyLink(year)+ids.size+' clubs · '+games.length+' matches</a>';
@@ -821,6 +859,7 @@ if(profileId==='aru-gallaher-shield'){
     '<p class="small">RC Luxembourg retained their place after both Bundesliga 2 finalists withdrew.</p>';
   }
  }
+ if(id===dewarId&&String(season)==='2026'&&(!choice||choice==='D1'))showDewarStandings(document.getElementById('seasonLadder'),(key,name)=>resultTeamLink(data,key,links,name));
  if(id===saId&&String(season)==='2026'&&(!choice||choice==='D1')){
   const panel=document.getElementById('seasonLadder');
   if(panel){
