@@ -1,5 +1,6 @@
 'use strict';
 // Divisions stay under the union. Only separately recorded competitions have WCR routes.
+const identities=require('../data/usa-club-identities.json');
 const nationals='usa-club-xvs-nationals', arp='american-rugby-premiership';
 const midwest='mwru-mens-premiership';
 const qualifiers={
@@ -30,6 +31,10 @@ function usaClub(competitions,esc,link,teams,memberships){
     const id=m.competition_id;
     if(!ids.has(id)||id===nationals||id.endsWith('-super-regional'))continue;
     const team=teams.get(m.team_id);
+    // Archive-only ARP sides have no home union to link back to.
+    // Keep their season records, and keep rejecting unknown active sides.
+    if(id===arp && identities[m.team_id]?.archive_competition===id &&
+       team?.status==='historical' && !team.geographic_union)continue;
     const home=byUnion.get(team?.geographic_union);
     if(!home)throw Error('Unknown USA union for '+m.team_id);
     if(home===id)continue;
@@ -58,7 +63,7 @@ function usaClub(competitions,esc,link,teams,memberships){
       const paths=group(c.region).map(u=>route(u.competition_id,'leagues/',u.name.replace(/ Club Rugby$/,'')));
       return '<div><strong>'+route(c.competition_id,'leagues/')+'</strong>'+paths.join('')+'</div>';
     });
-    return '<details class="usa-directory" id="usa-xvs"><summary>USA men’s XVs · Unions and national playoffs</summary>'+
+    return '<noscript><style>#usa-xvs[hidden]{display:block}</style></noscript><details class="usa-directory" id="usa-xvs" hidden><summary>USA men’s XVs · Unions and national playoffs</summary>'+
       '<p>Choose a union to explore its divisions, or follow a Super Regional to the '+route(nationals,'leagues/')+'. Qualification varies by division and season.</p>'+
       '<div class="usa-regions">'+sections.join('')+'</div>'+
       '<p><strong>Atlantic Division 1</strong> · '+Object.keys(qualifiers).map(id=>route(id,'leagues/')).join(' · ')+'</p>'+

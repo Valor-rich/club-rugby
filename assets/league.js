@@ -660,8 +660,7 @@ if(profileId==='aru-gallaher-shield'){
  if(id==='american-rugby-premiership'){
   // Northern ARP fixtures already stored in the split-season Empire archive.
   // Project them into their autumn season without duplicating rating events.
-  const shared=new Set(["USA-RX-074176e346b78b0e2","USA-RX-a6beef5e2b56cc8ce","USA-RX-86e39419c72ac9d03","USA-RX-0936aff05902b44ce","USA-RX-bd9a0b1a3befaf47d","USA-RX-3f6945042063b109c","USA-RX-00b201f710a278454","USA-RX-c3892178f702d6744","USA-RX-54aa6daf764ec36bf","USA-RX-dd5f8ac26b0b2311d","USA-RX-51b4bc9a9d876932f","USA-RX-982712b4e094c6418"]);
-  for(const m of data.matches)if(shared.has(m.match_id))leagueGames.push({...m,season:Number(m.date_utc.slice(0,4)),competition_id:id});
+  for(const m of data.matches)if(XVN.sharedArpMatch(m))leagueGames.push({...m,season:Number(m.date_utc.slice(0,4)),competition_id:id});
  }
  const yearOrder=(a,b)=>b.localeCompare(a,'en',{numeric:true});
  const seasons=[...new Set([...members,...(club?leagueGames:[])].map(m=>String(m.season)))].sort(yearOrder);

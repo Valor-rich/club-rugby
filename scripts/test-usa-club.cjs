@@ -74,6 +74,59 @@ async function run(){
  }
  const regions={'pacific':4,'atlantic':4,'gulf-coast':5,'northern':3};
  const directory=usa.directory();
+ assert.match(directory,/<details[^>]*id="usa-xvs"[^>]* hidden>/);
+ assert.match(read('club-competitions.html'),/<details[^>]*id="usa-xvs"[^>]* hidden>/);
+ // Delay the summary so the initial HTML is checked independently of the draw.
+ async function directoryPage(hash,fail=false){
+  const p=page(XVN,window.WCRMatchStore);
+  const host=p.get('competitionGrid'),panel=p.get('usa-xvs'),slot=p.get('usaDirectorySlot');
+  host.dataset.groupBy='country';
+  panel.hidden=true;
+  let scrolls=0,retries=0;
+  panel.scrollIntoView=()=>scrolls++;
+  const button={};
+  host.querySelector=()=>button;
+  const get=p.window.document.getElementById;
+  p.window.document.getElementById=k=>k==='affiliation'?null:k==='usaDirectorySlot'&&!host.innerHTML.includes('id="usaDirectorySlot"')?null:get(k);
+  const location={hash,reload:()=>retries++};
+  let finish;
+  const pending=new Promise(resolve=>{finish=resolve;});
+  const errors=[];
+  const api={...XVN,load:async()=>{await pending;if(fail)throw Error('offline');return data;}};
+  vm.runInNewContext(read('assets/competitions.js'),{XVN:api,window:p.window,document:p.window.document,location,console:{error:(...args)=>errors.push(args)}});
+  assert.equal(slot.children.length,0);
+  assert(panel.hidden);
+  finish();await tick();
+  assert.equal(errors.length,fail?1:0);
+  assert.equal(panel.hidden,false);
+  assert.equal(scrolls,hash?1:0);
+  if(fail){
+   assert(host.innerHTML.includes('Try again'));
+   assert(!p.get('competitionSummary').textContent.includes('Loading'));
+   button.onclick();assert.equal(retries,1);
+   return;
+  }
+  assert.equal(slot.children.at(-1),panel);
+  assert.equal(!!panel.open,!!hash);
+  const country=p.get('competitionCountry'),search=p.get('competitionSearch');
+  country.value='Australia';country.change();
+  assert(panel.hidden&&!host.innerHTML.includes('usaDirectorySlot'));
+  assert(host.innerHTML.includes('rugbysa-premier-grade.html'));
+  country.value='USA';country.change();
+  assert(!panel.hidden&&host.innerHTML.includes('usaDirectorySlot'));
+  search.value='no such competition';search.input();assert(panel.hidden);
+  p.get('competitionReset').click();
+  assert(!panel.hidden&&!!panel.open===!!hash);
+ }
+ await directoryPage('');
+ await directoryPage('#usa-xvs');
+ await directoryPage('#usa-xvs',true);
+ const sharedArp=data.matches.filter(XVN.sharedArpMatch);
+ assert.equal(new Set(sharedArp.map(m=>m.match_id)).size,12);
+ for(const year of ['2022','2023'])assert.equal(sharedArp.filter(m=>m.date_utc.startsWith(year+'-')).length,6);
+ const badTeams=new Map(data.metaById);
+ badTeams.set('old_blue_prem',{...badTeams.get('old_blue_prem'),geographic_union:''});
+ assert.throws(()=>require('./usa-club.cjs').usaClub(competitions,XVN.escape,()=>'',badTeams,data.teamCompetitions),/Unknown USA union for old_blue_prem/);
  const counts=s=>(s.match(/<tr>/g)||[]).length;
  let checked=0;
  for(const [name,count] of Object.entries(regions)){
@@ -105,7 +158,10 @@ async function run(){
    assert.equal(p.markers.length,grounds.size,id+' '+year);
    assert.equal(counts(p.get('leagueRows').innerHTML),rows.length);
    const fixtures=data.matches.filter(m=>m.competition_id===id&&String(m.season)===year);
-   assert.equal(counts(p.get('conferenceResults').innerHTML),fixtures.length?fixtures.length+1:0,id+' '+year);
+   // The ARP audit links six northern Empire fixtures in each autumn season.
+   const sharedCount=id==='american-rugby-premiership'&&['2022','2023'].includes(year)?6:0;
+   const expected=fixtures.length+sharedCount;
+   assert.equal(counts(p.get('conferenceResults').innerHTML),expected?expected+1:0,id+' '+year);
    if(id==='usa-club-atlantic-north-d1'&&year==='2026'){
     assert(p.get('leagueRows').innerHTML.includes('href="'+empire+'.html"'));
     assert(p.get('leagueRows').innerHTML.includes('href="'+nerfu+'.html"'));

@@ -30,7 +30,8 @@ function navigation(source,path,category,section){
  });
  return source.replace(/<nav class="navlinks">[\s\S]*?<\/nav>/,'<nav class="navlinks">'+links.join('')+'</nav>')
   .replace(/<body(?: data-wcr-category="[^"]+")?>/,category?'<body data-wcr-category="'+category+'">':'<body>')
-  .replace(/(assets\/(?:profile|match-store|team-data|levels|home|clubs|rankings|competitions|league|results)\.(?:js|css))(?:\?v=[^"]*)?"/g,'$1?v=20261221-ladders"')
+  .replace(/(assets\/(?:profile|match-store|team-data|levels|home|clubs|rankings|league|results)\.(?:js|css))(?:\?v=[^"]*)?"/g,'$1?v=20261221-ladders"')
+  .replace(/(assets\/competitions\.js)(?:\?v=[^"]*)?"/g,'$1?v=20270102-directory"')
   .replace(/Global club rankings · Competitions · Results · Club profiles|Professional · Club &amp; collegiate rankings · Results · Stadiums/g,'Pro · Club · Collegiate · Results · Stadiums');
 }
 function rootPage(s,path){

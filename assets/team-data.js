@@ -155,7 +155,11 @@ function clubProfileSelection(teams,slug,requestedId){
  const selected=group.teams.find(t=>key(t.team_id)===key(requestedId))||base;
  return {group,selected,path:clubProfilePath(group,selected),redirect:base!==group.club};
 }
-  window.XVN={premierDivision,divisionFilterLabel,inheritTeamLogos,clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
+  // Northern ARP fixtures remain single Empire records in the rating history.
+  // Both the compact league feed and the full loader use this same selection.
+  const arpEmpireIds=new Set(["USA-RX-074176e346b78b0e2","USA-RX-a6beef5e2b56cc8ce","USA-RX-86e39419c72ac9d03","USA-RX-0936aff05902b44ce","USA-RX-bd9a0b1a3befaf47d","USA-RX-3f6945042063b109c","USA-RX-00b201f710a278454","USA-RX-c3892178f702d6744","USA-RX-54aa6daf764ec36bf","USA-RX-dd5f8ac26b0b2311d","USA-RX-51b4bc9a9d876932f","USA-RX-982712b4e094c6418"]);
+  const sharedArpMatch=m=>m.competition_id==='usa-club-empire'&&arpEmpireIds.has(m.match_id);
+  window.XVN={sharedArpMatch,premierDivision,divisionFilterLabel,inheritTeamLogos,clubGroups,clubProfilePath,clubProfileSelection,load,teamName,matchesForTeam,currentTeamsForCompetition,membershipsForCompetition,escape:esc,key,wcrRating,competitionKey,sourceLeagueIds,competitionHistoryLabel};
 })();
 
 /* Display-only logo thumbnails. Original metadata paths remain authoritative. */

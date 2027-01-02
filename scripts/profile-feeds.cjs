@@ -22,6 +22,9 @@ async function publish(out,read){
  vm.createContext(w);
  for(const name of ['match-store','team-data','pro-data'])vm.runInContext(read('assets/'+name+'.js'),w);
  const {XVN:x,WCRPro:pro}=w;
+ // Only render a static crest when the optimiser produced its thumbnail.
+ // Reserved metadata paths remain available for future uploads.
+ const thumbnails=JSON.parse(read('assets/logo-thumbnails/manifest.json')).files;
  // Clear inherited preload tags before regenerating pages from existing templates.
  for(const [path,html] of out)out.set(path,html.replace(/<style id="wcr-loading">.*?<\/style>/g,'').replace(/<link id="wcr-feed"[^>]*>/g,''));
  function add(path,kind,data,team){
@@ -34,12 +37,16 @@ async function publish(out,read){
   out.set(file,'{"revision":"'+revision+'","kind":"'+kind+'","data":'+json+'}');
   html=html.replace(/(?=<link rel="canonical")/,'<link id="wcr-feed" rel="preload" as="fetch" crossorigin="anonymous" href="'+url+'">');
   html=html.replace(/(assets\/(?:match-store|team-data|profile|league|levels)\.js)\?[^"]*/g,'$1?v=premier-1');
+  if(path==='leagues/american-rugby-premiership.html'){
+   html=html.replace(/(assets\/(?:team-data|league)\.js)\?v=premier-1/g,'$1?v=arp-shared-1');
+  }
   if(team){
    const style='<style id="wcr-loading">#clubProfile [aria-busy="true"][data-wcr-seo]>strong~*{display:none}#clubProfile [aria-busy="true"][data-wcr-seo]::after{content:"";display:block;height:88px;margin-top:24px;border-radius:14px;background:linear-gradient(100deg,#09898912,#09898922,#09898912)}</style>';
    html=html.replace(/(?=<link rel="canonical")/,style);
    const logo=String(team.logo||'').trim();
    const src=logo.startsWith('assets/')?(path.includes('/')?'../':'')+logo:'';
-   const image=src?'<img width="64" height="64" style="object-fit:contain" alt="" src="'+escape(w.WCRLogo.thumbnail(src))+'">':'';
+   const hasThumbnail=Object.hasOwn(thumbnails,logo.slice('assets/logos/'.length));
+   const image=src&&hasThumbnail?'<img width="64" height="64" style="object-fit:contain" alt="" src="'+escape(w.WCRLogo.thumbnail(src))+'">':'';
    const rating=team.global_rating==null?'':pro.rating(team.global_rating).toFixed(1)+' WCR';
    const info=[team.city,team.country,team.rank?'#'+team.rank:'',rating].filter(Boolean).join(' · ');
    html=html.replace('<section class="section" data-wcr-seo="true"><h1>',()=>'<section class="section" data-wcr-seo="true">'+image+'<h1>').replace(/(<section class="section" data-wcr-seo="true">.*?<\/h1>)/,m=>m+'<strong>'+escape(info)+'</strong>');
@@ -68,7 +75,8 @@ async function publish(out,read){
    const teamCompetitions=d.teamCompetitions.filter(m=>m.competition_id===id);
    const matchCompetitions=d.matchCompetitions.filter(m=>m.competition_id===id);
    const assoc=new Set(matchCompetitions.map(m=>m.match_id)),auckland=id==='aru-gallaher-shield'||id==='auckland-club-rugby';
-   const matches=d.matches.filter(m=>m.competition_id===id||(!auckland&&(
+   const arp=id==='american-rugby-premiership';
+   const matches=d.matches.filter(m=>m.competition_id===id||(arp&&x.sharedArpMatch(m))||(!auckland&&(
     assoc.has(m.match_id)||m.league_id===c.competition_name||x.competitionKey(x.sourceLeagueIds[m.league_id])===id)));
    const ids=new Set([...teamCompetitions.map(m=>m.team_id),...matches.flatMap(m=>[m.home_team_id,m.away_team_id])].map(x.key));
    for(const k of [...ids])for(const t of family.get(k)||[])ids.add(x.key(t.team_id));

@@ -85,8 +85,9 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
  }).join('')||'<p class="empty">No competitions match these filters.</p>';
  if(directory&&byCountry){
   const slot=document.getElementById('usaDirectorySlot');
-  if(slot)slot.append(directory);else host.after(directory);
+  // Retain the same details node and its open state across redraws.
   directory.hidden=!slot;
+  if(slot)slot.append(directory);
  }
  }
  affiliation?.addEventListener('change',draw);
@@ -94,4 +95,24 @@ XVN.load('',{includeMatches:false,keepDivisions:!!window.WCRDivisions}).then(dat
  const search=document.getElementById('competitionSearch');search?.addEventListener('input',draw);reset.addEventListener('click',()=>{if(affiliation)affiliation.value='';countryFilter.value='';divisionFilter.value='';if(search)search.value='';draw();});
  draw();
  if(directory?.open&&location.hash==='#usa-xvs'&&!directory.hidden)directory.scrollIntoView();
-}).catch(e=>{const host=document.getElementById('competitionGrid');if(host)host.innerHTML='<p class="empty">'+esc(e.message)+'</p>';});
+}).catch(e=>{
+ const host=document.getElementById('competitionGrid');
+ const summary=document.getElementById('competitionSummary');
+ const status=document.getElementById('competitionFilterStatus');
+ if(summary)summary.textContent='Competition data unavailable';
+ if(status)status.textContent='';
+ if(host){
+  host.innerHTML='<p class="empty">Could not load competitions. <button type="button" class="select">Try again</button> or browse the links below.</p>';
+  host.querySelector('button').onclick=()=>location.reload();
+ }
+ for(const id of ['competitionCountry','competitionDivision','competitionSearch','competitionReset','affiliation']){
+  const control=document.getElementById(id);
+  if(control)control.disabled=true;
+ }
+ const directory=document.getElementById('usa-xvs');
+ if(directory){
+  directory.hidden=false;
+  if(location.hash==='#usa-xvs'){directory.open=true;directory.scrollIntoView();}
+ }
+ console.error('Competition directory failed to load',e);
+});
