@@ -104,6 +104,20 @@ class Registry:
                 if self.archives.get(team, cid) != cid:
                     raise ValueError(f"{mid}: archive club outside its competition")
                 if team not in self.owners:
+                    # Preserve explicitly unrated, non-Rugby-Xplorer cross-category
+                    # friendlies against known collegiate opponents. Never register
+                    # the collegiate side as a USA club or bypass rated validation.
+                    other = m[("away" if side == "home" else "home") + "_team_id"]
+                    opponent = teams.get(team, {})
+                    if (m.get("rating_eligible") is False
+                            and m.get("match_type") == "CROSS_CATEGORY_FRIENDLY"
+                            and m.get("stage") == "friendly"
+                            and m.get("rugby_category") == "club"
+                            and opponent.get("rugby_category") == "collegiate"
+                            and opponent.get("country") == "USA"
+                            and other in self.owners
+                            and not (rx or label or sid or m.get(side + "_team_source_id"))):
+                        continue
                     raise ValueError(f"{mid}: unregistered USA squad {team}")
                 if label and not rx and not m.get(side + "_team_source_id"):
                     # Supplemental scorecards sometimes carry just a team label.
