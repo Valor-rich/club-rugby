@@ -413,3 +413,7 @@ Before 1998/99 only title results are shown. The first three seasons have partia
 The [Rugby Victoria competition](https://vic.rugby/dewar-shield) uses dewar-shield and ten vic_ Club D1/Premier identities. Use a provisional zero strength offset like RugbyWA and RugbySA. All 77 supplied fixtures are scored. Combined First XV and Second XV points determined the split after 45 matches. Each five-team group added ten matches and six finals-series games. The second-phase ladders carry forward the nine first-phase matches per club. The profile preserves the supplied bonus points and order.
 
 Power House beat Harlequins 39–36 for the Premier title. Endeavour Hills beat Moorabbin 91–5 for the Ward Shield. Treat the latter as a playoff for rating purposes. Only the Dewar Shield final awards the Premier title bonus. The [finals hosts](https://vic.rugby/news/2026-finals-venues) determine neutral flags for the 12 postseason games. Both finals were at Box Hill. No individual regular-season grounds were supplied.
+
+## RugbySA historical coverage
+
+The [1932–2025 RugbySA audit](audits/rugbysa-1932-2025.md) documents 505 added scores, 490 rated, from RugbySA and Old Collegians. The competition history supplements scored seasons with title-only records and wartime suspensions. Pre-2020 coverage is partial. Keep the official 2026 ladder and existing matches intact.

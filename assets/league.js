@@ -534,6 +534,50 @@ function showDewarStandings(panel,team){
   '<p class="small">Both second-phase ladders include the first nine rounds. In each group the leader advanced to the major semi-final. Second played third in the major quarter-final and fourth played fifth in the minor quarter-final.</p>';
 }
 const saId='rugbysa-premier-grade';
+// RugbySA F Kenneth Milne Trophy roll. Scored finals come from the season store.
+const saHonours={
+ "1933": "Navy",
+ "1934": "University",
+ "1935": "Waratahs",
+ "1936": "Waratahs",
+ "1937": "Woodville",
+ "1939": "Woodville",
+ "1940": "Competition Suspended – World War 2",
+ "1941": "Competition Suspended – World War 2",
+ "1942": "Competition Suspended – World War 2",
+ "1943": "Competition Suspended – World War 2",
+ "1944": "Competition Suspended – World War 2",
+ "1945": "West Torrens",
+ "1946": "Port Adelaide",
+ "1947": "Woodville",
+ "1949": "Woodville",
+ "1950": "Woodville/University (Joint)",
+ "1952": "West Torrens",
+ "1953": "Woodville",
+ "1954": "Woodville",
+ "1956": "Old Collegians",
+ "1957": "Woodville",
+ "1961": "West Torrens",
+ "1962": "Woodville",
+ "1973": "Glenelg def Old Collegians",
+ "1976": "Glenelg def Old Collegians",
+ "1982": "Old Collegians",
+ "1987": "Onkaparinga def Burnside",
+ "1988": "West Torrens def Burnside"
+};
+function saHistory(matches,historyLink){
+ const finals=new Map(matches.filter(m=>m.is_grand_final).map(m=>[String(m.season),m]));
+ const years=[...new Set([...Object.keys(saHonours),...matches.map(m=>String(m.season))])].sort((a,b)=>Number(b)-Number(a));
+ const note='<p class="small" style="grid-column:1/-1">RugbySA Premier Grade · <a class="text-link" href="https://sa.rugby/about/about-us/history">F Kenneth Milne Trophy</a>. Before 2020, coverage is limited to finals and two early club games. University is Adelaide University. Glenelg became Brighton. Unlinked years have no recorded score.</p>';
+ return note+years.map(year=>{
+  const m=finals.get(year);
+  if(!m&&saHonours[year])return '<span class="competition-history-item"><strong>'+year+'</strong>'+esc(saHonours[year])+'</span>';
+  const games=matches.filter(g=>String(g.season)===year);
+  const [a,b]=m&&m.away_score>m.home_score?['away','home']:['home','away'];
+  const title=m?esc(m[a+'_team_name'])+' '+m[a+'_score']+'–'+m[b+'_score']+' '+esc(m[b+'_team_name'])+' · ':'';
+  return historyLink(year)+title+(games.length===1?'Final only':games.length+' results')+'</a>';
+ }).join('');
+}
 const saStandings2026=[
  ["sa_brighton_prem","Brighton",80,16,16,0,0,830,185,645,16,0],
  ["sa_old_collegians_prem","Old Collegians",67,16,13,0,3,787,251,536,13,2],
@@ -577,7 +621,7 @@ function showWaStandings(panel,team){
  '<p class="small">UWA lost six competition points. Wanneroo received a default win over Nedlands on 4 July after the 21–50 result was overturned. The published ladder totals differ by 10 points across the two conferences. WCR excludes the default from Elo.</p>';
 }
 const profileId=document.getElementById('leagueRows')?.dataset.competition;
-const includeDefaults=[waId,bundesligaId].includes(profileId);
+const includeDefaults=[saId,waId,bundesligaId].includes(profileId);
 const leagueData=()=>XVN.load('../',{includeUnratedMatches:includeDefaults,includeBundesligaArchive:profileId===bundesligaId});
 if(profileId==='aru-gallaher-shield'){
  const target=new URL('auckland-club-rugby.html',location.href);
@@ -827,6 +871,8 @@ if(profileId==='aru-gallaher-shield'){
      history.innerHTML=sydneyHistory(currentCup,played,resultsUrl);
      history.dataset.sydneyTab=String(currentCup);
     }
+   }else if(id===saId){
+    history.innerHTML=saHistory(leagueGames,historyLink);
    }else if(id===bundesligaId){
     history.innerHTML=bundesligaHistory(new Set(seasons));
    }else history.innerHTML=Array.from(select.options).filter(o=>o.value).map(o=>{
@@ -835,7 +881,6 @@ if(profileId==='aru-gallaher-shield'){
     const games=leagueGames.filter(m=>String(m.season)===year&&inGrade(m,choice));
     if(!ids.size)for(const game of games)for(const team of [game.home_team_id,game.away_team_id])if(team)ids.add(XVN.key(team));
     if(id===dewarId&&year==='2026')return historyLink(year)+'Dewar Shield · Power House 39–36 Harlequins<br>Ward Shield · Endeavour Hills 91–5 Moorabbin · '+ids.size+' clubs · '+games.length+' matches</a>';
-    if(id===saId&&year==='2026')return historyLink(year)+'Brighton 38–14 Burnside · '+ids.size+' clubs · '+games.length+' matches</a>';
     if(id===waId&&year==='2026')return historyLink(year)+'Cottesloe 39–21 Wanneroo · '+ids.size+' clubs · '+games.length+' fixtures</a>';
     return historyLink(year)+ids.size+' clubs · '+games.length+' matches</a>';
    }).join('')||'<p>No recorded seasons.</p>';
@@ -865,6 +910,13 @@ if(profileId==='aru-gallaher-shield'){
   }
  }
  if(id===dewarId&&String(season)==='2026'&&(!choice||choice==='D1'))showDewarStandings(document.getElementById('seasonLadder'),(key,name)=>resultTeamLink(data,key,links,name));
+ if(id===saId&&Number(season)<2020){
+  const panel=document.getElementById('seasonLadder');
+  if(panel)panel.hidden=true;
+ }
+ if(id===saId&&Number(season)>=2020&&Number(season)<2026){
+  document.getElementById('seasonLadder')?.insertAdjacentHTML('beforeend','<p class="small">Reconstructed from rated games. Forfeits and results with unconfirmed status are excluded.'+(String(season)==='2020'?' RugbySA lists all five opening games as 0–0. These are omitted pending confirmation.':'')+'</p>');
+ }
  if(id===saId&&String(season)==='2026'&&(!choice||choice==='D1')){
   const panel=document.getElementById('seasonLadder');
   if(panel){
@@ -973,15 +1025,16 @@ if(profileId==='aru-gallaher-shield'){
    const fixtures=club?selectedGames.filter(searched):leagueGames.filter(m=>String(m.season)===String(season)&&
     fits(m.level)&&(choice!=='Finals'||/quarter|semi|national championship/i.test(m.match_type))&&searched(m));
    if(!australian)document.getElementById('seasonNote').textContent=teamIds.size+(teamIds.size===1?' team · ':' teams · ')+seasonLabel(season)+' season. Rankings and ratings are current.';
+   if(id===saId&&Number(season)<2020)document.getElementById('seasonNote').textContent=season+' · '+(String(season)==='1932'?'Selected early club games and Navy Cup final.':'Only the grand final is recorded. Exact date unknown.');
    const section=document.createElement('section');section.id='conferenceResults';section.className='section';
    fixtures.sort((a,b)=>String(b.date_utc||'').localeCompare(String(a.date_utc||''))||String(a.match_id).localeCompare(String(b.match_id)));
    const stageFor=store.resultStages(selectedGames);
    const results=fixtures.map(m=>{
     const stage=club?(m.is_grand_final?'Final':m.source_round||m.round||stageFor(m)):m.is_grand_final?'Final':m.source_round||m.round||(splitSeason&&m.match_type!=='Regular Season'?m.match_type:'');
     const label=[bucs?gradeLabel(m.level):m.level==='UNVERIFIED'?'':m.level,stage].filter(Boolean).join(' · ');
-    return '<tr><td>'+esc(m.date_precision==='season'?seasonLabel(m.season)+' · date unknown':m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.match_status==='unscored-forfeit'&&includeDefaults?'Home win by default':m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
+    return '<tr><td>'+esc(m.date_precision==='season'?seasonLabel(m.season)+' · date unknown':m.date_precision==='year'?String(m.season):window.WCRMatchStore.formatResultDate(m.date_utc))+'<small>'+esc(label)+'</small></td><td>'+resultTeamLink(data,m.home_team_id,links)+'</td><td><strong>'+esc(m.match_status==='unscored-forfeit'&&includeDefaults?'Home win by default':m.home_score+'–'+m.away_score)+'</strong>'+(m.match_status==='scored-forfeit'?'<small>Forfeit</small>':m.match_status==='unconfirmed'?'<small>Result type unconfirmed</small>':'')+'</td><td>'+resultTeamLink(data,m.away_team_id,links)+'</td></tr>';
    }).join('');
-   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+(includeDefaults?fixtures.length+' fixtures · '+fixtures.filter(m=>m.rating_eligible).length+' rated':fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings')+'</span></div>'+
+   section.innerHTML='<div class="section-head"><h2>Results</h2><span class="small">'+(includeDefaults?fixtures.length+(fixtures.length===1?' fixture · ':' fixtures · ')+fixtures.filter(m=>m.rating_eligible).length+' rated':fixtures.length+(fixtures.length===1?' match':' matches')+' included in WCR ratings')+'</span></div>'+
     (results?'<div class="table-wrap"><table><thead><tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th></tr></thead><tbody>'+results+'</tbody></table></div>':'<p class="small">No rated results for this selection.</p>');
    afterLadder(section);
    return;
