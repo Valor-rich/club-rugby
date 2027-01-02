@@ -403,6 +403,31 @@ for(const f of ['assets/match-store.js','assets/team-data.js','assets/pro-data.j
   assert(view.profileReference(category==='club'?'life_uni':'life_university_prem').slug);
  }
  assert.equal(full.matches.length,n);assert.equal(fullPro.matches.length,summary.match_counts.professional);
+ // International club tour exhibitions are comparison-only. Opt-in pages can display
+ // scored exhibitions without admitting unrelated unrated records or altering Elo.
+ {
+  const view=await XVN.load('',{category:'club',includeExhibitions:true});
+  const id='club-international-exhibitions',ex=view.matches.filter(m=>m.competition_id===id);
+  const target=ex.filter(m=>['EXH-CLUB-2026-0001','EXH-CLUB-2026-0002'].includes(m.match_id));
+  assert.equal(target.length,2);
+  assert(target.every(m=>m.stage==='exhibition'&&!m.rating_eligible&&m.match_status==='played'));
+  assert(!full.matches.some(m=>m.competition_id===id));
+  assert(!view.competitions.some(c=>c.competition_id===id)&&view.competitionsById.has(id));
+  assert(!view.teamCompetitions.some(m=>m.competition_id===id));
+  assert.equal(view.matchCount,summary.match_counts.club);
+  assert.equal(view.matches.length,view.matchCount+ex.length);
+  assert(ex.every(m=>store.resultStages(ex)(m)==='Exhibition'));
+  assert.equal(store.seasonTables(ex,id).length,0);
+  const first=target.find(m=>m.match_id==='EXH-CLUB-2026-0001'),second=target.find(m=>m.match_id==='EXH-CLUB-2026-0002');
+  assert.equal(first.date_utc,'2026-09-12');assert.equal(first.home_score,19);assert.equal(first.away_score,66);
+  assert.equal(second.date_utc,null);assert.equal(second.home_score,3);assert.equal(second.away_score,27);
+  assert.equal(store.formatResultDate(second.date_source),'September 2026 (day unconfirmed)');
+  const souths=XVN.matchesForTeam(view,'sa_southern_suburbs_prem').filter(m=>m.exhibition);
+  assert.equal(souths.filter(m=>['66–19','27–3'].includes(m.score)).length,2);
+  assert(souths.every(m=>m.match_label.includes('Unrated')));
+  for(const team of [first.home_team_id,first.away_team_id,second.home_team_id])
+   assert(!history.by_team[team].history.some(m=>m.competition_id===id));
+ }
  assert.equal(full.matchCompetitions.length,eligible.filter(r=>r.rugby_category!=='professional').reduce((n,r)=>n+(r.competition_associations||[]).length,0));
  assert.equal(full.seasonArchives['2020'].status,'abandoned');
  assert.equal(full.seasonArchives['2022'].defaults.length,4);

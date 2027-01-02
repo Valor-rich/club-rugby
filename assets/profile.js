@@ -171,7 +171,7 @@ function clubLocation(t){
  return '<section id="club-location" class="section panel"><h2>Club location</h2>'+(venue?'<p><strong>'+esc(venue)+'</strong></p>':'')+(address?'<p>'+esc(address)+'</p>':'')+map+'<div class="socials"><a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>'+(t.status!=='historical'&&!campus&&(pinned||venue||clean(t.street_address))?'<a href="'+esc(directions)+'" target="_blank" rel="noopener noreferrer">Get directions ↗</a>':'')+'</div></section>';
 }
 function profileRecords(matches){
- const valid=matches.filter(m=>['W','D','L'].includes(m.result));
+ const valid=matches.filter(m=>!m.exhibition&&['W','D','L'].includes(m.result));
  const years=valid.map(m=>String(m.season??'')).filter(y=>/^\d{4}(?:\/\d{2,4})?$/.test(y)).sort();
  const season=years.at(-1)??null;
  const dates=valid.map(m=>String(m.date||'').match(/^([0-9]{4})-/)?.[1]).filter(Boolean).sort();
@@ -286,7 +286,7 @@ if(host?.dataset.level==='pro'){
  const league=data.competitions.find(c=>c.competition_id===base.competition_id)?.name;
  render({...base,level:'pro',club_type:'Professional',league,wcr_rating:base.rank==null?null:WCRPro.rating(base.global_rating)},matches);
  }).catch(e=>{if(host.querySelector('[data-wcr-seo]'))host.insertAdjacentHTML('beforeend','<p class="empty">'+esc(e.message)+'</p>');else host.textContent=e.message;});
-}else loadProfile('team',()=>XVN.load('../',{includeHistory:true,includeBundesligaArchive:true})).then(data=>{
+}else loadProfile('team',()=>XVN.load('../',{includeHistory:true,includeBundesligaArchive:true,includeExhibitions:true})).then(data=>{
  const requested=new URLSearchParams(window.location.search).get('team');
  const resolved=XVN.clubProfileSelection(data.teams,slug,requested);
  if(!resolved)throw Error('Club not found');

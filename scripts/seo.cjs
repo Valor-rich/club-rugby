@@ -6,7 +6,7 @@ function generate(d,read,listRoot) {
  const id=v=>{if(!/^[a-zA-Z0-9_-]+$/.test(v))throw Error('Unsafe ID '+v);return v;};
  const key=v=>{const k=String(v??'').trim().toLowerCase();return {'two blues_prem':'two_blues_prem','ardmoremarist_prem':'ardmore_marist_prem','grand_valley_state_dev_uni':'grand_valley_state_uni'}[k]||k;};
  const alias={'ncr-xvs-nationals-d1aa':'ncr-xvs-nationals-d1','ncr-xvs-nationals-d2':'ncr-xvs-nationals-d1','ncr-xvs-nationals-d3':'ncr-xvs-nationals-d1','craa-d1aa-national-championship':'craa-d1a-national-championship','craa-d1aa-independent':'craa-d1a-independent','craa-florida-d2':'craa-d1aa-florida','craa-california-d1aa':'craa-d1a-california','craa-d1a-big-ten':'ncr-big-ten-d1','craa-d1a-mid-south':'craa-d1a-midwest','ncr-great-midwest-d3':'ncr-great-midwest-d2'};
- const archives=new Set(['craa-d1a-pac','usa-collegiate-pending','usa-michigan-historical-xvs']);
+ const archives=new Set(['craa-d1a-pac','usa-collegiate-pending','usa-michigan-historical-xvs','club-international-exhibitions']);
  const ck=x=>alias[x]||x, family=x=>['french-first-division','top-16'].includes(x)?'top-14':/^super-rugby(?:-|$)/.test(x||'')?'super-rugby-pacific':x;
  const names={'ncr-xvs-nationals-d1':'NCR National Championship XVs','craa-d1a-national-championship':'CRAA National Championship XVs','craa-d1a-independent':'Independent Rugby','craa-d1aa-florida':'Florida Rugby','craa-d1a-california':'California'};
  const ct=d.teams.filter(t=>t.rugby_category!=='professional'),pt=d.teams.filter(t=>t.rugby_category==='professional');

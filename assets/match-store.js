@@ -5,6 +5,8 @@
  function formatResultDate(value){
   const raw=String(value??'').trim();
   const iso=/^(\d{4})-(\d{2})-(\d{2})$/.exec(raw), legacy=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(raw);
+  const monthOnly=/^(\d{4})-(0[1-9]|1[0-2])$/.exec(raw);
+  if(monthOnly)return ['January','February','March','April','May','June','July','August','September','October','November','December'][Number(monthOnly[2])-1]+' '+monthOnly[1]+' (day unconfirmed)';
   if(!iso&&!legacy)return raw;
   const [year,month,day]=iso?iso.slice(1):[legacy[3],legacy[2],legacy[1]];
   const date=new Date(year+'-'+month+'-'+day+'T00:00:00Z');
@@ -111,7 +113,7 @@
   }
   return out;
  }
- async function view(rootPath='',{category='club_collegiate',includeMatches=false,includeHistory=false,includeUnratedMatches=false}={}){
+ async function view(rootPath='',{category='club_collegiate',includeMatches=false,includeHistory=false,includeUnratedMatches=false,includeExhibitions=false}={}){
   const [summary,history]=await Promise.all([get(rootPath,'data/summary.json'),includeHistory?get(rootPath,'data/ranking-history.json'):null]);
   if(summary.schema_version!==1||!Array.isArray(summary.teams)||!summary.metadata)throw Error('Invalid WCR summary');
   const db=includeMatches?await categoryDatabase(rootPath,category,summary):null;
@@ -122,7 +124,7 @@
    const ranks=new Map(ranked.map((t,i)=>[t.team_id,i+1]));
    teams.forEach((t,i)=>{teams[i]={...t,rank:ranks.get(t.team_id)??null,rank_history:[]};});
   }
-  const matches=db?db.records.filter(r=>belongs(r,category)&&(includeUnratedMatches||r.rating_eligible)).slice().sort(order):[];
+  const matches=db?db.records.filter(r=>belongs(r,category)&&(includeUnratedMatches||r.rating_eligible||(includeExhibitions&&r.stage==='exhibition'&&r.competition_id==='club-international-exhibitions'&&r.match_status==='played'&&Number.isInteger(r.home_score)&&Number.isInteger(r.away_score)))).slice().sort(order):[];
   return {summary,teams,matches,seasonArchives:db?(db.archives||seasonArchives(db)):{},matchCount:category==='club_collegiate'?(summary.match_counts.club||0)+(summary.match_counts.collegiate||0):(summary.match_counts[category]||0)};
  }
  // The HTML pins an exact publication. A mixed Pages deployment must fall back.
@@ -187,6 +189,7 @@
    if(/\bround of (16|32|64)\b/i.test(label))return 'Round of '+label.match(/\bround of (16|32|64)\b/i)[1];
    if(m.stage==='final'||m.is_grand_final===true||/\bfinal$/i.test(type)||/\bconference final\b/i.test(round))return 'Final';
    if(m.stage==='bowl'||type==='BOWL')return 'Bowl';
+   if(m.stage==='exhibition'||/\bexhibition\b/i.test(type))return 'Exhibition';
    if(/pre[ -]?season/i.test(type))return 'Pre-season';
    if(m.stage==='playoff'||/play[ -]?off|knockout/i.test(type))return 'Play-off';
    if(type==='NON CONFERENCE')return 'Non-conference';
