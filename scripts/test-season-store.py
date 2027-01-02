@@ -80,6 +80,20 @@ class USASquads(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate rated"):
             check([sample,dict(sample, match_id="other", source_match_id="different")])
 
+    def test_unrated_cross_category_friendly(self):
+        root = Path(__file__).resolve().parents[1]
+        rows = s.read(root / "data/matches/usa-club-empire/2023.json")
+        friendly = next(r for r in rows if r["match_id"] == "USA-OB-20230325-OB")
+        self.assertFalse(friendly["rating_eligible"])
+        self.assertNotIn("army_uni", self.registry.owners)
+        self.registry.validate([friendly], self.teams, self.comps, self.members)
+        for overrides in ({"rating_eligible": True}, {"match_type": "CONFERENCE"},
+                          {"stage": "regular"}, {"home_team_id": "unknown"},
+                          {"source_match_id": "rx-fixture"}):
+            with self.subTest(overrides=overrides):
+                with self.assertRaisesRegex(ValueError, "unregistered USA squad"):
+                    self.registry.validate([dict(friendly, **overrides)], self.teams, self.comps, self.members)
+
     def test_arp_provenance(self):
         root = Path(__file__).resolve().parents[1]
         arp = s.read(root / 'data/matches/american-rugby-premiership/2025.json')
