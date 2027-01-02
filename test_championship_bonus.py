@@ -53,6 +53,20 @@ class UnifiedTeamEloTests(unittest.TestCase):
         r,h,*_=e.replay_team_elos([m],{"League":100})
         self.assertEqual(h["A"][0]["before_elo"],1400)
 
+    def test_rugbysa_rugbywa_tier2_all_divisions(self):
+        from pathlib import Path
+        strengths=e.load_league_strengths([],str(Path(__file__).resolve().parent))
+        for cid in ("rugbysa-premier-grade", "rugbywa-premier-grade"):
+            self.assertEqual(strengths[cid],50)
+            for division,expected in (("D1",1550),("D2",1350),("D3",1250),("D4",1150),("DEVELOPMENTAL",1150)):
+                with self.subTest(competition=cid,division=division):
+                    m=self.match("1","2026-01-01",cid,"A","B")
+                    m["level"]=division
+                    _,h,*_=e.replay_team_elos([m],strengths)
+                    for tid in ("A","B"):
+                        self.assertEqual(h[tid][0]["seed"]["lsi"],50)
+                        self.assertEqual(h[tid][0]["seed"]["initial_elo"],expected)
+
     def test_cup_first_uses_each_teams_primary_league(self):
         cup=self.match("1","2026-01-01","Cup","A","B")
         a=self.match("2","2026-01-02","Strong","A","C")

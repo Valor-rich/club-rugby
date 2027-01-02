@@ -142,6 +142,11 @@ for(const t of summary.teams){
    assert.equal(seed.initial_elo,history.by_team[seed.predecessor_team_id].history[0].seed.initial_elo);
   }else assert(Math.abs(seed.initial_elo-points[0].before_elo)<1e-9,'Initial seed balance '+t.team_id);
   assert.equal(seed.initial_elo,1500+seed.division_adjustment+seed.lsi);
+  if(['rugbysa-premier-grade','rugbywa-premier-grade'].includes(seed.seed_competition)){
+   assert.equal(t.rugby_category,'club');
+   assert.equal(seed.lsi,50,'Australian Tier 2 union strength '+t.team_id);
+   assert.equal(seed.initial_elo,1550+seed.division_adjustment,'Tier 2 division seed '+t.team_id);
+  }
   if(seed.seed_competition==='rugby-bundesliga'){
    assert.equal(t.rugby_category,'club');
    assert.equal(seed.lsi,-300,'Bundesliga-specific Tier 3 calibration '+t.team_id);
